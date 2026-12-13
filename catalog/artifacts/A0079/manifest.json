@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0079",
+  "artifact_title": "Формальная алгебра АРП: замыкание (E_{16}), семь разложений Пц/Рз и циклический инвариант (Дм/Арtimes Наль)",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/equivariant process result 26-10-04.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 66634,
+      "sha256": "b6c9d9007dee26cbb5d116049f49aba2717caa6b0f4c8a03e8b6a332bcaea080"
+    }
+  ],
+  "archives": []
+}

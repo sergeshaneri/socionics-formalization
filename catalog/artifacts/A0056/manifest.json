@@ -1,0 +1,329 @@
+{
+  "artifact_id": "A0056",
+  "artifact_title": "Архив: 2026-09-30_reinin_model_A_audit_python",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-09-30_reinin_model_A_audit_python.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 166159,
+      "sha256": "b176b43d807e2586b6fe7d06542e8be6152ee18d8d46531504dfeeb7c597294c"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/2026-09-30_reinin_model_A_audit_python.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 33,
+      "uncompressed_bytes": 4105587,
+      "members": [
+        {
+          "path": "audit_reinin_package/2026-09-30_audit_formalizacii_reinin_model_A.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 63216,
+          "compressed_bytes": 17751,
+          "sha256": "bd3080023fd28ca562833e77e40f9f45571083593c973887acfe80c28c302bb9",
+          "same_bytes_as": [
+            "agent-researches/2026-09-30_audit_formalizacii_reinin_model_A.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/README.md",
+          "role": "package_readme",
+          "size_bytes": 4423,
+          "compressed_bytes": 1772,
+          "sha256": "9eb3df1c1bcd44ce588013df86a75f62c8df2c917d34b6efd56819399f4a57bd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/data/aspecton.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 295,
+          "compressed_bytes": 146,
+          "sha256": "563f2542e78d256890649cec517df53757e7d526c757a622fb4cf67d125124b6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/data/functionon.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 270,
+          "compressed_bytes": 137,
+          "sha256": "fc49d3f5bc443214aab9886b376eb9fb4863770445b4b64d7221833bdd75fd6a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/data/input_manifest.json",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1687,
+          "compressed_bytes": 729,
+          "sha256": "643499ed836d440afb63269775d24f77bce41f337bd6283a08192f29020f5277",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/data/model_a.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 790,
+          "compressed_bytes": 201,
+          "sha256": "27c73f1efc4059ca65d2e939a229c5951d6002c710ab8ac98fdc5c91e22f88ed",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/data/reinin.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 998,
+          "compressed_bytes": 321,
+          "sha256": "f33f431de0e5116c49f73042515d0dac2c100eec65656e47d72e37cd943b6eeb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/data/relations.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 646,
+          "compressed_bytes": 295,
+          "sha256": "a88ceed673b0e6ce17f0a2c73088a69acb804e04f3f67853ec5c9238c122d337",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/data/source_formulae.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1754189,
+          "compressed_bytes": 50185,
+          "sha256": "0f17d6c48f9f4fbde3301db6de8d1ad8cbcc8357a19e4322a3c534329aa9be92",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/8T9_identification.json",
+          "role": "saved_result",
+          "size_bytes": 664,
+          "compressed_bytes": 266,
+          "sha256": "1a398c6a10537a63dcd6ca88af9c8d6277b042150a67105dba023a9d9b7cae0f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/all_15_octochotomies.json",
+          "role": "saved_result",
+          "size_bytes": 8497,
+          "compressed_bytes": 731,
+          "sha256": "fa9e5c855d24d66b8b33df8195bdfb484a797dcac5b300db71cfa2560690440a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/all_35_tetrachotomies.json",
+          "role": "saved_result",
+          "size_bytes": 191547,
+          "compressed_bytes": 5137,
+          "sha256": "b39a7cca0103f5ad8d0cf45caa5bdd8c2f1ec39999a74ef688c52557b98e76d6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/atomic_search.json",
+          "role": "saved_result",
+          "size_bytes": 22424,
+          "compressed_bytes": 1027,
+          "sha256": "81530ee5c92e54a88e093facb1b21d9c1bccdbaad29cbae963d219de90229adb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/canonical_incidence.json",
+          "role": "saved_result",
+          "size_bytes": 6453,
+          "compressed_bytes": 601,
+          "sha256": "63ccd0465e47e810d204dc52e4bca84a067226d5bf38d4af13aefb8eb3c8acf8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/central_cocycle.json",
+          "role": "saved_result",
+          "size_bytes": 1327,
+          "compressed_bytes": 386,
+          "sha256": "a7056e9ed80beb724b2d3536772f9669481422c45e5c4d39c72af7cb6ffcaa81",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/generation4_cycle.json",
+          "role": "saved_result",
+          "size_bytes": 3016,
+          "compressed_bytes": 514,
+          "sha256": "2460fdad142f4e89ced7f82ec2a6d548ef155ce8e6c93dc697d7971752d8feb5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/generation4_partitions.json",
+          "role": "saved_result",
+          "size_bytes": 13888,
+          "compressed_bytes": 1056,
+          "sha256": "9b48739cc97c922981d89abf8f23f34ed9a980420e9bdbdb154ea84e3c762cbb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/group_and_traits.json",
+          "role": "saved_result",
+          "size_bytes": 58754,
+          "compressed_bytes": 2504,
+          "sha256": "842c3196aa2df9f1c8b6e44cf1da478fd61963e5aed337e73592ff2907591fbe",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/hadamard_matrices.json",
+          "role": "saved_result",
+          "size_bytes": 14058,
+          "compressed_bytes": 490,
+          "sha256": "d6b6888e241494c9d010296ec0d09f2929bebd8e6de4a4e00409cea3d8cbd44a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/identities.json",
+          "role": "saved_result",
+          "size_bytes": 475,
+          "compressed_bytes": 168,
+          "sha256": "62f21d1498ddd670380fc72cc841c82892a3002959d652915322c016ee9c7e0e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/label_discrepancies.json",
+          "role": "saved_result",
+          "size_bytes": 20854,
+          "compressed_bytes": 1290,
+          "sha256": "2d5ff5c7882562443ec93d76a99b330457ae616e6a97ae907b839c70d89d5783",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/mirror_system.json",
+          "role": "saved_result",
+          "size_bytes": 5323,
+          "compressed_bytes": 734,
+          "sha256": "a157b74134ae35c525ef0b089af6beb25b49cb8a9d0ce8730275a134da02b57e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/presentation.json",
+          "role": "saved_result",
+          "size_bytes": 333,
+          "compressed_bytes": 168,
+          "sha256": "c34eb6264043ba872f60cb3eae44cf1d9fdec5f24da99a00e2353999e4ca196b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/search_summary.json",
+          "role": "saved_result",
+          "size_bytes": 2170,
+          "compressed_bytes": 439,
+          "sha256": "de591904a9bee8eba4d09802786900c57c9feb352d394577d27556741cc12a52",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/source_blocks.json",
+          "role": "saved_result",
+          "size_bytes": 99027,
+          "compressed_bytes": 9600,
+          "sha256": "3ec7d317e567cdb37aa7b0ec64bf158a30a0d92615cdf2fc41bd1efd27829ee5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/source_discrepancies.csv",
+          "role": "saved_result",
+          "size_bytes": 18662,
+          "compressed_bytes": 2036,
+          "sha256": "043fb5c0e013466e4e2ab2023da56760b1785ecc5db69c28dbc0cd0cff989f7b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/source_formula_audit.json",
+          "role": "saved_result",
+          "size_bytes": 1758038,
+          "compressed_bytes": 50257,
+          "sha256": "e008f7831517a67289357a3beb6e555ecf58fbb1bd7cbbd5ab7502514026e653",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/source_summary.json",
+          "role": "saved_result",
+          "size_bytes": 558,
+          "compressed_bytes": 194,
+          "sha256": "7f7a215b5d1b88702a159c413a9863ab2ec07db6e3ee1e9956b974cc72bd4640",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/subgroups.json",
+          "role": "saved_result",
+          "size_bytes": 25592,
+          "compressed_bytes": 1409,
+          "sha256": "6355076ae0ac864d056d281758dfe9115604c9e2e93855360bbb713503af87b2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/results/summary.json",
+          "role": "saved_result",
+          "size_bytes": 335,
+          "compressed_bytes": 169,
+          "sha256": "06f03e05c11b56c222811e6eca8d286426f6a3ac5a18f2927722dbc70109bbf1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/src/audit.py",
+          "role": "program_source",
+          "size_bytes": 20577,
+          "compressed_bytes": 7056,
+          "sha256": "0b174a3b1d9ebc9e3b88e573d517705499d60ad70ebcaba4b16f8f7dab155f70",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/src/audit_labels.py",
+          "role": "program_source",
+          "size_bytes": 2964,
+          "compressed_bytes": 1336,
+          "sha256": "b89adc5f995368ff5e0d1c9fc1a5d62099e0915be5c621fae5eeafbe0ecf093e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit_reinin_package/src/audit_sources.py",
+          "role": "program_source",
+          "size_bytes": 3537,
+          "compressed_bytes": 1454,
+          "sha256": "ab7e8e332a26e3ec8942fe03d889e89259dd006b8ae1613246869ab5dda37516",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

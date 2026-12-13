@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0090",
+  "artifact_title": "Признаки Рейнина и перестановки модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/socion-braces.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 48133,
+      "sha256": "7b6282f855e23ebe9d27b5ba3b8e7d0030f61cf216510fac665b8b896a06ca9a"
+    }
+  ],
+  "archives": []
+}

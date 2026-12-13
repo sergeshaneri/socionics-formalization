@@ -1,0 +1,108 @@
+{
+  "artifact_id": "A0191",
+  "artifact_title": "Архив: socionics-axiomatic-reconstruction-computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-axiomatic-reconstruction-computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 23653,
+      "sha256": "f7b6a3aaf29aa435cf81148858e59457480ef355bd3ca9b4e28ae135c1b94e6b"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-axiomatic-reconstruction-computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 8,
+      "uncompressed_bytes": 71490,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 1572,
+          "compressed_bytes": 748,
+          "sha256": "3d1f4fa80cd27bf1a0f142891dbab658cf828f6b0ae1997c093290860390466e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "baseline/results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3789,
+          "compressed_bytes": 1053,
+          "sha256": "94ce7af6fc34027ea6b197205503d48170190c3cb7714ed93683bc7ed695ea6e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "baseline/sources/09-markdown-1-.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "baseline/sources/10-01b-gulenko-newman.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7011,
+          "compressed_bytes": 2426,
+          "sha256": "a64189b0617366f47e6633cbcd7d8a04e0341cbf84e280430251594d1b272d33",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "baseline/verify.py",
+          "role": "program_source",
+          "size_bytes": 12250,
+          "compressed_bytes": 4450,
+          "sha256": "b67d80baa08d99deff0be46cefdf6dd4e20240b8454e9b8c00e7a88c5eacf08a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "reconstruct.py",
+          "role": "program_source",
+          "size_bytes": 10049,
+          "compressed_bytes": 3538,
+          "sha256": "8263844bfb6906c3d1bb0d697de56efc9bb661d0bfbf7da6a9b6b83f8c26eaab",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "reconstruction-results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3144,
+          "compressed_bytes": 1051,
+          "sha256": "0be54e554b71950526838172b87402071a3735327b8722bd2a292503efc11b22",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socionics-axiomatic-reconstruction.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 26425,
+          "compressed_bytes": 8041,
+          "sha256": "cf67016b8f936973969449721c5bda099fa9dbafaf96adf6ad68efd23a30d771",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-axiomatic-reconstruction.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

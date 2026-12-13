@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0102",
+  "artifact_title": "Полный перебор 35 тетрахотомий: происхождение новых 2→4-инвариантов",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06_35-tetrahotoimij_GN_TM_proverka.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 31195,
+      "sha256": "053288fa9abdf406d702d438cd2f5f38af8303c2109760a275b2a41a27bd3088"
+    }
+  ],
+  "archives": []
+}

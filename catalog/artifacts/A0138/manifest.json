@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0138",
+  "artifact_title": "Нейросети в психологии — 20 ноября 2026",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_ai-psychology.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 15750,
+      "sha256": "08015efbcd048c8614361f036e6be7ccd72ce3df77f5ff158f3af5e5e3931218"
+    }
+  ],
+  "archives": []
+}

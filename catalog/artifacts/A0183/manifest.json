@@ -1,0 +1,120 @@
+{
+  "artifact_id": "A0183",
+  "artifact_title": "Архив: imprimitivity-diagram-sources",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/imprimitivity-diagram-sources.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 597086,
+      "sha256": "5c86a166d72c735980ee490847cc577814080953f14d0813f3097fe26f385045"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/imprimitivity-diagram-sources.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 10,
+      "uncompressed_bytes": 1218831,
+      "members": [
+        {
+          "path": "imprimitivity-diagram-sources/README.md",
+          "role": "package_readme",
+          "size_bytes": 2464,
+          "compressed_bytes": 1222,
+          "sha256": "3c4b12586e3ae3d40cb3374a63c4ce21e6ecd0ff53192b2a3fe4f7fc089df8b9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-diagram-sources/requirements.txt",
+          "role": "package_member",
+          "size_bytes": 31,
+          "compressed_bytes": 31,
+          "sha256": "16310ceebb733ff75c5447cf160d8379f5ac80af7eb61bd5d70ea95f4b3caf47",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-diagram-sources/render.py",
+          "role": "program_source",
+          "size_bytes": 8649,
+          "compressed_bytes": 3254,
+          "sha256": "568b3d6b30a6602e65363e122035b27f64b474bd85dee70051fc5243cd6e4bff",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-diagram-sources/draw_lattice.py",
+          "role": "program_source",
+          "size_bytes": 1983,
+          "compressed_bytes": 977,
+          "sha256": "d74138f8a369e9ce9278c60f384dc70f8ce1476800ded952760681c991ba2584",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-diagram-sources/data/relations.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 1221,
+          "compressed_bytes": 397,
+          "sha256": "a53aa8316a9918a9f7ad368d5d13754de4758fe2105e5f344424cc28409951f4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-diagram-sources/fonts/DejaVuSans.ttf",
+          "role": "package_member",
+          "size_bytes": 759720,
+          "compressed_bytes": 381832,
+          "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-diagram-sources/fonts/IBMPlexSans_400Regular.ttf",
+          "role": "package_member",
+          "size_bytes": 218236,
+          "compressed_bytes": 102773,
+          "sha256": "8685116dfbcfa639621631c4af0ad62e52ddeb9979acbec0007ccef2e4801a27",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-diagram-sources/fonts/IBMPlexSans_700Bold.ttf",
+          "role": "package_member",
+          "size_bytes": 218212,
+          "compressed_bytes": 100978,
+          "sha256": "cf74841e461235ac7205369329b14fd13a126af4c93927f8b287cad9aa6ffaab",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-diagram-sources/fonts/LICENSE-DEJAVU.txt",
+          "role": "package_member",
+          "size_bytes": 3859,
+          "compressed_bytes": 1874,
+          "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-diagram-sources/fonts/LICENSE-IBM-PLEX.txt",
+          "role": "package_member",
+          "size_bytes": 4456,
+          "compressed_bytes": 1972,
+          "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

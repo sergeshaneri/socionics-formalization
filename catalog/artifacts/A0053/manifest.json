@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0053",
+  "artifact_title": "Финальный инструментарий и методология формализации инвариантов модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-09-29_finalnyj_instrumentarij_formalizacii_invariantov.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 50541,
+      "sha256": "83bfef588f2182f2b97b5e757ca5482746b6c8f8692a3de2c58c2856fdae121d"
+    }
+  ],
+  "archives": []
+}

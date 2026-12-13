@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0178",
+  "artifact_title": "Каллинейн, Diamond Theorem и конечная геометрия соционических разбиений",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/cullinane_diamond_socionics_report.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 65340,
+      "sha256": "d124c8cf863d6c25617fa1abd29b5d0686105e79501bef1de6f65e7b7c54ffd4"
+    }
+  ],
+  "archives": []
+}

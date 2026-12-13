@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0221",
+  "artifact_title": "Данные: verification_result",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/verification_result.json",
+      "roles": [
+        "supporting_file"
+      ],
+      "size_bytes": 2669,
+      "sha256": "f389b1c83732fb7442df51cdcdfa1a77f680d07c34a66e9ce752d4d2c903add9"
+    }
+  ],
+  "archives": []
+}

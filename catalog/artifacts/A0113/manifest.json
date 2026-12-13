@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0113",
+  "artifact_title": "Темпераментная факторизация таблицы интертипных отношений",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-18_temperament_blocks_report.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 13402,
+      "sha256": "e72580744d425f54be4f10e265f00fbee44ffba847455029b7426d608390ada0"
+    }
+  ],
+  "archives": []
+}

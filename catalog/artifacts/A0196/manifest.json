@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0196",
+  "artifact_title": "Два вложения $E_8$ в группу операторов ИТО: призма, перестановки и действия на модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Действия_E8_ответ_Минаеву.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 32154,
+      "sha256": "026fe682bec764fa20457d210add5fec5a28b5ffb53b9b63b134563ea6a0bd26"
+    }
+  ],
+  "archives": []
+}

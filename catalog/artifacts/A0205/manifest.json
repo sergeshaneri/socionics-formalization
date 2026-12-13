@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0205",
+  "artifact_title": "PDF: 2026-09-29-dichotomy-formalization",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-29-dichotomy-formalization.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 161933,
+      "sha256": "98d5589f6c4018eacf557bd735c0d5a4f09134a9f89d1dea100adab49cae4f56"
+    }
+  ],
+  "archives": []
+}

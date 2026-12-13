@@ -1,0 +1,113 @@
+{
+  "artifact_id": "A0111",
+  "artifact_title": "Архив: 2026-09-14-teoriya-spleteniya-computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-14-teoriya-spleteniya-computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 118656,
+      "sha256": "5935713a335c25926e01c526c3a0b7e71e9c050717bef2c478eada86847a3d27"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-14-teoriya-spleteniya-computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 7,
+      "uncompressed_bytes": 188005,
+      "members": [
+        {
+          "path": "teoriya-spleteniya/2026-09-14-teoriya-spleteniya.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 44807,
+          "compressed_bytes": 12940,
+          "sha256": "4b74cb7c96c51f7699102ec453f6c8afc3afcc4221f14882c545c670c4536dad",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-14-teoriya-spleteniya.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "teoriya-spleteniya/2026-09-14-teoriya-spleteniya.pdf",
+          "role": "pdf_document_or_presentation",
+          "size_bytes": 98584,
+          "compressed_bytes": 97152,
+          "sha256": "ec2d041226316d8def96ca3f97e777b9d1b534000bef953c62b6f3044e47a9c5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "teoriya-spleteniya/README.md",
+          "role": "package_readme",
+          "size_bytes": 3129,
+          "compressed_bytes": 1359,
+          "sha256": "c3bf93155356e116ff35440c807cafa736a56e8674eada5395629cd0a8fe4ff0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "teoriya-spleteniya/SHA256SUMS.txt",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 513,
+          "compressed_bytes": 326,
+          "sha256": "f7bb0962bb42db8f7abc6577e05fb70ecd4ba0c69d5eea81a9a571ed70248069",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "teoriya-spleteniya/results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 28448,
+          "compressed_bytes": 2056,
+          "sha256": "b776a5d63113c348439d76ed1b62f06ee2844e5e31180f28436984e445a672e7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "teoriya-spleteniya/source-tables.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 6029,
+          "compressed_bytes": 1010,
+          "sha256": "878ea2f3c8716ab4c33c514cff7b5b5351d315ce7638c15a3f96e97e9c303c74",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/03-markdown-.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/03-markdown-.md.clean.txt",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "teoriya-spleteniya/verify.py",
+          "role": "program_source",
+          "size_bytes": 6495,
+          "compressed_bytes": 2743,
+          "sha256": "986257c82bee4173b443477d07e9cbb2577bb608752ed44e95477a60c54a790c",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [
+        {
+          "path": "teoriya-spleteniya/SHA256SUMS.txt",
+          "declared": 6,
+          "matched": 6,
+          "alternate_path_match_count": 0,
+          "alternate_path_matches": [],
+          "missing": 0,
+          "missing_paths": [],
+          "path_missing_paths": [],
+          "mismatched": 0,
+          "mismatched_paths": [],
+          "status": "all_match"
+        }
+      ],
+      "error": null
+    }
+  ]
+}

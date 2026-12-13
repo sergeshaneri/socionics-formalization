@@ -1,0 +1,75 @@
+{
+  "artifact_id": "A0098",
+  "artifact_title": "Архив: translations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/translations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 5132,
+      "sha256": "411d1095f25eeebc9b60adeca56c5a6ac23035d2b038803b48dae1b6564cb903"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/translations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 5,
+      "uncompressed_bytes": 24922,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 1013,
+          "compressed_bytes": 560,
+          "sha256": "1ad5a6c993b2622520d1d2774619037620f0dfa339e2a976b720d22e1f609e46",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "check.py",
+          "role": "program_source",
+          "size_bytes": 1761,
+          "compressed_bytes": 906,
+          "sha256": "559da7687d313e8b232a174166a74b8b07f76febc26a137573bd4c1ee08b4dfd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "group.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 11145,
+          "compressed_bytes": 1709,
+          "sha256": "2518ec96a4af1e482f40ba8316a5c6398be54fd140b5ef1a2a7f8b48b846da8c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "structures.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 7196,
+          "compressed_bytes": 885,
+          "sha256": "86f195452c86651d1e5c22f3a08fcb8ac74d253ee328fc2e2f1a3a37c9fefb9b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "subgroups.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3807,
+          "compressed_bytes": 562,
+          "sha256": "ee6a67d5233633d266dd2ea65cde0d58e0b88d8f259b59f3db5fc0d8054d81ef",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

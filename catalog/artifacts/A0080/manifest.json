@@ -1,0 +1,48 @@
+{
+  "artifact_id": "A0080",
+  "artifact_title": "Архив: function-signs-formal-analysis",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/function-signs-formal-analysis.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 6396,
+      "sha256": "1f6b873ed058100e19fcbbe0ec09ef62a23af638c9e0b39a46d9d0bfb9548fa9"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/function-signs-formal-analysis.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 2,
+      "uncompressed_bytes": 17349,
+      "members": [
+        {
+          "path": "function-signs-formal-analysis.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 12742,
+          "compressed_bytes": 4353,
+          "sha256": "8be404852a69f6e6dd51dd8c86b1fa16c93e9f7b73e415e16e646c393a821878",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verify_function_signs.py",
+          "role": "program_source",
+          "size_bytes": 4607,
+          "compressed_bytes": 1651,
+          "sha256": "2da6b0421104566a00ecf44635a9675e0ba6d1ec53ff20b5cedaa0e36a1fb9ec",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

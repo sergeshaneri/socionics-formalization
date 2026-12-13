@@ -1,0 +1,97 @@
+{
+  "artifact_id": "A0184",
+  "artifact_title": "Архив: invariants-audit-vosstanovlenie",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/invariants-audit-vosstanovlenie.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 36478,
+      "sha256": "b2774475d746419381469d36888bde6c1781c71e857ab30099e7001258cce71f"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/invariants-audit-vosstanovlenie.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 7,
+      "uncompressed_bytes": 171048,
+      "members": [
+        {
+          "path": "invariants-audit/README.md",
+          "role": "package_readme",
+          "size_bytes": 16098,
+          "compressed_bytes": 5450,
+          "sha256": "48c379bed6292feff74603fa4f838efbd808c71b57662c334a579b4f1866c6bd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "invariants-audit/formal-description.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 42036,
+          "compressed_bytes": 11796,
+          "sha256": "0ba2210154d70ea1eb7668aea5fa84e741d500a2819db25e643410b4c48e6227",
+          "same_bytes_as": [
+            "agent-researches/invariants-dichotomies-tetrachotomies.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "invariants-audit/catalogue.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 44514,
+          "compressed_bytes": 6479,
+          "sha256": "3e2f0b6ed3b584a3d4fa30d96dab97bbe6e00969da47bc267175c22848253b35",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/catalogue.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "invariants-audit/inputs.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 44342,
+          "compressed_bytes": 3665,
+          "sha256": "0faa90642d1b7bdf4f5b0843906994aa4a5f1051508755e2dd8ed1176072db82",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "invariants-audit/audit.py",
+          "role": "program_source",
+          "size_bytes": 21905,
+          "compressed_bytes": 7308,
+          "sha256": "f5769fcdbcf145cd95c5ec7f0ba6a4f535919d9a97969dc7217b276c57e832f9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "invariants-audit/statistics.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1659,
+          "compressed_bytes": 486,
+          "sha256": "cbe1ee01e7e7c55e3031d8c2032979d08d2f050aef9343fdb0289f7741c157bc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "ВОССТАНОВЛЕНИЕ.txt",
+          "role": "package_member",
+          "size_bytes": 494,
+          "compressed_bytes": 320,
+          "sha256": "d2d3973ca8aee842657cd938d1ac6c7769917e16a7fd5c8c403e68e399936853",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

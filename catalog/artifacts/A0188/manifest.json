@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0188",
+  "artifact_title": "PDF: minaiev-s616",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/minaiev-s616.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 887438,
+      "sha256": "04d3ba42bfd7a2aa50433e6726bc997354739fefaba6e9de88c44ca0d828c848"
+    }
+  ],
+  "archives": []
+}

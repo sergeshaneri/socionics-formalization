@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0134",
+  "artifact_title": "Философия науки, эпистемология и формальная философия",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_philosophy-science-epistemology.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 4235,
+      "sha256": "37cb4e496008eac17c58cf84d1971e60b4c8218d092f90f7910714c5f22496e2"
+    }
+  ],
+  "archives": []
+}

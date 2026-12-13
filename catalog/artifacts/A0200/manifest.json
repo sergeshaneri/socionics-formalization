@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0200",
+  "artifact_title": "Теория сплетения в соционике",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-14-teoriya-spleteniya.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 44807,
+      "sha256": "4b74cb7c96c51f7699102ec453f6c8afc3afcc4221f14882c545c670c4536dad"
+    }
+  ],
+  "archives": []
+}

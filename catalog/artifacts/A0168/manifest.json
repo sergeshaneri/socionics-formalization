@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0168",
+  "artifact_title": "Философия науки и эпистемология — 11 декабря 2026",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_philosophy-science-epistemology.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 8617,
+      "sha256": "3389a5d504612dd2e21132938d1dc917ba196d9de10cdc18bdccfe315808a820"
+    }
+  ],
+  "archives": []
+}

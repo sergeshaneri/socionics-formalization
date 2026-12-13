@@ -1,0 +1,185 @@
+{
+  "artifact_id": "A0058",
+  "artifact_title": "Архив: 2026-10-01_8T9-four-corefree-actions",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-01_8T9-four-corefree-actions.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 32016,
+      "sha256": "6037efd44f2d0ea41577d65ef5c14b6c2c8476dd8dc67bb5255dc3b04753e5c8"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/2026-10-01_8T9-four-corefree-actions.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 21,
+      "uncompressed_bytes": 87646,
+      "members": [
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/src/analyze_four_actions.py",
+          "role": "program_source",
+          "size_bytes": 17527,
+          "compressed_bytes": 6165,
+          "sha256": "fd2af3a0c9e254244b6033848976bb64ee600e352e96915d5d2b021664f2f4c5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/input/intertype_permutations.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 782,
+          "compressed_bytes": 341,
+          "sha256": "f421f39e97f2fa2c9715ba83b2a3195dde4c92f0fffe66d4fa5a5d1654306306",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/checksums.sha256",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1586,
+          "compressed_bytes": 886,
+          "sha256": "cac83902af7f2e9e7816b8775a300b8ab179bc67c9e0be867890324af24baee0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/action_generators.csv",
+          "role": "saved_result",
+          "size_bytes": 1299,
+          "compressed_bytes": 341,
+          "sha256": "a5f24a6ab68bab41315131acf7f0a92ef4f2553db27b034e8f558c482952acd4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/stdout.txt",
+          "role": "saved_result",
+          "size_bytes": 702,
+          "compressed_bytes": 343,
+          "sha256": "b2356c1970c7a4886d70cd242e9987d02791ac1e9f60869a7300947954988215",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/nonfaithful_central_stabilizers.csv",
+          "role": "saved_result",
+          "size_bytes": 235,
+          "compressed_bytes": 138,
+          "sha256": "f53a69e8b8f4f2c42f5b1a317101b933f74f9aea27e591545b08c065f3590052",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/other_model_audit.csv",
+          "role": "saved_result",
+          "size_bytes": 1999,
+          "compressed_bytes": 866,
+          "sha256": "ce838781baa34fbdccfddcb217f0367bb8c557777e6232595c98671eff4bb482",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/character_descent.csv",
+          "role": "saved_result",
+          "size_bytes": 2082,
+          "compressed_bytes": 454,
+          "sha256": "37a1a6ecf3a55cf125bab8709aa516a857c669875c757a6433ad6b9f64d04d8f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/corefree_character_K4.svg",
+          "role": "saved_result",
+          "size_bytes": 4874,
+          "compressed_bytes": 1515,
+          "sha256": "8aef23a331184603f731864b5c2132e142ee9392a349b98cb62247febde9a415",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/corefree_character_K4.dot",
+          "role": "saved_result",
+          "size_bytes": 851,
+          "compressed_bytes": 415,
+          "sha256": "6dd8c556721c48d79c9c2f3a83b54229b384084246e4b5fd04afac2b8d7d14b9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/permutation_characters.csv",
+          "role": "saved_result",
+          "size_bytes": 3753,
+          "compressed_bytes": 496,
+          "sha256": "0b964fadaa3c793db23385e512836e86fa15498bde7fc4e701ba015d3af010d5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/results.json",
+          "role": "saved_result",
+          "size_bytes": 8193,
+          "compressed_bytes": 2219,
+          "sha256": "4a14fcc3ca0d8fa1ed618376bb1e325cbdd465c97a6e0fe72c353bba67b28fdc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/character_action_incidence.csv",
+          "role": "saved_result",
+          "size_bytes": 364,
+          "compressed_bytes": 251,
+          "sha256": "af6c41cd6b00a2d7dfac89ea4526c0433959e2e76d3a90c53fb095b70d75e6cb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/induced_automorphism_generators.csv",
+          "role": "saved_result",
+          "size_bytes": 1141,
+          "compressed_bytes": 239,
+          "sha256": "69c358ae549058b5b804b3efc44ff1b450ed96f3aa9176c8c3c81480543ffd63",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/results/action_summary.csv",
+          "role": "saved_result",
+          "size_bytes": 1298,
+          "compressed_bytes": 545,
+          "sha256": "8f81f13ffc6cf613fcf54c4fbc2026c3cff615c6f1da1db1a707333e90d617a0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/2026-10-01_8T9-four-corefree-actions.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 39809,
+          "compressed_bytes": 10874,
+          "sha256": "eba050c0bf399d5c0989317c3b594f0b1446b8d6f52bafdf9707c4ed554b474a",
+          "same_bytes_as": [
+            "agent-researches/2026-10-01_8T9-four-corefree-actions.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-four-corefree-actions/README.md",
+          "role": "package_readme",
+          "size_bytes": 1151,
+          "compressed_bytes": 632,
+          "sha256": "d4dc4f2966e1e0658e484fa9c0e764abadf343b576b77a5938005edfed863822",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "artifact_id": "A0193",
+  "artifact_title": "Архив: socionics-model-theory-computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-model-theory-computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 21485,
+      "sha256": "ebc5950df29ad99bf989d78049e8868a1e4ca44c844de68181f321faee7709cb"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-model-theory-computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 7,
+      "uncompressed_bytes": 68227,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 1919,
+          "compressed_bytes": 880,
+          "sha256": "94c6e43ccb14c16a443546dfdca0eaef4b021e562fbb720a8fdee41311715097",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3789,
+          "compressed_bytes": 1053,
+          "sha256": "94ce7af6fc34027ea6b197205503d48170190c3cb7714ed93683bc7ed695ea6e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socionics-model-theory.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 34473,
+          "compressed_bytes": 9864,
+          "sha256": "44e1d63746c8c890ca3d2c622743bf495614d217c93b425959752cf1a42b5b07",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-model-theory.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "source_manifest.json",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1535,
+          "compressed_bytes": 680,
+          "sha256": "e0d9ef5a2bb08a77920770e9842d485a1548d86a7e8fd7f54bcb1de810614e10",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "sources/09-markdown-1-.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources/10-01b-gulenko-newman.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7011,
+          "compressed_bytes": 2426,
+          "sha256": "a64189b0617366f47e6633cbcd7d8a04e0341cbf84e280430251594d1b272d33",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 12250,
+          "compressed_bytes": 4450,
+          "sha256": "b67d80baa08d99deff0be46cefdf6dd4e20240b8454e9b8c00e7a88c5eacf08a",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

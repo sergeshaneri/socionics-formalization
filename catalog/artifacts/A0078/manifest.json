@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0078",
+  "artifact_title": "PDF: Cullinane’s Finite-Geometry Program and Its Relevance to Algebraic Socionics",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Cullinane’s Finite-Geometry Program and Its Relevance to Algebraic Socionics.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 421323,
+      "sha256": "cbc6158795a9738d8d8a5380e0e5c7adda936c6a7b711e2471d7b80413d9ba5a"
+    }
+  ],
+  "archives": []
+}

@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0194",
+  "artifact_title": "Формализация соционики с точки зрения теории моделей",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-model-theory.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 34473,
+      "sha256": "44e1d63746c8c890ca3d2c622743bf495614d217c93b425959752cf1a42b5b07"
+    }
+  ],
+  "archives": []
+}

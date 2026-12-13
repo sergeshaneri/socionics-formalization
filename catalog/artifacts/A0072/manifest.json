@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0072",
+  "artifact_title": "PDF: A Rigorous Algebraic Model of ARP Formula Multiplication and the Emergence of the Пц_Рз Cycle",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/A Rigorous Algebraic Model of ARP Formula Multiplication and the Emergence of the Пц_Рз Cycle.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 533933,
+      "sha256": "345f63398fada12e632d1fb748d0302069e2a49612faabff4efcd26e40287a5b"
+    }
+  ],
+  "archives": []
+}

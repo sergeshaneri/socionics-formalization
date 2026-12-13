@@ -1,0 +1,779 @@
+{
+  "artifact_id": "A0074",
+  "artifact_title": "Архив: arp_tables_with_captions",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/arp_tables_with_captions.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 1571726,
+      "sha256": "04610812e1ee3b4fab07d3056b34fc9aa0132be90b79be6bedba87ee79edb9e7"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/arp_tables_with_captions.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 84,
+      "uncompressed_bytes": 1821235,
+      "members": [
+        {
+          "path": "arp_tables_with_captions/table_004.png",
+          "role": "package_member",
+          "size_bytes": 12159,
+          "compressed_bytes": 10135,
+          "sha256": "119b7b56196684ef9f843b2050f9203b2a5b7a94d716afda895b66e2cf8bc70d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_077.png",
+          "role": "package_member",
+          "size_bytes": 19447,
+          "compressed_bytes": 16016,
+          "sha256": "e57137268b9657e4891f10c31782e0704fd9c266cf329e1764da8bc1c6317b28",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_082.png",
+          "role": "package_member",
+          "size_bytes": 13120,
+          "compressed_bytes": 10292,
+          "sha256": "81135b1a498eda5fe1c2548f8851949c28a81cb21a6de3fcc8bc8f681afd0f1f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_075.png",
+          "role": "package_member",
+          "size_bytes": 13335,
+          "compressed_bytes": 10457,
+          "sha256": "68d31d77291a4fa4d0569ff66ab3ceac9d18a42d94788d05482487f34891d2bc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_065.png",
+          "role": "package_member",
+          "size_bytes": 16939,
+          "compressed_bytes": 14873,
+          "sha256": "576b9517e99c9dd37f22721846785936c995a5a27b9694588e5e65eae63747c1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_043.png",
+          "role": "package_member",
+          "size_bytes": 27153,
+          "compressed_bytes": 23982,
+          "sha256": "087e616b442dc916652da57998b2f256bf7b71545f98526fd244fe206b5734bc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_019.png",
+          "role": "package_member",
+          "size_bytes": 22049,
+          "compressed_bytes": 18731,
+          "sha256": "c1d712bbf3b1de5eb0b1e9580cf2ebe78ebfba880a43739773e1b29525b33d6e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_016.png",
+          "role": "package_member",
+          "size_bytes": 23386,
+          "compressed_bytes": 19466,
+          "sha256": "ec1b7a4cb9737dfad2a55ffdd7ced23051a5f57ddf9b570b817cc5ebbe20d8d8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_056.png",
+          "role": "package_member",
+          "size_bytes": 32230,
+          "compressed_bytes": 28767,
+          "sha256": "344be50336cae3196c75251a03ae1cb64a498056c2d3af2d9c9f556ef431f1dd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_031.png",
+          "role": "package_member",
+          "size_bytes": 15076,
+          "compressed_bytes": 13320,
+          "sha256": "83a72743b58450e51b41d0d112f0ef712356c61a35f403aa0fea19d50fc3e547",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_015.png",
+          "role": "package_member",
+          "size_bytes": 20697,
+          "compressed_bytes": 17535,
+          "sha256": "5c47effed7b3f54634947f410d86b2b989119cafe189d5bfd75b4378d5c7b270",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_026.png",
+          "role": "package_member",
+          "size_bytes": 21041,
+          "compressed_bytes": 17359,
+          "sha256": "73f2d6dc4d0bbccb294e4632bc15d79db3c81083c5c69242b39c637cca750742",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_081.png",
+          "role": "package_member",
+          "size_bytes": 20632,
+          "compressed_bytes": 16851,
+          "sha256": "be2accfa510ea3ce62b54b44dd1ef7ee5a101a87d5ab18d7e35e51871ea27db2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_032.png",
+          "role": "package_member",
+          "size_bytes": 13876,
+          "compressed_bytes": 10510,
+          "sha256": "56c22d2b725c36f8ee8f881a1c5ac2494ca81dd65236b18716c25dd18e0f56ba",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_013.png",
+          "role": "package_member",
+          "size_bytes": 21722,
+          "compressed_bytes": 19161,
+          "sha256": "fcba3a43414b1acd2ba85035f47b218cb5c6424407326ea248c7786e25a1c4c0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_033.png",
+          "role": "package_member",
+          "size_bytes": 24505,
+          "compressed_bytes": 21621,
+          "sha256": "a27606b35f98c97d91d486848c827d0b446f0ad588bfac509ec6e81d9f955770",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_021.png",
+          "role": "package_member",
+          "size_bytes": 23887,
+          "compressed_bytes": 20909,
+          "sha256": "30eba40c5336325185ccb4a298cac93df4a22fc8e3698976a3ab60c6897c78b5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_051.png",
+          "role": "package_member",
+          "size_bytes": 31794,
+          "compressed_bytes": 28377,
+          "sha256": "c332f1c460776a89282295978e89d6bcaef4009665787cdc7e23aefef3c3f263",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_068.png",
+          "role": "package_member",
+          "size_bytes": 13632,
+          "compressed_bytes": 12313,
+          "sha256": "55b3e05d706ed0b6eaa098b94edf1cf786846ea4feaf614f2790aea4f16afda7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_028.png",
+          "role": "package_member",
+          "size_bytes": 27648,
+          "compressed_bytes": 24390,
+          "sha256": "f05b9b692c3c690b2186c5d0f644576eac9d368b9630f4b2ed97d01b1e15b3ad",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/manifest.csv",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 26487,
+          "compressed_bytes": 4638,
+          "sha256": "ee35fc0c193f47b10711fde7518e610c3452977935b50bf1c136d2341fc01555",
+          "same_bytes_as": [
+            "agent-researches/manifest.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_079.png",
+          "role": "package_member",
+          "size_bytes": 17815,
+          "compressed_bytes": 14613,
+          "sha256": "9dc11a2d5f0fadeb8e494a5e376126da191999b58e7c1c09c25ea7ca494a20c9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_073.png",
+          "role": "package_member",
+          "size_bytes": 15144,
+          "compressed_bytes": 13520,
+          "sha256": "8f9185b88e4f84e8ece9eb09045f0caa3dc13d521b0a5d2d83d60269cff44452",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_027.png",
+          "role": "package_member",
+          "size_bytes": 25586,
+          "compressed_bytes": 22675,
+          "sha256": "37c57119aab2b1b5bf1ec84ccc1e80e25755649f0c9cd567be252eda15e4f041",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_060.png",
+          "role": "package_member",
+          "size_bytes": 30756,
+          "compressed_bytes": 26086,
+          "sha256": "c74269b8cdfa71dbf84e52cdb05e0a7923ea8c0db5c1fc226eef2e9c297f52f1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_069.png",
+          "role": "package_member",
+          "size_bytes": 9105,
+          "compressed_bytes": 7442,
+          "sha256": "8d847c9228059f36f5a072436b73ee7d864373a5c2ccd24380a6cae5a92e18a7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_024.png",
+          "role": "package_member",
+          "size_bytes": 11406,
+          "compressed_bytes": 8885,
+          "sha256": "7a10fd3f16f94cb285bf318a8e9b47e542c0c030c2acd6aadf25cf59bc1cc65e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_059.png",
+          "role": "package_member",
+          "size_bytes": 39474,
+          "compressed_bytes": 35078,
+          "sha256": "10a7e31e27c2d14b665b5a72296d3920a64082334fe3961a42501e504795dc94",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_039.png",
+          "role": "package_member",
+          "size_bytes": 36856,
+          "compressed_bytes": 32150,
+          "sha256": "8237c3c9fe21c57513fa88423e508a5de561bb90364b08da06a74f19d9176329",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_018.png",
+          "role": "package_member",
+          "size_bytes": 17222,
+          "compressed_bytes": 14093,
+          "sha256": "64a120fe37acc525867359103f5902af6576cab7c9406478521f3cdf5001765f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_006.png",
+          "role": "package_member",
+          "size_bytes": 15761,
+          "compressed_bytes": 12727,
+          "sha256": "e8e694a5e6c166529e37a3ce470d33bda34ef68965f7d6139ca01541c578d083",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_067.png",
+          "role": "package_member",
+          "size_bytes": 21244,
+          "compressed_bytes": 17623,
+          "sha256": "0108ca16512c7d46d103828c7beec2b9e2bb89ecd9cfd2c2c6589f16259c16e9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_009.png",
+          "role": "package_member",
+          "size_bytes": 34824,
+          "compressed_bytes": 31026,
+          "sha256": "0db4d2aa4c3413598a774befd562a7475b0db7dab16d21eac9a93a9c31d1d16e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_037.png",
+          "role": "package_member",
+          "size_bytes": 12686,
+          "compressed_bytes": 11232,
+          "sha256": "23f084b80154ed06484e1747feaeace1a4d43face43d5a0a17b10f88db5ee94f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_053.png",
+          "role": "package_member",
+          "size_bytes": 40352,
+          "compressed_bytes": 35752,
+          "sha256": "6719e41c16ef84699b4ffb19c03039ae2841906e01be68c061be4bfcde8f57b1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_008.png",
+          "role": "package_member",
+          "size_bytes": 17344,
+          "compressed_bytes": 14166,
+          "sha256": "7d05ddbe39d4792af9ac657f6012077865d3f2f1e0512d36973a677cfe8f7c88",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_064.png",
+          "role": "package_member",
+          "size_bytes": 25442,
+          "compressed_bytes": 22626,
+          "sha256": "b28b50feefe8a592b705189f33669542d8f9352a7fccf4e62611edf206694ef2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_042.png",
+          "role": "package_member",
+          "size_bytes": 21618,
+          "compressed_bytes": 19348,
+          "sha256": "250d6d529d8c21236281c7b1640f7e361ccf79eca906c729c698f98ca8de5c2c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_029.png",
+          "role": "package_member",
+          "size_bytes": 30124,
+          "compressed_bytes": 24048,
+          "sha256": "c4c87a646a57f5236479ce96502fe4f7cebca6fb55be4c5969960b38bb7316f1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_049.png",
+          "role": "package_member",
+          "size_bytes": 11572,
+          "compressed_bytes": 10172,
+          "sha256": "18d14b5dd274f7ce7cc9fe5454e7a1b79ec7610afdf43ee43879ad1988d672b6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_063.png",
+          "role": "package_member",
+          "size_bytes": 16813,
+          "compressed_bytes": 14882,
+          "sha256": "0a9fe1565763cbc41efdf0fda3cbfb929997e5fb87ab807808aa0a521e274005",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_020.png",
+          "role": "package_member",
+          "size_bytes": 17590,
+          "compressed_bytes": 14419,
+          "sha256": "f02377bf34c7467bcaa31e6ea217a193fb0cd50c9b1a4a77f9212d8720c38b45",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_023.png",
+          "role": "package_member",
+          "size_bytes": 20095,
+          "compressed_bytes": 17653,
+          "sha256": "97080d319768a3a126f6d5e46bc302af00893e4e1916ff0b161dca135ad4d6e0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_041.png",
+          "role": "package_member",
+          "size_bytes": 20177,
+          "compressed_bytes": 17906,
+          "sha256": "e3dd10dc20cd855f85340d5c31a7b8d621a9e4601aff3c65f82a85ef076914e9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_052.png",
+          "role": "package_member",
+          "size_bytes": 23039,
+          "compressed_bytes": 19142,
+          "sha256": "c31d84511c7028c38cf269575feb42be1bfa7a03b4a3294582b88e5d11a6c6b3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_003.png",
+          "role": "package_member",
+          "size_bytes": 21819,
+          "compressed_bytes": 18836,
+          "sha256": "49521be8e4dbd77d848e186d5666aada6a1b48afcbf2760bcc1f084e25fd77db",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_010.png",
+          "role": "package_member",
+          "size_bytes": 25144,
+          "compressed_bytes": 22031,
+          "sha256": "bcf767e99e316b98d9d88e2c7ea7df08c4637e92ec1336d2ccd4f287a26488eb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_074.png",
+          "role": "package_member",
+          "size_bytes": 16252,
+          "compressed_bytes": 14573,
+          "sha256": "27c99e5f6a613da97212a06518fc8775d504cb94f8fc278e10e98a6ece7051ac",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_057.png",
+          "role": "package_member",
+          "size_bytes": 19061,
+          "compressed_bytes": 17121,
+          "sha256": "eaf217662eb12ebbe8ed68ef6672012033ebab41e8a9cdcbbc3f9dfb7ce00306",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_011.png",
+          "role": "package_member",
+          "size_bytes": 19108,
+          "compressed_bytes": 16988,
+          "sha256": "6f74c016ce0730720e922494f542e835e6ba1453ed56d383c70791fa88311403",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_080.png",
+          "role": "package_member",
+          "size_bytes": 35576,
+          "compressed_bytes": 31213,
+          "sha256": "eff39653f17bea60b4487b683b3bcb2175c1291ecf54f6d20f34d6ab93720323",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_025.png",
+          "role": "package_member",
+          "size_bytes": 18782,
+          "compressed_bytes": 15835,
+          "sha256": "78beef66adb28ee2c77c68d539b13092e3749583ba1873c21d1b6b61f431b3a5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_005.png",
+          "role": "package_member",
+          "size_bytes": 22203,
+          "compressed_bytes": 18948,
+          "sha256": "b454229e1f308ce6c8807dc1f59c11209445bb06b4bbac8cebbdd6dd2ebfca59",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_007.png",
+          "role": "package_member",
+          "size_bytes": 16488,
+          "compressed_bytes": 13998,
+          "sha256": "9ab190c30c8c90f7d29a34fe89de3adff09116cf3822eb82931fea7431e9c3b7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_034.png",
+          "role": "package_member",
+          "size_bytes": 14726,
+          "compressed_bytes": 12780,
+          "sha256": "479ea62e7d45d91d1a47bce9d9e79db488f0365fb98131495ce9130416fb06eb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_012.png",
+          "role": "package_member",
+          "size_bytes": 10770,
+          "compressed_bytes": 8335,
+          "sha256": "ddc26e28a1001bcd0ac7b144d6be8898799fddb4f28288896cb59e53a1ee73c6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_038.png",
+          "role": "package_member",
+          "size_bytes": 18848,
+          "compressed_bytes": 14708,
+          "sha256": "f5257e4479cb247bdd68012af6067ab6262947b19a6aae2519a9615d45348f59",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_045.png",
+          "role": "package_member",
+          "size_bytes": 19330,
+          "compressed_bytes": 17159,
+          "sha256": "8c7acb98cd638cf9a5cf5a1baa50d50ea3d574a561e3f6f3fba7f92ace22ddfb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_062.png",
+          "role": "package_member",
+          "size_bytes": 15128,
+          "compressed_bytes": 12663,
+          "sha256": "a5d5121241fd41fe134bc5cd4896d71ff928f0967c3f219046b9ab3d76ed72dc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_072.png",
+          "role": "package_member",
+          "size_bytes": 11837,
+          "compressed_bytes": 10444,
+          "sha256": "7acc03352ed5b47d6d18bc5f48da3277fcca5a4b7209732421ebbedddfde0433",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_040.png",
+          "role": "package_member",
+          "size_bytes": 29931,
+          "compressed_bytes": 26558,
+          "sha256": "dfdc42f7caa2b450e0fb25374296417b28d9bcd281b3c0175d8adb8ad5134936",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_078.png",
+          "role": "package_member",
+          "size_bytes": 25818,
+          "compressed_bytes": 23194,
+          "sha256": "4d0f144b10c7642c7bcac424fe69dd9d20f96addd7dea11c4a19a1bce1450e0a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_070.png",
+          "role": "package_member",
+          "size_bytes": 25246,
+          "compressed_bytes": 22426,
+          "sha256": "c694620d5a7fdcff010d4b192094f1a06e9c08e653482da135204cb1983a051b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_030.png",
+          "role": "package_member",
+          "size_bytes": 34884,
+          "compressed_bytes": 31004,
+          "sha256": "503a155888a6402f312d23b66f33b4ed62417054905a7287542d6ba5f9304040",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_001.png",
+          "role": "package_member",
+          "size_bytes": 27417,
+          "compressed_bytes": 23974,
+          "sha256": "9b256260705475dedc84ddbea14d261e64b3713da4cdc82acd1993610945b400",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_017.png",
+          "role": "package_member",
+          "size_bytes": 22006,
+          "compressed_bytes": 19240,
+          "sha256": "bae2a395e99f988a8212bc4ffae5c397a734ee1f97fc23632a33171da8baf537",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_047.png",
+          "role": "package_member",
+          "size_bytes": 18881,
+          "compressed_bytes": 16862,
+          "sha256": "25d0dde2db42478c2dde650a4084654df142baddb9402b3d39e5c4bcc2a7feda",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_050.png",
+          "role": "package_member",
+          "size_bytes": 10995,
+          "compressed_bytes": 8645,
+          "sha256": "0ccae257664f82bdbe7059d60dce95ed45acd4c562a74f1b2c514bea9d2bdcb6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_055.png",
+          "role": "package_member",
+          "size_bytes": 39352,
+          "compressed_bytes": 34397,
+          "sha256": "bb54853832a6656861d6be3d6b79f0ee9a53a8aed51781e83702e191cd0044a0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_048.png",
+          "role": "package_member",
+          "size_bytes": 19962,
+          "compressed_bytes": 17687,
+          "sha256": "096b19583977178cfa544093dd35771d247208c7ba1882f12ee1e788336114db",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_035.png",
+          "role": "package_member",
+          "size_bytes": 16839,
+          "compressed_bytes": 13037,
+          "sha256": "81fc5a376948c416bf076fb058efd4e4cbf933b367fc8a99eb36e99edf0a3f8c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_054.png",
+          "role": "package_member",
+          "size_bytes": 30895,
+          "compressed_bytes": 27194,
+          "sha256": "296d802d81aad91b27d26900bb7afb9ce154519b13df353b66bec9aba2665123",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_036.png",
+          "role": "package_member",
+          "size_bytes": 22914,
+          "compressed_bytes": 20297,
+          "sha256": "4f44ff1be3de0ddd62e5add04f3168c10ec60a3c04d04bcb9f652898a0a541a9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_022.png",
+          "role": "package_member",
+          "size_bytes": 9625,
+          "compressed_bytes": 7427,
+          "sha256": "4676bfed740df0ef63a66fe1e2996d06c835a180ad0bbf68f5f434d02d7f666c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_076.png",
+          "role": "package_member",
+          "size_bytes": 29018,
+          "compressed_bytes": 25380,
+          "sha256": "d0b07ca9cab502e66087684675617ea5b1de1188bb6c6f6fed05c8125a4e6ff6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_071.png",
+          "role": "package_member",
+          "size_bytes": 22958,
+          "compressed_bytes": 20575,
+          "sha256": "aa69431f73ca36a062e5f8bb5fe2c6f006eed7345e4e1822341a1c03d3fb1030",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_044.png",
+          "role": "package_member",
+          "size_bytes": 28459,
+          "compressed_bytes": 24820,
+          "sha256": "2655a71d0f26b074846c234a463941dc7b752971b7e302f95e1732f176d07bc3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_066.png",
+          "role": "package_member",
+          "size_bytes": 22650,
+          "compressed_bytes": 19993,
+          "sha256": "e8e77b4f09b7d4d60a5c536554bd9ef4095e46e649ed45353647797064332e31",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_046.png",
+          "role": "package_member",
+          "size_bytes": 20710,
+          "compressed_bytes": 18201,
+          "sha256": "5458070690f6c6c679291efe1e8d0bd0912bb003b5b24b6e21ef3a3dc8ea6f70",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_058.png",
+          "role": "package_member",
+          "size_bytes": 31870,
+          "compressed_bytes": 28461,
+          "sha256": "7f00dd32d4efdb3cd912cd9d1f26c979263cc1b99fa1d843cc4a397738ef69b7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_061.png",
+          "role": "package_member",
+          "size_bytes": 31877,
+          "compressed_bytes": 28280,
+          "sha256": "4e14a3e523c8c229e52c4c32bb4802a35660b6d1060fa9b083974cd72b5a287e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_014.png",
+          "role": "package_member",
+          "size_bytes": 9383,
+          "compressed_bytes": 7190,
+          "sha256": "4ce51e06ac926ed639c28f494f456edd9aec38cef3f36ac427017609afb2ae5b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp_tables_with_captions/table_002.png",
+          "role": "package_member",
+          "size_bytes": 31613,
+          "compressed_bytes": 27155,
+          "sha256": "b44c1fa897828173edd9f7b3ea471e8ddcd45a713220ece62c067c732eda22f3",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

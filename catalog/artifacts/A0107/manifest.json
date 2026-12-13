@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0107",
+  "artifact_title": "PDF: 2026-09-08_model-a_2-cocycle",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-08_model-a_2-cocycle.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 206862,
+      "sha256": "4e5ffb0333560822505197f62644dba50c82950f937125b370037b7cc49cff6c"
+    }
+  ],
+  "archives": []
+}

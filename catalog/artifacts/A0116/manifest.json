@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0116",
+  "artifact_title": "Визуальная теория групп для структуры соционики",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-19_visual_group_theory_socionics_report.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 23147,
+      "sha256": "5a927558a87bafabb04e007df94417921c51875f5bc31f6eabbc1bdf9e26c5ef"
+    }
+  ],
+  "archives": []
+}

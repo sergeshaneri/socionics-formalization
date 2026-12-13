@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0131",
+  "artifact_title": "Математическая соционика: обзор публикаций и проверок",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_mathematical-socionics-review.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 34928,
+      "sha256": "13cbcd5d13618dad246d7f41131030a1a3fce1544020932fc2de51810a7b0e67"
+    }
+  ],
+  "archives": []
+}

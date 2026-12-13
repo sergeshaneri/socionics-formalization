@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0211",
+  "artifact_title": "Cullinane / Diamond Theorem ↔ socionics: reproducible computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/README.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 1446,
+      "sha256": "f3dce0033133390afb16ce7bbf030f18b61d3fa928ababaa2d045a3293cf3696"
+    }
+  ],
+  "archives": []
+}

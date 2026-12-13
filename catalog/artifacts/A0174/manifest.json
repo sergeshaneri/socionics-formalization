@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0174",
+  "artifact_title": "Общая единообразная формализация соционики",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/clean_Обзор_связи_АРП_и_мА.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 20045,
+      "sha256": "b29adb32f6c4354af9da5fdda1d575cec3cfb66d15d8b5410daec7b296b1103a"
+    }
+  ],
+  "archives": []
+}

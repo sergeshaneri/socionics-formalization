@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0181",
+  "artifact_title": "PDF: imprimitivity-03",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/imprimitivity-03.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 541306,
+      "sha256": "1fbf2db323438ec2adf7cadaa3e6f23d09e577aae4e5fe5bf8e5f081476ddaf9"
+    }
+  ],
+  "archives": []
+}

@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0082",
+  "artifact_title": "Таблица: manifest",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/manifest.csv",
+      "roles": [
+        "supporting_file"
+      ],
+      "size_bytes": 26487,
+      "sha256": "ee35fc0c193f47b10711fde7518e610c3452977935b50bf1c136d2341fc01555"
+    }
+  ],
+  "archives": []
+}

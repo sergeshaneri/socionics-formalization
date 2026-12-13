@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0133",
+  "artifact_title": "Группы перестановок и инварианты",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_permutation-groups-invariants.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 4008,
+      "sha256": "a4afa9779503c23c59028784652dccbc8b6313f760889e1b834336b9108239e8"
+    }
+  ],
+  "archives": []
+}

@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0197",
+  "artifact_title": "PDF: Действия_E8_ответ_Минаеву",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Действия_E8_ответ_Минаеву.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 472954,
+      "sha256": "67f8e4e41c5a81be30318ff6be1ed297d051a86581f6996108e6da61ecf5ed1b"
+    }
+  ],
+  "archives": []
+}

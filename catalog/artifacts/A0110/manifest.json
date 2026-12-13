@@ -1,0 +1,2984 @@
+{
+  "artifact_id": "A0110",
+  "artifact_title": "Архив: 2026-09-09_joint-invariants_minimal-formulas_computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-09_joint-invariants_minimal-formulas_computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 2835651,
+      "sha256": "2f287aaf9f2827c15c06cba5624c8ba5c66e261d99e1b5e2ca712b2dd9f3e3b3"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-09_joint-invariants_minimal-formulas_computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 326,
+      "uncompressed_bytes": 63829274,
+      "members": [
+        {
+          "path": "joint-formulas/README.md",
+          "role": "package_readme",
+          "size_bytes": 960,
+          "compressed_bytes": 558,
+          "sha256": "fea5998e7212e1bd9780f30ca562aad42277a0d10284566ae2a4b1abf77905cf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/SHA256SUMS.txt",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 34766,
+          "compressed_bytes": 14386,
+          "sha256": "c7d4154b9eb46ab556bded26dbc13e717167b3b7a71d14baf6a48e570c54874f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/code/build_report.py",
+          "role": "program_source",
+          "size_bytes": 50933,
+          "compressed_bytes": 14321,
+          "sha256": "96de01a7980ca448f97fe7c18669c2fce3ed8e5270e27557de6268b6920882b0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/code/explain.py",
+          "role": "program_source",
+          "size_bytes": 7281,
+          "compressed_bytes": 3028,
+          "sha256": "f0edc1713c7fd70fb94aa7669e90cf12179cf8098fb021bb89fc643028bc5d95",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/code/probe.py",
+          "role": "program_source",
+          "size_bytes": 1189,
+          "compressed_bytes": 622,
+          "sha256": "5b76ce61a9258b2162f5b8e89ba1d69c4b29e2588628ead1674e28476f48699c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/code/reproduce.py",
+          "role": "program_source",
+          "size_bytes": 10146,
+          "compressed_bytes": 3832,
+          "sha256": "d763cad66d976eb0bf96d6faa7f15ef91f84d0c3618e613c5cd87046117093c9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/code/verify_archive.py",
+          "role": "program_source",
+          "size_bytes": 902,
+          "compressed_bytes": 525,
+          "sha256": "de1a371818f8420fb5cf67d8e0daf6853261bf6aa882c30f8298d161da4c84ed",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/inputs/compatible_structures_orbits.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 3512,
+          "compressed_bytes": 517,
+          "sha256": "ee669ff7ba6d6b420d62327ae087e727e6d16ef4bf458d63d47d00fd353e3434",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/inputs/models.txt",
+          "role": "bundled_source_or_input",
+          "size_bytes": 832,
+          "compressed_bytes": 208,
+          "sha256": "9d8c4d2699d2cfb5f892e3be88bcf7f72cc0e4cc7e195ed722b6a116f84a6d43",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/inputs/new_systems_seed.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 10190,
+          "compressed_bytes": 1172,
+          "sha256": "e23f67e7a4d9818e11b97920e6e18973eda8bcd80c2e4107ab788890ec6f9a6d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/inputs/partitions.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 153773,
+          "compressed_bytes": 12959,
+          "sha256": "fa1683a9f12894d13c2fb1c9cfaa560e240a6e35c0bc191a365cef112b0051df",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/inputs/profiles.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 3920188,
+          "compressed_bytes": 199035,
+          "sha256": "d72f13152f661ad15daa7e01d4652913bf227fced21671ddf5cbdddb9bf59a91",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/inputs/project_tables.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 6029,
+          "compressed_bytes": 1010,
+          "sha256": "878ea2f3c8716ab4c33c514cff7b5b5351d315ce7638c15a3f96e97e9c303c74",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/03-markdown-.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/03-markdown-.md.clean.txt",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/inputs/systems24.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 9994,
+          "compressed_bytes": 1470,
+          "sha256": "a359c7ff4225b89d322c00a081db8d0782ea2e1f89ef1cfba8b1b270a0efc7a9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/report.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 48568,
+          "compressed_bytes": 13133,
+          "sha256": "97483e20a323fd39d56c5f3f856c1ee077f7e3586c0de668f3b72fbe9c6ab56d",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-09_joint-invariants_minimal-formulas.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/best_formulas.json",
+          "role": "saved_result",
+          "size_bytes": 14074962,
+          "compressed_bytes": 374212,
+          "sha256": "17ec437cb275a868997b1270c72c8443e94d1dbbc16fdb3aec4d1ac49650d17c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/catalog.md",
+          "role": "saved_result",
+          "size_bytes": 528710,
+          "compressed_bytes": 34266,
+          "sha256": "5f70ec7842befdf88e2b8c1691cd80384a0ba74c3c3272883ac58b069bb9f11b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_000.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 79,
+          "sha256": "4f89b08ad1b077afc217632b3a6dac68536aa2f0fba30a274a240771608db0c9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_001.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 194,
+          "sha256": "67a7544c5b33ce12eac0df9fdec4bd075fe3e1e2cd4592388f4c5879610145d1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_002.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 213,
+          "sha256": "58f12c37ff6d9f45e79aff08b55a51a904475fad2de2c73e868d90d5d2c4e746",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_003.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 79,
+          "sha256": "34feb3bcb554aa4c67726334c55e5c9f329412bcbde9e2947742cffb712f668f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_004.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 190,
+          "sha256": "769996044e1666329f349a4cd4a6d267589ef7b8139dadc2617c8a9fa590055b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_005.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 208,
+          "sha256": "27d7001b427d32110376c921b8e9b2a4939304714408cc0e6fa770f7f0dac85b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_006.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 79,
+          "sha256": "4b751930fa24bbce5edc4c956c6b289e5d5547d2a94443fbad4a21d93516e7f4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_007.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 188,
+          "sha256": "1b87d2d1bd154a7e519112fabe2189a809e22cc429accfee420c2228d023c624",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_008.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 213,
+          "sha256": "0ba2cfd849a1c1d1b918904d5be0d5154554a6a328675a8e232c38e25a58a7ef",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_009.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 80,
+          "sha256": "78091e55130cee92f3b9583658a73eb1bc899b4a674dc444245267361054efd7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_010.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 195,
+          "sha256": "b8de39c0966c55cd1c9d6cdd3496151fe0082638d2507e6371fa344acaafe2d2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_011.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 239,
+          "sha256": "ef2aa7668e1214293f57d04ed16dfde0c7a5b193148d62b00234a5b2f24133b5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_012.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 194,
+          "sha256": "ee2f81d8c29919ba6e84d8c8aa73b584635cf127c55d84820665fb5e608411db",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_013.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 244,
+          "sha256": "23b3aea127d8eff797df3d2d82c8425328c609c17f59ccc1b1ce68d38348600d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_014.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 204,
+          "sha256": "2120cd7b87a0d097f1b15c0055987e85caa516152df43730d5c6e79933bd9245",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_015.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 248,
+          "sha256": "6137ddd172b20bebc2d957815c8440442d8a5059240c33ca8dfc244de43bcf93",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_016.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 198,
+          "sha256": "41cb1c21cd07a95a8a73dd57a23f6c46e542fc9b0b93157669c31059da29ab5f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_017.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 236,
+          "sha256": "45a7ea68bcda5be5cb5aa6415e361a18533665ad0f67450e2f13d2ac8464a6ec",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_018.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 202,
+          "sha256": "32c8d2beaefdc04671fa965f8324f9f11f926e198cad0d0222a7767050c40952",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_019.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 200,
+          "sha256": "cc6a63d27613ada6ae6d83f2d51f8e5a37aca446881fc889000a19078d06d16a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_020.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 155,
+          "sha256": "79b079ee12ea9fb19cb59f59f814fd235566ec0e06b840cc2b4973cbf81d0b71",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_021.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3495,
+          "sha256": "c7fae9311e2f89c0570af0261579dab3f4647d00cf63577f5ba4c99e6be8581c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_022.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8104,
+          "sha256": "f2562808aec9c1961de34cf91d83ebc6642395ba2a191d99bb1e197ded40938a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_023.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 78,
+          "sha256": "dd3aa97e531f6307b2d986f92d756857e0e742b38027b5815923a2b71112dda2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_024.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 180,
+          "sha256": "9adabebdb3471e32d4bd3032c6eee6a9de38b2862704ac328fcd5935b39f901a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_025.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 210,
+          "sha256": "266f78e787d426df1eb882edfb5bbc675369db0793be1a82e246b05b626ba8af",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_026.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 157,
+          "sha256": "dfd96de8e661c6075e86addce861a4c6c82be23006c6ac293470d44deab4a652",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_027.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 2976,
+          "sha256": "aaa4e8c6ab875f36668bc51ef72199ae35dd5b638591657000641260a1532c3a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_028.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7700,
+          "sha256": "c090d3753cf9b18ca3b7f951494c4e765696f60c822f05257f5572c0014c2f28",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_029.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 207,
+          "sha256": "1e349c01b0f575c6e0e10692569d681d7efb182484f1176cd73ad77f53267275",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_030.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 239,
+          "sha256": "e339d9637aade133cd388fb020f06affaa229c70ba1b6540298690a072141959",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_031.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3710,
+          "sha256": "4ed89b6a327b9f74d4b057a7f1bae86d6931194021f99d5f7eeee096132ea784",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_032.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8916,
+          "sha256": "4ddcafc780db9acf1a7ff74ac3444b4ec5e39132d11a00dc7412dd3bed6abed1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_033.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 191,
+          "sha256": "c027c3a9af741725e26f96313a5399557e3f247a4e1f12833a80b30383f4b20c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_034.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 205,
+          "sha256": "0b0cbe6180a23944edae276ad91c022b263ab6b4fbf1ea3102f09ce9e7a4dc8e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_035.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3241,
+          "sha256": "ce609d5f88064f767452c67732e635b75682bd0cf63a9a59a5f158fbba963d96",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_036.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8289,
+          "sha256": "23af28165c9af9aca956450391a26b7af88e76947be0f01d42383926f8a83865",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_037.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 155,
+          "sha256": "cded4128f985f66ee219382cd4208fe65b889794b98ef0704e773fb06f8e4cf3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_038.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3322,
+          "sha256": "d3c1d9943b94575422bd1c00cc8a00701ad37399c179b93eb4c8aca0eb72c033",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_039.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 6620,
+          "sha256": "d2cea833284304318903fb7367335d7c8632da09eeccaed4136ded861cabacf6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_040.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 78,
+          "sha256": "4d5aa49f6baa7ff6cd1621db96db4b654e4abc5cd7814a25fede2fefdaf9c30a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_041.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 177,
+          "sha256": "60b77d9fbdf16f3d0f52f4c7a9f028c36bf744415cbfbd5fbf82646d97697277",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_042.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 199,
+          "sha256": "6004dd0e4e8d00743dd78710143019858f58e10d2051c431f6b2b0181e9bd826",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_043.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3753,
+          "sha256": "f6ed02b24408f09aa18ae8272c01d7ea415cc4b6049ad3c7b4c59f63d8ab4155",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_044.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8575,
+          "sha256": "5700e3dc3e6783da666184462071c661d6c9bdefe4a426de535ad4dc196770e4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_045.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 202,
+          "sha256": "63f1110b3087ba73d19a1eff5ec2ec98393912b1e2f3967f01bcd7275e3cbb20",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_046.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 222,
+          "sha256": "4da68caf780f6272b5203a451439fbcd101bd42386a8efb01daa9f843aed0f78",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_047.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3639,
+          "sha256": "5cf006d2c96167ef5a75bc36fa75543d7bafe4714d383d97f0bdf3640d77679e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_048.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8307,
+          "sha256": "eb8f1a56c469475e69bcb3748c418c50c5a83a917cf00345df4888e3224231ac",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_049.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 170,
+          "sha256": "88f71933a06d3f1f2033ccbcf9f9baf581f102b105fe69f4c2951765032d3f56",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_050.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 190,
+          "sha256": "6d91fac9c4cd513a7e8a9ef3ac79b8d60b31c95b13f58871b9d4cfc2702353fb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_051.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 154,
+          "sha256": "8b31843271e40da8745ecbfc3b2a4d74f41813a4a8e40225407ea238f55a5b9d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_052.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3488,
+          "sha256": "237cc137e2e1548576221bf3c82a4141e31b3e6fb8219b6a7869b569b97ff330",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_053.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7410,
+          "sha256": "08e2cf00e56c522fe1ceeea42f21c02f3d2b0e6a17ad46a89d2a2afbe75cd44a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_054.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 176,
+          "sha256": "9d29c4dc295fc56c1adffaf6d81277d6ee581508056c504fae9f5df4f5120da5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_055.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 199,
+          "sha256": "9394ffa0b8a61f947b4c396fc5aed61ecb35153a910bb2290451a6394e8ce758",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_056.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3692,
+          "sha256": "7d3a15422da2aa2278d90a761d68ac2777e5b9eb6482c4965ddbdafa8a0173ff",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_057.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8899,
+          "sha256": "e10772de7b169b41ecfbf809ed87539813e811cce2eac23d6c8bf08577da2354",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_058.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 200,
+          "sha256": "8216558ea0f624f0235501964a0ae4b2c524262dde265f51d25755ddf370e0aa",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_059.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 222,
+          "sha256": "34a1efbc513b90eac5ecb639d9e0f21a1ebaf906aaab4038bc3a97a8b0d16d88",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_060.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3641,
+          "sha256": "f384d22fad652de47ab8a00ab7e2974667dd8de86776fe0316970f95d07c54f9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_061.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 9116,
+          "sha256": "3615a798b5c31a384448f3ae3384b9787c9dad3b306cf8583b2f1dee867eb792",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_062.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3675,
+          "sha256": "288acb8349e7ef613e10b4c1cecc7d92b59f4c849ed51a400b2b605855e932e2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_063.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5954,
+          "sha256": "444e0ab0132952443f067b630cf7929e48916ee316d11b7d0b68a9470ca30959",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_064.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 182,
+          "sha256": "97b053553f8f7cebc196309093447cdf90843c46739b99bf2d927ce0a73b6017",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_065.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 206,
+          "sha256": "bb0fde490fca93344db69025e94d1eb927e7ebebdaa54b94d1d12169b1fdad4d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_066.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3770,
+          "sha256": "b50e03731cffc0986b891b27b29b292be384669d130d8f925922304ae5bf7dc9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_067.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7225,
+          "sha256": "abea6e25cd676b2690f6fd9ee9afc91fda404c76daa64769ca50a86dc48b8fb5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_068.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 207,
+          "sha256": "8a1c9d8674eee8bbc80ada142e7cb6333eef759610b4c8fe4c1641adbec4efc7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_069.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 226,
+          "sha256": "e8819d2fb7e0b1a83b7e07bfa09f56b22bd1954313e95af4f6bc229632a917ec",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_070.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3503,
+          "sha256": "34655821139ac563eda18306f4ef7cbed469538caba016e17e383eff18b211ce",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_071.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 6146,
+          "sha256": "8e679c3361d2b3bfb6588d02355b52c57533e421776be3a219e692b86ab1c2f2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_072.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 164,
+          "sha256": "648d58a326159ee7daaaca57f46eb9cac94d4872dd5bca0c34c880b3ea49cfe1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_073.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 189,
+          "sha256": "67f8dea1a62fd9e758eeb0f975b70d926f26d52ff17b7e0fc5a2879630efde39",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_074.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3399,
+          "sha256": "7f3d815f634940df9d7fc19228833a9c394dd04e8001cfb261353c0aec58ac0b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_075.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8521,
+          "sha256": "fd202c349076ea11d118a690761fddd7ec56f554a9a8e9d9303e7991c196adb9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_076.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3402,
+          "sha256": "9c41c149e1ca712dbe285b7ad04729ea39014e7bd900292af46550ba13c90648",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_077.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5954,
+          "sha256": "6df4d61e6e7a167accf66e4f1c2f1e37dab5f5026af0eb9e746a59a95e2bb6ec",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_078.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 183,
+          "sha256": "3520786e87f191fb4da9aa7892b42ec2da660b21af97a290a3c0698e1750a1ca",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_079.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 217,
+          "sha256": "bd2565ee8d50ddeacfd2c0b290992f113f7bd780925c29001ef97932007218e1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_080.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3503,
+          "sha256": "508dcdc65ee54832db1d434296c2ccf278e745798f3b346343928915ced66e3a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_081.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8631,
+          "sha256": "a42fd7c88c2f1ea376df7d339a593ce1b85d9702ebc3349b8e4c254d9a778ac5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_082.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 80,
+          "sha256": "017efb817ae7bb3a24a049777881390ecc93e04b3947ec73d4f1dd8263d535d5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_083.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 193,
+          "sha256": "3d21e7be77b687fded21c827f2dfc1110f0a73ff1dfc59ad6e976d6554c40c19",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_084.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 224,
+          "sha256": "1e6c63b7209555779acd0bb3782bc9428f7d61c625e6023ebcf547de4bd8d994",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_085.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 80,
+          "sha256": "e6b49005cfc71cc948948220e0a4e7ee518122927e5ae6e189107207ec1ad95c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_086.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 211,
+          "sha256": "f7445e8b53a12f4aac7a3d0ead5066496d22d3bdbaf25ccb490d554612cd55eb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_087.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 258,
+          "sha256": "a8777f3c58d2522b07f8eea5d186a64b2ced89dae66dbaf44861343d11801b60",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_088.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 202,
+          "sha256": "e35c5a59a97d9512935f7d91e30521f88c3ba80a1e21ad446f08d0a697429661",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_089.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 244,
+          "sha256": "7d8e4dc1f7d69f3c9fba67c05c9e7861b0ea7b91603d7b912cf7c5f86143a040",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_090.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 202,
+          "sha256": "271a8f7d2369c9b7357a3d24aaafb10da8118657d6d834c1d042a1dcd7a4f49c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_091.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 210,
+          "sha256": "52e942afdfe5274219398e0f88bf9a8f4aab2fc7690686c932e1ac065c94ae7d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_092.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 184,
+          "sha256": "b92b58eef71db9da35e42c9cf1bd2aea66fd22f88259ec19ddbd5884df0528fd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_093.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 233,
+          "sha256": "132dcac5d2be74db391077d4bac4530e24922af37de33e0c4ace7abb23bef1ef",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_094.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 193,
+          "sha256": "fd181bd04ea37044c68c70958c857a70e896dad9fabf33a778c998ad5048c9d6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_095.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 225,
+          "sha256": "f31dfb0d6e33071b3c6acb33451f59cdabdb8e8754c6ed968c546173ed860962",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_096.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 192,
+          "sha256": "f7f59cb65f3c370e2cde10314648b5b8cec02dbe8b4826d74d9ca82e73177d69",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_097.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 231,
+          "sha256": "922f241e7171f20e7b97ec78f29ccfe3d2fb74f7555cb3eda9a33f4cca183bf0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_098.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 189,
+          "sha256": "14ccc23fa9c53fafa28644aa95316d998d21be25a11d9f34d76be61ad53c78c3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_099.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 187,
+          "sha256": "d8cc8f2914bf636ee8de07eb01d17154311f2265383486dc77849185fbb1640d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_100.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 101,
+          "sha256": "7fdb6e9b069814a5ea72584e574b8f1c045e5d407564eb9096b194c9c946d927",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_101.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1365,
+          "sha256": "c79e13e86ad03dd40f372340a662be5077d4e03c34e6fb9df51d8fbc9bbf3014",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_102.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5719,
+          "sha256": "792535e35ed10ecf7d346a95b7dd8c1767ada2ac780089e02090c7021472c679",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_103.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 183,
+          "sha256": "2af35ab2848a94e34b0f694f49cd4d57f190a60a3b6ada0ebb8b96c3c772aab1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_104.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 227,
+          "sha256": "b1b5363e7715f867ad854c95debd3469b7d2af696593bea226ac6ecad63f37b0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_105.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1369,
+          "sha256": "942aba8dd9eea8a7a67a96cdfa2a175e19c754efc80a7c6a7c1348e520fc70de",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_106.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5257,
+          "sha256": "d369a6981ad9238ebd26aa81f497515e44077ad848376313b51eda98b7f72d5a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_107.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 171,
+          "sha256": "c8514e775517f67335050200d7b0e928e8f81de4e046075401e565eb1d6fea1a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_108.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 181,
+          "sha256": "565b6138a1c89c5321c427d79ba51e629ac39dc0e1b91410e8e3b04b435ad3b0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_109.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1275,
+          "sha256": "eafec029f642b22976b894563d7b50694cd70f1a31adf002d4105a3089b7f80b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_110.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 4806,
+          "sha256": "d03caeecb8118b1021401d5769b180c9e8541c318867dd996b3579aa94abc721",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_111.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 184,
+          "sha256": "134763a0687e1d0f064872263d9167bd37038abe514cf123a3a0432e567d87fc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_112.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 217,
+          "sha256": "3699fe48136fcd0f484b4680956ea32a894181ec9fe961cdc35c889020a00837",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_113.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1201,
+          "sha256": "3516123b4f652977f2e6915ad79512ca6788f06429ca4736bc897fc843ff5466",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_114.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 4983,
+          "sha256": "3ce91255fab7731c897cb9796cc8330b9721d0bb68e8e532cf5a517a99758b6b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_115.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1403,
+          "sha256": "283d2658b6edeb7e7e73ade421f7487b37069b094dcfcc61a1c2873f2e3bd4e9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_116.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 6593,
+          "sha256": "09ead341a12f3c9ec75e9681edb85c763fe0605cbb64f720bff5c610d305042c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_117.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 190,
+          "sha256": "bbe000f7f86a0dda18119af7aba238071858c9c4e03f3ed18b6a65506d993bc6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_118.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 218,
+          "sha256": "2ea6a6c75da3e1ab59ba6939979977472ebc6cd7912031abf6d72b376bd0f04f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_119.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1503,
+          "sha256": "6d6c8c942ce97548dbf830c2e68c5218495f524bb7758906747b3c8c5c844561",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_120.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5361,
+          "sha256": "025a1b9eb07bcb58c51e3b360ae3b9649ade711fc5ad92a688322070cbeabb1c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_121.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 180,
+          "sha256": "290f1b37dd86bae0194b56e2ca363eb32fcbe4826ff0d9072fd08d48636ec464",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_122.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 187,
+          "sha256": "59997df7f136fe8f33a222d95fb10983f17e2a08b49236323666298b5a60a25e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_123.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1477,
+          "sha256": "43af0981e4a65941f4940f4997ee748f1e64144031698650462af013998417af",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_124.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 4785,
+          "sha256": "6b82aa0f309a36444a5aefc42a1f2eea6999bd2bf48e1c4ec392144335ae18e3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_125.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 205,
+          "sha256": "3a924f5877a66c98147420c2ddd4f88afc6050c6d69223e658d6636e529aad10",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_126.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 224,
+          "sha256": "a11efcf55bccd51b20677c7ac820c21e7ee542aeb8d9da504c7da04e8b52639b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_127.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1386,
+          "sha256": "780751dae2a285f54fb61048e843ec53cae1cc1aa4d1e6bc4ac1250a763da672",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_128.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 4578,
+          "sha256": "3fd3812b9be3a1b7e3f7e922eff5bdd8be40ab29bc230738e6e57720a69a05f2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_129.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 195,
+          "sha256": "236ffdf81dd73e2ae6ecc2120143be10eea5d916142d634ce548f59c2de06867",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_130.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 236,
+          "sha256": "3c78a0783aee65291309101916da5f47fffcd41e6040c94702ce8d93770cdc28",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_131.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1378,
+          "sha256": "2d08c7c2692b4c61f68c153c16e5e680dbfe95b825a6e91b5fc7191298348d1c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_132.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 4772,
+          "sha256": "76b59643dfe7475666c1b7dfbd7141b36ed43c8f29a954bc97fe00464f7146a4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_133.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1400,
+          "sha256": "b0a7c05c4f2fb768b0e7c0dde7bf391f459a1d80963013ee2207cfebab02fdd1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_134.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 6741,
+          "sha256": "17419086a7eda1375cbe2f177508c4120dec5d3b6f77900cac71e2ef800ec200",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_135.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1505,
+          "sha256": "d2e94b471376d667835b4732ed7eecc88b4da61c2607b60f9e97b6fda970d8b3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_136.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3989,
+          "sha256": "596a410aa0fd5413015ae9ec705ec8cedf9e21686e31ae1943b278847f07d085",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_137.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 190,
+          "sha256": "8ed52386533afbb30667224b522c6c6ad275b14a00a2b9659855475f0a8386bb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_138.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 209,
+          "sha256": "b8bed8f13edec5f94da525292bfebcaf8de8b6690d7c6ea89540da141c278a0a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_139.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1499,
+          "sha256": "86f98fe5755284e01006a02a972fc2df5fbcf037c9e0e846685aa610f6b72187",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_140.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3934,
+          "sha256": "3c0c8123a60baeb8e9c163ef101626babd4b0109412467fd8255e57699018dc7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_141.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 178,
+          "sha256": "a990689366fc11c6054bbd7d1deb42802a6cbee27349bed723c299a175f57227",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_142.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 221,
+          "sha256": "5d78c1c082b018557cc91b8ce47f37b8e305a90e3c6802bbfb5cc78eda2f4314",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_143.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 188,
+          "sha256": "ec2785d0ae53b45da3a0bffdcf78654c132e0768cbb997e1a8b136525ed59517",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_144.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 219,
+          "sha256": "d732e94e3d27e8dcc5ade347ebadde1e51fb81b4031bb1a11d796b3b860f7468",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_145.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 80,
+          "sha256": "38d82ec24145ad5421fe51a68f278e7734845b7c4e448da4b4e9099d359ecd43",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_146.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 176,
+          "sha256": "ea7a5dc4942e43791264c89ee52010b60802d1e7c2852d81f2e515fede5d1fee",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_147.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 213,
+          "sha256": "ed02a1e6076a17f7cf44325081bae9ea18bf07020a0482cca839abb045e711eb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_148.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 79,
+          "sha256": "23255f4d9eb0aaea0295389d76d87ee0aa8e0fb6b55e860782c065e372e90f80",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_149.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 202,
+          "sha256": "7849e156b1eda910c53efb6c268ed7f92d7f0399a705a1ae26be71d27c5c4b08",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_150.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 250,
+          "sha256": "6451cc46abbd17bc015b8d2ecb75b6e85dbf1c727bf3fab7a532f8196c8a645e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_151.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 80,
+          "sha256": "29368cdffec28db4063b147ede6f6b13c47dac306cd60c891bb72af917f0e778",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_152.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 173,
+          "sha256": "7530e0451550928f64259ddaa1d503bc45dea0ab8a9ce020347a6967d153a67b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_153.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 192,
+          "sha256": "a1579709150e79d1e0090d59517722f4cf889b78ffd1501e0b513f926c3715bf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_154.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 79,
+          "sha256": "f050a2c92a1fb96e41fd4f86ef8246a089acefc953463749d7a3aa04d33f3252",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_155.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 192,
+          "sha256": "cdcda325af0ef2d558e0471981d783632a5fff83c529a2d133190432ea7161cf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_156.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 238,
+          "sha256": "62ae1a4ab87be825aed3232cbca2ee96ac59bc9c50a10537c8724d27560d8ec7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_157.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 194,
+          "sha256": "71d3279bc59c9633ad620a2848c6d1736040e1892ee324e8824d5a994060dec9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_158.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 236,
+          "sha256": "28e3d9bfe8a0a7a45530dfcbd613a66f90cc46f98306dadfda69f2649633ce51",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_159.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 182,
+          "sha256": "544af9f3ab41f5ed72e027a07a2457f207f42c94c7bf3e313f0a384720fafcd3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_160.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 208,
+          "sha256": "383f22b642deb38fa75aeddad35c01003f65d2b8be9d7da9fd72fd0aca0c951a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_161.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 193,
+          "sha256": "4920f15ca1817cafe615e6c23565076b7470188b90897651d46ef156ab7021b7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_162.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 240,
+          "sha256": "7d4df9f8310a5240f11d2a6a8c442c4150d160b97b7ac6183fce3a0abbef6000",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_163.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 181,
+          "sha256": "9079ec9d43beb9b5eb8f80f563ba44d2666af1049f217ede46bd6043bfc3356a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_164.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 183,
+          "sha256": "e30153488503bf2556c9a00c84d56e416200ae29fdf8a6ba56305979242f1aa0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_165.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 149,
+          "sha256": "eb590264052f295a384619ccfcb2a3a82c829f33c20c2d6146875a1a5fc3a677",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_166.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3253,
+          "sha256": "376a54a5e5e8c6a77f25c8267c609e1075d2b2df7d3997af1e56c57fa77f57a0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_167.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7917,
+          "sha256": "0bc0b8f70855e0886daa00fa677e769968bb9605bc0cbb1805048488ee669ffc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_168.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 78,
+          "sha256": "220a808beabfdd09c6ec1e644569be98862bf2189e4f7918a005198c895de739",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_169.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 173,
+          "sha256": "16c2f7865d2fd010520269da1e7d434ffb11d8fa1c1d7e234b4e33b7feef6f4b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_170.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 207,
+          "sha256": "0cd023017aa453b3f2663d7179f91c66cf97754e3415c67dd051904d8db8984c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_171.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 150,
+          "sha256": "250d97a4c79ac8bb54afbdc4cc9bf7d2e4109b76ff1c04a4129caa59c78c86d2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_172.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3246,
+          "sha256": "b0bd24f9e3b14135d6abc64d7fb786361852d70707445a1c57f2e8c92de12907",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_173.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8157,
+          "sha256": "46489443660f0e445a5ec90ec9b066f82983faab1cb249295d3fbdd3aa71c31d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_174.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 161,
+          "sha256": "1792b823ed04149d5fe6cdb4ecdacdd8dec61beefac43361a933e08729991fe6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_175.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 197,
+          "sha256": "e897189fd49476dda6c3ff139b6b02ca3d7e21f6a707da6bbd237a22bd1c72b1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_176.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3383,
+          "sha256": "2d048a3becec6b2455e2b67df2414ce0ba17152cfbc7ff03a5ede9f3924f4929",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_177.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8917,
+          "sha256": "17723cbaf2630808a6752f4409c1621c65734f969ba0134e973e6ce92e6963d6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_178.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 194,
+          "sha256": "63c9212f6bb414b03b767493254136ff7c089cff088c979bf227e818d7f526ca",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_179.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 235,
+          "sha256": "82e62083b9e3b0280fe56ea5d8b40e5f8945a021ab44e40e85f681c844453594",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_180.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3369,
+          "sha256": "63e2385b53994209048660c217df0277d8c92ce7923f6f956a3e6b83f375a404",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_181.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8734,
+          "sha256": "66f455896400ea85670005f5f380b681f9e4759c91e2b65a4d2b10d4c0ab37e5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_182.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 150,
+          "sha256": "fdb204f46235ba178500e2a73cc3174ce065de6cb727da02f5b08d02424219b9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_183.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3134,
+          "sha256": "92775805abe583fe069375d579523fc609076d7934526400c2ed5877fc71502a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_184.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7592,
+          "sha256": "211dae0dd18757c9f5fb5881064ab83bd03ca27711e6dfc8413224471cd35a9d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_185.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 77,
+          "sha256": "c5c89a4e9c8b95c90509f1249bc7c6d278c5d0b71b7d6d3457f6ed98e715ee8a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_186.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 166,
+          "sha256": "bacedbdcd515676636534e4dde96e209207c05b0bd7162ebaa4e7490d310941a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_187.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 205,
+          "sha256": "6985b317ce5cdc7f51ec6dcddf3611d32095590c5a2d4370ab420d0daf937d9c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_188.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3371,
+          "sha256": "c44a16357df3ec15f1dce694dc9d62219c106e34a207d33ab7d9c196c98943c6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_189.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7574,
+          "sha256": "0324023675587ec71e53728a65a6dac653a707b3687617e1715371e896a45ae7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_190.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 177,
+          "sha256": "6f1ec6d7be8f209d5f4ed5eeb15cc15637efaff706139f3e0cdb1c6b1c7a143f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_191.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 209,
+          "sha256": "60232a4aec2834a55e2b7a88bf99701946a89e77de3b46946ee52f10389443d0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_192.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3535,
+          "sha256": "fd99c224515eb8c99e02df8ac0250458d832025d9212010d97415235464ae680",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_193.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7252,
+          "sha256": "ee15b230577e02f6829a52953e963fedd5f3f3e8c6f7fabfd36ad8d2ba383446",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_194.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 206,
+          "sha256": "b08fa510ff93d0982ee79134926f675b59f6bed6f0f1a003c40cb98d8e5ec438",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_195.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 228,
+          "sha256": "cd0c526a797f8276dbd72eb3a030d4175f75ef40a52dd9bf7272e24b4c2caa43",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_196.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 150,
+          "sha256": "0a1cc357b2ac8f3ec06c026845ca0e3f2ecf7376df15dfc93061981bf70890e0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_197.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3229,
+          "sha256": "bc85155c7981efceb28dd33ce955b6f348ef163624b514f1a444ccd97453fd68",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_198.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7184,
+          "sha256": "368be831ff820ffd481e64e31de0093cf0484765925072784acc8cde27a5cf06",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_199.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 192,
+          "sha256": "63fd46b43662a1add0fa45e41fb916bd98e1a8f8a26d56095c6028ff9be271ce",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_200.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 211,
+          "sha256": "923c18087ec9e878ad5d6d1d9f96ba62560b0228f79cc783a43abc64d8c9313a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_201.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3356,
+          "sha256": "b17e74ed3abc9bd571b7fb95ac916d362610861cf5c90ac7e6e3c0c7ff16dca1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_202.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8551,
+          "sha256": "47b67e64712535a0f487aec61590c4b3f810fb3d5682ea0e8123ce266dee3006",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_203.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 164,
+          "sha256": "6a8ff47a25d2457ca35bbf95a659cb4082a2286bae5c7b1a404a55b9db465523",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_204.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 205,
+          "sha256": "2b69acd9005c1db5b230db64ad51f05e04c1c5107cdcccf369aeb14ff1f3197f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_205.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3344,
+          "sha256": "6971f7b861daf6bcc5b4683aa5da4dc8b23c084df229a531337a06d5b30a7d3e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_206.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 9440,
+          "sha256": "a6278a585800172e01d8ca433fbbf80cccfb9eb78b26f83e0d1d592cc0cbbd8c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_207.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3239,
+          "sha256": "1d02b17fb882b562196a12cb88ee4764e61fc6279d897b6c41b387413a69d636",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_208.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7723,
+          "sha256": "077f574ccd426b3165cae307769bd4b3bda193fd8ee4f96d4ac014842417259d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_209.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 201,
+          "sha256": "60bf7a2c7f16f2cb0105a2eedd49ad9a6da9468d0f0364254334d33646694685",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_210.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 234,
+          "sha256": "20aa5cfe1f41d074f5c0c18bc9b6b4c4fc7a5781f74d7725c2f6b6ca7ede953f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_211.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3550,
+          "sha256": "5c01a2641eaa3dc5fadd56087d7737c40b9f7ba135a7b8df80221e99fe04360a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_212.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 7825,
+          "sha256": "d958d8031b5da6e23f194f3440c02a71bbdaaf30bbcf49846d58201d9293853c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_213.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 171,
+          "sha256": "76ac6770f187481e7c45c250a804f205c82b33f0f919888a446838f0b1561bf3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_214.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 206,
+          "sha256": "6e01e6affb53daeb6d00262ab89cbefb7dc8c9d913ce9e3d69d5693ac23bff8c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_215.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3263,
+          "sha256": "fd291098cfb1007188374e46e5d7d245b53e4508d8db514359de14227ef8e54a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_216.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5564,
+          "sha256": "54e59786148dc1c348956741d9c68a8259b89b9a8c34ea1be4922bfa567942dd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_217.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 173,
+          "sha256": "ade98d56e7a5b47bfa2eae52cf59861f0b5f1df8044ac4d7abb5dcd1d57ef5b0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_218.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 214,
+          "sha256": "3893b8abbb758bea54a38fcbd1ef60189f3f93b34c9448cc0376650b158fa894",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_219.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3220,
+          "sha256": "f97786c5c4ce0dd1bbe625cf15d71ff0135035696af725df15bbb793c1e772e6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_220.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8843,
+          "sha256": "79a4fee9fcb461cfe995cd6ac58dbd9cdda3568542822cdaebffc2737858ebaf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_221.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3309,
+          "sha256": "342e07828f00bb671102df5538ee64ec3ea47d685a91485480bd385a373df957",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_222.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5513,
+          "sha256": "d5cc6ba9feba1cb7c1812c9faf4139e64d49015a05b1b67948486974683fd548",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_223.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 168,
+          "sha256": "7b184c42cfa6e7ebc867015cff5aa4e556f6a1b17a232c15b74d6c7547dd39e5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_224.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 202,
+          "sha256": "0cef182d9bc4f86f2790ae88107bb1351ec6f2a344b1591122f62a5e8b7e2643",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_225.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 3282,
+          "sha256": "b4952caacec3df14cfa98958eb36ef498572ebe97ad6af77721eafea474bf9dc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_226.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 8596,
+          "sha256": "de29e4b4fddf409ca7f7ffc4e5b01102b09eb2d2a041c61f6d8948facda0b7c0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_227.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 78,
+          "sha256": "92743844c40a1bf9cd95e370a0421ea8ed6cdd2d5aff933ead8bba72af754d46",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_228.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 189,
+          "sha256": "6dfe76107a0362c5741bd08e27aab60a2753be8ba791755ccaa47b71fdc10d3b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_229.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 224,
+          "sha256": "2db8218005a8bc4f598359a397589e147447fb819ba15019d0ac6e26b289c87a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_230.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 81,
+          "sha256": "defe27d723f00ecd95727b10ee96b9651b49b5e778be8f74946eeeee90f754b3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_231.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 208,
+          "sha256": "33096b0490cbb4912901277943fae4fddf793cee0569e7d5cee63c0a67b2b693",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_232.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 258,
+          "sha256": "900121318a50b168f6f5336cb227620c4d2377909d7d55f9cd21c4da9fd7b854",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_233.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 200,
+          "sha256": "33c4b1ced95a6b8c48e513978841804bcf5ec9cf0caa26ed5f358a16c9adccf6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_234.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 240,
+          "sha256": "a2290b746807dc8c954fd47c9a57468f6de0435e1f1366f59bee420f5b9cdda4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_235.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 208,
+          "sha256": "936db3b0e98841548075f0ed1f0c5319e171e8448ca6b6637f21edeed1ba5b34",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_236.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 219,
+          "sha256": "334efc0884cea5f3454b1171bcc99273e92aed348a1e6881fdf9074d78351dc6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_237.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 186,
+          "sha256": "9fc82534b14e49576a79c5815195b2b49baed1b6cb88edfdd66a27f1f066a83b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_238.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 234,
+          "sha256": "296c90285811c7f0e315ca5bbe9a9fb798a9239484dbd4fd74bd80364ebfe422",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_239.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 198,
+          "sha256": "660f94fd3a7b5ceb8eca7373b10a7b134c1645be28d24b7880e2aa34bc7f16fc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_240.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 225,
+          "sha256": "1c6f91deb5afa20c34215584e825bacd5b24967bdb309f30eb733d10bb5fb8a2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_241.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 191,
+          "sha256": "f8007705f1976f57ace32544f59fc63ee03d4c4cbfd9145cc8c9b58d782d91f2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_242.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 233,
+          "sha256": "15436ec3e9d291311c699308cbd856505a9f25328372eb1b75b0c6e144b46efe",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_243.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 188,
+          "sha256": "7afb51bf821b80c8f941253f2fe2fddd5b5c76028af61e457f5cea23115469c1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_244.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 188,
+          "sha256": "3e7f6e68bd6794e28e8c035718108827b538cb312ae3f84acbfa410636fee774",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_245.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 105,
+          "sha256": "649bbd947fbb7bbab11adba333786f99305347c8184fc0b6eee9d30e447633f9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_246.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1367,
+          "sha256": "3781c05503723ba21cd9829e929f758d21c0d49d353062df1ecbaa75b53b8193",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_247.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5882,
+          "sha256": "3443bd842826aed42a2ca722f26a1c144049663a28d22242c6f246bf21e013c7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_248.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 186,
+          "sha256": "65d054eb54ebed0ae69adc4d0ed3848b1445e266c5a9efd98666c6fc8f3f5f3d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_249.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 226,
+          "sha256": "cb2386c66e5044d90dfae81a9521cce11acc76be19ae07ca8c2e355a08e4d3e8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_250.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1390,
+          "sha256": "cbe6bfd651ff73780b7402a6acd770162281828d6b5fb4e663884092a551ba4f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_251.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5147,
+          "sha256": "802cf8c99e50002065f411fd7e5c1760f12db88035d9fb8ae557683640f22f9e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_252.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 175,
+          "sha256": "e4021d4e4e4e9ad1ffdfafbe188962cf4c5929545166f72ee055542e3e4822e4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_253.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 185,
+          "sha256": "9f40609cc725eed47eb76a96422e56d0f03b0fb3ab7a0acd076ff39e4e8f20af",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_254.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1316,
+          "sha256": "956b8e32d2499c085e8f549cfd6e375b9b5a5cbf09373155961d454940cd8001",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_255.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 4760,
+          "sha256": "42851947216a5fcdf08b34449ca4b89d1dd5501c3188c675cbad7a535bd0cb64",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_256.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 180,
+          "sha256": "1b225068a3e9da3fcbea8ebc89e004779b350be809e5e8799c8938719b2b2315",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_257.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 215,
+          "sha256": "aa6d960115488f0a299c69f7272d8cea5c105f6363c08c8a4db8ad68ef6018e1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_258.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1224,
+          "sha256": "eb526826f13102536a6ad35a2886f89b6e5da9cc084ab4eb318960e3e6ce97bd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_259.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5246,
+          "sha256": "c690aa24b70a710086c1487c335c2cb5f77fe22ae33ad6adae152f653913420b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_260.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1385,
+          "sha256": "7cd403bb30e70404bd62ffc87a5e25fe8bf899d9570aed0a26934e2febb15f21",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_261.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 6608,
+          "sha256": "9c5c783ad598766d6f08a7a0bfdb68dc9b207057b989a783ef7f47f3e0f89f22",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_262.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 187,
+          "sha256": "170d37cb6c3853cadda2fc07a7dea9fc9a1d6802482f02296165cabc06423627",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_263.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 219,
+          "sha256": "8677abd1e55ca86b3bf99b387564f312caefced7193c9424d400180b68ddb291",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_264.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1511,
+          "sha256": "ae329f941a6682ff48499be44d8f7616133491fdd45cae20316f4602402f3472",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_265.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 6048,
+          "sha256": "c4846acebc9838b73cb1cf8dbdd538ce9dc51a397886509c816f6f6b92f2e321",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_266.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 181,
+          "sha256": "1ae2d0d7338fa726d2dd0363c4e152a3f0b4af141c1a4e596ce50b4e55466720",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_267.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 187,
+          "sha256": "6852411024599385ca09ad0015be51da729f8595146dce76a00a156c86a10003",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_268.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1461,
+          "sha256": "57444a7b17b1938f918e28560175003f289f2d9d95e84a229a3aa884d355bbd9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_269.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5504,
+          "sha256": "0ba04058beadfc143dcdaafc54f6d946749c0217ca1ff1b03fd668f63a5b253d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_270.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 206,
+          "sha256": "1b6440a9b54133b6e52cdc588e1b0da5a0d2fd1851b174f844ac60393764d8e2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_271.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 226,
+          "sha256": "d52b00b8d15ac9398ee604c983f925ca397e36c80e88c19cecbee7cdae7ee7c5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_272.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1374,
+          "sha256": "160cc857291753f304dc0a6ea7678ba3e80ce06f20d3c3cdb136b34401d0fdef",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_273.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 5022,
+          "sha256": "648c8a83e05545fd9904e4c6b03d321b84cee6cd290114e1eb114d4768440f86",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_274.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 193,
+          "sha256": "45c50bdf5bf40156f46da6922d2bd5a4e752930aa88c9458e5e17cf63f8033ee",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_275.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 242,
+          "sha256": "49506c88c15ad095ac525e7bd8c41ebb20cdcc01d0d16e416a30ba45c3687620",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_276.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1323,
+          "sha256": "fac4494752a7f6b8c42181701e2d17969df5918d8562418803c8b71c72730510",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_277.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 4942,
+          "sha256": "6eefeb8f04e90f9ec789719f8b1033ee04e452114dded835da82610a7276ecb7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_278.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1455,
+          "sha256": "8200ae892a002725e3ab5853a6c958a7840e5af8e8d36f5e825baa8a3d96fdc8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_279.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 6651,
+          "sha256": "1267d1bde9bab91ad252197858c50d20feda54e84c19fff6cd86b5ca1c4e8796",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_280.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1477,
+          "sha256": "acca62be2dd54985974af640d68b94481d1564277a46986a8b346ba9db27d041",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_281.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 4436,
+          "sha256": "24578f48bcc945a5aa3f838ea0c036c0a5c5efff05ab702711f6d6bca9df0cd2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_282.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 190,
+          "sha256": "4aba687a411cc70c28b249bce9e2a0fdb22a12efc6785adb4f8c57dd5ab458fd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_283.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 208,
+          "sha256": "3eef4ba55b07770f7f41089924308fd28de749f90ffb198e9a10ea83885eba4d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_284.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 1514,
+          "sha256": "36c1a582cc923391630e305401958cafa3f06802741f01ac6d7ceae705f502e6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_285.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 4401,
+          "sha256": "9accf1caaba8477225ea4a8b34def08b1c7551d57bb49b43c81aac523a32e59a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_286.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 180,
+          "sha256": "e8a8486b08788ba8b98c212e67e3c2e522951b212d11f2a6cc019122530ccb9e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_287.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 224,
+          "sha256": "360130fbbb883470c2fbe3076944fdb9a4bb7410d7c6c7346d37894562c26c21",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_288.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 189,
+          "sha256": "a3daa88ee431ce75acc1245d20081d32dac5c2045e4707e7ceeb2440811af669",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/certificates/xor_distances_289.bin",
+          "role": "saved_result",
+          "size_bytes": 32768,
+          "compressed_bytes": 219,
+          "sha256": "2aaa2be8edcc7b5a84ec59b1fd9e13110337b0926a9a39fab010dd0e69b30cbe",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/checks.json",
+          "role": "saved_result",
+          "size_bytes": 544,
+          "compressed_bytes": 246,
+          "sha256": "db04223d24cbfc24806117dcbd710c5e131ba262e2631ea1448e811f1a76c177",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/dichotomy_formulas.md",
+          "role": "saved_result",
+          "size_bytes": 22839,
+          "compressed_bytes": 1765,
+          "sha256": "a753fb979131da62d5b9104b52d8b855face7ed9f43e534c71e3d65b4cb67542",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/encoding.json",
+          "role": "saved_result",
+          "size_bytes": 623,
+          "compressed_bytes": 305,
+          "sha256": "8632026ffeca90e47e467fd1369ad392a8f0bf8b74bb92a84576b3eaefbedecf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/example_pair20_truth_table.json",
+          "role": "saved_result",
+          "size_bytes": 2257,
+          "compressed_bytes": 236,
+          "sha256": "8f965ddf373fa42d4dd0bcb6d0464a438f11874bcf9aa68895e5a60b632d0da9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/explanation.log",
+          "role": "saved_result",
+          "size_bytes": 4178,
+          "compressed_bytes": 1108,
+          "sha256": "87dee24a2a233396babd29dcb899db55f1504c9c35b81ca40cbd308e43eeb99c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/linear_closed_sets.json",
+          "role": "saved_result",
+          "size_bytes": 7035971,
+          "compressed_bytes": 375851,
+          "sha256": "f6e8a527c8d53b4e91e66377e1ff2f6a3e36af0e3f7c60a9f6ca3640a14a5be3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/linear_formulas.json",
+          "role": "saved_result",
+          "size_bytes": 20825366,
+          "compressed_bytes": 735627,
+          "sha256": "a717ca44697d94ea1adf395e85d660dd83ff743aa0299947dd8d96fe00931ad4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/native_summary.json",
+          "role": "saved_result",
+          "size_bytes": 579,
+          "compressed_bytes": 103,
+          "sha256": "8e57de3be87d3258d94777c90ba611a314a717d98d033495ae8a93baa52ae514",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/observable_geometry.json",
+          "role": "saved_result",
+          "size_bytes": 4450,
+          "compressed_bytes": 813,
+          "sha256": "2e53b8e0bcb659f03e6e8365a45faa0b10558239b3e9e0b7f8dcd69ee6cc03d7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/observations.json",
+          "role": "saved_result",
+          "size_bytes": 189251,
+          "compressed_bytes": 17421,
+          "sha256": "c5ced086052efad2fae88ee2f8fc1b6a0af264f695655834b16877b1a3aeb46c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/polynomial_formulas.json",
+          "role": "saved_result",
+          "size_bytes": 7261141,
+          "compressed_bytes": 404362,
+          "sha256": "fe16b48e0453c4aac4a8d97ec8e766b82128e168c96a8ef29c256b5fdad399d9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/probe.log",
+          "role": "saved_result",
+          "size_bytes": 1733,
+          "compressed_bytes": 502,
+          "sha256": "ec4ceba8010cf257014a6a8fa1b550f5fd0194d6acf9bc29b73d8fbce141a8ad",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/quadratic_lifts.json",
+          "role": "saved_result",
+          "size_bytes": 3661,
+          "compressed_bytes": 640,
+          "sha256": "61b7cdaddbe5e7eeafca7f4432e857d939a94c31501c9ca45684c152d8b40fe3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/run.log",
+          "role": "saved_result",
+          "size_bytes": 2459,
+          "compressed_bytes": 441,
+          "sha256": "31c85939e97a35d6262108adc00fcc51cf60530edd160b554e39a31cdf458d02",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/source_trait_names.json",
+          "role": "saved_result",
+          "size_bytes": 178,
+          "compressed_bytes": 116,
+          "sha256": "eb263905c7565f497c43c1cf5a80d7d3f98ee8508ba6a083e783311471ed42d5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/structures.json",
+          "role": "saved_result",
+          "size_bytes": 3721,
+          "compressed_bytes": 542,
+          "sha256": "72edab9218f727b441033009084662e9ca5ffdadf7af7f9d948e358115d8ca7f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/summary.json",
+          "role": "saved_result",
+          "size_bytes": 3675,
+          "compressed_bytes": 404,
+          "sha256": "058c9c3ab20f457dceb4d7643d782ae8f02fb98621a2ce3b1d69d681b450f198",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/system_summary.json",
+          "role": "saved_result",
+          "size_bytes": 18130,
+          "compressed_bytes": 471,
+          "sha256": "4fc37c6abbb034454cfbf9ee894c1c100b96fb21258e8c155f3e4669a2a99a97",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint-formulas/results/xor_graphs.json",
+          "role": "saved_result",
+          "size_bytes": 82863,
+          "compressed_bytes": 6532,
+          "sha256": "d4b636f4bded0de6e3043e6569d23d256e5b0f8257e0e5890768cd66bf214eef",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [
+        {
+          "path": "joint-formulas/SHA256SUMS.txt",
+          "declared": 325,
+          "matched": 325,
+          "alternate_path_match_count": 0,
+          "alternate_path_matches": [],
+          "missing": 0,
+          "missing_paths": [],
+          "path_missing_paths": [],
+          "mismatched": 0,
+          "mismatched_paths": [],
+          "status": "all_match"
+        }
+      ],
+      "error": null
+    }
+  ]
+}

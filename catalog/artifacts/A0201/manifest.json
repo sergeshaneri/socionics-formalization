@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0201",
+  "artifact_title": "Действия подгрупп социона на восьми функциях",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-24-subgroup-actions.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 28713,
+      "sha256": "cd453a8e7c8114374ff7f0856757eba0b8de5a2e85b6ae15145db7ef0e2b1613"
+    }
+  ],
+  "archives": []
+}

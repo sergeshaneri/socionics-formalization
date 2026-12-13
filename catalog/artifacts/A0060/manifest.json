@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0060",
+  "artifact_title": "PDF: 2026-10-01_8T9-permutation-passport",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-01_8T9-permutation-passport.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 652381,
+      "sha256": "471c74ed58cb016c02b5adb5b5fbb6bbce28f139aa10ed610863abcf63e82085"
+    }
+  ],
+  "archives": []
+}

@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0101",
+  "artifact_title": "PDF: 2026-09-06-octochotomies",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06-octochotomies.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 220706,
+      "sha256": "b7427cd9bcc7e8cc55255f400f3a3e14b9296f5df7dab8d05f1701836e5bf9c5"
+    }
+  ],
+  "archives": []
+}

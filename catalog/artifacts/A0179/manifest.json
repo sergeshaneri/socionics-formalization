@@ -1,0 +1,72 @@
+{
+  "artifact_id": "A0179",
+  "artifact_title": "Архив: degree16-block-systems-computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/degree16-block-systems-computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 17275,
+      "sha256": "992870aab70b2c296363e567b32f86ce1a019acee4fea1942a7fc5446fd5f6ef"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/degree16-block-systems-computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 4,
+      "uncompressed_bytes": 230705,
+      "members": [
+        {
+          "path": "output/compute.py",
+          "role": "program_source",
+          "size_bytes": 6198,
+          "compressed_bytes": 2271,
+          "sha256": "c4fc3188d50bad187ebfb8c5e8a3216c2b1dce6970d540cfb4cbbcec11373d9c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "output/classification.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 201330,
+          "compressed_bytes": 8015,
+          "sha256": "4a5dceda6b3592ce8b8ab5fc4508d7a29c17b09d367f62e0ce2f010e85b2ede4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "output/2026-10-07-block-systems-degree16.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 15927,
+          "compressed_bytes": 5111,
+          "sha256": "cab5a6b405db3f95b15a28ca1ea08249af0bb2328234824814200c20ad28e063",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-07-block-systems-degree16.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "project_sources/09-markdown-1-.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

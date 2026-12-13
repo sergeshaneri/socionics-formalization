@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0190",
+  "artifact_title": "Инварианты признаков Рейнина: проверка и дополнения",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/reinin-invariants-review.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 29323,
+      "sha256": "62c0b57d0cdcbe1e9f9f732dfb0155d14dc8c21f96b8398f767663b758d7c988"
+    }
+  ],
+  "archives": []
+}

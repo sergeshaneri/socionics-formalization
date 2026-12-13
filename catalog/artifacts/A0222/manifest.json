@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0222",
+  "artifact_title": "Программа: verify_orbits",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/verify_orbits.py",
+      "roles": [
+        "supporting_file"
+      ],
+      "size_bytes": 5130,
+      "sha256": "87a69c4a653f2778e2f07d06236f74daf6b8f54f69cc547e55d3b82fb02ca9d5"
+    }
+  ],
+  "archives": []
+}

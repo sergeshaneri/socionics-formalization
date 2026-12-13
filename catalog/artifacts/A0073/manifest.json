@@ -1,0 +1,103 @@
+{
+  "artifact_id": "A0073",
+  "artifact_title": "Архив: arp4-proverka-i-ispravleniya",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/arp4-proverka-i-ispravleniya.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 31522,
+      "sha256": "3279fbac7113696efc15822f144035d876674c8473582e3301681ea56fb4a1fc"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/arp4-proverka-i-ispravleniya.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 7,
+      "uncompressed_bytes": 117313,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 1729,
+          "compressed_bytes": 775,
+          "sha256": "c21067755576eb8c7f0663380935c367b0f52066aba02a86a25ee94599226877",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verify_arp4.py",
+          "role": "program_source",
+          "size_bytes": 3959,
+          "compressed_bytes": 1581,
+          "sha256": "277453ef2e7d7308c6dcb7fb2133db148ce997cee8393f870fc5ebce172df061",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "source-tables.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "verification.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4926,
+          "compressed_bytes": 528,
+          "sha256": "1b66d31d52d18e6d085d5dffa378d8ee6bb4c0588de581eb6070d3a784ee49bf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "proverka-formul-4-pokoleniya.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 8227,
+          "compressed_bytes": 3052,
+          "sha256": "9005c5c94207952b55c1287ff50e4e5c6dc993326fc10e1beafd8ce4ec06b260",
+          "same_bytes_as": [
+            "agent-researches/proverka-formul-4-pokoleniya.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "chernovik-logicheskaya-formalizatsiya-arp-ispravleno.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 48185,
+          "compressed_bytes": 12474,
+          "sha256": "9090ef8d9143de4eac10f0879840f4ab3f20ba6e0c12dc2f65ec930731372ed3",
+          "same_bytes_as": [
+            "agent-researches/chernovik-logicheskaya-formalizatsiya-arp-ispravleno.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "original-draft.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 43037,
+          "compressed_bytes": 10926,
+          "sha256": "e7a29e5d803e926c453d869557029da8d81ff5394126083ad9abb7eabd6a9a14",
+          "same_bytes_as": [
+            "agent-researches/chernovik-logicheskaya-formalizatsiya-arp.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

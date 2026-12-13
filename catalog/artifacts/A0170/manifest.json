@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0170",
+  "artifact_title": "4 свежак",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/4-svezhak.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 180169,
+      "sha256": "37fe6fd18c7c79f096b3234cda0c111ffcc19cfdd6731bf1c162064a338e6019"
+    }
+  ],
+  "archives": []
+}

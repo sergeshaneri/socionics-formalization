@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0176",
+  "artifact_title": "Множество операторов ИТО как группа подстановок",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/clean_Системы_Импримитивности_в_Соционике.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 19704,
+      "sha256": "d7ff7c66e4d2dd6bb0f170d221113bcaec3c15b24c61f8124855d97fac1d87d4"
+    }
+  ],
+  "archives": []
+}

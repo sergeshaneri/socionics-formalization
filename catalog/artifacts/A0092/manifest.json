@@ -1,0 +1,490 @@
+{
+  "artifact_id": "A0092",
+  "artifact_title": "Архив: socion-research",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/socion-research.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 6560948,
+      "sha256": "7c545909b642f3ea468426454e396ea7781205ec9c36a86e887171c2343c9f75"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/socion-research.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 49,
+      "uncompressed_bytes": 14934221,
+      "members": [
+        {
+          "path": "NEXT.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 6855,
+          "compressed_bytes": 2502,
+          "sha256": "9e5e733d6242801f8fb3f342d11deee22ac6db785f16bf4e27c1b1f0de93f83c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2923,
+          "compressed_bytes": 1216,
+          "sha256": "b2d44fcd818e6838e2f0bfb0245d2af917890dee3f97b5fe501cbbc3d45a08b0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/09-markdown-1-.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/README.md",
+          "role": "package_readme",
+          "size_bytes": 2542,
+          "compressed_bytes": 1164,
+          "sha256": "d086e781ab3a8322526e7f288cdb6c5ef6a2407f6cde312b266c5fcd0333251c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/Reinin.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 17817,
+          "compressed_bytes": 1847,
+          "sha256": "9b74f7c864ba46d2d776120e0200c45f3c5d956ca22034c463a557fc473bdcc6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/TM.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 17821,
+          "compressed_bytes": 1878,
+          "sha256": "9c719c489bb656dc4dad742ec8e34e0cf0b92314823cff4deec115219be1795d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/check.py",
+          "role": "program_source",
+          "size_bytes": 1838,
+          "compressed_bytes": 996,
+          "sha256": "c13f51315c6ec40edcfefa13ba8376914acf18f3620edd91c5abd48d2b9eebdf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/group.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 11145,
+          "compressed_bytes": 1709,
+          "sha256": "2518ec96a4af1e482f40ba8316a5c6398be54fd140b5ef1a2a7f8b48b846da8c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/laws.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 844,
+          "compressed_bytes": 300,
+          "sha256": "c06fca259871aec390320bf2b7453af1c13b6aa2ffa8cd43807ca0e82724b912",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/marked.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 16544,
+          "compressed_bytes": 2070,
+          "sha256": "5226d1244a37cee893aafbf804e6b2ccc9bef32642838fe766cae4ca261e9dbd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/models.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4071,
+          "compressed_bytes": 763,
+          "sha256": "f277c52edc707b5b411db5da890d2b7fbff9927eb85247c3c4aeb208929532eb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-affine-checks/socion-affine.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 12927,
+          "compressed_bytes": 4571,
+          "sha256": "9af1e23adb13a10438cdc1c4231aa30e1ac7a32182ff956f99b9c7b10fea6f30",
+          "same_bytes_as": [
+            "agent-researches/socion-affine.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/08-tencer-minaev-and-reinin-dichotomies-formulae.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 6469,
+          "compressed_bytes": 1316,
+          "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/09-markdown-1-.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/10-01b-gulenko-newman.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7011,
+          "compressed_bytes": 2426,
+          "sha256": "a64189b0617366f47e6633cbcd7d8a04e0341cbf84e280430251594d1b272d33",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/GL.bin",
+          "role": "package_member",
+          "size_bytes": 322560,
+          "compressed_bytes": 69890,
+          "sha256": "cc98cede6c7fbe562b05b15f9d6f970d1feb9577a9d552dacaa5351a23359b08",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/GN.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2616,
+          "compressed_bytes": 271,
+          "sha256": "d99a13488b5611fa6b7f2d04397204883dab36b61adc82fdbdac8dd3ffc09da8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/GN_pairs.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 16723,
+          "compressed_bytes": 843,
+          "sha256": "3a31c3fb0912524a346a721cd4727ca55100b1e285062d73a3c41e8bbaae8874",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/H2.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 54550,
+          "compressed_bytes": 11373,
+          "sha256": "7dffba3c748d96fbc5f0c64260d6c47b3b25ebaa6a1ceba9e5f3d7eea8c1145a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/RT_isos.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2946,
+          "compressed_bytes": 409,
+          "sha256": "cddeeaf7ba55b687ff233ae882b2ea3075aa34b2e5fa00efb25813e643dc80c4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/Reinin.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 17817,
+          "compressed_bytes": 1847,
+          "sha256": "9b74f7c864ba46d2d776120e0200c45f3c5d956ca22034c463a557fc473bdcc6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/SHA256.txt",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 2298,
+          "compressed_bytes": 1380,
+          "sha256": "5336bf11cdb2887639a8683fae3747b909d68b3dc0f0abd63989839fef6c5031",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/TM.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 17821,
+          "compressed_bytes": 1878,
+          "sha256": "9c719c489bb656dc4dad742ec8e34e0cf0b92314823cff4deec115219be1795d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/actions.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 9404,
+          "compressed_bytes": 1451,
+          "sha256": "7cb0166646ebb3a2c12fac1f32a4bea41bcb6ce0fda9137472fcf2a637bb30f9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/all_four.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 41007,
+          "compressed_bytes": 1731,
+          "sha256": "8adcb1138be37e0cd1724020bef57e653583631ad5cb30168ea511d2cc6e2d7e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/both.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2718,
+          "compressed_bytes": 361,
+          "sha256": "dafa7fdf0170381ead106766dca5439ce6bfe8e7754d43eaf499ac22889af75d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/central.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 15023,
+          "compressed_bytes": 1445,
+          "sha256": "bd4afafb26969a45821e1e55e2cdd2b9b031c3a508435e04fe6ef68896e46fa5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/classes.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 81790,
+          "compressed_bytes": 5188,
+          "sha256": "47ab3f5d67d776551ef39bbe7f7724f087e42e77e53b5154535ca67de6df04ac",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/fixed.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 444058,
+          "compressed_bytes": 31020,
+          "sha256": "f079bd4799db1d01d7ae381085859b786e9c26789fa7abda35ebfc7c61ae113e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/group.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 11145,
+          "compressed_bytes": 1709,
+          "sha256": "2518ec96a4af1e482f40ba8316a5c6398be54fd140b5ef1a2a7f8b48b846da8c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/hyperplanes.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 9343,
+          "compressed_bytes": 707,
+          "sha256": "9c902727b59b553a74cf77e40272ac0c4d672754bf7c679bc52a73c273619137",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/log",
+          "role": "package_member",
+          "size_bytes": 9631,
+          "compressed_bytes": 2418,
+          "sha256": "43633e141becc2278e2e307cdda2a33145ed0c19ff7a83fefa865620e2017e1e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/marked.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 16544,
+          "compressed_bytes": 2070,
+          "sha256": "5226d1244a37cee893aafbf804e6b2ccc9bef32642838fe766cae4ca261e9dbd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/mixed.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 698,
+          "compressed_bytes": 177,
+          "sha256": "24cea9ffbab5d85f5cb74971148ca09951504140a27a9f2d36bc7b36e49f42b9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/mixed_full.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 55146,
+          "compressed_bytes": 3617,
+          "sha256": "74a1750c9a02b4610e4b885cefdcbbb262cf8d632202dc2400fa81950aecc7c5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 18521,
+          "compressed_bytes": 2700,
+          "sha256": "bdad1896dbbe01a96b25c2cc18d9206e70898ba29366ab217333ae4db1a166ac",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/pi.bin",
+          "role": "package_member",
+          "size_bytes": 13547520,
+          "compressed_bytes": 6352916,
+          "sha256": "754f9f5a4cd2d3103a792da49f15e599aa633f301a6910fb70248b7e577eb91a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/read.py",
+          "role": "program_source",
+          "size_bytes": 801,
+          "compressed_bytes": 479,
+          "sha256": "df011b62058c29ab3dc2d9d5d63e36834a82b04f2ec92dc8b96e2ecd075bfc0f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/run.py",
+          "role": "program_source",
+          "size_bytes": 16512,
+          "compressed_bytes": 6245,
+          "sha256": "5c6db5cd8673f9cc35d533024a5c8f4cfe56d829adad9334619fbef5cffa0ffb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/socion-braces.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 48133,
+          "compressed_bytes": 15007,
+          "sha256": "7b6282f855e23ebe9d27b5ba3b8e7d0030f61cf216510fac665b8b896a06ca9a",
+          "same_bytes_as": [
+            "agent-researches/socion-braces.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/subgroups.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1039,
+          "compressed_bytes": 186,
+          "sha256": "1bda78a11008bbabf7930ca4e98cacaa1a2203452f5913fff51d3fd6f08961c8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "socion-braces/verify.py",
+          "role": "program_source",
+          "size_bytes": 1022,
+          "compressed_bytes": 560,
+          "sha256": "edf2d8ef33f3a6899cd6bd27de1daefec9b817976e6d06ec79da39c987018f7e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "translations/README.md",
+          "role": "package_readme",
+          "size_bytes": 1013,
+          "compressed_bytes": 560,
+          "sha256": "1ad5a6c993b2622520d1d2774619037620f0dfa339e2a976b720d22e1f609e46",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "translations/check.py",
+          "role": "program_source",
+          "size_bytes": 1761,
+          "compressed_bytes": 906,
+          "sha256": "559da7687d313e8b232a174166a74b8b07f76febc26a137573bd4c1ee08b4dfd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "translations/group.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 11145,
+          "compressed_bytes": 1709,
+          "sha256": "2518ec96a4af1e482f40ba8316a5c6398be54fd140b5ef1a2a7f8b48b846da8c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "translations/structures.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 7196,
+          "compressed_bytes": 885,
+          "sha256": "86f195452c86651d1e5c22f3a08fcb8ac74d253ee328fc2e2f1a3a37c9fefb9b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "translations/subgroups.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3807,
+          "compressed_bytes": 562,
+          "sha256": "ee6a67d5233633d266dd2ea65cde0d58e0b88d8f259b59f3db5fc0d8054d81ef",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "translations/translations.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 14125,
+          "compressed_bytes": 4672,
+          "sha256": "1db16cacd65e5c111019ff46de04f429c94d49e2bb053cca632947f0f541d4df",
+          "same_bytes_as": [
+            "agent-researches/translations.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "MANIFEST.sha256",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 4481,
+          "compressed_bytes": 2084,
+          "sha256": "1cda94fcca7b9fb41762aef72662b443de1dd78d6f1f0c9c0c15bb17a2973393",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

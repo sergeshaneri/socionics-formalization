@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0226",
+  "artifact_title": "PDF: Формальная алгебра АРП_ замыкание _(E_{16}_), семь разложений Пц_Рз и циклический инвариант _(Дм_Ар_",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Формальная алгебра АРП_ замыкание _(E_{16}_), семь разложений Пц_Рз и циклический инвариант _(Дм_Ар_.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 574959,
+      "sha256": "7a89bf9bea97d2729875fbb2234a0e7aa4e1bcb1f79cde25f7bc5f4a541a446f"
+    }
+  ],
+  "archives": []
+}

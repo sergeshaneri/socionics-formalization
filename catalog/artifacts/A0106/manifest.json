@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0106",
+  "artifact_title": "Формализация инвариантов признаков Рейнина и Тенсера–Минаева в модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-07_formalizaciya_invariantov_Reinin_Tencer-Minaev_Model_A.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 73650,
+      "sha256": "a1b1df2ea45b5d66ea498130af60276bfb681b1c9f819c0a645cb90f4e86f9b8"
+    }
+  ],
+  "archives": []
+}

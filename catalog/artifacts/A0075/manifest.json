@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0075",
+  "artifact_title": "PDF: audit_reinin_2026-11-03",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/audit_reinin_2026-11-03.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 383998,
+      "sha256": "df46b06648b2f01a2bf20e05e40543c9a9506efcd41aa9379ee0b7f540d5cada"
+    }
+  ],
+  "archives": []
+}

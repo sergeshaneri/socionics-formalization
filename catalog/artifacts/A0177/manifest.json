@@ -1,0 +1,241 @@
+{
+  "artifact_id": "A0177",
+  "artifact_title": "Архив: cullinane_diamond_socionics_computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/cullinane_diamond_socionics_computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 40393,
+      "sha256": "2db6c078f73e9471c24ad0577577b0b5a88cd1587a4b3e2e0fb0a115e12876f2"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/cullinane_diamond_socionics_computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 25,
+      "uncompressed_bytes": 121316,
+      "members": [
+        {
+          "path": "cullinane_socionics_computations/01_pg32_socionics.py",
+          "role": "program_source",
+          "size_bytes": 2395,
+          "compressed_bytes": 915,
+          "sha256": "e8aeba3e5953380502a0b869687bca70a4695c4bcd4c77a476de0f574369c7ec",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/verification.txt",
+          "role": "package_member",
+          "size_bytes": 9926,
+          "compressed_bytes": 1621,
+          "sha256": "76809d5af6fc2dbb77ca3817e7a9e5c4a0ef66a8e6c1d942612778920256e196",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/pg32_spreads_56.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4463,
+          "compressed_bytes": 564,
+          "sha256": "6e7650738700c13c1595fa23ca4bea99566b0acfbe8a75e02b85de6af048d724",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/subgroup_tetrachotomies_15.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1373,
+          "compressed_bytes": 335,
+          "sha256": "3599c03b8604116592ea4af97048e05e09de9290c9bd4c225b9414d85df6797a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/pg32_summary.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 302,
+          "compressed_bytes": 158,
+          "sha256": "2a005635159bd8784fc120b97c060cff8fb8a958732e251841f490ab0d72c09f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/pg32_lines_35_tetrachotomies.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3712,
+          "compressed_bytes": 710,
+          "sha256": "33f84de935e3eb1e6d94ba7a622f83a7503d376e1a000eff3ab85d6b735adef8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/8t9_summary.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 537,
+          "compressed_bytes": 236,
+          "sha256": "ac82d9c262e85e72a74c126e0777c252f2e78348305ba8faa740ee5000c196c5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/8t9_classical_function_dichotomies.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 387,
+          "compressed_bytes": 221,
+          "sha256": "6e8dae85a19954d2acb0a428c21474500a63aebc15703432556d20cfb3d26936",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/negative_symplectic_test.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 273,
+          "compressed_bytes": 187,
+          "sha256": "f0e373b4ae2d0ab2feac44f89663e7a18664c318ad6251950008bc23929d2e2f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/affine_transvection_summary.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1833,
+          "compressed_bytes": 453,
+          "sha256": "14d885fbfc102c1450d6b1612977d179b79211460025511015942782c711dde6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/8t9_function_partitions_35.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1001,
+          "compressed_bytes": 357,
+          "sha256": "38fa5a4ed07f6bdcb37538ede94f72665908d3646ce4d41af7dc714c4648b9b8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/pg32_points_15.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 622,
+          "compressed_bytes": 336,
+          "sha256": "d36218008105066cd52874bbd1bf75f0e94fa76dd9dce2bae83816e4dcbecda0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/pg32_planes_15_octochotomies.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4245,
+          "compressed_bytes": 623,
+          "sha256": "c69e6791a9bf84cb5bc21dfc3b138465cac0813f8e6d0f08485630c11f683e45",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/pg32_packings_240.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 5888,
+          "compressed_bytes": 1659,
+          "sha256": "7865dbd252425b2cfa8f221618cbd2dc59ffa678a2e6220021beaf255ebf616c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/outputs/spreads_packings_summary.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 198,
+          "compressed_bytes": 123,
+          "sha256": "2349921aee46938fad4e9934f1a596e49bc8d2a26762fc79cb5a0839cabbc9ae",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/05_negative_symplectic_test.py",
+          "role": "program_source",
+          "size_bytes": 2034,
+          "compressed_bytes": 996,
+          "sha256": "14c1bd64ace1aa44e821dcf13b16c457cab3742d5ad0670bf9f30e63eb50e17b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/run_all.py",
+          "role": "program_source",
+          "size_bytes": 400,
+          "compressed_bytes": 271,
+          "sha256": "2993c584ca9d60c0460af1c4b6d05cf81a46cfb75455506c8aa8dd7591e2e6b5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/02_relation_affine_action.py",
+          "role": "program_source",
+          "size_bytes": 3376,
+          "compressed_bytes": 1180,
+          "sha256": "036f65825d2c243cdd7c6d46ab52c51bef233a6920b71a4a8d08f75bd3dfa800",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/core.py",
+          "role": "program_source",
+          "size_bytes": 3202,
+          "compressed_bytes": 1413,
+          "sha256": "00071ede64c7468b07628999c1e0a297afc76c99035620d02f00223c1c59ba58",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/04_spreads_packings.py",
+          "role": "program_source",
+          "size_bytes": 3118,
+          "compressed_bytes": 1214,
+          "sha256": "86a432768cdc3c403bc714f756168ae78ca80dc4bc023ce386877956db8bfcc8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/03_8t9_function_partitions.py",
+          "role": "program_source",
+          "size_bytes": 5245,
+          "compressed_bytes": 2246,
+          "sha256": "8427656ee1680a6930899cc88bc4cabcb72361388f47082560b109785eca9330",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_socionics_computations/README.md",
+          "role": "package_readme",
+          "size_bytes": 1446,
+          "compressed_bytes": 820,
+          "sha256": "f3dce0033133390afb16ce7bbf030f18b61d3fa928ababaa2d045a3293cf3696",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/README.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "cullinane_diamond_socionics_report.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 65340,
+          "compressed_bytes": 17607,
+          "sha256": "d124c8cf863d6c25617fa1abd29b5d0686105e79501bef1de6f65e7b7c54ffd4",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/cullinane_diamond_socionics_report.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

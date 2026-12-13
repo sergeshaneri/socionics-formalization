@@ -1,5 +1,7 @@
 # Research artifact catalog
 
+**Historical translation:** this English edition covers the October 2026 catalog only. For the expanded December 2026 catalog and current inventory, use the [Russian catalog](../README.md) and [topic index](../topics.md). The counts and archive findings below describe the earlier edition.
+
 [Русская версия](../README.md)
 
 This is the English reader copy of the catalog, current as of 2 October 2026. It translates catalog records and navigation; the original research reports and source documents remain unchanged and are mostly in Russian. Source files are not duplicated here; their links resolve when this copy is opened inside a repository checkout.

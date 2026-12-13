@@ -1,0 +1,212 @@
+{
+  "artifact_id": "A0115",
+  "artifact_title": "Архив: 2026-09-19_visual_group_theory_socionics_bundle",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-19_visual_group_theory_socionics_bundle.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 19074,
+      "sha256": "e877c6f1d25c02686c9b4b0698e8ffc184c03ed1f5fe46afd959d0ee37b82ba2"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-19_visual_group_theory_socionics_bundle.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 20,
+      "uncompressed_bytes": 59696,
+      "members": [
+        {
+          "path": "2026-09-19_visual_group_theory_socionics_report.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 23147,
+          "compressed_bytes": 6605,
+          "sha256": "5a927558a87bafabb04e007df94417921c51875f5bc31f6eabbc1bdf9e26c5ef",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-19_visual_group_theory_socionics_report.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 810,
+          "compressed_bytes": 446,
+          "sha256": "ae13c3ca4b137052b42fc1d435b045ea15bd8b119467b1fb7fa1adeda23bebc6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS.csv",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1819,
+          "compressed_bytes": 1092,
+          "sha256": "c897ec396269a199e6265e56a3b239c0c2ea2cf7104f73c3c24fc4ea5b5eaaef",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cayley_graph_ABCs.dot",
+          "role": "package_member",
+          "size_bytes": 1617,
+          "compressed_bytes": 467,
+          "sha256": "76f6ebbb2d780334b91c03f70ae459c785819e1aedd20099ba7f166720be3cb0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cayley_graph_edges.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1600,
+          "compressed_bytes": 404,
+          "sha256": "5f4278f60785bf8484c4f438c31acba235d132041b04b0b661ce3386c615882a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "central_extension_cube.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 592,
+          "compressed_bytes": 298,
+          "sha256": "bfa80a45a7df282e50e14f1338077df1a583e43d980d6f4adeea35c8f13262db",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "claims_status.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1354,
+          "compressed_bytes": 746,
+          "sha256": "5284f47d71a515c4ed9ed8dd9c7b16419acad6712b6395965c95956e3c7fd6f6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "compute_visual_group_structure.py",
+          "role": "program_source",
+          "size_bytes": 1737,
+          "compressed_bytes": 783,
+          "sha256": "653a21232be1b0483c3a1519c30afa4bee82b311dcc9b2bda4405b8595b29855",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "conjugacy_classes_10.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 624,
+          "compressed_bytes": 335,
+          "sha256": "2674a0bb5e0be26e6bc4e1d85de352203c3e3fde7b8cfd52932ba981a0c43410",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "elements.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1043,
+          "compressed_bytes": 443,
+          "sha256": "5ef8fd0f7f0defefa558395b311d59c72d7d7b0e3ef1734f5bc6b3fd873d8dc6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "fano_plane_lines_and_intersections.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1787,
+          "compressed_bytes": 493,
+          "sha256": "15daed1bbea8dda8e4d227b8ae4590f43e62b42e0a040d265457dd24cf7b5b62",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "maximal_subgroups_7.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1884,
+          "compressed_bytes": 511,
+          "sha256": "2c7e0a0f18ebc33e13962721c0100bb4aaf44a43a873a73af87b2d59b805584e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "order4_cycles.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 530,
+          "compressed_bytes": 194,
+          "sha256": "3eca42c31743cdd519ba00762040bfa599f3c9d5ace34f492ac0143f0cb74cf7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "pg32_lines_35.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 5604,
+          "compressed_bytes": 717,
+          "sha256": "d18c6582932705f494cd88cf86637b588ba420fbb60ec9f48952faa3c06c5e33",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "pg32_planes_15.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 5544,
+          "compressed_bytes": 711,
+          "sha256": "1555f558fa02554bf1163dc65ea671f7fdac0c5b0eb5b797e954ecce952e8b00",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "subgroup_lattice.dot",
+          "role": "package_member",
+          "size_bytes": 2332,
+          "compressed_bytes": 538,
+          "sha256": "3b9241ac753e30573dc7ff719d5d70444d0643e99e9823d4c75dc8e692315b8b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "subgroup_lattice_cover_edges.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 808,
+          "compressed_bytes": 222,
+          "sha256": "f9c35d6e3f551f0ec4ce16de5e384f31cbe037eb1e22bd6018d5a3a786187643",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "subgroups_35.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4612,
+          "compressed_bytes": 671,
+          "sha256": "38428ff9e370a9ce9821c6c58f983d15ead389b3119830f1f57c93d03a684400",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "traits_character_test.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1323,
+          "compressed_bytes": 526,
+          "sha256": "5bf14f2bd11cdf05e90970a062d98fe6d9b670d15761dba408c0309f00cd5981",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verification.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 929,
+          "compressed_bytes": 428,
+          "sha256": "47f0b3e013ef5612e7c84dfedb45cbd41c916955475847c90cb385af86580ef2",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

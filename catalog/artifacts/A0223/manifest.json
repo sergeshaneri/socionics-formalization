@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0223",
+  "artifact_title": "Два действия группы интертипных отношений: орбиты типов и функций модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/Статья_два_действия_группы_ИТО.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 20787,
+      "sha256": "806693c9be6701b514662a5521c83a0406e1597513d5164893752e6e4cc4abee"
+    }
+  ],
+  "archives": []
+}

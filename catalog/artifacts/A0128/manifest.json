@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0128",
+  "artifact_title": "Нейросети в психологических исследованиях",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_ai-psychology.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 3893,
+      "sha256": "3bb68b18c56ef53d674de1824e82ba7ff7e0a2d99c8e46dc90e1cddcacfee5d2"
+    }
+  ],
+  "archives": []
+}

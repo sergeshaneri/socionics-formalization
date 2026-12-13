@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0130",
+  "artifact_title": "Юнгианские и постъюнгианские теории архетипов",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_jungian-archetypes.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 4408,
+      "sha256": "4d796f6ef85dd2e3a2837cce6b6a2e6eb47fc17bfadf0256ce669db01a39b1d9"
+    }
+  ],
+  "archives": []
+}

@@ -1,0 +1,266 @@
+{
+  "artifact_id": "A0096",
+  "artifact_title": "Архив: torus_minaiev_reinin_reproducibility",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/torus_minaiev_reinin_reproducibility.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 2056188,
+      "sha256": "5055cc6823dcb78383f10cf71c464c3aab1b495c409e2fb60e8bd352ea0c3fd3"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/torus_minaiev_reinin_reproducibility.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 26,
+      "uncompressed_bytes": 2177947,
+      "members": [
+        {
+          "path": "torus_socionics_analysis/README.md",
+          "role": "package_readme",
+          "size_bytes": 1658,
+          "compressed_bytes": 836,
+          "sha256": "0d48a39c738924f13d5fc8daf1faf1b03c19aa8a5ab4cea89aaf9b3f769325d6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/data/conditional_function_pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 281,
+          "compressed_bytes": 137,
+          "sha256": "4e8f9d2048caa9febad587c43e4256062f8986b469da8370c62c0f9548391ad9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/data/ito_affine_torus_representation.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 516,
+          "compressed_bytes": 278,
+          "sha256": "2d0a88812de78e88375e6e3090f37f63bc016dad41146deebbd34ec9fc39b854",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/data/ito_permutations.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1872,
+          "compressed_bytes": 426,
+          "sha256": "6b9311d0d849e9f1e791cdff922e5740bd7af88008a38e9587d4f89a4841d109",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/data/model_a_torus_coordinates_and_traits.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 273,
+          "compressed_bytes": 133,
+          "sha256": "d82f0d4c1d065c9b4b4f1312f21052a0b765accdbb1ee5798d36695ab90d4123",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/inputs/01_torus_function_spectrums.png",
+          "role": "bundled_source_or_input",
+          "size_bytes": 537621,
+          "compressed_bytes": 533014,
+          "sha256": "b2f8206b53bbeeb3f507553f3ee6ee96bf90c77e61f225abd523fd4619f530b6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/inputs/02_mental_bold_accepting_product.png",
+          "role": "bundled_source_or_input",
+          "size_bytes": 195157,
+          "compressed_bytes": 193588,
+          "sha256": "d8052c386e6ecd95dd2046f763b50e4d95643a9be8a71832a0e0bc4796cea524",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/inputs/03_minaiev_reinin_orange.png",
+          "role": "bundled_source_or_input",
+          "size_bytes": 302646,
+          "compressed_bytes": 302720,
+          "sha256": "a54c0b4d383d128ec86e1cf3908597ea61396316d2d676c550228f498398c924",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/inputs/04_reinin_minaiev_blue.png",
+          "role": "bundled_source_or_input",
+          "size_bytes": 292879,
+          "compressed_bytes": 292312,
+          "sha256": "5be5cc33b0a59056ecc301b189e464f3a4edcf9184b21124a662bb17657f290a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/bold_cautious.png",
+          "role": "package_member",
+          "size_bytes": 100514,
+          "compressed_bytes": 87300,
+          "sha256": "d6e4c69f2626b5122adac5fe5e1b173036ff19ed54d6dd7fb0a61f6fce0d2082",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/cardinal_accepting_producing.png",
+          "role": "package_member",
+          "size_bytes": 213473,
+          "compressed_bytes": 208862,
+          "sha256": "2fc6fe155c1260e329948e2eaca891722eb47964d74576a4b1dc567fb1cd158b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/charge_control.png",
+          "role": "package_member",
+          "size_bytes": 126212,
+          "compressed_bytes": 115041,
+          "sha256": "be5471c412f29a9d7021b87792e85943dba2f2aad7dad9077a4b6e31ad0d5aff",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/evaluatory_situational.png",
+          "role": "package_member",
+          "size_bytes": 31971,
+          "compressed_bytes": 26292,
+          "sha256": "a668be8813c7d36a9beb6174997f9eb860933bdfdae023967fe53701fdab794d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/inert_contact.png",
+          "role": "package_member",
+          "size_bytes": 28891,
+          "compressed_bytes": 22850,
+          "sha256": "00bd4e445dc78e5a7a9e0da5618a17b6d6714f331e17f83c5134c26fa0f664ef",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/mental_vital.png",
+          "role": "package_member",
+          "size_bytes": 127098,
+          "compressed_bytes": 115992,
+          "sha256": "7c660e4f18def555df2879782f706ce8b94b80d6ed825778c04acdf7962b7566",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/speak_listen.png",
+          "role": "package_member",
+          "size_bytes": 97485,
+          "compressed_bytes": 84917,
+          "sha256": "1a33e365969601cdf77b950c44c60073b2cf1da2f96a968b94a73744c550fb9d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/strong_weak.png",
+          "role": "package_member",
+          "size_bytes": 29525,
+          "compressed_bytes": 23418,
+          "sha256": "39b1a8b879cab421d5d6f923ab9281122e6f4054893c771258d9d26fe32f20b4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/valued_subdued.png",
+          "role": "package_member",
+          "size_bytes": 30592,
+          "compressed_bytes": 24704,
+          "sha256": "b551ed475abe18b485d3bfaccdaa6c3b0c641c49225b7c1fb787cdd78b151b31",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/outputs/verification_log.txt",
+          "role": "package_member",
+          "size_bytes": 1332,
+          "compressed_bytes": 567,
+          "sha256": "4d332e6afe676a52e99a6aa0ee366649e350a86e8b8e341ae81602261d9c61fa",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/requirements.txt",
+          "role": "package_member",
+          "size_bytes": 17,
+          "compressed_bytes": 19,
+          "sha256": "6d4cdf924e8b6fe2cf827f647ca740148e2e8b4c44ea31578dbea46cbd403417",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/scripts/01_verify_discrete_algebra.py",
+          "role": "program_source",
+          "size_bytes": 1037,
+          "compressed_bytes": 487,
+          "sha256": "408559b35b3e37e0cf8656d3acac7fbf056f5b90c9f7ff887dfa0cd2b331b886",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/scripts/02_reconstruct_torus_spectra.py",
+          "role": "program_source",
+          "size_bytes": 1195,
+          "compressed_bytes": 498,
+          "sha256": "0f7634a582e660bbb0e63797f232c56b0da0c4298787825d68433c7ffe7485ae",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/scripts/03_verify_affine_8T9.py",
+          "role": "program_source",
+          "size_bytes": 1496,
+          "compressed_bytes": 748,
+          "sha256": "d7afde0f0b775a9f6f9e08fe4caad02a5f75d8a9d949f3c0c0284ae4dd53246d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/scripts/04_plot_reconstructed_fields.py",
+          "role": "program_source",
+          "size_bytes": 1344,
+          "compressed_bytes": 698,
+          "sha256": "912c92c4334023367982ee675ca448a5da9bdd19201b7324cd1dbad3a009d779",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/scripts/run_all.py",
+          "role": "program_source",
+          "size_bytes": 431,
+          "compressed_bytes": 286,
+          "sha256": "9b43499bab38eaa01f2ac59934326f5348774b9dbd32775fb408932ba6031320",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "torus_socionics_analysis/torus_minaiev_reinin_analysis.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 52431,
+          "compressed_bytes": 15185,
+          "sha256": "a4d7e41172cc22355357e403ba01eb641b549799c8e8ec8b68424504e9185724",
+          "same_bytes_as": [
+            "agent-researches/torus_minaiev_reinin_analysis.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

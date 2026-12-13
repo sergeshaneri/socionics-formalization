@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0057",
+  "artifact_title": "Четыре core-free стабилизатора и четыре маркированных действия 8T9 степени 8",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-01_8T9-four-corefree-actions.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 39809,
+      "sha256": "eba050c0bf399d5c0989317c3b594f0b1446b8d6f52bafdf9707c4ed554b474a"
+    }
+  ],
+  "archives": []
+}

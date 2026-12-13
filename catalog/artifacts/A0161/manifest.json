@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0161",
+  "artifact_title": "Нейросети, MBTI и соционика — 11 декабря 2026",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_ai-mbti-socionics.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 6833,
+      "sha256": "74f78bfeb66537b190a367ec28a275e365bdf4912a907b43ac30a1e62e273ffb"
+    }
+  ],
+  "archives": []
+}

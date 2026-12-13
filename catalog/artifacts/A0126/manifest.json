@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0126",
+  "artifact_title": "ИИ для маркетингового и образовательного контента",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_ai-content-learning.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 5384,
+      "sha256": "98aa01c12c5c5084141b62646b76d52281714b9042d01d3afc591e483c1b7cca"
+    }
+  ],
+  "archives": []
+}

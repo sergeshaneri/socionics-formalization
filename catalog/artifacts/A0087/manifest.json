@@ -1,0 +1,52 @@
+{
+  "artifact_id": "A0087",
+  "artifact_title": "Архив: socio_class_invariants_verification",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/socio_class_invariants_verification.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 3185,
+      "sha256": "3804e4140885e37e22fca747bc4995c285c6470c1b815edc53553dc2806a629a"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/socio_class_invariants_verification.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 2,
+      "uncompressed_bytes": 10766,
+      "members": [
+        {
+          "path": "verify_socio_class_invariants.py",
+          "role": "program_source",
+          "size_bytes": 3516,
+          "compressed_bytes": 1575,
+          "sha256": "5963a436d73e1231fc70adebd85a59889f7e81051456c7d5911c6008b2143afe",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "markdown таблицы(1).md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

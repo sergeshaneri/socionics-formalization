@@ -1,0 +1,162 @@
+{
+  "artifact_id": "A0187",
+  "artifact_title": "Архив: minaev_E8_algebra_package",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/minaev_E8_algebra_package.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 765017,
+      "sha256": "af41a15eaba7cbd582336d25e81032839bd8eead6e8de4b463095dd5bbd8fb61"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/minaev_E8_algebra_package.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 15,
+      "uncompressed_bytes": 927459,
+      "members": [
+        {
+          "path": "╨ö╨╡╨╣╤ü╤é╨▓╨╕╤Å_E8_╨╛╤é╨▓╨╡╤é_╨£╨╕╨╜╨░╨╡╨▓╤â.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 32154,
+          "compressed_bytes": 9122,
+          "sha256": "026fe682bec764fa20457d210add5fec5a28b5ffb53b9b63b134563ea6a0bd26",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/Действия_E8_ответ_Минаеву.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "╨ö╨╡╨╣╤ü╤é╨▓╨╕╤Å_E8_╨╛╤é╨▓╨╡╤é_╨£╨╕╨╜╨░╨╡╨▓╤â.pdf",
+          "role": "pdf_document_or_presentation",
+          "size_bytes": 435745,
+          "compressed_bytes": 400061,
+          "sha256": "2de40f62b1533e8e4a2b9536bc3df904764624c68685eeae1b9497cd6f5423d7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "README.txt",
+          "role": "package_readme",
+          "size_bytes": 1446,
+          "compressed_bytes": 787,
+          "sha256": "2fa286f4aa06fc61ee702f3d9335c8c1a63b15a206f41d0e87a08fa3b349bfb2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "source_tables.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "verify_actions.py",
+          "role": "program_source",
+          "size_bytes": 7181,
+          "compressed_bytes": 2557,
+          "sha256": "4313969fc0c02c62b1e3d8c818c72e1058b47fff0d3f8386dfec98ddb8bdc83e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "draw_diagrams.py",
+          "role": "program_source",
+          "size_bytes": 8100,
+          "compressed_bytes": 3186,
+          "sha256": "bd7d8ac8e222c26c61e46313fa4e24a3fc5b6fd5f662ea470c8b240cdaf38f45",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "figures/04_coset_signs.svg",
+          "role": "package_member",
+          "size_bytes": 5778,
+          "compressed_bytes": 1523,
+          "sha256": "20001dfd88a8bcbf84469b55aa8c0ac46dc8adf85f7927556d1d2f16b8577faa",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "figures/03_orbits_e8.png",
+          "role": "package_member",
+          "size_bytes": 102209,
+          "compressed_bytes": 93073,
+          "sha256": "e923746d5db3cbc978af0be1b2791ac963492fbbf7fbb8cd7ff2ea9d6918b38d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "figures/02_square_reflection_rotation.png",
+          "role": "package_member",
+          "size_bytes": 67708,
+          "compressed_bytes": 60833,
+          "sha256": "97e917806377e30b57e2717c8cd3d4e44bd4c450f95ada08552b99e1828a896b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "figures/02_square_reflection_rotation.svg",
+          "role": "package_member",
+          "size_bytes": 9882,
+          "compressed_bytes": 2164,
+          "sha256": "d53b72ee41a69e867122ca617a7ece297673999d332683c7b361b09b92b590ca",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "figures/01_prism_reflections.svg",
+          "role": "package_member",
+          "size_bytes": 22161,
+          "compressed_bytes": 3178,
+          "sha256": "222c736aa4b72ac6f2066560b808c51ce5c66e552554970f9ec670aca99b0e22",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "figures/04_coset_signs.png",
+          "role": "package_member",
+          "size_bytes": 93269,
+          "compressed_bytes": 82965,
+          "sha256": "b4cd0979b13d1cbb7b94361db63cdd21ad8bfe0fe65ee0ca6b81e849554bcc8c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "figures/01_prism_reflections.png",
+          "role": "package_member",
+          "size_bytes": 108991,
+          "compressed_bytes": 97002,
+          "sha256": "c9196159f06d80b90aaf07ba7d629533340396006d3d6460bf397de820b4b4eb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "figures/03_orbits_e8.svg",
+          "role": "package_member",
+          "size_bytes": 25585,
+          "compressed_bytes": 4490,
+          "sha256": "79b243f40bab95de1165fea694614547731353bcb97cf23e20046bc8db801c1e",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

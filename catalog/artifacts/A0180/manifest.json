@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0180",
+  "artifact_title": "PDF: group-actions-minaev",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/group-actions-minaev.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 155827,
+      "sha256": "005c4f833348d4740ddac676cdba381dbdec7c1bce4831642107eccbe1e0c8ad"
+    }
+  ],
+  "archives": []
+}

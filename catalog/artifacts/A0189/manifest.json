@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0189",
+  "artifact_title": "Октохотомии",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 484914,
+      "sha256": "5ab9ffda5bb417b42eab4e41128ae918ae5400041c7a66751131e0181b975ebf"
+    }
+  ],
+  "archives": []
+}

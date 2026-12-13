@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0069",
+  "artifact_title": "Орбиталы и ассоциативная схема действия 8T9 на функциях модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/8T9_orbitals_association_scheme.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 11653,
+      "sha256": "98df73c0e406929de07d0a99b9533d1cc162daad557bc8fb102331e4d129fbf7"
+    }
+  ],
+  "archives": []
+}

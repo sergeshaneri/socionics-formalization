@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0094",
+  "artifact_title": "Торическое пространство функций: реконструкция диаграмм Andrew Joynton/Lao, связь Reinin/Minaiev и 8T9",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/torus_minaiev_reinin_extended_analysis.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 98961,
+      "sha256": "85a3917a3d0fdc5b25df169d319e3732edf3f99fd03921245474b337d0caf8c5"
+    }
+  ],
+  "archives": []
+}

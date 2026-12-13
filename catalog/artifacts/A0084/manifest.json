@@ -1,0 +1,72 @@
+{
+  "artifact_id": "A0084",
+  "artifact_title": "Архив: pc-rz-additional-tacts",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/pc-rz-additional-tacts.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 4860,
+      "sha256": "37511cd0ec9da1c2f3d10d908cc18d35d2352f9a5b5c0e54eb2b37e96f277822"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/pc-rz-additional-tacts.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 4,
+      "uncompressed_bytes": 16223,
+      "members": [
+        {
+          "path": "2026-09-30-pc-rz-additional-tacts.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 4941,
+          "compressed_bytes": 1880,
+          "sha256": "6012739ce225be2c423c9e2f68ad1992d18586cdbdbcce590168d1f032b1c505",
+          "same_bytes_as": [
+            "agent-researches/2026-09-30-pc-rz-additional-tacts.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2331,
+          "compressed_bytes": 292,
+          "sha256": "90643e1e85322792a8a6b38bef605a5dd104b87ce4cdcb1a30732b555d473b9f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "source-tables.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 1701,
+          "compressed_bytes": 902,
+          "sha256": "5c8a6c91473d138d24966741fce40ff6c9b5d1c89a46de5316bf30caa2de7f33",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

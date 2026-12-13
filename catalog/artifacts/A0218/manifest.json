@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0218",
+  "artifact_title": "Программа: make_figures",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/make_figures.py",
+      "roles": [
+        "supporting_file"
+      ],
+      "size_bytes": 6912,
+      "sha256": "e8add4c4e0e421855cf5bd11d96ff8dd00d04cb13c4dfd977f41ea65cd3641dc"
+    }
+  ],
+  "archives": []
+}

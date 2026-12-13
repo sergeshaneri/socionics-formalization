@@ -1,0 +1,216 @@
+{
+  "artifact_id": "A0112",
+  "artifact_title": "Архив: 2026-09-15-dual-tetrachotomies-computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-15-dual-tetrachotomies-computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 266326,
+      "sha256": "0deb30bce1daa3bd9e5f896202286310489fce603ee25837326063a01248b9c7"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-15-dual-tetrachotomies-computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 18,
+      "uncompressed_bytes": 1477050,
+      "members": [
+        {
+          "path": "2026-09-15-dual-tetrachotomies/2026-09-15-dual-tetrachotomies.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 41330,
+          "compressed_bytes": 10938,
+          "sha256": "5f95ffa211731de289fad29bc3501714295ff33999b9c553d92548ce60cdc59b",
+          "same_bytes_as": [
+            "agent-researches/2026-09-15-dual-tetrachotomies.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/2026-09-15-dual-tetrachotomies.pdf",
+          "role": "pdf_document_or_presentation",
+          "size_bytes": 94754,
+          "compressed_bytes": 93023,
+          "sha256": "6f207d6d1277a53d1dddd1e28ec1cc8a23a372e4f1591849d97be26a5464ecbb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/MANIFEST.json",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 2326,
+          "compressed_bytes": 1008,
+          "sha256": "0ae23a35b076acc23a9c37fce729f392f3497d7b7ca6075f4cb3c94c857f288c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/README.md",
+          "role": "package_readme",
+          "size_bytes": 4071,
+          "compressed_bytes": 1749,
+          "sha256": "9513af8fdc6ec664c3a200765aa40f176b61ec1c085b54e02a89977b8e8d3c14",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/VALIDATION.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 182,
+          "compressed_bytes": 127,
+          "sha256": "75cd8a2d1124c5211107066e2d2711712da53616cc699f77f8c1eb886683f300",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/inputs/dual-tetrachotomies.docx",
+          "role": "bundled_source_or_input",
+          "size_bytes": 25041,
+          "compressed_bytes": 22818,
+          "sha256": "a54e7ef3f6edac125ad927428c12fa20367fbe24a7fd7a2ff359eee76b72ea7b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/inputs/four-scales.xlsx",
+          "role": "bundled_source_or_input",
+          "size_bytes": 52510,
+          "compressed_bytes": 37053,
+          "sha256": "8bd0313d28aaee5d48beb55fc7e10de8d718db3ffd1493340b83d7e79bc35e51",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/inputs/tables.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 6029,
+          "compressed_bytes": 1010,
+          "sha256": "878ea2f3c8716ab4c33c514cff7b5b5351d315ce7638c15a3f96e97e9c303c74",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/03-markdown-.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/03-markdown-.md.clean.txt",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/inputs/tetrachotomies.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 180169,
+          "compressed_bytes": 42405,
+          "sha256": "37fe6fd18c7c79f096b3234cda0c111ffcc19cfdd6731bf1c162064a338e6019",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/04-4-svezhak.md",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-1bc2daef8ed94733a6ce54683fef1532",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/4-svezhak.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/results/docx_extraction.json",
+          "role": "saved_result",
+          "size_bytes": 8956,
+          "compressed_bytes": 1157,
+          "sha256": "25fc7f3f82c0684ce186228d9f37321cec10d35fd47a38a1b2c9e1981501e8ad",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/results/matrix.json",
+          "role": "saved_result",
+          "size_bytes": 3059,
+          "compressed_bytes": 379,
+          "sha256": "3daa01b260e9cfe25d71e901ce632046029056fbfeb3f287bbc2152c92a2d186",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/results/orthogonal_group.json",
+          "role": "saved_result",
+          "size_bytes": 1803,
+          "compressed_bytes": 223,
+          "sha256": "1279ec5fc6164208c63c76590d14dcb05a1c548d0b4fcfafc8f388754b4e3090",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/results/summary.json",
+          "role": "saved_result",
+          "size_bytes": 2296,
+          "compressed_bytes": 676,
+          "sha256": "fdf147ea105640568701b0aa0a64f6c7669a9aa675a1b73b64993a59979c796b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/results/tetrachotomies.csv",
+          "role": "saved_result",
+          "size_bytes": 3665,
+          "compressed_bytes": 790,
+          "sha256": "eb613eb000c303d7192fe81c4efc28fd386839e6c52ddec5a43f1ba782184d67",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/results/tetrachotomies.json",
+          "role": "saved_result",
+          "size_bytes": 37857,
+          "compressed_bytes": 2763,
+          "sha256": "e8f8a6bc2883cf4b220c573b845f7c8ea2b3d8df2c960a83a6d27baf81ba97a3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/results/xlsx_cells.json",
+          "role": "saved_result",
+          "size_bytes": 1004709,
+          "compressed_bytes": 42911,
+          "sha256": "4935a162a99f136705331a052271692aae3579834052163427b710e013e1edaf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/scripts/compute.py",
+          "role": "program_source",
+          "size_bytes": 6462,
+          "compressed_bytes": 3085,
+          "sha256": "824d48944106547d2625b95ac06e998528204846ed63e311de09f8a68617bb4c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-15-dual-tetrachotomies/scripts/package.py",
+          "role": "program_source",
+          "size_bytes": 1831,
+          "compressed_bytes": 893,
+          "sha256": "373a344a020bc88b8685d72c4cfdb0a6c738750f47b1428185559e24945b4338",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [
+        {
+          "path": "2026-09-15-dual-tetrachotomies/MANIFEST.json",
+          "declared": 17,
+          "matched": 17,
+          "alternate_path_match_count": 0,
+          "alternate_path_matches": [],
+          "missing": 0,
+          "missing_paths": [],
+          "path_missing_paths": [],
+          "mismatched": 0,
+          "mismatched_paths": [],
+          "status": "all_match"
+        }
+      ],
+      "error": null
+    }
+  ]
+}

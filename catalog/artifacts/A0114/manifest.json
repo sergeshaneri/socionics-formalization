@@ -1,0 +1,104 @@
+{
+  "artifact_id": "A0114",
+  "artifact_title": "Архив: 2026-09-18_temperament_blocks_research_bundle",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-18_temperament_blocks_research_bundle.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 7719,
+      "sha256": "7afd87a27786f9d690e18b0a595ae806f633386277d32e47089261099d18842a"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-18_temperament_blocks_research_bundle.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 8,
+      "uncompressed_bytes": 22658,
+      "members": [
+        {
+          "path": "2026-09-18_temperament_blocks_report.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 13402,
+          "compressed_bytes": 4383,
+          "sha256": "e72580744d425f54be4f10e265f00fbee44ffba847455029b7426d608390ada0",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-18_temperament_blocks_report.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 733,
+          "compressed_bytes": 423,
+          "sha256": "e091786b5879363f7b2861284d8cdd0d129c2f17ab008c25ac65fdb835552842",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "compute_temperament_factorization.py",
+          "role": "program_source",
+          "size_bytes": 664,
+          "compressed_bytes": 344,
+          "sha256": "72ca2949be26fa131e4c37304582c2f021a476561377ae7a2297d50b3649ff5a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "intertype_table_temperament_order.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 5340,
+          "compressed_bytes": 561,
+          "sha256": "bb6d55156945316264f48ef92bd7704e9f6eaf904abfc5782d8b80f9ced327f5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "modelA_temperament_constraints.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 857,
+          "compressed_bytes": 229,
+          "sha256": "e5f70d8995881e0d47e1b885a86853f9d005136ad7e7df498c97010d1db0bb2a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "temperament_quotient_blocks.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 380,
+          "compressed_bytes": 240,
+          "sha256": "ae4ad0ce9b79043fe8a6c714cb0aa9d263f6d6afa0feae9783ab1857a03ff30a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "types_by_temperament.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 371,
+          "compressed_bytes": 152,
+          "sha256": "3c1941ea1bef4b311c3bfb316b14d2662818ccd21fecf790126e6b9af1cc5736",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verification.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 911,
+          "compressed_bytes": 303,
+          "sha256": "9aa9a4bcf8fbe6051ff8937a234a949d2f30e034cd426fdea2855d466450034a",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

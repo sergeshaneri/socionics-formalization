@@ -1,0 +1,102 @@
+{
+  "artifact_id": "A0132",
+  "artifact_title": "Архив: 2026-11-06_mathematical-socionics-verification",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_mathematical-socionics-verification.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 14841,
+      "sha256": "2199d97b41da3c9c95d29d62d630150bd189075d61ea0e88e7e429f264669cf5"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_mathematical-socionics-verification.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 8,
+      "uncompressed_bytes": 98064,
+      "members": [
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 15643,
+          "compressed_bytes": 5358,
+          "sha256": "087b15ec06bc4c48438ec4321c543d2d2e49d19c468375dfdbfbe25dd77243cc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2839,
+          "compressed_bytes": 1325,
+          "sha256": "42cb29a3f7eeb534589861d136e875a55980c2bbb530a098c1f293a0a3485df3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "search-log.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 4576,
+          "compressed_bytes": 2052,
+          "sha256": "754df3c50cfa0d798be9c43f8094b39cb5cb3e287fd16dd9a55ddba29460aace",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "reinin-1996.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1878,
+          "compressed_bytes": 409,
+          "sha256": "364241e6b42cdb33785ab1507dd1bb78fc2d2d439c647ce8fb735370beab2a17",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "gut-2000.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 5018,
+          "compressed_bytes": 720,
+          "sha256": "7b1a4b2a2e7fe43a22537443c86631d71c6a0b2bcc27eb723b948c0d9158c143",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "minaev-2016-table3.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 7693,
+          "compressed_bytes": 870,
+          "sha256": "3900167f6d4fb93fa099bd496de89161c96859ddb044544edcc3f6e7e9596ec9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "function-affine-source.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 44947,
+          "compressed_bytes": 1441,
+          "sha256": "217724700fa36509b5f738094abe8ef756c66d35aac818a3e17a917252d2f2e3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verification-results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 15470,
+          "compressed_bytes": 1766,
+          "sha256": "e7907349da6f65e90d6e2fb9ae6a20d0b2f09c27c882d78320a386b604e19cbb",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

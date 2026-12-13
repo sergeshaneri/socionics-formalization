@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0097",
+  "artifact_title": "Кратия, нальность и группа трансляций модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/translations.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 14125,
+      "sha256": "1db16cacd65e5c111019ff46de04f429c94d49e2bb053cca632947f0f541d4df"
+    }
+  ],
+  "archives": []
+}

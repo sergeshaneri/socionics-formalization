@@ -1,0 +1,77 @@
+{
+  "artifact_id": "A0171",
+  "artifact_title": "Архив: arp-orders-calculations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/arp-orders-calculations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 7854,
+      "sha256": "7b15633848203622f8b79793f1c206b00a5bd10715d484ce35d1cf578b3477c6"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/arp-orders-calculations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 5,
+      "uncompressed_bytes": 24590,
+      "members": [
+        {
+          "path": "arp-orders/calculate_orders.py",
+          "role": "program_source",
+          "size_bytes": 5161,
+          "compressed_bytes": 2114,
+          "sha256": "6e96117f6704405902ed3e49200a6d4a5193220a4dab8a277add6fe6db2df7d3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp-orders/input_trait_table.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1000,
+          "compressed_bytes": 316,
+          "sha256": "872a9efde28ddc601bd164d9d2b76d32687809d282721dfd02b5ff855378d0dd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp-orders/orders.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1237,
+          "compressed_bytes": 529,
+          "sha256": "9a2a4680c0d6f432fda985038df14969cf503ce433bbdfcdd9ff5fa5bf5d51f0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp-orders/orders.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 8539,
+          "compressed_bytes": 1222,
+          "sha256": "a372bdf541eae2393d7122a6e8dd7299dc98989dbf508452d04a3cd94b0fe51c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "arp-orders/arp-orders-jung-basis.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 8653,
+          "compressed_bytes": 2991,
+          "sha256": "4a607eeae211ad7ba26cdd8c2534a2ff25d56bbda31d9ba20601366837e362be",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/arp-orders-jung-basis.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

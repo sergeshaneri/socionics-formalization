@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0139",
+  "artifact_title": "Фрактальная психология и динамика — 20 ноября 2026",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_fractal-psychology-dynamics.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 15928,
+      "sha256": "8d9fecad84c8c4de604ba4865713ed666d1ad3432a59f0d7a41e7d33da0ccb16"
+    }
+  ],
+  "archives": []
+}

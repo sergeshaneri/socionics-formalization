@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0103",
+  "artifact_title": "PDF: 2026-09-06_35-tetrahotoimij_GN_TM_proverka",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06_35-tetrahotoimij_GN_TM_proverka.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 79067,
+      "sha256": "25eeba50ca50c4c51109cc5e7c179ac66b65f3b3957479388d0b63e6b2617523"
+    }
+  ],
+  "archives": []
+}

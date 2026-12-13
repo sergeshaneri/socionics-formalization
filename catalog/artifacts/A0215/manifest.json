@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0215",
+  "artifact_title": "Схема: prism_orbits",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/prism_orbits.svg",
+      "roles": [
+        "supporting_file"
+      ],
+      "size_bytes": 7314,
+      "sha256": "22a031da18cf46505d2f5f9fcd318a12731f924fc385bee2a0c020e33c0b09c9"
+    }
+  ],
+  "archives": []
+}

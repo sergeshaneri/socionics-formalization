@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0219",
+  "artifact_title": "Два действия группы ИТО",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/README.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 1573,
+      "sha256": "c732134f8102453d598fed31037407e75e8869ee223fb750365b96fe98d73312"
+    }
+  ],
+  "archives": []
+}

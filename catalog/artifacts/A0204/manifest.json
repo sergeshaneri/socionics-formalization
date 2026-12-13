@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0204",
+  "artifact_title": "PDF: 2026-09-28-tetrad-classification",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-28-tetrad-classification.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 124166,
+      "sha256": "3a4f00ca59ecd65643d07be047ae514c1f4fffcde30e3ace4372a32b2fb2f493"
+    }
+  ],
+  "archives": []
+}

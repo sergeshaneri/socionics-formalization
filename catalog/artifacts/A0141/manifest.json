@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0141",
+  "artifact_title": "Математическая соционика: центральные сечения и исправление подсчёта систем",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_mathematical-socionics-review.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 24728,
+      "sha256": "2c1a34b5f103a0c7db56ab21724469071d42867f61dc66f1ba88b025cdaa6ee1"
+    }
+  ],
+  "archives": []
+}

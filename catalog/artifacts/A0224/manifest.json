@@ -1,0 +1,143 @@
+{
+  "artifact_id": "A0224",
+  "artifact_title": "Архив: Действия_группы_ИТО_статья_схемы_проверка",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 196614,
+      "sha256": "6aa3925111638c8380667b2bda2f4eff574672acb13b5da2925e20e57d8e56c6"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 12,
+      "uncompressed_bytes": 265428,
+      "members": [
+        {
+          "path": "socionics_actions/make_figures.py",
+          "role": "program_source",
+          "size_bytes": 6912,
+          "compressed_bytes": 3035,
+          "sha256": "e8add4c4e0e421855cf5bd11d96ff8dd00d04cb13c4dfd977f41ea65cd3641dc",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/make_figures.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socionics_actions/README.md",
+          "role": "package_readme",
+          "size_bytes": 1573,
+          "compressed_bytes": 808,
+          "sha256": "c732134f8102453d598fed31037407e75e8869ee223fb750365b96fe98d73312",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/README.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socionics_actions/╨í╤é╨░╤é╤î╤Å_╨┤╨▓╨░_╨┤╨╡╨╣╤ü╤é╨▓╨╕╤Å_╨│╤Ç╤â╨┐╨┐╤ï_╨ÿ╨ó╨₧.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 20787,
+          "compressed_bytes": 6136,
+          "sha256": "806693c9be6701b514662a5521c83a0406e1597513d5164893752e6e4cc4abee",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/Статья_два_действия_группы_ИТО.md",
+            "agent-researches/Статья_два_действия_группы_ИТО.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socionics_actions/source_tables.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socionics_actions/figures/prism_orbits.png",
+          "role": "package_member",
+          "size_bytes": 72749,
+          "compressed_bytes": 67198,
+          "sha256": "79b482f23e328368a45b003174f41e9eaebf5990ad5b056386f97d48552a57b7",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/prism_orbits.png"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socionics_actions/figures/socionics_group_actions.svg",
+          "role": "package_member",
+          "size_bytes": 22149,
+          "compressed_bytes": 2077,
+          "sha256": "936295a511cd1df1b85076dd03d43af29f107444e0045bd6bf0efd4358de6b5e",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/socionics_group_actions.svg"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socionics_actions/figures/socionics_group_actions.png",
+          "role": "package_member",
+          "size_bytes": 118895,
+          "compressed_bytes": 109515,
+          "sha256": "dd2303b884f457a67f78982df5115c11de9a713c6b88abcf7b82e4947698e493",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/socionics_group_actions.png"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socionics_actions/figures/prism_orbits.svg",
+          "role": "package_member",
+          "size_bytes": 7314,
+          "compressed_bytes": 1281,
+          "sha256": "22a031da18cf46505d2f5f9fcd318a12731f924fc385bee2a0c020e33c0b09c9",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/prism_orbits.svg"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socionics_actions/verification_result.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2669,
+          "compressed_bytes": 645,
+          "sha256": "f389b1c83732fb7442df51cdcdfa1a77f680d07c34a66e9ce752d4d2c903add9",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/verification_result.json"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "socionics_actions/verify_orbits.py",
+          "role": "program_source",
+          "size_bytes": 5130,
+          "compressed_bytes": 2085,
+          "sha256": "87a69c4a653f2778e2f07d06236f74daf6b8f54f69cc547e55d3b82fb02ca9d5",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/verify_orbits.py"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0206",
+  "artifact_title": "PDF: 2026-09-29-fraktal-H16-i-gruppa-8T9",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-29-fraktal-H16-i-gruppa-8T9.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 117560,
+      "sha256": "f6128fdb60eccb92009e65c498905013bb690e5066fdaed0592a0fb9e390fef0"
+    }
+  ],
+  "archives": []
+}

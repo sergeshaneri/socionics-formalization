@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0063",
+  "artifact_title": "Расположения типов и признаков в матрице Адамара: суперэго и процесс/результат",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-02_hadamard-superego-process-layouts.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 26407,
+      "sha256": "65b286816199586298cf795459fb108c03d3dd7695fd84904ef510dd72dddb83"
+    }
+  ],
+  "archives": []
+}

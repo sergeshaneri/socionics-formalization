@@ -417,7 +417,7 @@ def main() -> int:
     allowed_expected_statuses = {
         "absent_in_scope", "partial_candidate", "partial_unverified",
         "candidate_not_verified", "inputs_absent_from_scope",
-        "incomplete_by_internal_manifest",
+        "incomplete_by_internal_manifest", "resolved_found",
     }
     expected_by_owner = defaultdict(list)
     for item in expected_records:
@@ -435,7 +435,7 @@ def main() -> int:
         base = validate_repo_path(root_name)
         if not base.is_dir():
             raise SystemExit(f"Scope root is not a directory: {root_name}")
-        all_paths.extend(rel(p) for p in base.rglob("*") if p.is_file())
+        all_paths.extend(rel(p) for p in base.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
     for value in registry.get("administrative_paths", []):
         if validate_repo_path(value).is_file():
             all_paths.append(value)
@@ -518,13 +518,14 @@ def main() -> int:
         "pending_files": sum(x["catalog_status"] == "pending_review" for x in inventory),
         "artifacts_with_cards": len(records),
         "expected_artifact_records": len(expected_records),
+        "expected_packages_found": sum(item["status"] == "resolved_found" for item in expected_records),
         "promised_packages_absent": sum(item["status"] == "absent_in_scope" for item in expected_records),
         "promised_packages_partial_or_unverified": sum(item["status"] in {"partial_candidate", "partial_unverified", "candidate_not_verified"} for item in expected_records),
         "external_reproduction_input_gaps": sum(item["status"] == "inputs_absent_from_scope" for item in expected_records),
         "incomplete_packages_by_manifest": sum(item["status"] == "incomplete_by_internal_manifest" for item in expected_records),
     }
     ledger = {
-        "catalogued_on": "2026-10-02",
+        "catalogued_on": "2026-12-13",
         "stage": registry.get("stage", "in_progress"),
         "scope_roots": registry["scope_roots"],
         "administrative_paths": registry.get("administrative_paths", []),
@@ -574,8 +575,9 @@ def main() -> int:
         "candidate_not_verified": "содержательно близкий пакет не подтверждён как тот же выпуск",
         "inputs_absent_from_scope": "исходные входы или скрипт находятся вне охвата",
         "incomplete_by_internal_manifest": "внутренний манифест указывает на отсутствующие файлы",
+        "resolved_found": "соответствующий пакет найден; его воспроизводимость требует отдельной проверки",
     }
-    expected_lines = ["# Ожидаемые приложения и пробелы охвата", "", "Записи отделяют обещанные, но отсутствующие файлы от вероятных совпадений и внешних входов. Одинаковое имя не считается доказательством принадлежности пакету.", ""]
+    expected_lines = ["# Ожидаемые приложения и пробелы охвата", "", "После пополнения 13 декабря выполнена повторная сверка четырёх заявленных пакетов по составу и совпадению отчётов. Остальные записи сохраняют прежние основания. Одинаковое имя само по себе не подтверждает принадлежность пакету.", ""]
     if not expected_records:
         expected_lines.append("В текущем охвате нет зарегистрированных ожиданий отсутствующих приложений.")
     for item in expected_records:
@@ -621,14 +623,15 @@ def main() -> int:
         f"- Исключено с причиной: {totals['excluded_files'] + totals['administrative_files']}",
         f"- Ожидает классификации: {totals['pending_files']}",
         f"- Карточек артефактов: {totals['artifacts_with_cards']}", "",
-        f"- Заявленных отсутствующих/неполных приложений: {totals['expected_artifact_records']}",
+        f"- Записей о заявленных приложениях: {totals['expected_artifact_records']}",
+        f"- Из них соответствующий пакет найден: {totals['expected_packages_found']}",
         f"- Пакетов не найдено: {totals['promised_packages_absent']}",
         f"- Частичных или неустановленных совпадений пакета: {totals['promised_packages_partial_or_unverified']}",
         f"- Пакетов с пробелами по внутреннему манифесту: {totals['incomplete_packages_by_manifest']}",
         f"- Внешних входов для повторной проверки не хватает: {totals['external_reproduction_input_gaps']}", "",
         "## Следующая очередь", "",
         "1. Получить решения по [Q0001 и Q0002](questions.md): редакции отчёта A0002/A0003 и происхождение исправленного пакета A0005/A0006.",
-        "2. Сверить ожидаемые выпуски и кандидатов M0001–M0005 по [реестру приложений](expected-artifacts.md); не приписывать совпадающие имена другому отчёту.",
+        "2. Сверить оставшиеся неопределённые приложения по [реестру приложений](expected-artifacts.md), включая разные редакции отчёта M0004.",
         "3. Запросить или найти отсутствующие члены по M0006/M0007; исторические ZIP и исходные файлы не изменять.",
         "4. После разрешения пробелов отдельно планировать математический аудит и тематическую кластеризацию; в этот этап они не входили.", "",
         "По сообщению автора, коллекция создавалась в длительной работе с GPT Astra и Sol. Модель, запрос и дата конкретного артефакта указываются только при документированном основании; иначе отмечаются как не установленные.", "",

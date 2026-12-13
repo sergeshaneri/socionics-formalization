@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0148",
+  "artifact_title": "Математическая соционика: координаты, порядок типов и каноническая форма операторов",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-27_mathematical-socionics-review.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 25514,
+      "sha256": "2ce423a1f1ff665de61d5d0dde49c92f372a6aa8d99a1c036640d1a192890224"
+    }
+  ],
+  "archives": []
+}

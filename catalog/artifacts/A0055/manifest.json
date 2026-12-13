@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0055",
+  "artifact_title": "Аудит формализации связи признаков Рейнина с моделью А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-09-30_audit_formalizacii_reinin_model_A.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 63216,
+      "sha256": "bd3080023fd28ca562833e77e40f9f45571083593c973887acfe80c28c302bb9"
+    }
+  ],
+  "archives": []
+}

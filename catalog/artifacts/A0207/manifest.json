@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0207",
+  "artifact_title": "PDF: 2026-09-29_8T9-chetnost-funkciy-i-most-E16",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-29_8T9-chetnost-funkciy-i-most-E16.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 108047,
+      "sha256": "b26ff8f201473c63c190ce8fad1c7d1e9143764ffedd98040f460e9ad383a6b0"
+    }
+  ],
+  "archives": []
+}

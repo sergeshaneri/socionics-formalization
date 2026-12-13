@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0216",
+  "artifact_title": "Файл: socionics_group_actions",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/socionics_group_actions.png",
+      "roles": [
+        "supporting_file"
+      ],
+      "size_bytes": 118895,
+      "sha256": "dd2303b884f457a67f78982df5115c11de9a713c6b88abcf7b82e4947698e493"
+    }
+  ],
+  "archives": []
+}

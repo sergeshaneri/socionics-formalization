@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0160",
+  "artifact_title": "ИИ для контента и обучения — 11 декабря 2026",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_ai-content-learning.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 12541,
+      "sha256": "8647329782e5a4c8d571b5397782d08b3577a6e5c479068e554b3917be2e1ff6"
+    }
+  ],
+  "archives": []
+}

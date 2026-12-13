@@ -1,0 +1,178 @@
+{
+  "artifact_id": "A0117",
+  "artifact_title": "Архив: 2026-09-24-d8xc2-actions",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-24-d8xc2-actions.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 2910691,
+      "sha256": "3bbae697923d26e09aa91e17f1aacd7d8f408d2d9ad0541d973f2908a370e3fc"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-24-d8xc2-actions.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 12,
+      "uncompressed_bytes": 4237053,
+      "members": [
+        {
+          "path": "2026-09-24-d8xc2-actions-plan.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 15843,
+          "compressed_bytes": 4911,
+          "sha256": "0e4d76433996cd88e00001480e2d782008ce284d6e311644e5bf7f00e6b24f3e",
+          "same_bytes_as": [
+            "agent-researches/2026-09-24-d8xc2-actions-plan.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 506,
+          "compressed_bytes": 320,
+          "sha256": "fc8f5a985cb83055815b4d68ab672b5e9ce39c9e9ecd1c55cca3ed6bf9002204",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "sources-manifest.json",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1235,
+          "compressed_bytes": 599,
+          "sha256": "2c130583d754b042dca32e79f150446d665870836cb217b6a2f1f9cd5dd3ddd0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "sources/01-generations-list.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 509,
+          "compressed_bytes": 305,
+          "sha256": "c3ef47574846cc2b9331d1e9a8aa507a592e7feee04703b4dbcae868e7d291a5",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/01-generations-list.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/01-generations-list.md.clean.txt",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/generations-list.md",
+            "sources/primary/generations-list.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources/02-klassifikaciya-pravilnyh-razbienij-sociona.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 2522,
+          "compressed_bytes": 889,
+          "sha256": "3e36ff5cc85d6e763c41e30cf294d878686b10231df8352fd244850e1b5c5979",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/02-klassifikaciya-pravilnyh-razbienij-sociona.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/02-klassifikaciya-pravilnyh-razbienij-sociona.md.clean.txt",
+            "sources/primary/klassifikaciya-pravilnyh-razbienij-sociona.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources/03-markdown-.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 6029,
+          "compressed_bytes": 1010,
+          "sha256": "878ea2f3c8716ab4c33c514cff7b5b5351d315ce7638c15a3f96e97e9c303c74",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/03-markdown-.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/03-markdown-.md.clean.txt",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources/04-4-svezhak.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 180169,
+          "compressed_bytes": 42405,
+          "sha256": "37fe6fd18c7c79f096b3234cda0c111ffcc19cfdd6731bf1c162064a338e6019",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/04-4-svezhak.md",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-1bc2daef8ed94733a6ce54683fef1532",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/4-svezhak.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources/05-oktohotomii.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 484914,
+          "compressed_bytes": 245625,
+          "sha256": "5ab9ffda5bb417b42eab4e41128ae918ae5400041c7a66751131e0181b975ebf",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/05-oktohotomii.md",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md",
+            "sources/primary/oktohotomii.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources/06-md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 659186,
+          "compressed_bytes": 489128,
+          "sha256": "b4e17c984ae6cf98f02e3941cac152f61a81ab57de79fb86c267be3f0588153f",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/06-md",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-0b144ff3bb4c4acda04e951ebdab9d9e",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-5292485034794826927931f372ddd4fb",
+            "sources/primary/Системы Импримитивности в Соционике.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources/07-md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1136724,
+          "compressed_bytes": 845913,
+          "sha256": "f279abc0fb2ce14bb38778c3d8ef72d416e6be7edc5c983c11132af27b981e3b",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/07-md",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-01e6b54f44f84d1e9359afde19d38159",
+            "sources/primary/Обзор связи АРП и мА.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources/08-formuly-dihotomij-arp.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1742947,
+          "compressed_bytes": 1276658,
+          "sha256": "06e8fe2344369fa815cf4a6731ce59d0863f7a418b2d011fdef09b92cf78755f",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/08-formuly-dihotomij-arp.md",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/formuly-dihotomij-arp.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 6469,
+          "compressed_bytes": 1316,
+          "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

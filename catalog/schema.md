@@ -37,6 +37,7 @@ YAML-заголовок содержит:
 - `candidate_not_verified` — есть содержательно близкий пакет, который не считается тем же выпуском;
 - `inputs_absent_from_scope` — для заявленного повтора отсутствуют исходные материалы или программа.
 - `incomplete_by_internal_manifest` — внутренний манифест архива перечисляет файлы, которые отсутствуют либо найдены под другими именами; совпадение по SHA-256 отражается отдельно.
+- `resolved_found` — найден пакет с заявленными файлами и документированным соответствием отчёту; отдельный повтор расчётов этим не утверждается.
 
 `expected-artifacts.md` — читательская сводка этих записей; количества строятся из машинного реестра.
 
@@ -46,7 +47,7 @@ YAML-заголовок содержит:
 
 ## Статусы
 
-- Артефакт: `found_readable`, `damaged`, `incomplete`.
+- Артефакт: `found_readable`, `damaged`, `incomplete`, `not_assessed` (содержимое файла отдельно не читалось).
 - Проверка: `not_run`, `integrity_only`, `spot_check`, `rerun`.
 - Основание утверждения: `definition`, `claimed_proof`, `proof_reviewed`, `finite_computation_claimed`, `finite_computation_rerun`, `hypothesis`, `interpretation`.
 

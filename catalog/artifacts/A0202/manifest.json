@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0202",
+  "artifact_title": "Инварианты АРП в модели А: исследовательские и дидактические задачи",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-24-zadachi-invarianty-arp.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 28061,
+      "sha256": "0215207184384c7c3cd0b6eaa8a9f032f4e614886e750f1e129448a0ce984ff2"
+    }
+  ],
+  "archives": []
+}

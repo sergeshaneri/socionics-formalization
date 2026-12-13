@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0145",
+  "artifact_title": "Семантика, семиотика и соционика — 20 ноября 2026",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_semantics-semiotics-socionics.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 15095,
+      "sha256": "806fe7f519ff781d9b8c32cdb12d2c26546e5d91d00e1e6ca51358f81c39cc6b"
+    }
+  ],
+  "archives": []
+}

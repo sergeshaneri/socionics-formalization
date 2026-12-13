@@ -1,0 +1,79 @@
+{
+  "artifact_id": "A0068",
+  "artifact_title": "Архив: 2026-10-27_harmonic_analysis_socionics",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-27_harmonic_analysis_socionics.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 89541,
+      "sha256": "74b43cff7c357f1c803b47a081dd36eb359a21fad9161d6861c4d8856a5f8dcb"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/2026-10-27_harmonic_analysis_socionics.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 5,
+      "uncompressed_bytes": 173031,
+      "members": [
+        {
+          "path": "2026-10-27_harmonic_analysis_socionics.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 22022,
+          "compressed_bytes": 6942,
+          "sha256": "f235105b5829abdce6677c37251f680845855a87021b02902063c978865dea1e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-27_harmonic_analysis_socionics.pdf",
+          "role": "pdf_document_or_presentation",
+          "size_bytes": 76155,
+          "compressed_bytes": 74964,
+          "sha256": "489d59f478505961557b361f20896ca36b3aef87d66eb741866abb167f49d43b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "compute.py",
+          "role": "program_source",
+          "size_bytes": 7130,
+          "compressed_bytes": 2709,
+          "sha256": "c5d3348a57f823826313825f618d2b278b7fe8558a2e1ef626337cc0724fd3cb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 60474,
+          "compressed_bytes": 2968,
+          "sha256": "4ea5fce72a1f89d3213f04f9d8fb5873eed3c2b053a979c53b128e187cfcb3dd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "source_tables.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0208",
+  "artifact_title": "Каталог дихотомических и тетрахотомических инвариантов",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/catalogue.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 44514,
+      "sha256": "3e2f0b6ed3b584a3d4fa30d96dab97bbe6e00969da47bc267175c22848253b35"
+    }
+  ],
+  "archives": []
+}

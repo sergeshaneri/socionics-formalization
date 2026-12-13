@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0209",
+  "artifact_title": "Логическая формализация инвариантов АРП — черновик",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/chernovik-logicheskaya-formalizatsiya-arp.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 38470,
+      "sha256": "2c4e6b562ad822c8722206d5ffa510ddc96dac70f133208e752f81c183651df2"
+    }
+  ],
+  "archives": []
+}

@@ -1,0 +1,93 @@
+{
+  "artifact_id": "A0142",
+  "artifact_title": "Архив: 2026-11-20_mathematical-socionics-verification",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_mathematical-socionics-verification.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 9995,
+      "sha256": "0a202027624f36c81f9f8ede31045d35ac8a93ce6a52a8de821d9b3d4b7cf12b"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_mathematical-socionics-verification.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 7,
+      "uncompressed_bytes": 36338,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 3161,
+          "compressed_bytes": 1400,
+          "sha256": "b76b7868ef04d26d380b188bfdbe603de0efeddc490fcf655485d45adb3f49e5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 7646,
+          "compressed_bytes": 2552,
+          "sha256": "871e0b1492602538b8fb7413f263d52a076c7d5047a125279a38afefd467b6ad",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "central-sections-source.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 10275,
+          "compressed_bytes": 1054,
+          "sha256": "ecb4f2806eab14061f33d852ace16f432bc058bd183d5af5c1f9bae1cf4af4c6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "osipov-2010-arithmetic.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 867,
+          "compressed_bytes": 529,
+          "sha256": "64e5859cc984cffb2f25d4a666fa85e2feebe0a61eee933e2046ace89297d9f2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verified-groups-30.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 7095,
+          "compressed_bytes": 743,
+          "sha256": "b3d562efad543e0aa889556ea5aa8f406e0b5b982150e9bcc49e27e5c86cffcc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verification-results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2362,
+          "compressed_bytes": 734,
+          "sha256": "6377a36555f0a5302efa0083d0253fe21bbe253fedea5f031425d1b82f60b279",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "search-log.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 4932,
+          "compressed_bytes": 2161,
+          "sha256": "84ff60cda7302c11e64e4f0b56294c1547ba315d327f0c0895a5afa0ba6b6e28",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

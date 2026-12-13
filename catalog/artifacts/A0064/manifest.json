@@ -1,0 +1,395 @@
+{
+  "artifact_id": "A0064",
+  "artifact_title": "Архив: 2026-10-02_superego-cocycle-computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-02_superego-cocycle-computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 2949131,
+      "sha256": "8a2ff4a3e0a963e8794b52a61fb12d7e00ce0478abf5c19dbc3ac7b5e577e6df"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/2026-10-02_superego-cocycle-computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 33,
+      "uncompressed_bytes": 4468778,
+      "members": [
+        {
+          "path": "superego-cocycle/README.md",
+          "role": "package_readme",
+          "size_bytes": 4009,
+          "compressed_bytes": 1729,
+          "sha256": "877650ac9b3ec71312184ed277ea092d2923017a834cb95f954cc84a696ed8af",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/SHA256SUMS.txt",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 2953,
+          "compressed_bytes": 1673,
+          "sha256": "89873b32ac8ed46cd67760de0fe21e76d61dc2d898406040e416e87dbb2c5fa0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/data/tables_raw.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 7086,
+          "compressed_bytes": 920,
+          "sha256": "99dde374ac7b92f649fb818fc866506fff99a0cf7254983f9a17bcb16f8ce107",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/extract_inputs.py",
+          "role": "program_source",
+          "size_bytes": 1249,
+          "compressed_bytes": 684,
+          "sha256": "718ccf7380a192bf59c6399a1bcbb01108310780b15e59347baa4d27881b05e8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/report.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 55505,
+          "compressed_bytes": 15658,
+          "sha256": "d1e8fd01c60b33a235a07100f751ade5fbc0a04a689d33204b849cf0bb2247f0",
+          "same_bytes_as": [
+            "agent-researches/2026-10-02_superego-cocycle-process-result (1).md",
+            "agent-researches/2026-10-02_superego-cocycle-process-result.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/cayley_table.csv",
+          "role": "saved_result",
+          "size_bytes": 6290,
+          "compressed_bytes": 485,
+          "sha256": "fb6b5cdeaa49fbb7afcf6e6ab53ae855bda0262c0949753eaa74aaaa50fbf78e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/cocycle.csv",
+          "role": "saved_result",
+          "size_bytes": 853,
+          "compressed_bytes": 166,
+          "sha256": "e7b90dbc92dec21bf45512c351a63bf57a4574b056a2f573c29699fabf960314",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/coordinates.csv",
+          "role": "saved_result",
+          "size_bytes": 1021,
+          "compressed_bytes": 377,
+          "sha256": "243698c303e5656c2537ad88432f35653a937cd218d10b1469c6c1c9c2175669",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/cycle_action.csv",
+          "role": "saved_result",
+          "size_bytes": 683,
+          "compressed_bytes": 334,
+          "sha256": "253d780d5cd685677361f47cae497b3f666ad1bc27944f046fc4ae213309a808",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/orbital_characters.json",
+          "role": "saved_result",
+          "size_bytes": 3419,
+          "compressed_bytes": 528,
+          "sha256": "71a48d0fd2cf254ce9981e0f5b9b42d4c4713ea02082419b9efb47a6f964689c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/partitions_R_2.json",
+          "role": "saved_result",
+          "size_bytes": 7715,
+          "compressed_bytes": 549,
+          "sha256": "46b31446f524de02fbc45e2c6338c5e036c86b76eb9e242cd1f051f26564f429",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/partitions_R_4.json",
+          "role": "saved_result",
+          "size_bytes": 19487,
+          "compressed_bytes": 1180,
+          "sha256": "7b715c7710803eec632904bd0832ea9388c355036bb03ff5e3b179287c547765",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/partitions_R_8.json",
+          "role": "saved_result",
+          "size_bytes": 9449,
+          "compressed_bytes": 739,
+          "sha256": "b5dab4992d9e40fd77d8ce35345583ad39b15dff0e9888ed86740b8fd47922b5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/partitions_TM_2.json",
+          "role": "saved_result",
+          "size_bytes": 7715,
+          "compressed_bytes": 548,
+          "sha256": "85d2f84f7995dbc11e6f9c9684f98708b780c21d0e91809ed2e6933a9541f9c0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/partitions_TM_4.json",
+          "role": "saved_result",
+          "size_bytes": 19487,
+          "compressed_bytes": 1174,
+          "sha256": "0dd92b8d8fa7e708ff283549df641d9c7371e0768d8482455fc2e30078ba1b92",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/partitions_TM_8.json",
+          "role": "saved_result",
+          "size_bytes": 9449,
+          "compressed_bytes": 752,
+          "sha256": "d1aae059d7abb3d9e08306222450f28f60b445a6bff76841a3d95da4fe5455b4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/reinin_tm_values.csv",
+          "role": "saved_result",
+          "size_bytes": 2283,
+          "compressed_bytes": 563,
+          "sha256": "c59515f22c0719604a0c75beeaa51c66c85b99679da06b828da2a49e75796b4f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/sixteen_systems.json",
+          "role": "saved_result",
+          "size_bytes": 7299,
+          "compressed_bytes": 518,
+          "sha256": "877377e51f7f24034cbae4729b471795b7fdb5f9dcbb986e14cfaf936d93b7fa",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/subgroups.json",
+          "role": "saved_result",
+          "size_bytes": 52144,
+          "compressed_bytes": 1913,
+          "sha256": "2733b98fb48c5ae15e18970a6527263e154f51b8f8e933fb714cbf2a03828dc8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/summary.json",
+          "role": "saved_result",
+          "size_bytes": 3356,
+          "compressed_bytes": 1085,
+          "sha256": "b175aa9fa00ceb8ac4264171dae5cb7c071fc6b93e29e04c39fc51d3ede57dc8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/results/tm_formula_audit.json",
+          "role": "saved_result",
+          "size_bytes": 2882,
+          "compressed_bytes": 433,
+          "sha256": "3e4740e385d066c6343f21a33d6b7581c757ad2eccee9d9f0edfb79c2d4c9481",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/01-generations-list.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 509,
+          "compressed_bytes": 305,
+          "sha256": "c3ef47574846cc2b9331d1e9a8aa507a592e7feee04703b4dbcae868e7d291a5",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/01-generations-list.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/01-generations-list.md.clean.txt",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/generations-list.md",
+            "sources/primary/generations-list.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/02-klassifikaciya-pravilnyh-razbienij-sociona.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 2522,
+          "compressed_bytes": 889,
+          "sha256": "3e36ff5cc85d6e763c41e30cf294d878686b10231df8352fd244850e1b5c5979",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/02-klassifikaciya-pravilnyh-razbienij-sociona.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/02-klassifikaciya-pravilnyh-razbienij-sociona.md.clean.txt",
+            "sources/primary/klassifikaciya-pravilnyh-razbienij-sociona.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/03-4-svezhak.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 180169,
+          "compressed_bytes": 42286,
+          "sha256": "37fe6fd18c7c79f096b3234cda0c111ffcc19cfdd6731bf1c162064a338e6019",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/04-4-svezhak.md",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-1bc2daef8ed94733a6ce54683fef1532",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/4-svezhak.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/04-oktohotomii.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 484914,
+          "compressed_bytes": 245484,
+          "sha256": "5ab9ffda5bb417b42eab4e41128ae918ae5400041c7a66751131e0181b975ebf",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/05-oktohotomii.md",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md",
+            "sources/primary/oktohotomii.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/05-md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 659186,
+          "compressed_bytes": 489119,
+          "sha256": "b4e17c984ae6cf98f02e3941cac152f61a81ab57de79fb86c267be3f0588153f",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/06-md",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-0b144ff3bb4c4acda04e951ebdab9d9e",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-5292485034794826927931f372ddd4fb",
+            "sources/primary/Системы Импримитивности в Соционике.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/06-md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1136724,
+          "compressed_bytes": 845897,
+          "sha256": "f279abc0fb2ce14bb38778c3d8ef72d416e6be7edc5c983c11132af27b981e3b",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/07-md",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-01e6b54f44f84d1e9359afde19d38159",
+            "sources/primary/Обзор связи АРП и мА.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/07-formuly-dihotomij-arp.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1742947,
+          "compressed_bytes": 1276510,
+          "sha256": "06e8fe2344369fa815cf4a6731ce59d0863f7a418b2d011fdef09b92cf78755f",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/08-formuly-dihotomij-arp.md",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/formuly-dihotomij-arp.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/08-tencer-minaev-and-reinin-dichotomies-formulae.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 6469,
+          "compressed_bytes": 1316,
+          "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/09-markdown-1-.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1290,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/10-01b-gulenko-newman.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7011,
+          "compressed_bytes": 2426,
+          "sha256": "a64189b0617366f47e6633cbcd7d8a04e0341cbf84e280430251594d1b272d33",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/sources/manifest.json",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1124,
+          "compressed_bytes": 364,
+          "sha256": "4a964eb9d3e6649f685e729185814c8333b1f54c9481d2ae8484c54e37628367",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "superego-cocycle/verify.py",
+          "role": "program_source",
+          "size_bytes": 15619,
+          "compressed_bytes": 5939,
+          "sha256": "c75c1ac581314fc4737428c72e7926f01a3f9c8ded3f885fc81be2e7f60a741d",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [
+        {
+          "path": "superego-cocycle/SHA256SUMS.txt",
+          "declared": 32,
+          "matched": 32,
+          "alternate_path_match_count": 0,
+          "alternate_path_matches": [],
+          "missing": 0,
+          "missing_paths": [],
+          "path_missing_paths": [],
+          "mismatched": 0,
+          "mismatched_paths": [],
+          "status": "all_match"
+        },
+        {
+          "path": "superego-cocycle/sources/manifest.json",
+          "declared": 0,
+          "matched": 0,
+          "alternate_path_match_count": 0,
+          "alternate_path_matches": [],
+          "missing": 0,
+          "missing_paths": [],
+          "path_missing_paths": [],
+          "mismatched": 0,
+          "mismatched_paths": [],
+          "status": "no_file_hash_rows"
+        }
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "artifact_id": "A0061",
+  "artifact_title": "Архив: 2026-10-01_8T9-permutation-passport",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-01_8T9-permutation-passport.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 1150878,
+      "sha256": "d11d91f89f74a072aafde8709e0904e9d730cc6d61fa0378ace9f587a1d05aa1"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/2026-10-01_8T9-permutation-passport.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 43,
+      "uncompressed_bytes": 1450608,
+      "members": [
+        {
+          "path": "2026-10-01_8T9-permutation-passport/checksums.sha256",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 3204,
+          "compressed_bytes": 1738,
+          "sha256": "fcfc3ac2032abe32ecbb950c0ea587c765771ea0b3b9612c58441a342d8a9afa",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/notes/previous_report_2026-09-29.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 26918,
+          "compressed_bytes": 8666,
+          "sha256": "3ca8d59bcbfe3a6d5a3ed7a4e26849ad37633917cd5594a061a51f250621e878",
+          "same_bytes_as": [
+            "agent-researches/2026-09-29_8T9-chetnost-funkciy-i-most-E16.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/notes/arp4_audit_2026-09-30.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 8227,
+          "compressed_bytes": 3052,
+          "sha256": "9005c5c94207952b55c1287ff50e4e5c6dc993326fc10e1beafd8ce4ec06b260",
+          "same_bytes_as": [
+            "agent-researches/proverka-formul-4-pokoleniya.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/2026-10-01_8T9-permutation-passport.pdf",
+          "role": "pdf_document_or_presentation",
+          "size_bytes": 602934,
+          "compressed_bytes": 565138,
+          "sha256": "4f6b7cbaf8841c43266915d841a6283f18ad0d53e0481b8636bc066948116d3a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/README.md",
+          "role": "package_readme",
+          "size_bytes": 2518,
+          "compressed_bytes": 1169,
+          "sha256": "9a181633cc1665aeedd58290cc2799452e1725728d6e621dae265f72d279cada",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/src/analyze_8t9.py",
+          "role": "program_source",
+          "size_bytes": 24615,
+          "compressed_bytes": 8227,
+          "sha256": "1e7132a0448aa2697830bdcad64c05b80bbfadacf1c24d647f7a46004f1ed8d9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/src/__pycache__/analyze_8t9.cpython-313.pyc",
+          "role": "technical_cache",
+          "size_bytes": 61574,
+          "compressed_bytes": 27997,
+          "sha256": "ecf8a05054be55eed04ecf07f32e57fb653c04495d7c4bb1349ec4e15056ca2d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/src/__pycache__/make_extra_outputs.cpython-313.pyc",
+          "role": "technical_cache",
+          "size_bytes": 6124,
+          "compressed_bytes": 3421,
+          "sha256": "37b8ee58c2daf095f1c61513f502c752fcae4e92af52f5106f24d1ea67892315",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/src/make_extra_outputs.py",
+          "role": "program_source",
+          "size_bytes": 3006,
+          "compressed_bytes": 1221,
+          "sha256": "be1c750c0dc10faf1abb9aa8d4aa3fc7ed80372aba39d12c89f8785e6c7c2ca1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/orbitals.csv",
+          "role": "saved_result",
+          "size_bytes": 417,
+          "compressed_bytes": 198,
+          "sha256": "d94fe7e8f70259e1ca3f01464e081bb9f75e67af06c43b98a4337bb6462683ff",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/arp4_verification_2026-09-30.json",
+          "role": "saved_result",
+          "size_bytes": 4926,
+          "compressed_bytes": 528,
+          "sha256": "1b66d31d52d18e6d085d5dffa378d8ee6bb4c0588de581eb6070d3a784ee49bf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/reproduce_analyze_stdout.txt",
+          "role": "saved_result",
+          "size_bytes": 335,
+          "compressed_bytes": 184,
+          "sha256": "a4003cff23767b990926aa348d56e51306e0302c512952a4ae463f3630fa96c5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/conjugacy_classes.csv",
+          "role": "saved_result",
+          "size_bytes": 858,
+          "compressed_bytes": 377,
+          "sha256": "6518bb83e4c369b65ce200ebcf85ea18aeef01ffc40a0e0e57d8901df3bcdaf1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/subgroup_lattice.dot",
+          "role": "saved_result",
+          "size_bytes": 2569,
+          "compressed_bytes": 615,
+          "sha256": "fdc4d045beb03a463b75c28fd61f6a722caef7036b3ae8e99f1c3de8a6ca2b86",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/permutation_character.csv",
+          "role": "saved_result",
+          "size_bytes": 423,
+          "compressed_bytes": 231,
+          "sha256": "64d8fb83a5125241c20ecccac9011ff25d8c43a6b52852c86fdb93ebef80e948",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/reproduce_extra_stdout.txt",
+          "role": "saved_result",
+          "size_bytes": 25,
+          "compressed_bytes": 25,
+          "sha256": "95f70d6ca103716bdcfdea5c3e2bd312f763a167ab63a6353432faa1c213bf2c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/alternative_degree8_actions.csv",
+          "role": "saved_result",
+          "size_bytes": 364,
+          "compressed_bytes": 245,
+          "sha256": "10fe195f1fa18a2445fb43359242c4c13354748afcb29ca2fd754e079dfb1529",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/schreier_positions_E_I_D.dot",
+          "role": "saved_result",
+          "size_bytes": 441,
+          "compressed_bytes": 181,
+          "sha256": "3f3d3bc651b89aba02065ffd4ef227ec1eda3e66b6f208b755b7f473977315a8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/subgroups.csv",
+          "role": "saved_result",
+          "size_bytes": 4169,
+          "compressed_bytes": 743,
+          "sha256": "3294f353ce51260f652187ad2fb91d09459aba92e263dc27e64d04defcbfbb82",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/block_systems.csv",
+          "role": "saved_result",
+          "size_bytes": 606,
+          "compressed_bytes": 257,
+          "sha256": "8e082450c443f260930a7d7e88811e4167640d201c2ddc9e463196db28cecd87",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/cayley_E_I_D.dot",
+          "role": "saved_result",
+          "size_bytes": 2091,
+          "compressed_bytes": 466,
+          "sha256": "7da81643bd8853ad4cb271ee86e3915e328a579600e4db44d2f2ea764d923f8b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/elements.csv",
+          "role": "saved_result",
+          "size_bytes": 1074,
+          "compressed_bytes": 455,
+          "sha256": "4645942bd778a1ab8ca2387e15f56bff950cf5950fb34e7c1afc5184a5492e68",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/block_systems_detailed.csv",
+          "role": "saved_result",
+          "size_bytes": 1732,
+          "compressed_bytes": 521,
+          "sha256": "b28d2d41d37e1bdfa28b5b314fe5e57ce930f4002bd1e25e50ad9175d3206f7b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/results/results.json",
+          "role": "saved_result",
+          "size_bytes": 22392,
+          "compressed_bytes": 2913,
+          "sha256": "d4d756f3e5b0c97f72cfb3c9fbee08a715c642fbf0942db80ebacebd7c816b93",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/graphs/schreier_positions_E_I_D.png",
+          "role": "package_member",
+          "size_bytes": 42016,
+          "compressed_bytes": 39475,
+          "sha256": "6ea9c1af08e8c792b4770b5f8f86c2f395df9dc51a2188a19a7407762c7d257b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/graphs/cayley_E_I_D.png",
+          "role": "package_member",
+          "size_bytes": 261340,
+          "compressed_bytes": 229611,
+          "sha256": "dd034b507632a40e601755365dbaa912455dd5c57edf2c53a3cc9c91ca912cf2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/graphs/subgroup_lattice.png",
+          "role": "package_member",
+          "size_bytes": 236622,
+          "compressed_bytes": 212913,
+          "sha256": "1c26d6b8e6dfae2448750f47e2a8ef3b64b8bc026d98f89161f9a08e6410c556",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/graphs/subgroup_lattice.svg",
+          "role": "package_member",
+          "size_bytes": 45760,
+          "compressed_bytes": 8608,
+          "sha256": "aa20ff6444c6a5a9edd59d731fcfda1885a9696c8fbf904568a79dab48990e99",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/graphs/cayley_E_I_D.svg",
+          "role": "package_member",
+          "size_bytes": 14536,
+          "compressed_bytes": 2745,
+          "sha256": "89f1f3c82d1e250b87304052a1c052f2bd7388f8ae5e20a56936450982defdf6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/graphs/schreier_positions_E_I_D.svg",
+          "role": "package_member",
+          "size_bytes": 6688,
+          "compressed_bytes": 1567,
+          "sha256": "ffa05e97dbcc8a750bd93367ae34bf5a34a692f2aa9b8da592f77393cd338d4c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/input/markdown_tables.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/input/reinin_traits.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 998,
+          "compressed_bytes": 321,
+          "sha256": "f33f431de0e5116c49f73042515d0dac2c100eec65656e47d72e37cd943b6eeb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/input/intertype_permutations.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 782,
+          "compressed_bytes": 341,
+          "sha256": "f421f39e97f2fa2c9715ba83b2a3195dde4c92f0fffe66d4fa5a5d1654306306",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/input/model_A.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 790,
+          "compressed_bytes": 201,
+          "sha256": "27c73f1efc4059ca65d2e939a229c5951d6002c710ab8ac98fdc5c91e22f88ed",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/input/normalized_input.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 10590,
+          "compressed_bytes": 1628,
+          "sha256": "f6e40170f2710bf981ea8917349169d2f3ae39bb099ea3cdbbcf18ed76db554d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "2026-10-01_8T9-permutation-passport/2026-10-01_8T9-permutation-passport.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 41694,
+          "compressed_bytes": 12798,
+          "sha256": "c8fd076aca2cf58b59d266c92045caf58286f993cb3175d7c3e29803c125e11e",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

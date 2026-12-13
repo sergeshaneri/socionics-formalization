@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0157",
+  "artifact_title": "Конечные транзитивные группы перестановок и инварианты — 4 декабря 2026",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_permutation-groups-invariants.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 20794,
+      "sha256": "ebc6ebac02dd2ddc9f63bfb68881a07963132768cf62985d44aecd0b21f657df"
+    }
+  ],
+  "archives": []
+}

@@ -1,0 +1,75 @@
+{
+  "artifact_id": "A0156",
+  "artifact_title": "Архив: 2026-12-04_mathematical-socionics-verification",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_mathematical-socionics-verification.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 9388,
+      "sha256": "3dd86e0a1e13f840ecfac14230b7660a6a6c03d770cb38a356b2e08bb60d2e12"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_mathematical-socionics-verification.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 5,
+      "uncompressed_bytes": 23808,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2199,
+          "compressed_bytes": 938,
+          "sha256": "c0306228611f7411e257838f434c062ea65421151d5ef608076b5e3e0cc31689",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "search-log.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 9016,
+          "compressed_bytes": 3556,
+          "sha256": "109b8f9e4a571f8aa5c8b79e5378936e8340299c82638da7f5ca0495f8876ca8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "source-inputs.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3697,
+          "compressed_bytes": 1286,
+          "sha256": "5ee88898874227dfd5d59d9267d1bbd7d772a4cf05dde71131fef5b11dfe934a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verification-results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2175,
+          "compressed_bytes": 581,
+          "sha256": "9905e3c3593bc101d13fbed23aa48efbfe30ebb0e7e9c1cfff5ec049baeb6476",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 6721,
+          "compressed_bytes": 2477,
+          "sha256": "ac88789a5bf9cffe0de50899823b41bf1b5068963f4b0c6eb8411db26e6d720f",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

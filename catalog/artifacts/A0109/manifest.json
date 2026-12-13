@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0109",
+  "artifact_title": "Совместные инварианты модели А: минимальные формулы и квадратичное расширение кодов",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-09_joint-invariants_minimal-formulas.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 48568,
+      "sha256": "97483e20a323fd39d56c5f3f856c1ee077f7e3586c0de668f3b72fbe9c6ab56d"
+    }
+  ],
+  "archives": []
+}

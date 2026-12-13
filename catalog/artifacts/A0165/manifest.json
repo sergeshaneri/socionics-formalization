@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0165",
+  "artifact_title": "Математическая соционика: модель V, маркированные действия и блочные системы",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_mathematical-socionics-review.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 22360,
+      "sha256": "8a75774e5a4b948119595cc5631b909f203bd23132215c84209ae71046fc8a86"
+    }
+  ],
+  "archives": []
+}

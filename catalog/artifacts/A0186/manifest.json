@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0186",
+  "artifact_title": "Реестр публикаций по математической соционике",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/mathematical-socionics-publications-registry.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 54671,
+      "sha256": "c8244afb9e5656b3af17fdec23086fd21643c44f3bbb6d40ee64f911eef80bb7"
+    }
+  ],
+  "archives": []
+}

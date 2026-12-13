@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0172",
+  "artifact_title": "Порядки АРП относительно базиса Юнга",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/arp-orders-jung-basis.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 8653,
+      "sha256": "4a607eeae211ad7ba26cdd8c2534a2ff25d56bbda31d9ba20601366837e362be"
+    }
+  ],
+  "archives": []
+}

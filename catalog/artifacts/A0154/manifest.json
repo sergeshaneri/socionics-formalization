@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0154",
+  "artifact_title": "Юнгианские теории архетипов — 4 декабря 2026",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_jungian-archetypes.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 8424,
+      "sha256": "45b7b6aa07d423c4759341aaafa7c3fe968c223b6ad356e2e829ec92d81d94b2"
+    }
+  ],
+  "archives": []
+}

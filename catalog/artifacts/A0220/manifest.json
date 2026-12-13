@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0220",
+  "artifact_title": "source_tables",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0"
+    }
+  ],
+  "archives": []
+}

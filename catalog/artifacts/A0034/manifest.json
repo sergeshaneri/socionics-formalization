@@ -195,6 +195,7 @@
           "compressed_bytes": 1314,
           "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
           "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
             "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
             "sources/primary/markdown таблицы.md"
           ],

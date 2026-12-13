@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0119",
+  "artifact_title": "Классификация тетрахотомий и связь инвариантов с подгруппами",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-28-classification-status.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 16245,
+      "sha256": "abf30f7596fe258781259c69c8c37474873456cf94bb64e929f49e04850fc0e9"
+    }
+  ],
+  "archives": []
+}

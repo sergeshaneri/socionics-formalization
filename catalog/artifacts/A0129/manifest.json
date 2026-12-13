@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0129",
+  "artifact_title": "Фрактальная психология и нелинейная динамика",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_fractal-psychology-dynamics.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 5005,
+      "sha256": "b7937d0700b144e27033aaaf55feaea860237491f88c6059aa610f276572fea3"
+    }
+  ],
+  "archives": []
+}

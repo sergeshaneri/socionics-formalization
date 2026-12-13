@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0203",
+  "artifact_title": "PDF: 2026-09-25-orbit-kernels",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-25-orbit-kernels.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 124269,
+      "sha256": "4eae7e4964b98ccdba3693ae93657b191b259507d3fca739e9c5a4697c253f18"
+    }
+  ],
+  "archives": []
+}

@@ -1,0 +1,165 @@
+{
+  "artifact_id": "A0182",
+  "artifact_title": "Архив: imprimitivity-03",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/imprimitivity-03.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 593508,
+      "sha256": "23fb09e838ffdf98b677d895a8bb3eecadf7b1f12e824a1a6faf0862a9edb7c1"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/imprimitivity-03.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 17,
+      "uncompressed_bytes": 1622449,
+      "members": [
+        {
+          "path": "imprimitivity-03/article.pdf",
+          "role": "pdf_document_or_presentation",
+          "size_bytes": 516218,
+          "compressed_bytes": 405883,
+          "sha256": "84bd064c3123d104ef37fa0770c35e8a6655db6fb2aad207159fb47782f17aca",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/notes.txt",
+          "role": "package_member",
+          "size_bytes": 5367,
+          "compressed_bytes": 2300,
+          "sha256": "bd3ccaa57dbd19587467faafb2b8c75f89a9e7ac8c5f97760fbf33637227935d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/figures/2.svg",
+          "role": "package_member",
+          "size_bytes": 124728,
+          "compressed_bytes": 26228,
+          "sha256": "273726b95b8c63e859e36445c8dd46a624a6224e53d43987147ed284d57ddb24",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/figures/5.svg",
+          "role": "package_member",
+          "size_bytes": 216636,
+          "compressed_bytes": 31750,
+          "sha256": "d6d80a7679b776a59c64b6df667443d64f531c14b78d7bf468f387519bd2b2eb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/figures/3.svg",
+          "role": "package_member",
+          "size_bytes": 214531,
+          "compressed_bytes": 31126,
+          "sha256": "952679b378161ccc81e633755f028a52a0704e1032fbc593a3f61da307739016",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/figures/1.svg",
+          "role": "package_member",
+          "size_bytes": 187818,
+          "compressed_bytes": 26025,
+          "sha256": "7313da3d8df1cb12330845bee4a249448163867576bf82014fab0fbeb7f8340b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/figures/6.svg",
+          "role": "package_member",
+          "size_bytes": 55860,
+          "compressed_bytes": 10827,
+          "sha256": "819a00f52a3411b708c642aa41ab04ea4162cfe839f6c0c946660f90162c48f7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/figures/4.svg",
+          "role": "package_member",
+          "size_bytes": 220131,
+          "compressed_bytes": 32237,
+          "sha256": "41a4bcf92b5626efb8903ab740c40e5cd5654470c8948609e50316a3d0728ce2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/correspondence.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 8116,
+          "compressed_bytes": 1085,
+          "sha256": "98a5760942bfa9df30c60f290d232aaa48e505f095b5554460aa3f4f42963006",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/draw.py",
+          "role": "program_source",
+          "size_bytes": 6325,
+          "compressed_bytes": 3205,
+          "sha256": "9b9fd0ce0a8769e8b03e0b9b3f54cd14a327fdc919a2eb9e613a8c6d55c0e7af",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/operators.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1613,
+          "compressed_bytes": 369,
+          "sha256": "19faf7c7e01176c51cb39db58ed651f44ca7bb0a097d7e86e20c1601f3fc23bc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/article.typ",
+          "role": "package_member",
+          "size_bytes": 60303,
+          "compressed_bytes": 17032,
+          "sha256": "9166bcd6feae0d7db4bf223aa8e8886cb35dfbe83b1257a34e3b5c2f86c5add6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/build.py",
+          "role": "program_source",
+          "size_bytes": 283,
+          "compressed_bytes": 178,
+          "sha256": "e333819172c50be58f09a42fb61a1fc12c9e2c1384cb463a22049c418ff9daf3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/verify.py",
+          "role": "program_source",
+          "size_bytes": 2369,
+          "compressed_bytes": 1113,
+          "sha256": "f61592427a7fa9408e27b3992b7341d45f4abb54d579cf6752186a9997fe8e8f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "imprimitivity-03/README.txt",
+          "role": "package_readme",
+          "size_bytes": 2151,
+          "compressed_bytes": 1006,
+          "sha256": "092dc05676653d2405f312be5554861321e1159b9f0fcfb852d6718b58dee01d",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

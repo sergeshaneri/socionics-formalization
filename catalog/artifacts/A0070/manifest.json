@@ -1,0 +1,140 @@
+{
+  "artifact_id": "A0070",
+  "artifact_title": "Архив: 8T9_orbitals_association_scheme_computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/8T9_orbitals_association_scheme_computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 8252,
+      "sha256": "e1f47ab4d40306839a07803a22cd1d14caebd271f088bc1a3ca872ad73a1aae6"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/8T9_orbitals_association_scheme_computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 12,
+      "uncompressed_bytes": 19028,
+      "members": [
+        {
+          "path": "8T9_orbitals_association_scheme.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 11653,
+          "compressed_bytes": 4162,
+          "sha256": "98df73c0e406929de07d0a99b9533d1cc162daad557bc8fb102331e4d129fbf7",
+          "same_bytes_as": [
+            "agent-researches/8T9_orbitals_association_scheme.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "adjacency_R0.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 128,
+          "compressed_bytes": 34,
+          "sha256": "ef81b2ce2b7bbe5065f97559d1ba06d943f2f4e7bf9c4f342c2335acf49c6d60",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "adjacency_R1.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 128,
+          "compressed_bytes": 26,
+          "sha256": "ba9d8c5f7685b36c8622832aba29499347cfb1bc4dbe0663688b9fbca72f4853",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "adjacency_R2.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 128,
+          "compressed_bytes": 36,
+          "sha256": "2f1890015caf0cb800021c713b68e46a4a5699ebe78ac86df8f687f942560bb0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "adjacency_R3.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 128,
+          "compressed_bytes": 38,
+          "sha256": "8b004a7792e91876b61aebbf648e1b88eb86fb24520d3c38b064339343888d1e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "adjacency_R4.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 128,
+          "compressed_bytes": 26,
+          "sha256": "78cb170a8a98aea74b244fe5b128125cb8afe5551f078131dd8f1003f8e2c71e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "adjacency_R5.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 128,
+          "compressed_bytes": 40,
+          "sha256": "7c31768473a64dba06641ca8533de6c388ee6ea3024edd813bfaf11597011872",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "block_systems.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 302,
+          "compressed_bytes": 142,
+          "sha256": "96f3666ac7514088bb8fd26dc4982aa1174cdc48d0c79939d5b0aeafd18545b3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "compute_8T9_orbitals.py",
+          "role": "program_source",
+          "size_bytes": 3802,
+          "compressed_bytes": 1676,
+          "sha256": "ce34647d65e84ecd8daf276cf0ff6257fbf78ec2c40fbd2039eaffed7bbfb014",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "fusion_schemes.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 536,
+          "compressed_bytes": 161,
+          "sha256": "8c60b5bff78afc4a5d726203538aa548b7a464d02dc3ef14866e757c2648af46",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "intersection_numbers.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1134,
+          "compressed_bytes": 177,
+          "sha256": "70bb3f9ccafabb47fb4aedb91371f9c302b6ead027bb7d883fe61d52d0cc13d4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "orbitals.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 833,
+          "compressed_bytes": 350,
+          "sha256": "7256f923ac1f714eac9397ce7595a7a65f052cc145c47f44b75c75efb98cee17",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

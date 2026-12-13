@@ -137,6 +137,7 @@
           "compressed_bytes": 1314,
           "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
           "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
             "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
             "sources/primary/markdown таблицы.md"
           ],
@@ -291,7 +292,8 @@
           "sha256": "37fe6fd18c7c79f096b3234cda0c111ffcc19cfdd6731bf1c162064a338e6019",
           "same_bytes_as": [
             "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/04-4-svezhak.md",
-            "agent-researches/tencer-minaev-audit/sources/.codex-upload-1bc2daef8ed94733a6ce54683fef1532"
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-1bc2daef8ed94733a6ce54683fef1532",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/4-svezhak.md"
           ],
           "safe_path": true
         },
@@ -303,6 +305,7 @@
           "sha256": "5ab9ffda5bb417b42eab4e41128ae918ae5400041c7a66751131e0181b975ebf",
           "same_bytes_as": [
             "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/05-oktohotomii.md",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md",
             "sources/primary/oktohotomii.md"
           ],
           "safe_path": true
@@ -355,6 +358,7 @@
           "same_bytes_as": [
             "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
             "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
             "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
           ],
           "safe_path": true
@@ -366,6 +370,7 @@
           "compressed_bytes": 1314,
           "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
           "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
             "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
             "sources/primary/markdown таблицы.md"
           ],

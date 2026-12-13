@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0192",
+  "artifact_title": "Аксиоматическое восстановление соционической структуры",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-axiomatic-reconstruction.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 26425,
+      "sha256": "cf67016b8f936973969449721c5bda099fa9dbafaf96adf6ad68efd23a30d771"
+    }
+  ],
+  "archives": []
+}

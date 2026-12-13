@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0071",
+  "artifact_title": "PDF: 94B5B98182B2B88F_E8_BE82B2B582_9CB8BDB0B5B283",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/94B5B98182B2B88F_E8_BE82B2B582_9CB8BDB0B5B283.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 472954,
+      "sha256": "67f8e4e41c5a81be30318ff6be1ed297d051a86581f6996108e6da61ecf5ed1b"
+    }
+  ],
+  "archives": []
+}

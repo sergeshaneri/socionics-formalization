@@ -1,6 +1,6 @@
 {
-  "catalogued_on": "2026-10-02",
-  "stage": "inventory_complete_with_documented_gaps",
+  "catalogued_on": "2026-12-13",
+  "stage": "inventory_expanded_with_documented_gaps",
   "scope_roots": [
     "agent-researches",
     "audits",
@@ -12,16 +12,17 @@
   ],
   "scope_note": "Repository-relative inventory; primary author sources are recorded separately. .git, local handoff files, and unrelated active working areas are outside scope.",
   "totals": {
-    "physical_files": 337,
-    "cataloged_source_files": 306,
+    "physical_files": 513,
+    "cataloged_source_files": 484,
     "source_records": 27,
-    "excluded_files": 3,
+    "excluded_files": 1,
     "administrative_files": 1,
     "pending_files": 0,
-    "artifacts_with_cards": 52,
+    "artifacts_with_cards": 226,
     "expected_artifact_records": 7,
-    "promised_packages_absent": 1,
-    "promised_packages_partial_or_unverified": 3,
+    "expected_packages_found": 2,
+    "promised_packages_absent": 0,
+    "promised_packages_partial_or_unverified": 2,
     "external_reproduction_input_gaps": 1,
     "incomplete_packages_by_manifest": 2
   },
@@ -30,7 +31,7 @@
       "id": "M0001",
       "owner_artifact_id": "A0010",
       "kind": "promised_computational_package",
-      "status": "partial_candidate",
+      "status": "resolved_found",
       "expected_members": [
         "inputs/project_tables.md",
         "inputs/models.txt",
@@ -55,16 +56,10 @@
         "SHA256SUMS.txt"
       ],
       "observed_members": [
+        "inputs/project_tables.md",
         "inputs/models.txt",
         "inputs/systems.json",
         "code/reproduce.py",
-        "results/checks.json",
-        "results/run.log",
-        "README.md",
-        "SHA256SUMS.txt"
-      ],
-      "missing_members": [
-        "inputs/project_tables.md",
         "results/all_30_affine_structures.json",
         "results/compatible_4_structures.json",
         "results/affine_coefficients.csv",
@@ -74,22 +69,28 @@
         "results/system_invariant_profiles.json",
         "results/partition_stabilizers.json",
         "AFFINE_TRAITS_AND_NEW_SYSTEMS.md",
+        "results/checks.json",
+        "results/run.log",
         "code/build_report.py",
         "code/report_template.md",
         "code/probe_affine.py",
-        "results/affine_probe.json"
+        "results/affine_probe.json",
+        "README.md",
+        "SHA256SUMS.txt",
+        "В архиве сохранена побайтовая копия отдельного отчёта."
       ],
+      "missing_members": [],
       "candidate_artifact_ids": [
-        "A0011"
+        "A0108"
       ],
-      "basis": "В A0010, §18, перечислены ожидаемые файлы пакета; A0011 — единственный тематически близкий ZIP, проверенный по точным относительным путям членов.",
-      "notes": "A0011 содержит 7 из 21 заявленного пути. Внутренний REPORT.md побайтно совпадает с A0012, а не с A0010; связь выпусков не установлена."
+      "basis": "Сверены все конкретные имена, перечисленные в ожидании; SHA-256 копии отчёта внутри архива совпадает с отдельным отчётом.",
+      "notes": "Пакет найден в дополнении 13 декабря. Проверка CRC и состав доступны в манифесте карточки. Независимый повтор расчётов не выполнялся."
     },
     {
       "id": "M0002",
       "owner_artifact_id": "A0047",
       "kind": "promised_computational_package",
-      "status": "partial_unverified",
+      "status": "partial_candidate",
       "expected_members": [
         "catalogue.md",
         "catalogue.json",
@@ -100,27 +101,28 @@
         "копия формального отчёта внутри пакета"
       ],
       "observed_members": [
-        "agent-researches/catalogue.md"
-      ],
-      "missing_members": [
-        "catalogue.json",
+        "catalogue.md",
         "inputs.json",
         "audit.py",
         "statistics.json",
         "README.md",
-        "копия отчёта внутри пакета (отдельно не проверена)"
+        "formal-description.md: побайтовая копия отчёта A0047"
+      ],
+      "missing_members": [
+        "catalogue.json"
       ],
       "candidate_artifact_ids": [
-        "A0044"
+        "A0044",
+        "A0184"
       ],
-      "basis": "A0047, §13, перечисляет состав пакета; A0044 — отдельный читаемый каталог с теми же заявленными числами классов.",
-      "notes": "Совпадающий архив или распакованный выпуск не найден. A0044 — возможный сопровождающий результат, но принадлежность пакету и побайтное совпадение не установлены."
+      "basis": "В восстановленном пакете A0184 обнаружены пять из шести конкретно названных файлов и побайтовая копия отчёта под именем formal-description.md.",
+      "notes": "Восстановленный пакет имеет прямую связь с отчётом, но не содержит catalogue.json. Оригинальный архив и восстановление необходимо различать."
     },
     {
       "id": "M0003",
       "owner_artifact_id": "A0050",
       "kind": "promised_computational_package",
-      "status": "absent_in_scope",
+      "status": "resolved_found",
       "expected_members": [
         "inputs.json",
         "catalogue.json",
@@ -130,19 +132,22 @@
         "README.md",
         "source-conflict-semantics.png"
       ],
-      "observed_members": [],
-      "missing_members": [
+      "observed_members": [
         "inputs.json",
         "catalogue.json",
         "audit.py",
         "build_report.py",
         "statistics.json",
         "README.md",
-        "source-conflict-semantics.png"
+        "source-conflict-semantics.png",
+        "В архиве сохранена побайтовая копия отдельного отчёта."
       ],
-      "candidate_artifact_ids": [],
-      "basis": "A0050, §9.1, перечисляет файлы вычислительного приложения.",
-      "notes": "В выбранном охвате не найден соответствующий архив или распакованный пакет. Одноимённые файлы в других выпусках не отнесены к этому пакету."
+      "missing_members": [],
+      "candidate_artifact_ids": [
+        "A0100"
+      ],
+      "basis": "Сверены все конкретные имена, перечисленные в ожидании; SHA-256 копии отчёта внутри архива совпадает с отдельным отчётом.",
+      "notes": "Пакет найден в дополнении 13 декабря. Проверка CRC и состав доступны в манифесте карточки. Независимый повтор расчётов не выполнялся."
     },
     {
       "id": "M0004",
@@ -158,17 +163,23 @@
         "результаты для 140 тетрад",
         "отчёт и PDF"
       ],
-      "observed_members": [],
-      "missing_members": [
-        "архив и README соответствующего выпуска",
+      "observed_members": [
+        "README.md",
         "src/analyze.py",
-        "манифест пакета и полные результаты"
+        "src/report.py",
+        "таблицы data/",
+        "результаты по подгруппам и тетрахотомиям",
+        "отчёт и PDF в архиве A0118"
+      ],
+      "missing_members": [
+        "побайтовое совпадение архивной и опубликованной редакций отчёта не установлено"
       ],
       "candidate_artifact_ids": [
-        "A0034"
+        "A0034",
+        "A0118"
       ],
-      "basis": "A0030, §10, приводит команды и описывает содержимое архива, но не указывает имя или путь архива.",
-      "notes": "A0034 — пакет от 25 сентября о ядрах орбит с исходными данными по подгруппам и src/report.py. В нём другой отчёт и src/analyze_kernels.py вместо src/analyze.py; он не считается обещанным пакетом A0030."
+      "basis": "A0118 содержит заявленные имена программ и тематически соответствующие результаты; Markdown внутри архива отличается от опубликованного A0030 по SHA-256.",
+      "notes": "Пакет найден, но связь двух редакций отчёта требует содержательной сверки. A0034 сохранён как ранее обнаруженный тематический кандидат."
     },
     {
       "id": "M0005",
@@ -418,7 +429,8 @@
         "A0007"
       ],
       "identical_copy_paths": [
-        "agent-researches/tencer-minaev-audit/sources/.codex-upload-1bc2daef8ed94733a6ce54683fef1532"
+        "agent-researches/tencer-minaev-audit/sources/.codex-upload-1bc2daef8ed94733a6ce54683fef1532",
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/4-svezhak.md"
       ],
       "record_type": "artifact_file",
       "catalog_status": "cataloged"
@@ -431,6 +443,7 @@
         "A0007"
       ],
       "identical_copy_paths": [
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md",
         "sources/primary/oktohotomii.md"
       ],
       "record_type": "artifact_file",
@@ -487,6 +500,7 @@
       ],
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
         "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
       ],
       "record_type": "artifact_file",
@@ -667,6 +681,7 @@
       ],
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
         "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
       ],
       "record_type": "artifact_file",
@@ -3319,6 +3334,243 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "agent-researches/2026-09-29_finalnyj_instrumentarij_formalizacii_invariantov.md",
+      "size_bytes": 50541,
+      "sha256": "83bfef588f2182f2b97b5e757ca5482746b6c8f8692a3de2c58c2856fdae121d",
+      "artifact_ids": [
+        "A0053"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-09-30-pc-rz-additional-tacts.md",
+      "size_bytes": 4941,
+      "sha256": "6012739ce225be2c423c9e2f68ad1992d18586cdbdbcce590168d1f032b1c505",
+      "artifact_ids": [
+        "A0054"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-09-30_audit_formalizacii_reinin_model_A.md",
+      "size_bytes": 63216,
+      "sha256": "bd3080023fd28ca562833e77e40f9f45571083593c973887acfe80c28c302bb9",
+      "artifact_ids": [
+        "A0055"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-09-30_reinin_model_A_audit_python.zip",
+      "size_bytes": 166159,
+      "sha256": "b176b43d807e2586b6fe7d06542e8be6152ee18d8d46531504dfeeb7c597294c",
+      "artifact_ids": [
+        "A0056"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-01_8T9-four-corefree-actions.md",
+      "size_bytes": 39809,
+      "sha256": "eba050c0bf399d5c0989317c3b594f0b1446b8d6f52bafdf9707c4ed554b474a",
+      "artifact_ids": [
+        "A0057"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-01_8T9-four-corefree-actions.zip",
+      "size_bytes": 32016,
+      "sha256": "6037efd44f2d0ea41577d65ef5c14b6c2c8476dd8dc67bb5255dc3b04753e5c8",
+      "artifact_ids": [
+        "A0058"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-01_8T9-permutation-passport.md",
+      "size_bytes": 41348,
+      "sha256": "bc7b7629f9d491a5b44136e6936655d6802190ef6c2424b2de0068e87d3c805f",
+      "artifact_ids": [
+        "A0059"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-01_8T9-permutation-passport.pdf",
+      "size_bytes": 652381,
+      "sha256": "471c74ed58cb016c02b5adb5b5fbb6bbce28f139aa10ed610863abcf63e82085",
+      "artifact_ids": [
+        "A0060"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-01_8T9-permutation-passport.zip",
+      "size_bytes": 1150878,
+      "sha256": "d11d91f89f74a072aafde8709e0904e9d730cc6d61fa0378ace9f587a1d05aa1",
+      "artifact_ids": [
+        "A0061"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-02_hadamard-layouts-computations.zip",
+      "size_bytes": 19784,
+      "sha256": "dd77c0914eda298b61cbe0cdd4378d90e89dcaee9f3fc98cad6ce93c42fd85d4",
+      "artifact_ids": [
+        "A0062"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-02_hadamard-superego-process-layouts.md",
+      "size_bytes": 26407,
+      "sha256": "65b286816199586298cf795459fb108c03d3dd7695fd84904ef510dd72dddb83",
+      "artifact_ids": [
+        "A0063"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-02_superego-cocycle-computations.zip",
+      "size_bytes": 2949131,
+      "sha256": "8a2ff4a3e0a963e8794b52a61fb12d7e00ce0478abf5c19dbc3ac7b5e577e6df",
+      "artifact_ids": [
+        "A0064"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-02_superego-cocycle-process-result (1).md",
+      "size_bytes": 55505,
+      "sha256": "d1e8fd01c60b33a235a07100f751ade5fbc0a04a689d33204b849cf0bb2247f0",
+      "artifact_ids": [
+        "A0065"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-10-02_superego-cocycle-process-result.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-02_superego-cocycle-process-result.md",
+      "size_bytes": 55505,
+      "sha256": "d1e8fd01c60b33a235a07100f751ade5fbc0a04a689d33204b849cf0bb2247f0",
+      "artifact_ids": [
+        "A0066"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-10-02_superego-cocycle-process-result (1).md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-27_harmonic_analysis_socionics.pdf",
+      "size_bytes": 114253,
+      "sha256": "0651873ab564aab8e7a0e23f6aff54a01ee145b11daa691f9e9cd0c6051e803a",
+      "artifact_ids": [
+        "A0067"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/2026-10-27_harmonic_analysis_socionics.zip",
+      "size_bytes": 89541,
+      "sha256": "74b43cff7c357f1c803b47a081dd36eb359a21fad9161d6861c4d8856a5f8dcb",
+      "artifact_ids": [
+        "A0068"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/8T9_orbitals_association_scheme.md",
+      "size_bytes": 11653,
+      "sha256": "98df73c0e406929de07d0a99b9533d1cc162daad557bc8fb102331e4d129fbf7",
+      "artifact_ids": [
+        "A0069"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/8T9_orbitals_association_scheme_computations.zip",
+      "size_bytes": 8252,
+      "sha256": "e1f47ab4d40306839a07803a22cd1d14caebd271f088bc1a3ca872ad73a1aae6",
+      "artifact_ids": [
+        "A0070"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/94B5B98182B2B88F_E8_BE82B2B582_9CB8BDB0B5B283.pdf",
+      "size_bytes": 472954,
+      "sha256": "67f8e4e41c5a81be30318ff6be1ed297d051a86581f6996108e6da61ecf5ed1b",
+      "artifact_ids": [
+        "A0071"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/Действия_E8_ответ_Минаеву.pdf"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/A Rigorous Algebraic Model of ARP Formula Multiplication and the Emergence of the Пц_Рз Cycle.pdf",
+      "size_bytes": 533933,
+      "sha256": "345f63398fada12e632d1fb748d0302069e2a49612faabff4efcd26e40287a5b",
+      "artifact_ids": [
+        "A0072"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Cullinane’s Finite-Geometry Program and Its Relevance to Algebraic Socionics.pdf",
+      "size_bytes": 421323,
+      "sha256": "cbc6158795a9738d8d8a5380e0e5c7adda936c6a7b711e2471d7b80413d9ba5a",
+      "artifact_ids": [
+        "A0078"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "agent-researches/FORMALIZATION research",
       "size_bytes": 9953,
       "sha256": "f75f84f4196dc7ef5682a70696524ad08c3af36381a5298ee63066693e2caa5c",
@@ -3347,11 +3599,55 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "agent-researches/arp4-proverka-i-ispravleniya.zip",
+      "size_bytes": 31522,
+      "sha256": "3279fbac7113696efc15822f144035d876674c8473582e3301681ea56fb4a1fc",
+      "artifact_ids": [
+        "A0073"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/arp_tables_with_captions.zip",
+      "size_bytes": 1571726,
+      "sha256": "04610812e1ee3b4fab07d3056b34fc9aa0132be90b79be6bedba87ee79edb9e7",
+      "artifact_ids": [
+        "A0074"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/audit_reinin_2026-11-03.pdf",
+      "size_bytes": 383998,
+      "sha256": "df46b06648b2f01a2bf20e05e40543c9a9506efcd41aa9379ee0b7f540d5cada",
+      "artifact_ids": [
+        "A0075"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "agent-researches/catalogue.md",
       "size_bytes": 44707,
       "sha256": "062e77004a8c3858a5fe5e4b98995879baeeaacd38700c869e77714c625969bb",
       "artifact_ids": [
         "A0044"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/chernovik-logicheskaya-formalizatsiya-arp-ispravleno.md",
+      "size_bytes": 48185,
+      "sha256": "9090ef8d9143de4eac10f0879840f4ab3f20ba6e0c12dc2f65ec930731372ed3",
+      "artifact_ids": [
+        "A0076"
       ],
       "identical_copy_paths": [],
       "record_type": "artifact_file",
@@ -3369,11 +3665,55 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "agent-researches/cullinane site research.md",
+      "size_bytes": 32500,
+      "sha256": "7fcd51942951b1fddc60bf78aa315d1a668f2bf4b14c738d323d597dd9d7ef30",
+      "artifact_ids": [
+        "A0077"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/equivariant process result 26-10-04.md",
+      "size_bytes": 66634,
+      "sha256": "b6c9d9007dee26cbb5d116049f49aba2717caa6b0f4c8a03e8b6a332bcaea080",
+      "artifact_ids": [
+        "A0079"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "agent-researches/formalizaciya-sistemy-gulenko-nyumana.md",
       "size_bytes": 19885,
       "sha256": "6741da69bae596efd60ae98f72693315d63728ad62a7c2b902c9232b40543c87",
       "artifact_ids": [
         "A0046"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/function-signs-formal-analysis.zip",
+      "size_bytes": 6396,
+      "sha256": "1f6b873ed058100e19fcbbe0ec09ef62a23af638c9e0b39a46d9d0bfb9548fa9",
+      "artifact_ids": [
+        "A0080"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/instrument_matrix.html",
+      "size_bytes": 133168,
+      "sha256": "a19705818cbcb6742c05cc10c7dc210fc486fccf687de26aeb8719c6678052d8",
+      "artifact_ids": [
+        "A0081"
       ],
       "identical_copy_paths": [],
       "record_type": "artifact_file",
@@ -3391,6 +3731,50 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "agent-researches/manifest.csv",
+      "size_bytes": 26487,
+      "sha256": "ee35fc0c193f47b10711fde7518e610c3452977935b50bf1c136d2341fc01555",
+      "artifact_ids": [
+        "A0082"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/pc-rz-additional-tacts.zip",
+      "size_bytes": 4860,
+      "sha256": "37511cd0ec9da1c2f3d10d908cc18d35d2352f9a5b5c0e54eb2b37e96f277822",
+      "artifact_ids": [
+        "A0084"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/proverka-formul-4-pokoleniya.md",
+      "size_bytes": 8227,
+      "sha256": "9005c5c94207952b55c1287ff50e4e5c6dc993326fc10e1beafd8ce4ec06b260",
+      "artifact_ids": [
+        "A0085"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/reinin_audit_reproducible.zip",
+      "size_bytes": 12896266,
+      "sha256": "1f3759cc80e2d834121674cd44365f2057711dd6d2c275582147604f0a720f31",
+      "artifact_ids": [
+        "A0086"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "agent-researches/repair_zip.py",
       "size_bytes": 341,
       "sha256": "f30a85ae01ef6650d7e668e4c45168d61b673f083a6cdc140d530a2a7ad6c297",
@@ -3399,6 +3783,72 @@
       "record_type": "excluded",
       "catalog_status": "excluded",
       "exclusion_reason": "small archive-repair utility; operational tool rather than independent research artifact"
+    },
+    {
+      "path": "agent-researches/socio_class_invariants_verification.zip",
+      "size_bytes": 3185,
+      "sha256": "3804e4140885e37e22fca747bc4995c285c6470c1b815edc53553dc2806a629a",
+      "artifact_ids": [
+        "A0087"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/socion-affine-checks.zip",
+      "size_bytes": 12929,
+      "sha256": "a19fe5235bad24da04c5a8344e11f30a3b5d4f4d017adc4a3941acc42260ee02",
+      "artifact_ids": [
+        "A0088"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/socion-affine.md",
+      "size_bytes": 12927,
+      "sha256": "9af1e23adb13a10438cdc1c4231aa30e1ac7a32182ff956f99b9c7b10fea6f30",
+      "artifact_ids": [
+        "A0089"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/socion-braces.md",
+      "size_bytes": 48133,
+      "sha256": "7b6282f855e23ebe9d27b5ba3b8e7d0030f61cf216510fac665b8b896a06ca9a",
+      "artifact_ids": [
+        "A0090"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/socion-braces.zip",
+      "size_bytes": 6525966,
+      "sha256": "d4529c6d38c3c233fb08fe979b96f794fd21bc9aa5a3eafb898e34a4aefc729c",
+      "artifact_ids": [
+        "A0091"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/socion-research.zip",
+      "size_bytes": 6560948,
+      "sha256": "7c545909b642f3ea468426454e396ea7781205ec9c36a86e887171c2343c9f75",
+      "artifact_ids": [
+        "A0092"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
     },
     {
       "path": "agent-researches/sootvetstvie-35-tetrahotoimij-reinina-tencera-minaeva.md",
@@ -3628,7 +4078,8 @@
         "A0006"
       ],
       "identical_copy_paths": [
-        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/04-4-svezhak.md"
+        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/04-4-svezhak.md",
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/4-svezhak.md"
       ],
       "record_type": "artifact_file",
       "catalog_status": "cataloged"
@@ -3654,6 +4105,1499 @@
       "sha256": "66b2d28dab9d65914014c9b59dfc7ba80c43b7ac277e04b6f83cfde5d1f486cc",
       "artifact_ids": [
         "A0049"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/torus_minaiev_reinin_analysis.md",
+      "size_bytes": 52431,
+      "sha256": "a4d7e41172cc22355357e403ba01eb641b549799c8e8ec8b68424504e9185724",
+      "artifact_ids": [
+        "A0093"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/torus_minaiev_reinin_extended_analysis.md",
+      "size_bytes": 98961,
+      "sha256": "85a3917a3d0fdc5b25df169d319e3732edf3f99fd03921245474b337d0caf8c5",
+      "artifact_ids": [
+        "A0094"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/torus_minaiev_reinin_extended_reproducibility.zip",
+      "size_bytes": 3769415,
+      "sha256": "45c93cf4ec1ec6c9b9e510add28b3be1b16dfc246575f3d212068cd796d48b42",
+      "artifact_ids": [
+        "A0095"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/torus_minaiev_reinin_reproducibility.zip",
+      "size_bytes": 2056188,
+      "sha256": "5055cc6823dcb78383f10cf71c464c3aab1b495c409e2fb60e8bd352ea0c3fd3",
+      "artifact_ids": [
+        "A0096"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/translations.md",
+      "size_bytes": 14125,
+      "sha256": "1db16cacd65e5c111019ff46de04f429c94d49e2bb053cca632947f0f541d4df",
+      "artifact_ids": [
+        "A0097"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/translations.zip",
+      "size_bytes": 5132,
+      "sha256": "411d1095f25eeebc9b60adeca56c5a6ac23035d2b038803b48dae1b6564cb903",
+      "artifact_ids": [
+        "A0098"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/transporter_categories_model_A.pdf",
+      "size_bytes": 145654,
+      "sha256": "9acdfacf4e4dcb78e8170a39edf6a840d037043fb1b0dc876e553aa2991e3143",
+      "artifact_ids": [
+        "A0099"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06-octochotomies-audit.zip",
+      "size_bytes": 4750222,
+      "sha256": "119a914dbacf58d5df4155e586f85108ab37c633725bf9b8ed03fffee97a8490",
+      "artifact_ids": [
+        "A0100"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06-octochotomies.pdf",
+      "size_bytes": 220706,
+      "sha256": "b7427cd9bcc7e8cc55255f400f3a3e14b9296f5df7dab8d05f1701836e5bf9c5",
+      "artifact_ids": [
+        "A0101"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06_35-tetrahotoimij_GN_TM_proverka.md",
+      "size_bytes": 31195,
+      "sha256": "053288fa9abdf406d702d438cd2f5f38af8303c2109760a275b2a41a27bd3088",
+      "artifact_ids": [
+        "A0102"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06_35-tetrahotoimij_GN_TM_proverka.pdf",
+      "size_bytes": 79067,
+      "sha256": "25eeba50ca50c4c51109cc5e7c179ac66b65f3b3957479388d0b63e6b2617523",
+      "artifact_ids": [
+        "A0103"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06_korrekciya-nalnost_minimalnye-invarianty.pdf",
+      "size_bytes": 55471,
+      "sha256": "9645779613b47ea62c1f3e1edc7645875cdb44df78dd8af160052e9ef476507b",
+      "artifact_ids": [
+        "A0104"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06_nalnost_polnyj-perechen-novyh-formul.pdf",
+      "size_bytes": 68269,
+      "sha256": "6131635471cde05a612af3c41da4911b822a9125f8e3e6132a40bee027fce07e",
+      "artifact_ids": [
+        "A0105"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-07_formalizaciya_invariantov_Reinin_Tencer-Minaev_Model_A.md",
+      "size_bytes": 73650,
+      "sha256": "a1b1df2ea45b5d66ea498130af60276bfb681b1c9f819c0a645cb90f4e86f9b8",
+      "artifact_ids": [
+        "A0106"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-08_model-a_2-cocycle.pdf",
+      "size_bytes": 206862,
+      "sha256": "4e5ffb0333560822505197f62644dba50c82950f937125b370037b7cc49cff6c",
+      "artifact_ids": [
+        "A0107"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-08_model-a_systems_interpretation_computations.zip",
+      "size_bytes": 182397,
+      "sha256": "383909300e44089690a516612ed5b07cf83b15a35e2b45d1a40f7d67189afe73",
+      "artifact_ids": [
+        "A0108"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-09_joint-invariants_minimal-formulas.md",
+      "size_bytes": 48568,
+      "sha256": "97483e20a323fd39d56c5f3f856c1ee077f7e3586c0de668f3b72fbe9c6ab56d",
+      "artifact_ids": [
+        "A0109"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-09_joint-invariants_minimal-formulas_computations.zip",
+      "size_bytes": 2835651,
+      "sha256": "2f287aaf9f2827c15c06cba5624c8ba5c66e261d99e1b5e2ca712b2dd9f3e3b3",
+      "artifact_ids": [
+        "A0110"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-14-teoriya-spleteniya-computations.zip",
+      "size_bytes": 118656,
+      "sha256": "5935713a335c25926e01c526c3a0b7e71e9c050717bef2c478eada86847a3d27",
+      "artifact_ids": [
+        "A0111"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-15-dual-tetrachotomies-computations.zip",
+      "size_bytes": 266326,
+      "sha256": "0deb30bce1daa3bd9e5f896202286310489fce603ee25837326063a01248b9c7",
+      "artifact_ids": [
+        "A0112"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-18_temperament_blocks_report.md",
+      "size_bytes": 13402,
+      "sha256": "e72580744d425f54be4f10e265f00fbee44ffba847455029b7426d608390ada0",
+      "artifact_ids": [
+        "A0113"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-18_temperament_blocks_research_bundle.zip",
+      "size_bytes": 7719,
+      "sha256": "7afd87a27786f9d690e18b0a595ae806f633386277d32e47089261099d18842a",
+      "artifact_ids": [
+        "A0114"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-19_visual_group_theory_socionics_bundle.zip",
+      "size_bytes": 19074,
+      "sha256": "e877c6f1d25c02686c9b4b0698e8ffc184c03ed1f5fe46afd959d0ee37b82ba2",
+      "artifact_ids": [
+        "A0115"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-19_visual_group_theory_socionics_report.md",
+      "size_bytes": 23147,
+      "sha256": "5a927558a87bafabb04e007df94417921c51875f5bc31f6eabbc1bdf9e26c5ef",
+      "artifact_ids": [
+        "A0116"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-24-d8xc2-actions.zip",
+      "size_bytes": 2910691,
+      "sha256": "3bbae697923d26e09aa91e17f1aacd7d8f408d2d9ad0541d973f2908a370e3fc",
+      "artifact_ids": [
+        "A0117"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-24-subgroup-actions.zip",
+      "size_bytes": 134958,
+      "sha256": "e87a3e923da954232c5c6d637a5f792edcb1298234bba41c282eab733b5eb877",
+      "artifact_ids": [
+        "A0118"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-28-classification-status.md",
+      "size_bytes": 16245,
+      "sha256": "abf30f7596fe258781259c69c8c37474873456cf94bb64e929f49e04850fc0e9",
+      "artifact_ids": [
+        "A0119"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-28-classification-status.zip",
+      "size_bytes": 70725,
+      "sha256": "4757d45647bc9c5ea3ccf9a61735d1000937c297919395b473099e88ce1646de",
+      "artifact_ids": [
+        "A0120"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-07-block-systems-degree16.md",
+      "size_bytes": 15927,
+      "sha256": "cab5a6b405db3f95b15a28ca1ea08249af0bb2328234824814200c20ad28e063",
+      "artifact_ids": [
+        "A0121"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-23_mathematical-socionics-review.md",
+      "size_bytes": 23302,
+      "sha256": "6fbf4f2b9ae947b36fb87c005a7124852360f8929ab15e85d500e692194a6ad8",
+      "artifact_ids": [
+        "A0122"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-23_mathematical-socionics-verification.zip",
+      "size_bytes": 6998,
+      "sha256": "734d733e874f6b53c668a881792bf10c9b492a9c0e6715b75e64c95598b5ebea",
+      "artifact_ids": [
+        "A0123"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-30_mathematical-socionics-review.md",
+      "size_bytes": 24452,
+      "sha256": "c581cb8bf41eb3559d749a2309e741682a2cff79217e66e2259fcdac84551e62",
+      "artifact_ids": [
+        "A0124"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-30_mathematical-socionics-verification.zip",
+      "size_bytes": 20543,
+      "sha256": "27ccbb2a59e4c37400a201d5ecaa9cf2ef5fc1c8846453326cd6feadc7d9d051",
+      "artifact_ids": [
+        "A0125"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_ai-content-learning.md",
+      "size_bytes": 5384,
+      "sha256": "98aa01c12c5c5084141b62646b76d52281714b9042d01d3afc591e483c1b7cca",
+      "artifact_ids": [
+        "A0126"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_ai-mbti-socionics.md",
+      "size_bytes": 4046,
+      "sha256": "5a0148387c224b433d11c5d1bde05748d4ab49d239fc9b35d170427cf2a50142",
+      "artifact_ids": [
+        "A0127"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_ai-psychology.md",
+      "size_bytes": 3893,
+      "sha256": "3bb68b18c56ef53d674de1824e82ba7ff7e0a2d99c8e46dc90e1cddcacfee5d2",
+      "artifact_ids": [
+        "A0128"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_fractal-psychology-dynamics.md",
+      "size_bytes": 5005,
+      "sha256": "b7937d0700b144e27033aaaf55feaea860237491f88c6059aa610f276572fea3",
+      "artifact_ids": [
+        "A0129"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_jungian-archetypes.md",
+      "size_bytes": 4408,
+      "sha256": "4d796f6ef85dd2e3a2837cce6b6a2e6eb47fc17bfadf0256ce669db01a39b1d9",
+      "artifact_ids": [
+        "A0130"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_mathematical-socionics-review.md",
+      "size_bytes": 34928,
+      "sha256": "13cbcd5d13618dad246d7f41131030a1a3fce1544020932fc2de51810a7b0e67",
+      "artifact_ids": [
+        "A0131"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_mathematical-socionics-verification.zip",
+      "size_bytes": 14841,
+      "sha256": "2199d97b41da3c9c95d29d62d630150bd189075d61ea0e88e7e429f264669cf5",
+      "artifact_ids": [
+        "A0132"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_permutation-groups-invariants.md",
+      "size_bytes": 4008,
+      "sha256": "a4afa9779503c23c59028784652dccbc8b6313f760889e1b834336b9108239e8",
+      "artifact_ids": [
+        "A0133"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_philosophy-science-epistemology.md",
+      "size_bytes": 4235,
+      "sha256": "37cb4e496008eac17c58cf84d1971e60b4c8218d092f90f7910714c5f22496e2",
+      "artifact_ids": [
+        "A0134"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_semantics-semiotics-socionics.md",
+      "size_bytes": 5420,
+      "sha256": "4da21ff46c33408cad78a72c1908a2c5cf426b21cc4604f5627017c2681a448c",
+      "artifact_ids": [
+        "A0135"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_ai-content-learning.md",
+      "size_bytes": 21589,
+      "sha256": "4c2b1a01a60635820277173a7f6e3e4218bcde4f0f7e31b740c537158ff299c7",
+      "artifact_ids": [
+        "A0136"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_ai-mbti-socionics.md",
+      "size_bytes": 14123,
+      "sha256": "065fedd567a189ada1407efc2e2a9b92a4e5b6f21a1bcbdc65a35b94b4bf0a10",
+      "artifact_ids": [
+        "A0137"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_ai-psychology.md",
+      "size_bytes": 15750,
+      "sha256": "08015efbcd048c8614361f036e6be7ccd72ce3df77f5ff158f3af5e5e3931218",
+      "artifact_ids": [
+        "A0138"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_fractal-psychology-dynamics.md",
+      "size_bytes": 15928,
+      "sha256": "8d9fecad84c8c4de604ba4865713ed666d1ad3432a59f0d7a41e7d33da0ccb16",
+      "artifact_ids": [
+        "A0139"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_jungian-archetypes.md",
+      "size_bytes": 17140,
+      "sha256": "aeeb3c533b7b82a3b3288b1e5d38c079bbe4ececc48d9aaf92647b475f363607",
+      "artifact_ids": [
+        "A0140"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_mathematical-socionics-review.md",
+      "size_bytes": 24728,
+      "sha256": "2c1a34b5f103a0c7db56ab21724469071d42867f61dc66f1ba88b025cdaa6ee1",
+      "artifact_ids": [
+        "A0141"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_mathematical-socionics-verification.zip",
+      "size_bytes": 9995,
+      "sha256": "0a202027624f36c81f9f8ede31045d35ac8a93ce6a52a8de821d9b3d4b7cf12b",
+      "artifact_ids": [
+        "A0142"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_permutation-groups-invariants.md",
+      "size_bytes": 17604,
+      "sha256": "f29fc99464175236838d40443a8a014f098cb970be07c430d52904ab17c3d722",
+      "artifact_ids": [
+        "A0143"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_philosophy-science-epistemology.md",
+      "size_bytes": 17819,
+      "sha256": "ef11a51e50ebc023eacc32853f92a19a5034563f38b63db0681054266daa5568",
+      "artifact_ids": [
+        "A0144"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-20_semantics-semiotics-socionics.md",
+      "size_bytes": 15095,
+      "sha256": "806fe7f519ff781d9b8c32cdb12d2c26546e5d91d00e1e6ca51358f81c39cc6b",
+      "artifact_ids": [
+        "A0145"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-27_fractal-psychology-dynamics.md",
+      "size_bytes": 22456,
+      "sha256": "381d9961e7b8218517b91b76c215d85a47bef18991455c4c3c12e4363391cb62",
+      "artifact_ids": [
+        "A0146"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-27_jungian-archetypes.md",
+      "size_bytes": 23794,
+      "sha256": "1d70707ad422798c8ac299e9795f937a8588043ba83804d906cd797c4c2d123f",
+      "artifact_ids": [
+        "A0147"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-27_mathematical-socionics-review.md",
+      "size_bytes": 25514,
+      "sha256": "2ce423a1f1ff665de61d5d0dde49c92f372a6aa8d99a1c036640d1a192890224",
+      "artifact_ids": [
+        "A0148"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-27_mathematical-socionics-verification.zip",
+      "size_bytes": 8812,
+      "sha256": "3709439046c3a158995fe74d96b4a2293a7d5d9b0a5200aca96823600bc3e9a1",
+      "artifact_ids": [
+        "A0149"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_ai-content-learning.md",
+      "size_bytes": 23276,
+      "sha256": "fe090cc654e804ffb01e2bf39bdb6ca1b49f5560e7b675ccc5b5c5e24fb1ef2f",
+      "artifact_ids": [
+        "A0150"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_ai-mbti-socionics.md",
+      "size_bytes": 15370,
+      "sha256": "0ff3d137095c4d28f1f539847dd441339b7ed8ead8201b8b82defafd2162b15e",
+      "artifact_ids": [
+        "A0151"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_ai-psychology.md",
+      "size_bytes": 13041,
+      "sha256": "198ba956b7995ae32e67cd39787caae11927ec4da67777ff48c644145c91f5c7",
+      "artifact_ids": [
+        "A0152"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_fractal-psychology-dynamics.md",
+      "size_bytes": 7481,
+      "sha256": "eef4042dd8d7ead7c9c8cb53c2c3365af377829cbb201e2f84d9a9f80cc9d139",
+      "artifact_ids": [
+        "A0153"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_jungian-archetypes.md",
+      "size_bytes": 8424,
+      "sha256": "45b7b6aa07d423c4759341aaafa7c3fe968c223b6ad356e2e829ec92d81d94b2",
+      "artifact_ids": [
+        "A0154"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_mathematical-socionics-review.md",
+      "size_bytes": 22801,
+      "sha256": "5501d5fde76366096249629504bb2ad98cc8e0f28e87e66abf8626be8abccbd5",
+      "artifact_ids": [
+        "A0155"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_mathematical-socionics-verification.zip",
+      "size_bytes": 9388,
+      "sha256": "3dd86e0a1e13f840ecfac14230b7660a6a6c03d770cb38a356b2e08bb60d2e12",
+      "artifact_ids": [
+        "A0156"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_permutation-groups-invariants.md",
+      "size_bytes": 20794,
+      "sha256": "ebc6ebac02dd2ddc9f63bfb68881a07963132768cf62985d44aecd0b21f657df",
+      "artifact_ids": [
+        "A0157"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_philosophy-science-epistemology.md",
+      "size_bytes": 30639,
+      "sha256": "e6334bda078421056a68fe5b4bf5cb6acef4009dde51d746f760d1164f2f70e9",
+      "artifact_ids": [
+        "A0158"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_semantics-semiotics-socionics.md",
+      "size_bytes": 22357,
+      "sha256": "617bed10e4bfc3410c802301e7ec45e1f2dc8ccf6054e4c863ef247b972f67c7",
+      "artifact_ids": [
+        "A0159"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_ai-content-learning.md",
+      "size_bytes": 12541,
+      "sha256": "8647329782e5a4c8d571b5397782d08b3577a6e5c479068e554b3917be2e1ff6",
+      "artifact_ids": [
+        "A0160"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_ai-mbti-socionics.md",
+      "size_bytes": 6833,
+      "sha256": "74f78bfeb66537b190a367ec28a275e365bdf4912a907b43ac30a1e62e273ffb",
+      "artifact_ids": [
+        "A0161"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_ai-psychology.md",
+      "size_bytes": 7390,
+      "sha256": "d665c513dc74f115420b758dae0f2442f8f2bb719019f8f116c998f0784f510b",
+      "artifact_ids": [
+        "A0162"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_fractal-psychology-dynamics.md",
+      "size_bytes": 4807,
+      "sha256": "e67532bbba74eed5635a32b96f9e4758dc4dfc11d7b593050949cf9335d114e1",
+      "artifact_ids": [
+        "A0163"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_jungian-archetypes.md",
+      "size_bytes": 5553,
+      "sha256": "555c85570ec003a12b0460dd2b1d95845e190ef2e442afbed2e1fd9405bac56a",
+      "artifact_ids": [
+        "A0164"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_mathematical-socionics-review.md",
+      "size_bytes": 22360,
+      "sha256": "8a75774e5a4b948119595cc5631b909f203bd23132215c84209ae71046fc8a86",
+      "artifact_ids": [
+        "A0165"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_mathematical-socionics-verification.zip",
+      "size_bytes": 9354,
+      "sha256": "6dc3a1b289ff3b2b61393914a2391d9e34b5521f447fe996b11ffa454db50a41",
+      "artifact_ids": [
+        "A0166"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_permutation-groups-invariants.md",
+      "size_bytes": 6260,
+      "sha256": "2348dfa534a482538fc8db5a7184c58b1c1e52e59cd5b7f5f23b69cfbb2d6938",
+      "artifact_ids": [
+        "A0167"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_philosophy-science-epistemology.md",
+      "size_bytes": 8617,
+      "sha256": "3389a5d504612dd2e21132938d1dc917ba196d9de10cdc18bdccfe315808a820",
+      "artifact_ids": [
+        "A0168"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-11_semantics-semiotics-socionics.md",
+      "size_bytes": 5680,
+      "sha256": "fd8eb286946f739bad31f5509adb3c6c0835e614d88a22aca8c82755670f3c98",
+      "artifact_ids": [
+        "A0169"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/4-svezhak.md",
+      "size_bytes": 180169,
+      "sha256": "37fe6fd18c7c79f096b3234cda0c111ffcc19cfdd6731bf1c162064a338e6019",
+      "artifact_ids": [
+        "A0170"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/04-4-svezhak.md",
+        "agent-researches/tencer-minaev-audit/sources/.codex-upload-1bc2daef8ed94733a6ce54683fef1532"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/arp-orders-calculations.zip",
+      "size_bytes": 7854,
+      "sha256": "7b15633848203622f8b79793f1c206b00a5bd10715d484ce35d1cf578b3477c6",
+      "artifact_ids": [
+        "A0171"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/arp-orders-jung-basis.md",
+      "size_bytes": 8653,
+      "sha256": "4a607eeae211ad7ba26cdd8c2534a2ff25d56bbda31d9ba20601366837e362be",
+      "artifact_ids": [
+        "A0172"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/clean_logicheskoe-postroenie-formul-arp.md",
+      "size_bytes": 4568,
+      "sha256": "9d2f34322ac63401a974c8ad1f0a6d4f251c1770b727f1e74be683f9b60c16ba",
+      "artifact_ids": [
+        "A0173"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/clean_Обзор_связи_АРП_и_мА.md",
+      "size_bytes": 20045,
+      "sha256": "b29adb32f6c4354af9da5fdda1d575cec3cfb66d15d8b5410daec7b296b1103a",
+      "artifact_ids": [
+        "A0174"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/clean_Полная_Формализация_соционики.md",
+      "size_bytes": 15471,
+      "sha256": "963515b5e270c124aa91f81a9661f2cb20c7cca875c25a0311908fe4026cffcc",
+      "artifact_ids": [
+        "A0175"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/clean_Системы_Импримитивности_в_Соционике.md",
+      "size_bytes": 19704,
+      "sha256": "d7ff7c66e4d2dd6bb0f170d221113bcaec3c15b24c61f8124855d97fac1d87d4",
+      "artifact_ids": [
+        "A0176"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/cullinane_diamond_socionics_computations.zip",
+      "size_bytes": 40393,
+      "sha256": "2db6c078f73e9471c24ad0577577b0b5a88cd1587a4b3e2e0fb0a115e12876f2",
+      "artifact_ids": [
+        "A0177"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/cullinane_diamond_socionics_report.md",
+      "size_bytes": 65340,
+      "sha256": "d124c8cf863d6c25617fa1abd29b5d0686105e79501bef1de6f65e7b7c54ffd4",
+      "artifact_ids": [
+        "A0178"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/degree16-block-systems-computations.zip",
+      "size_bytes": 17275,
+      "sha256": "992870aab70b2c296363e567b32f86ce1a019acee4fea1942a7fc5446fd5f6ef",
+      "artifact_ids": [
+        "A0179"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/group-actions-minaev.pdf",
+      "size_bytes": 155827,
+      "sha256": "005c4f833348d4740ddac676cdba381dbdec7c1bce4831642107eccbe1e0c8ad",
+      "artifact_ids": [
+        "A0180"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/imprimitivity-03.pdf",
+      "size_bytes": 541306,
+      "sha256": "1fbf2db323438ec2adf7cadaa3e6f23d09e577aae4e5fe5bf8e5f081476ddaf9",
+      "artifact_ids": [
+        "A0181"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/imprimitivity-03.zip",
+      "size_bytes": 593508,
+      "sha256": "23fb09e838ffdf98b677d895a8bb3eecadf7b1f12e824a1a6faf0862a9edb7c1",
+      "artifact_ids": [
+        "A0182"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/imprimitivity-diagram-sources.zip",
+      "size_bytes": 597086,
+      "sha256": "5c86a166d72c735980ee490847cc577814080953f14d0813f3097fe26f385045",
+      "artifact_ids": [
+        "A0183"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/invariants-audit-vosstanovlenie.zip",
+      "size_bytes": 36478,
+      "sha256": "b2774475d746419381469d36888bde6c1781c71e857ab30099e7001258cce71f",
+      "artifact_ids": [
+        "A0184"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/invariants-audit.zip",
+      "size_bytes": 1609412,
+      "sha256": "fad60ac1176d017a1f5880dd8b128e9ed39e573c6c67034a6d246502aee743d9",
+      "artifact_ids": [
+        "A0185"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/mathematical-socionics-publications-registry.md",
+      "size_bytes": 54671,
+      "sha256": "c8244afb9e5656b3af17fdec23086fd21643c44f3bbb6d40ee64f911eef80bb7",
+      "artifact_ids": [
+        "A0186"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/minaev_E8_algebra_package.zip",
+      "size_bytes": 765017,
+      "sha256": "af41a15eaba7cbd582336d25e81032839bd8eead6e8de4b463095dd5bbd8fb61",
+      "artifact_ids": [
+        "A0187"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/minaiev-s616.pdf",
+      "size_bytes": 887438,
+      "sha256": "04d3ba42bfd7a2aa50433e6726bc997354739fefaba6e9de88c44ca0d828c848",
+      "artifact_ids": [
+        "A0188"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md",
+      "size_bytes": 484914,
+      "sha256": "5ab9ffda5bb417b42eab4e41128ae918ae5400041c7a66751131e0181b975ebf",
+      "artifact_ids": [
+        "A0189"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/05-oktohotomii.md",
+        "sources/primary/oktohotomii.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/reinin-invariants-review.md",
+      "size_bytes": 29323,
+      "sha256": "62c0b57d0cdcbe1e9f9f732dfb0155d14dc8c21f96b8398f767663b758d7c988",
+      "artifact_ids": [
+        "A0190"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-axiomatic-reconstruction-computations.zip",
+      "size_bytes": 23653,
+      "sha256": "f7b6a3aaf29aa435cf81148858e59457480ef355bd3ca9b4e28ae135c1b94e6b",
+      "artifact_ids": [
+        "A0191"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-axiomatic-reconstruction.md",
+      "size_bytes": 26425,
+      "sha256": "cf67016b8f936973969449721c5bda099fa9dbafaf96adf6ad68efd23a30d771",
+      "artifact_ids": [
+        "A0192"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-model-theory-computations.zip",
+      "size_bytes": 21485,
+      "sha256": "ebc5950df29ad99bf989d78049e8868a1e4ca44c844de68181f321faee7709cb",
+      "artifact_ids": [
+        "A0193"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-model-theory.md",
+      "size_bytes": 34473,
+      "sha256": "44e1d63746c8c890ca3d2c622743bf495614d217c93b425959752cf1a42b5b07",
+      "artifact_ids": [
+        "A0194"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
+      "size_bytes": 6469,
+      "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35",
+      "artifact_ids": [
+        "A0195"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+        "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Действия_E8_ответ_Минаеву.md",
+      "size_bytes": 32154,
+      "sha256": "026fe682bec764fa20457d210add5fec5a28b5ffb53b9b63b134563ea6a0bd26",
+      "artifact_ids": [
+        "A0196"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Действия_E8_ответ_Минаеву.pdf",
+      "size_bytes": 472954,
+      "sha256": "67f8e4e41c5a81be30318ff6be1ed297d051a86581f6996108e6da61ecf5ed1b",
+      "artifact_ids": [
+        "A0197"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/94B5B98182B2B88F_E8_BE82B2B582_9CB8BDB0B5B283.pdf"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-07-tencer-minaev-audit.zip",
+      "size_bytes": 5434900,
+      "sha256": "27d5987a4fcc1fe7b02dd703d2f9e8a33009c5b26aae234009ebb33df158f528",
+      "artifact_ids": [
+        "A0198"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-07-tencer-minaev-invariants.pdf",
+      "size_bytes": 250045,
+      "sha256": "0a9dffde93a0310ef06f4abfcb4322b2f73ab2b929e90508e6a11eac3f27c3a6",
+      "artifact_ids": [
+        "A0199"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-14-teoriya-spleteniya.md",
+      "size_bytes": 44807,
+      "sha256": "4b74cb7c96c51f7699102ec453f6c8afc3afcc4221f14882c545c670c4536dad",
+      "artifact_ids": [
+        "A0200"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-24-subgroup-actions.md",
+      "size_bytes": 28713,
+      "sha256": "cd453a8e7c8114374ff7f0856757eba0b8de5a2e85b6ae15145db7ef0e2b1613",
+      "artifact_ids": [
+        "A0201"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-24-zadachi-invarianty-arp.md",
+      "size_bytes": 28061,
+      "sha256": "0215207184384c7c3cd0b6eaa8a9f032f4e614886e750f1e129448a0ce984ff2",
+      "artifact_ids": [
+        "A0202"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-25-orbit-kernels.pdf",
+      "size_bytes": 124269,
+      "sha256": "4eae7e4964b98ccdba3693ae93657b191b259507d3fca739e9c5a4697c253f18",
+      "artifact_ids": [
+        "A0203"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-28-tetrad-classification.pdf",
+      "size_bytes": 124166,
+      "sha256": "3a4f00ca59ecd65643d07be047ae514c1f4fffcde30e3ace4372a32b2fb2f493",
+      "artifact_ids": [
+        "A0204"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-29-dichotomy-formalization.pdf",
+      "size_bytes": 161933,
+      "sha256": "98d5589f6c4018eacf557bd735c0d5a4f09134a9f89d1dea100adab49cae4f56",
+      "artifact_ids": [
+        "A0205"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-29-fraktal-H16-i-gruppa-8T9.pdf",
+      "size_bytes": 117560,
+      "sha256": "f6128fdb60eccb92009e65c498905013bb690e5066fdaed0592a0fb9e390fef0",
+      "artifact_ids": [
+        "A0206"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-29_8T9-chetnost-funkciy-i-most-E16.pdf",
+      "size_bytes": 108047,
+      "sha256": "b26ff8f201473c63c190ce8fad1c7d1e9143764ffedd98040f460e9ad383a6b0",
+      "artifact_ids": [
+        "A0207"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/Pasted markdown(1).md",
+      "size_bytes": 93278,
+      "sha256": "8ab3c14aab022a84e6459e29f7a01207bd2ce522f135f110c6012c7f01586722",
+      "artifact_ids": [
+        "A0210"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/README.md",
+      "size_bytes": 1446,
+      "sha256": "f3dce0033133390afb16ce7bbf030f18b61d3fa928ababaa2d045a3293cf3696",
+      "artifact_ids": [
+        "A0211"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/catalogue.md",
+      "size_bytes": 44514,
+      "sha256": "3e2f0b6ed3b584a3d4fa30d96dab97bbe6e00969da47bc267175c22848253b35",
+      "artifact_ids": [
+        "A0208"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/chernovik-logicheskaya-formalizatsiya-arp.md",
+      "size_bytes": 38470,
+      "sha256": "2c4e6b562ad822c8722206d5ffa510ddc96dac70f133208e752f81c183651df2",
+      "artifact_ids": [
+        "A0209"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/sootvetstvie-35-tetrahotoimij-reinina-tencera-minaeva.md",
+      "size_bytes": 12303,
+      "sha256": "2b595015e6bbbf6feaa9c711cec5269db1be9d7e2d47caf60c00aae875ede047",
+      "artifact_ids": [
+        "A0212"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/tetrad-invariants-positivism-questimity.md",
+      "size_bytes": 17186,
+      "sha256": "911d7122be070f6bc20fb55097af0bdf27bda3d36851b34e9995d6c553e57f1b",
+      "artifact_ids": [
+        "A0213"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка.zip",
+      "size_bytes": 196614,
+      "sha256": "6aa3925111638c8380667b2bda2f4eff574672acb13b5da2925e20e57d8e56c6",
+      "artifact_ids": [
+        "A0224"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/README.md",
+      "size_bytes": 1573,
+      "sha256": "c732134f8102453d598fed31037407e75e8869ee223fb750365b96fe98d73312",
+      "artifact_ids": [
+        "A0219"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/prism_orbits.png",
+      "size_bytes": 72749,
+      "sha256": "79b482f23e328368a45b003174f41e9eaebf5990ad5b056386f97d48552a57b7",
+      "artifact_ids": [
+        "A0214"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/prism_orbits.svg",
+      "size_bytes": 7314,
+      "sha256": "22a031da18cf46505d2f5f9fcd318a12731f924fc385bee2a0c020e33c0b09c9",
+      "artifact_ids": [
+        "A0215"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/socionics_group_actions.png",
+      "size_bytes": 118895,
+      "sha256": "dd2303b884f457a67f78982df5115c11de9a713c6b88abcf7b82e4947698e493",
+      "artifact_ids": [
+        "A0216"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/figures/socionics_group_actions.svg",
+      "size_bytes": 22149,
+      "sha256": "936295a511cd1df1b85076dd03d43af29f107444e0045bd6bf0efd4358de6b5e",
+      "artifact_ids": [
+        "A0217"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/make_figures.py",
+      "size_bytes": 6912,
+      "sha256": "e8add4c4e0e421855cf5bd11d96ff8dd00d04cb13c4dfd977f41ea65cd3641dc",
+      "artifact_ids": [
+        "A0218"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+      "artifact_ids": [
+        "A0220"
+      ],
+      "identical_copy_paths": [
+        "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+        "sources/primary/markdown таблицы.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/verification_result.json",
+      "size_bytes": 2669,
+      "sha256": "f389b1c83732fb7442df51cdcdfa1a77f680d07c34a66e9ce752d4d2c903add9",
+      "artifact_ids": [
+        "A0221"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/verify_orbits.py",
+      "size_bytes": 5130,
+      "sha256": "87a69c4a653f2778e2f07d06236f74daf6b8f54f69cc547e55d3b82fb02ca9d5",
+      "artifact_ids": [
+        "A0222"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/Статья_два_действия_группы_ИТО.md",
+      "size_bytes": 20787,
+      "sha256": "806693c9be6701b514662a5521c83a0406e1597513d5164893752e6e4cc4abee",
+      "artifact_ids": [
+        "A0223"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/Статья_два_действия_группы_ИТО.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Статья_два_действия_группы_ИТО.md",
+      "size_bytes": 20787,
+      "sha256": "806693c9be6701b514662a5521c83a0406e1597513d5164893752e6e4cc4abee",
+      "artifact_ids": [
+        "A0225"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/Статья_два_действия_группы_ИТО.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/Формальная алгебра АРП_ замыкание _(E_{16}_), семь разложений Пц_Рз и циклический инвариант _(Дм_Ар_.pdf",
+      "size_bytes": 574959,
+      "sha256": "7a89bf9bea97d2729875fbb2234a0e7aa4e1bcb1f79cde25f7bc5f4a541a446f",
+      "artifact_ids": [
+        "A0226"
       ],
       "identical_copy_paths": [],
       "record_type": "artifact_file",
@@ -3693,6 +5637,61 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "audits/jung-basis-construction/build_model_a.py",
+      "size_bytes": 4962,
+      "sha256": "adf3f3d3f48718cc5777910adc3d9fc57230a69d702e9ff1bee29166930a18ae",
+      "artifact_ids": [
+        "A0227"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "audits/jung-basis-construction/candidates.jsonl.gz",
+      "size_bytes": 130297,
+      "sha256": "5d47e2b38cf1e21fc11ecb0aac5b8731b7497beb1fd0ec3712200a8e0b0cb4a8",
+      "artifact_ids": [
+        "A0227"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "audits/jung-basis-construction/inputs.json",
+      "size_bytes": 857,
+      "sha256": "6051787814c256e891ea481f0026d846314cedfdad04b4a9e69a4301b9d1a8fc",
+      "artifact_ids": [
+        "A0227"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "audits/jung-basis-construction/manifest.json",
+      "size_bytes": 532,
+      "sha256": "7fe57e65f6d00a24a119edbad17f0289bdfddcb803c43d8958dcafe62147f3f3",
+      "artifact_ids": [
+        "A0227"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "audits/jung-basis-construction/summary.json",
+      "size_bytes": 4185,
+      "sha256": "1e73413ec11e6f14dc30260b6421b055bf2432967533ecfff608df2e1a3fe616",
+      "artifact_ids": [
+        "A0227"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "formalization/equivariant-8T9/2026-09-29-fractal-8T9-check.py",
       "size_bytes": 9352,
       "sha256": "b4d2d79b20cd81609584f1a96e038ab964c42196588c48ddccc3069906f992a6",
@@ -3719,26 +5718,6 @@
       "catalog_status": "cataloged"
     },
     {
-      "path": "formalization/equivariant-8T9/__pycache__/equivariant.cpython-311.pyc",
-      "size_bytes": 8635,
-      "sha256": "9b8908f4a48e0a99935092789a2bc095ac64c405710cd5db807e76a3bd7604cb",
-      "artifact_ids": [],
-      "identical_copy_paths": [],
-      "record_type": "excluded",
-      "catalog_status": "excluded",
-      "exclusion_reason": "compiled Python cache; technical cache, not source or research artifact"
-    },
-    {
-      "path": "formalization/equivariant-8T9/__pycache__/test_equivariant.cpython-311.pyc",
-      "size_bytes": 14190,
-      "sha256": "32bf7b500d0fd67247dcc89d6d9fa0d0446a3deca98fda09232477cd085bb7af",
-      "artifact_ids": [],
-      "identical_copy_paths": [],
-      "record_type": "excluded",
-      "catalog_status": "excluded",
-      "exclusion_reason": "compiled Python cache; technical cache, not source or research artifact"
-    },
-    {
       "path": "formalization/equivariant-8T9/equivariant.py",
       "size_bytes": 2992,
       "sha256": "38b36f06fc2a63564138c4c17f45f6b85422c16d173acf5edc617e3c0ad22ddb",
@@ -3757,6 +5736,7 @@
         "A0042"
       ],
       "identical_copy_paths": [
+        "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
         "sources/primary/markdown таблицы.md"
       ],
       "record_type": "artifact_file",
@@ -3917,6 +5897,7 @@
       "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
       "artifact_ids": [],
       "identical_copy_paths": [
+        "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
         "formalization/equivariant-8T9/project_sources/09-markdown-1-.md"
       ],
       "record_type": "source",
@@ -3952,7 +5933,8 @@
       "sha256": "5ab9ffda5bb417b42eab4e41128ae918ae5400041c7a66751131e0181b975ebf",
       "artifact_ids": [],
       "identical_copy_paths": [
-        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/05-oktohotomii.md"
+        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/05-oktohotomii.md",
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md"
       ],
       "record_type": "source",
       "source_id": "SRC0015",
@@ -4034,7 +6016,8 @@
       "artifact_ids": [],
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
-        "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt"
+        "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md"
       ],
       "record_type": "source",
       "source_id": "SRC0022",

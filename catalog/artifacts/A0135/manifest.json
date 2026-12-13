@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0135",
+  "artifact_title": "Формальная семантика, семиотика и соционика",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-11-06_semantics-semiotics-socionics.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 5420,
+      "sha256": "4da21ff46c33408cad78a72c1908a2c5cf426b21cc4604f5627017c2681a448c"
+    }
+  ],
+  "archives": []
+}

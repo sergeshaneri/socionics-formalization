@@ -1,0 +1,66 @@
+{
+  "artifact_id": "A0123",
+  "artifact_title": "Архив: 2026-10-23_mathematical-socionics-verification",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-23_mathematical-socionics-verification.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 6998,
+      "sha256": "734d733e874f6b53c668a881792bf10c9b492a9c0e6715b75e64c95598b5ebea"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-23_mathematical-socionics-verification.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 4,
+      "uncompressed_bytes": 32277,
+      "members": [
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 9816,
+          "compressed_bytes": 3275,
+          "sha256": "03bc992a097e2bbbeefd5dc173cf841971131d9e7a3ddd0b1dad8c3502b584d6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "source_matrix.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4584,
+          "compressed_bytes": 538,
+          "sha256": "0fd70d123cb6657ee53a783a99f426649b171a8202a0f0c50109654fa2346612",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verification-results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 15315,
+          "compressed_bytes": 1501,
+          "sha256": "08102b1310885c2c855aafe74715e8d8b62830a5518d1440057a26db6f986e55",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2562,
+          "compressed_bytes": 1236,
+          "sha256": "8229ccbc16d275d96ae14f3e5f7270ab50c683f31dc58b0ae57d91dcc76a3a4b",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

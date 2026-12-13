@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0059",
+  "artifact_title": "8T9 как перестановочная группа функций модели А: воспроизводимый паспорт",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-01_8T9-permutation-passport.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 41348,
+      "sha256": "bc7b7629f9d491a5b44136e6936655d6802190ef6c2424b2de0068e87d3c805f"
+    }
+  ],
+  "archives": []
+}

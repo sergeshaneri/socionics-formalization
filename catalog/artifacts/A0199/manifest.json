@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0199",
+  "artifact_title": "PDF: 2026-09-07-tencer-minaev-invariants",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-07-tencer-minaev-invariants.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 250045,
+      "sha256": "0a9dffde93a0310ef06f4abfcb4322b2f73ab2b929e90508e6a11eac3f27c3a6"
+    }
+  ],
+  "archives": []
+}

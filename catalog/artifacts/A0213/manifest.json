@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0213",
+  "artifact_title": "Инварианты восьми тетрахотомий с +/− и ?/!",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/tetrad-invariants-positivism-questimity.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 17186,
+      "sha256": "911d7122be070f6bc20fb55097af0bdf27bda3d36851b34e9995d6c553e57f1b"
+    }
+  ],
+  "archives": []
+}

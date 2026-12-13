@@ -1,0 +1,149 @@
+{
+  "artifact_id": "A0062",
+  "artifact_title": "Архив: 2026-10-02_hadamard-layouts-computations",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-02_hadamard-layouts-computations.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 19784,
+      "sha256": "dd77c0914eda298b61cbe0cdd4378d90e89dcaee9f3fc98cad6ce93c42fd85d4"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/2026-10-02_hadamard-layouts-computations.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 11,
+      "uncompressed_bytes": 125837,
+      "members": [
+        {
+          "path": "hadamard-layouts/README.md",
+          "role": "package_readme",
+          "size_bytes": 2339,
+          "compressed_bytes": 1138,
+          "sha256": "d66c4430851a9a2500ae984f2563423e915ed4154196e50de4f02bce49517806",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/SHA256SUMS.txt",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 875,
+          "compressed_bytes": 549,
+          "sha256": "186a3eb2938f97b2338ebf92ea33b1a6304a6746821e91e1084489d9bc4f229a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/count.py",
+          "role": "program_source",
+          "size_bytes": 6232,
+          "compressed_bytes": 2463,
+          "sha256": "32bda64f8f82d19cab65da4e9697f471f0df7f5cca1bcc778979231b004e4a56",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/data/tables_raw.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 7086,
+          "compressed_bytes": 956,
+          "sha256": "99dde374ac7b92f649fb818fc866506fff99a0cf7254983f9a17bcb16f8ce107",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/extract_inputs.py",
+          "role": "program_source",
+          "size_bytes": 1249,
+          "compressed_bytes": 684,
+          "sha256": "718ccf7380a192bf59c6399a1bcbb01108310780b15e59347baa4d27881b05e8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/report.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 26407,
+          "compressed_bytes": 7579,
+          "sha256": "65b286816199586298cf795459fb108c03d3dd7695fd84904ef510dd72dddb83",
+          "same_bytes_as": [
+            "agent-researches/2026-10-02_hadamard-superego-process-layouts.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/results/compatible_symmetric_forms.json",
+          "role": "saved_result",
+          "size_bytes": 11919,
+          "compressed_bytes": 547,
+          "sha256": "3b9d55bdd332e0e05fb68bc4f8196408437b9e4c764b79bdc8ac4ebcdc7cd85b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/results/minaev_reordering.json",
+          "role": "saved_result",
+          "size_bytes": 1403,
+          "compressed_bytes": 459,
+          "sha256": "eb6c646abe24264093f7c2a6ca61b811b3e001152846c2b98a385750ca316ccd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/results/sixteen_systems.json",
+          "role": "saved_result",
+          "size_bytes": 58931,
+          "compressed_bytes": 1921,
+          "sha256": "0e6dbea1762c51f33ebcb8080fbe83592f72ec9d7ed78935a70389eb198467ce",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/results/summary.json",
+          "role": "saved_result",
+          "size_bytes": 2146,
+          "compressed_bytes": 504,
+          "sha256": "eb4ec1b658895bd490739338de88001b43411f1c2ab8765658d32d89735eec18",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "hadamard-layouts/sources/09-markdown-1-.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [
+        {
+          "path": "hadamard-layouts/SHA256SUMS.txt",
+          "declared": 10,
+          "matched": 10,
+          "alternate_path_match_count": 0,
+          "alternate_path_matches": [],
+          "missing": 0,
+          "missing_paths": [],
+          "path_missing_paths": [],
+          "mismatched": 0,
+          "mismatched_paths": [],
+          "status": "all_match"
+        }
+      ],
+      "error": null
+    }
+  ]
+}

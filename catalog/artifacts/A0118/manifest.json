@@ -1,0 +1,263 @@
+{
+  "artifact_id": "A0118",
+  "artifact_title": "Архив: 2026-09-24-subgroup-actions",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-24-subgroup-actions.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 134958,
+      "sha256": "e87a3e923da954232c5c6d637a5f792edcb1298234bba41c282eab733b5eb877"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-24-subgroup-actions.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 22,
+      "uncompressed_bytes": 535137,
+      "members": [
+        {
+          "path": "2026-09-24-subgroup-actions.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 28713,
+          "compressed_bytes": 8474,
+          "sha256": "cd453a8e7c8114374ff7f0856757eba0b8de5a2e85b6ae15145db7ef0e2b1613",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/2026-09-24-subgroup-actions.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "2026-09-24-subgroup-actions.pdf",
+          "role": "pdf_document_or_presentation",
+          "size_bytes": 80698,
+          "compressed_bytes": 79541,
+          "sha256": "b28201895eeb20d7794140aa658f6545c743aa5441ed8152f34c300a8037c716",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "CHECKSUMS.json",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 2021,
+          "compressed_bytes": 1078,
+          "sha256": "e4fb5bec37d661853c8ded47a4cc3f85fc31b2a611f2a6606ced1dcd2411152d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 4756,
+          "compressed_bytes": 1949,
+          "sha256": "148d5cc2637cdd7794c1804c8f3c08c1b290cfbdc2c5fc785f7d655108bec2a8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/catalog.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1112,
+          "compressed_bytes": 383,
+          "sha256": "c2c0734f8f881ce0b94e6d493cb56d8c100a6e01182a7f7561fdc6d49419f270",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/classification.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 4871,
+          "compressed_bytes": 1465,
+          "sha256": "702a2e8f8b6a38f8510fc7d9ba84eca12951e3db0b1ce7d3004d5b995d4fc0f2",
+          "same_bytes_as": [
+            "sources/primary/классификация разбиений и подгрупп.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "data/tables.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "data/tetrachotomies-source-text.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 137983,
+          "compressed_bytes": 10345,
+          "sha256": "ff443aea50617f80f703cf96abd525d40ef905356d9fade44a19b063554e3da5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/dichotomies.json",
+          "role": "saved_result",
+          "size_bytes": 1430,
+          "compressed_bytes": 269,
+          "sha256": "aaaab5a01e3c3dad739e12883d1bae8478a4a2414c79de06a4bfa2891ea91186",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/inclusions.json",
+          "role": "saved_result",
+          "size_bytes": 4227,
+          "compressed_bytes": 348,
+          "sha256": "f54681e3be0fe3e1c2e3ecf2b970edec9c8890d2c24453f12413a8e3fdcaf698",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/manifest.json",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 386,
+          "compressed_bytes": 252,
+          "sha256": "e53b8ae595268e875489feaa765c60922f01775c28301f7a03f52d4f81caa730",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/multiplication.json",
+          "role": "saved_result",
+          "size_bytes": 3278,
+          "compressed_bytes": 594,
+          "sha256": "793a4342440fbfcacf051f8beebc2a765a03f71d9682ad130016317510029eef",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/permutations.json",
+          "role": "saved_result",
+          "size_bytes": 3255,
+          "compressed_bytes": 631,
+          "sha256": "60e1ec1ac3b16153c5edabb77079d48d9ece38976fa79e3e8e6f1f40973b6a18",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/run.log",
+          "role": "saved_result",
+          "size_bytes": 4788,
+          "compressed_bytes": 1003,
+          "sha256": "0455e8fc34ac8dcddba8b16da303d3e5e5b2f97a73617cbfcd6e80f5fc29c99f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/subgroups.csv",
+          "role": "saved_result",
+          "size_bytes": 6599,
+          "compressed_bytes": 1068,
+          "sha256": "4792e52bfe2b443a0ca37891c4a0be3bddc8f5ea13f46b6c64320c46d9790b4d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/subgroups.json",
+          "role": "saved_result",
+          "size_bytes": 99926,
+          "compressed_bytes": 4461,
+          "sha256": "8d430e60c94f521cc575b0b137bf8776a7d5d62a0dfbdb7f661454a69ef353f4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/summary.json",
+          "role": "saved_result",
+          "size_bytes": 4382,
+          "compressed_bytes": 800,
+          "sha256": "02f5ef8ccd88482cd22d861212d849c0d357b20fdda717498af9b0bbc76b9930",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/tetrachotomies.csv",
+          "role": "saved_result",
+          "size_bytes": 1989,
+          "compressed_bytes": 578,
+          "sha256": "cf557e9c5351b98e12496333fa091453318dd0e0f28cf1094889d207fbf14efb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/tetrachotomies.json",
+          "role": "saved_result",
+          "size_bytes": 99884,
+          "compressed_bytes": 4561,
+          "sha256": "b08d9d0d49e08b0545125a1a1f53e83e3c1cb2d89be9dc19243db2aaee59764e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/type_to_relation.json",
+          "role": "saved_result",
+          "size_bytes": 1093,
+          "compressed_bytes": 331,
+          "sha256": "20471760a1bc56f304bd859ff6fad5030226b4a12b9eb83b0f34d1712b03a701",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "src/analyze.py",
+          "role": "program_source",
+          "size_bytes": 12798,
+          "compressed_bytes": 5103,
+          "sha256": "13ad500127825d48b0a86221b79d253a8be06e653ac808dbebd35fa357af55d3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "src/report.py",
+          "role": "program_source",
+          "size_bytes": 23698,
+          "compressed_bytes": 7760,
+          "sha256": "40271597b6b2377836402b20d17ec562a334d3d8e155c769ebe872efae5ffc68",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [
+        {
+          "path": "CHECKSUMS.json",
+          "declared": 21,
+          "matched": 21,
+          "alternate_path_match_count": 0,
+          "alternate_path_matches": [],
+          "missing": 0,
+          "missing_paths": [],
+          "path_missing_paths": [],
+          "mismatched": 0,
+          "mismatched_paths": [],
+          "status": "all_match"
+        },
+        {
+          "path": "results/manifest.json",
+          "declared": 4,
+          "matched": 4,
+          "alternate_path_match_count": 0,
+          "alternate_path_matches": [],
+          "missing": 0,
+          "missing_paths": [],
+          "path_missing_paths": [],
+          "mismatched": 0,
+          "mismatched_paths": [],
+          "status": "all_match"
+        }
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0155",
+  "artifact_title": "Математическая соционика: кристаллографическая реализация и стабилизаторы подмножеств",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-12-04_mathematical-socionics-review.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 22801,
+      "sha256": "5501d5fde76366096249629504bb2ad98cc8e0f28e87e66abf8626be8abccbd5"
+    }
+  ],
+  "archives": []
+}

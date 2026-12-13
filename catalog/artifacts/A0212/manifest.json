@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0212",
+  "artifact_title": "Соответствие 35 тетрахотомий Рейнина и Тенсера—Минаева",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/sootvetstvie-35-tetrahotoimij-reinina-tencera-minaeva.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 12303,
+      "sha256": "2b595015e6bbbf6feaa9c711cec5269db1be9d7e2d47caf60c00aae875ede047"
+    }
+  ],
+  "archives": []
+}

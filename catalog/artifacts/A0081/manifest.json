@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0081",
+  "artifact_title": "HTML: instrument_matrix",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/instrument_matrix.html",
+      "roles": [
+        "interactive_or_html_document"
+      ],
+      "size_bytes": 133168,
+      "sha256": "a19705818cbcb6742c05cc10c7dc210fc486fccf687de26aeb8719c6678052d8"
+    }
+  ],
+  "archives": []
+}

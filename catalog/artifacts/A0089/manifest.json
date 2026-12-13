@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0089",
+  "artifact_title": "Аффинная реконструкция модели А и происхождение 2-коцикла суперэго",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/socion-affine.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 12927,
+      "sha256": "9af1e23adb13a10438cdc1c4231aa30e1ac7a32182ff956f99b9c7b10fea6f30"
+    }
+  ],
+  "archives": []
+}

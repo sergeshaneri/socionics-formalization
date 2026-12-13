@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0085",
+  "artifact_title": "Проверка формул АРП четвёртого поколения",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/proverka-formul-4-pokoleniya.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 8227,
+      "sha256": "9005c5c94207952b55c1287ff50e4e5c6dc993326fc10e1beafd8ce4ec06b260"
+    }
+  ],
+  "archives": []
+}

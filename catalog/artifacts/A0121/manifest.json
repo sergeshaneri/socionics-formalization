@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0121",
+  "artifact_title": "Системы импримитивности группы отношений на 16 типах",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-07-block-systems-degree16.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 15927,
+      "sha256": "cab5a6b405db3f95b15a28ca1ea08249af0bb2328234824814200c20ad28e063"
+    }
+  ],
+  "archives": []
+}

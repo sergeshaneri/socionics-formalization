@@ -1,0 +1,115 @@
+{
+  "artifact_id": "A0088",
+  "artifact_title": "Архив: socion-affine-checks",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/socion-affine-checks.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 12929,
+      "sha256": "a19fe5235bad24da04c5a8344e11f30a3b5d4f4d017adc4a3941acc42260ee02"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/socion-affine-checks.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 9,
+      "uncompressed_bytes": 79872,
+      "members": [
+        {
+          "path": "models.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4071,
+          "compressed_bytes": 763,
+          "sha256": "f277c52edc707b5b411db5da890d2b7fbff9927eb85247c3c4aeb208929532eb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "Reinin.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 17817,
+          "compressed_bytes": 1847,
+          "sha256": "9b74f7c864ba46d2d776120e0200c45f3c5d956ca22034c463a557fc473bdcc6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "laws.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 844,
+          "compressed_bytes": 300,
+          "sha256": "c06fca259871aec390320bf2b7453af1c13b6aa2ffa8cd43807ca0e82724b912",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "group.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 11145,
+          "compressed_bytes": 1709,
+          "sha256": "2518ec96a4af1e482f40ba8316a5c6398be54fd140b5ef1a2a7f8b48b846da8c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "check.py",
+          "role": "program_source",
+          "size_bytes": 1838,
+          "compressed_bytes": 996,
+          "sha256": "c13f51315c6ec40edcfefa13ba8376914acf18f3620edd91c5abd48d2b9eebdf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "marked.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 16544,
+          "compressed_bytes": 2070,
+          "sha256": "5226d1244a37cee893aafbf804e6b2ccc9bef32642838fe766cae4ca261e9dbd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "09-markdown-1-.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2542,
+          "compressed_bytes": 1164,
+          "sha256": "d086e781ab3a8322526e7f288cdb6c5ef6a2407f6cde312b266c5fcd0333251c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "TM.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 17821,
+          "compressed_bytes": 1878,
+          "sha256": "9c719c489bb656dc4dad742ec8e34e0cf0b92314823cff4deec115219be1795d",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

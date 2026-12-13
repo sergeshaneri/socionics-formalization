@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0099",
+  "artifact_title": "PDF: transporter_categories_model_A",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/transporter_categories_model_A.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 145654,
+      "sha256": "9acdfacf4e4dcb78e8170a39edf6a840d037043fb1b0dc876e553aa2991e3143"
+    }
+  ],
+  "archives": []
+}

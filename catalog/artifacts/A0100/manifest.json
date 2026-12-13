@@ -1,0 +1,232 @@
+{
+  "artifact_id": "A0100",
+  "artifact_title": "Архив: 2026-09-06-octochotomies-audit",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06-octochotomies-audit.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 4750222,
+      "sha256": "119a914dbacf58d5df4155e586f85108ab37c633725bf9b8ed03fffee97a8490"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-06-octochotomies-audit.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 19,
+      "uncompressed_bytes": 11899505,
+      "members": [
+        {
+          "path": "octochotomies-audit/2026-09-06-octochotomies.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 106763,
+          "compressed_bytes": 20931,
+          "sha256": "b117ba1a1432ac78c6e676a7e8645baf1ee65303db762e5dd0574b46a353b3de",
+          "same_bytes_as": [
+            "agent-researches/2026-09-06-octochotomies.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/2026-09-06-octochotomies.pdf",
+          "role": "pdf_document_or_presentation",
+          "size_bytes": 149631,
+          "compressed_bytes": 146826,
+          "sha256": "88a51246c6b937b364d01ad611a9768d11f737fd7d9d066e9e7385b69644068c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/README.md",
+          "role": "package_readme",
+          "size_bytes": 14007,
+          "compressed_bytes": 4880,
+          "sha256": "6f4472812b153ab54a87e1e75c3cdb9663c79facb0a7535883ae909edfe30002",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/inputs.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 503572,
+          "compressed_bytes": 24479,
+          "sha256": "18ffdb4602cdfaea6cc19e75d1c7988068d02afa4763b5077671ecee9991744f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/catalogue.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 6766791,
+          "compressed_bytes": 1429911,
+          "sha256": "fa43925a0855fca6f867060ec6e18a58145bae24f02d512192457fe4ae0cd790",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/statistics.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 746,
+          "compressed_bytes": 336,
+          "sha256": "0d3cd12aac3c7b2ac62aab71d9d35045e88b14a2adc26e8494f8a689504dad92",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/audit.py",
+          "role": "program_source",
+          "size_bytes": 20745,
+          "compressed_bytes": 6116,
+          "sha256": "9a79f71cd8422938fb7454fedc82fac439f6e870b340751e406521d8ddb0f99c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/build_report.py",
+          "role": "program_source",
+          "size_bytes": 66283,
+          "compressed_bytes": 18796,
+          "sha256": "bae318dc35acc1ec1260c839630929b01b47a5c6e453fd3f4c54ca0b2670c753",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/build_pdf.py",
+          "role": "program_source",
+          "size_bytes": 1022,
+          "compressed_bytes": 563,
+          "sha256": "26286cc23145aedf1094dd56f24bf928966589e84a33f247393505fb1970f568",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/pdf-header.tex",
+          "role": "research_text_or_documentation",
+          "size_bytes": 664,
+          "compressed_bytes": 392,
+          "sha256": "4d16fc1532d04d4a9678f9a86ca408be5124972d4ff80cd8816114a09e3af061",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/pdf-layout.lua",
+          "role": "program_source",
+          "size_bytes": 2677,
+          "compressed_bytes": 980,
+          "sha256": "6dc252d12754a14825f4c657c47c23ee870e8017ea7384de5031fd09710d2862",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/source-conflict-semantics.png",
+          "role": "package_member",
+          "size_bytes": 233773,
+          "compressed_bytes": 233813,
+          "sha256": "bdb8f28bac4ac8003e50e810f09a7027e4c87540b3723903f89e4df213cc44b1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/sources/01-generations-list.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 509,
+          "compressed_bytes": 305,
+          "sha256": "c3ef47574846cc2b9331d1e9a8aa507a592e7feee04703b4dbcae868e7d291a5",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/01-generations-list.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/01-generations-list.md.clean.txt",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/generations-list.md",
+            "sources/primary/generations-list.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/sources/02-klassifikaciya-pravilnyh-razbienij-sociona.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 2522,
+          "compressed_bytes": 889,
+          "sha256": "3e36ff5cc85d6e763c41e30cf294d878686b10231df8352fd244850e1b5c5979",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/02-klassifikaciya-pravilnyh-razbienij-sociona.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/02-klassifikaciya-pravilnyh-razbienij-sociona.md.clean.txt",
+            "sources/primary/klassifikaciya-pravilnyh-razbienij-sociona.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/sources/03-markdown-.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 6029,
+          "compressed_bytes": 987,
+          "sha256": "878ea2f3c8716ab4c33c514cff7b5b5351d315ce7638c15a3f96e97e9c303c74",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/03-markdown-.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/03-markdown-.md.clean.txt",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/sources/05-oktohotomii.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 484914,
+          "compressed_bytes": 245484,
+          "sha256": "5ab9ffda5bb417b42eab4e41128ae918ae5400041c7a66751131e0181b975ebf",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/05-oktohotomii.md",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md",
+            "sources/primary/oktohotomii.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/sources/06-md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 659186,
+          "compressed_bytes": 489119,
+          "sha256": "b4e17c984ae6cf98f02e3941cac152f61a81ab57de79fb86c267be3f0588153f",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/06-md",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-0b144ff3bb4c4acda04e951ebdab9d9e",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-5292485034794826927931f372ddd4fb",
+            "sources/primary/Системы Импримитивности в Соционике.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/sources/07-md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1136724,
+          "compressed_bytes": 845897,
+          "sha256": "f279abc0fb2ce14bb38778c3d8ef72d416e6be7edc5c983c11132af27b981e3b",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/07-md",
+            "agent-researches/tencer-minaev-audit/sources/.codex-upload-01e6b54f44f84d1e9359afde19d38159",
+            "sources/primary/Обзор связи АРП и мА.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "octochotomies-audit/sources/08-formuly-dihotomij-arp.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1742947,
+          "compressed_bytes": 1276510,
+          "sha256": "06e8fe2344369fa815cf4a6731ce59d0863f7a418b2d011fdef09b92cf78755f",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/08-formuly-dihotomij-arp.md",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/formuly-dihotomij-arp.md"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

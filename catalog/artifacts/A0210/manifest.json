@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0210",
+  "artifact_title": "ОСНОВНЫЕ ЧАСТИ ЛЕКЦИИ",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/Другие_версии/Pasted markdown(1).md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 93278,
+      "sha256": "8ab3c14aab022a84e6459e29f7a01207bd2ce522f135f110c6012c7f01586722"
+    }
+  ],
+  "archives": []
+}

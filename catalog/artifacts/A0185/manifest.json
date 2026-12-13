@@ -1,0 +1,29 @@
+{
+  "artifact_id": "A0185",
+  "artifact_title": "Архив: invariants-audit",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/invariants-audit.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 1609412,
+      "sha256": "fad60ac1176d017a1f5880dd8b128e9ed39e573c6c67034a6d246502aee743d9"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/invariants-audit.zip",
+      "status": "unreadable",
+      "opens": false,
+      "crc_test": "not_run",
+      "unsafe_members": [],
+      "member_count": 0,
+      "uncompressed_bytes": 0,
+      "members": [],
+      "internal_manifests": [],
+      "error": "BadZipFile: File is not a zip file"
+    }
+  ]
+}

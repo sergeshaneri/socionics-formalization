@@ -1,0 +1,129 @@
+{
+  "artifact_id": "A0125",
+  "artifact_title": "Архив: 2026-10-30_mathematical-socionics-verification",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-30_mathematical-socionics-verification.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 20543,
+      "sha256": "27ccbb2a59e4c37400a201d5ecaa9cf2ef5fc1c8846453326cd6feadc7d9d051"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-10-30_mathematical-socionics-verification.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 11,
+      "uncompressed_bytes": 203649,
+      "members": [
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 11756,
+          "compressed_bytes": 3956,
+          "sha256": "8b9504e9dca0a61b16dc8b6af13141cb8241dc7850cc27108b428629c83250f6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 4962,
+          "compressed_bytes": 2103,
+          "sha256": "37333ef716b54856bb354e7486d350ac739b47494da5410a362401b1dc1aa055",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "search-log.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 3883,
+          "compressed_bytes": 1586,
+          "sha256": "e1dd8f7c21dd1aef4d4270089cbdc2eb78bc0f262cf4176208bc3acc20525207",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verification-results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2403,
+          "compressed_bytes": 991,
+          "sha256": "48d4073247527cad17a937d9887503951dc38565c69bc8503198d60fd2bfd957",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "affine_catalogue_source.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 53695,
+          "compressed_bytes": 1580,
+          "sha256": "2859bd96d9364004a88b5104ffc1f8f6597bad18ba57fc37f9b045eb750aa568",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "affine_heptads_30.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1977,
+          "compressed_bytes": 284,
+          "sha256": "4295c589c2f7e8f67160f4924da416a67b460bec267cae2e2fccc111f6205577",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "matrix_bases_96.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4798,
+          "compressed_bytes": 391,
+          "sha256": "3d4d071ff286bc488a4dba9ad95ec266435ab647dc74f0395a65a47e8d039410",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tetrachotomies_217.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 101618,
+          "compressed_bytes": 5666,
+          "sha256": "50bd3326a6c37cd3bc2fdbec496a515c66f99312a92955fe77fa44896c1c275c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tetrachotomies_217.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 9707,
+          "compressed_bytes": 1747,
+          "sha256": "6ab52701c7f6d276197ccc1d074fa9774a70d23789bc227c610ad1e91c8ff37e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "previous_matrix.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4583,
+          "compressed_bytes": 537,
+          "sha256": "7e11fcac2a4db45d4512bf5004534697333a8c174fdd6410fdcf8d08c307d291",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "matrix_recheck_source.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 4267,
+          "compressed_bytes": 410,
+          "sha256": "35f71d62dfcd5a8fb89b42c186ca96c9ba659cd5c445cdc86eb675e597b31687",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

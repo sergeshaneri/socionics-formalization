@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0067",
+  "artifact_title": "PDF: 2026-10-27_harmonic_analysis_socionics",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/2026-10-27_harmonic_analysis_socionics.pdf",
+      "roles": [
+        "pdf_document"
+      ],
+      "size_bytes": 114253,
+      "sha256": "0651873ab564aab8e7a0e23f6aff54a01ee145b11daa691f9e9cd0c6051e803a"
+    }
+  ],
+  "archives": []
+}

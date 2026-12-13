@@ -1,0 +1,16 @@
+{
+  "artifact_id": "A0173",
+  "artifact_title": "Логическое построение формул АРП",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/vospolnenie_issledovaniy_2026-12-13/clean_logicheskoe-postroenie-formul-arp.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 4568,
+      "sha256": "9d2f34322ac63401a974c8ad1f0a6d4f251c1770b727f1e74be683f9b60c16ba"
+    }
+  ],
+  "archives": []
+}
