@@ -30,7 +30,7 @@ related_artifacts:
 
 ## Описание
 
-Во вступлении: Carefree \[Ne Si / delta alpha irrational\] → (1 4 5 8 / evaluatory) \[Se Ni / beta gamma irrational\] → (2 3 6 7 / situational)
+Сводка формул и соответствий дихотомий Тенсера—Минаева и Рейнина на аспектах и функциональных позициях.
 
 ## Заявленные результаты
 

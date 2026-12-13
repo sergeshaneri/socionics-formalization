@@ -18,7 +18,7 @@ related_artifacts: []
 
 ## Описание
 
-Файл из исследовательской коллекции: PDF: A Rigorous Algebraic Model of ARP Formula Multiplication and the Emergence of the Пц_Рз Cycle. Содержание PDF отдельно не извлекалось; предмет указан по имени файла.
+Алгебраическая модель умножения формул АРП и возникновения цикла процесса/результата; исследуются необходимые структурные предположения о шестнадцати моделях А.
 
 ## Заявленные результаты
 
@@ -31,7 +31,7 @@ related_artifacts: []
 **Открыть сначала:**
 - [A Rigorous Algebraic Model of ARP Formula Multiplication and the Emergence of the Пц_Рз Cycle.pdf](<../../../agent-researches/A%20Rigorous%20Algebraic%20Model%20of%20ARP%20Formula%20Multiplication%20and%20the%20Emergence%20of%20the%20%D0%9F%D1%86_%D0%A0%D0%B7%20Cycle.pdf>)
 
-**Уровень чтения:** `filename_and_file_integrity`.
+**Уровень чтения:** `opening_and_headings`.
 
 ## Происхождение
 
@@ -41,7 +41,7 @@ related_artifacts: []
 
 - Состояние артефакта: `not_assessed`.
 - Состояние вычислительной проверки: `not_run`.
-- Зафиксированы имя, формат и контрольная сумма; полное содержание отдельно не анализировалось.
+- Прочитана начальная страница PDF; результаты и доказательства независимо не проверялись.
 
 ## Ограничения и неопределённости
 

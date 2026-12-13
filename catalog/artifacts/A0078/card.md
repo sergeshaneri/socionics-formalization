@@ -18,7 +18,7 @@ related_artifacts: []
 
 ## Описание
 
-Файл из исследовательской коллекции: PDF: Cullinane’s Finite-Geometry Program and Its Relevance to Algebraic Socionics. Содержание PDF отдельно не извлекалось; предмет указан по имени файла.
+Обзор работ Стивена Каллинейна по конечной геометрии и сопоставление его конструкций с алгебраической формализацией соционики; в отчёте указаны пределы охвата источников.
 
 ## Заявленные результаты
 
@@ -31,7 +31,7 @@ related_artifacts: []
 **Открыть сначала:**
 - [Cullinane’s Finite-Geometry Program and Its Relevance to Algebraic Socionics.pdf](<../../../agent-researches/Cullinane%E2%80%99s%20Finite-Geometry%20Program%20and%20Its%20Relevance%20to%20Algebraic%20Socionics.pdf>)
 
-**Уровень чтения:** `filename_and_file_integrity`.
+**Уровень чтения:** `opening_and_headings`.
 
 ## Происхождение
 
@@ -41,7 +41,7 @@ related_artifacts: []
 
 - Состояние артефакта: `not_assessed`.
 - Состояние вычислительной проверки: `not_run`.
-- Зафиксированы имя, формат и контрольная сумма; полное содержание отдельно не анализировалось.
+- Прочитана начальная страница PDF; результаты и доказательства независимо не проверялись.
 
 ## Ограничения и неопределённости
 
