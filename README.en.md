@@ -8,13 +8,13 @@ An open research corpus containing primary definitions and tables, historical re
 
 - [Base constructive formalization](formalization/base/00-index.md) — the main reading sequence: matrices and Churyumov correspondence, then structural formulas for Model A. Technical details and provenance are separate. These chapters are currently in Russian.
 - [`HANDOFF.md`](HANDOFF.md) — research context, mathematical setup, verified results, and open tasks for a subsequent agent. This document is currently in Russian.
-- `sources/primary/` — unchanged copies of 26 primary Markdown documents, in Russian. Draft articles are sources for formulas, not automatically accepted theorems.
+- `sources/primary/` — 26 primary Markdown documents in Russian; two working articles were updated from the wiki, see [formula source versions](sources/primary/FORMULA-SOURCES.md). Draft articles are sources for formulas, not automatically accepted theorems.
 - `sources/context/gpt-output.md` — a supplied analytical text; its claims require independent verification.
 - `agent-researches/` — historical reports, archives, and computational data imported from `research-harness`. Some later results qualify or correct earlier ones. Most reports are in Russian.
 - `formalization/aspect-patterns.md` — working chapter on aspect patterns and actions on paired partitions.
 - `formalization/equivariant-8T9/` — separate prototype of an algebra of functions on 8T9, including its source table and tests.
 - `audits/`, `tools/`, `tests/` — discrepancy records, verification programs, and regression tests.
-- `provenance/import-manifest.json` — SHA-256 and source collection for each imported file.
+- `provenance/import-manifest.json` — SHA-256 and source collection for the original import snapshot; subsequent versions of the two sources are recorded [separately](sources/primary/FORMULA-SOURCES.md).
 
 ## Reproducing checks
 
