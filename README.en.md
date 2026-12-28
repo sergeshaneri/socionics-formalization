@@ -6,6 +6,8 @@ An open research corpus containing primary definitions and tables, historical re
 
 ## Navigation
 
+- [English illustrated research catalog](https://shaneri.ru/socionics-formalization/catalog/reader-en/) — searchable previews, figures, source reports, and research archives.
+
 - [Base constructive formalization](formalization/base/00-index.md) — the main reading sequence: matrices and Churyumov correspondence, then structural formulas for Model A. Technical details and provenance are separate. These chapters are currently in Russian.
 - [`HANDOFF.md`](HANDOFF.md) — research context, mathematical setup, verified results, and open tasks for a subsequent agent. This document is currently in Russian.
 - `sources/primary/` — 26 primary Markdown documents in Russian; two working articles were updated from the wiki, see [formula source versions](sources/primary/FORMULA-SOURCES.md). Draft articles are sources for formulas, not automatically accepted theorems.

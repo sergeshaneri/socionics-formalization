@@ -1,5 +1,7 @@
 # Research artifact catalog
 
+[Current English illustrated web catalog (256 cards)](https://shaneri.ru/socionics-formalization/catalog/reader-en/) · [Russian web catalog](https://shaneri.ru/socionics-formalization/catalog/reader/)
+
 **Historical translation:** this English edition covers the October 2026 catalog only. For the expanded December 2026 catalog and current inventory, use the [Russian catalog](../README.md) and [topic index](../topics.md). The counts and archive findings below describe the earlier edition.
 
 [Русская версия](../README.md)

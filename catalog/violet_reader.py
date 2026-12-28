@@ -62,12 +62,13 @@ def build(out: Path, entries: list[dict]) -> None:
         if re.search(r'</script', experiment, re.I):
             raise ValueError(f'Unexpected closing script tag: {name}')
         supplement = f'<script>{experiment}</script>' if experiment else ''
+        english = f'<a href="../reader-en/{name}.html" lang="en" hreflang="en">EN · English</a>' if (out.parent / 'reader-en' / f'{name}.html').is_file() else ''
         html = f"""<!doctype html>
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} · Obsidian Violet</title><style>{css}</style></head>
 <body><header><a href="index.html">Формальная соционика</a>
-<a href="../previews/REGISTER.md">Реестр · MD</a></header>
+<a href="../previews/REGISTER.md">Реестр · MD</a>{english}</header>
 <main>{content}</main><script>{js}</script>{supplement}</body></html>
 """
         (out / f'{name}.html').write_text(html, encoding='utf8', newline='\n')
