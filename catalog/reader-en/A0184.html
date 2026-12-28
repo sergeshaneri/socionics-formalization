@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What survives of the computational catalogue · Research catalogue</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+
+.lang-switch{display:flex;gap:1rem;align-items:center}.lang-switch a{font-size:.95rem}.translation-note{font-size:.9rem;color:var(--soft);border-left:2px solid var(--rule);padding-left:.9rem;margin:1rem 0;max-width:74ch}.read-list li{padding:.6rem 0}.read-list small{margin-top:.25rem}.source-locator{color:var(--soft);font-size:.9rem}.lab-original{font-size:.95rem}</style></head>
+<body><header><a href="index.html">Formal Socionics · Research catalogue</a><div class="lang-switch"><span lang="en">EN</span><a href="../reader/A0184.html" hreflang="ru" lang="ru">RU · Русский</a></div></header><p class="translation-note">English edition · machine-translated preview; source reports retain their original language. The translation is preliminary and is not a mathematical verification.</p><main><article><nav aria-label="Research navigation"><a rel="prev" href="A0183.html">← A0183</a><a href="index.html">Catalogue</a><a rel="next" href="A0185.html">A0185 →</a></nav><div class="jumps"><span class="number">A0184</span> · <a href="#materials">Materials</a></div><h1>What survives of the computational catalogue</h1><p>In the restored part of the archive, the original models, the pair table, the text catalog and the summary results remained. A full machine directory is not required to verify universal code.</p><figure><h2><span class="number">Fig. 1</span> Encoding all sixteen models</h2><a class="expand" href="../previews-en/A0184/figure-1.svg"><img src="../previews-en/A0184/figure-1.svg" alt="Each of the eight positions Ne meets with two positions Ti; sixteen cells are occupied."><span>View full-size diagram</span></a><figcaption>The string defines Ne, the column defines Ti. Cyan signatures are types, gray dots are pairs that are unattainable on this table. Two cells of the same line show why one position Ne is small.<small>Source (original reference): invariants-audit-vosstanovlenie.zip → invariants-audit/inputs.json, models; statistics.json, canonical_base_pairs</small><small><a href="../previews/A0184/figure-1.svg">Original-language diagram</a></small></figcaption></figure><figure><h2><span class="number">Fig. 2</span> Tetrads available under different conditions</h2><a class="expand" href="../previews-en/A0184/figure-2.svg"><img src="../previews-en/A0184/figure-2.svg" alt="From 140, a single inclusion tetrad describes 100, conjunct 116, partition transfer 48, pair code 140."><span>View full-size diagram</span></a><figcaption>The lavender stripe counts tetrads recognized by this condition. When switching to conjunctions, a 16 tetrad is added. The last band follows from the distinguishability of all models by pair.<small>Source (original reference): invariants-audit-vosstanovlenie.zip → invariants-audit/statistics.json, tetrad и tetrads; formal-description.md, §§7 и 10</small><small><a href="../previews/A0184/figure-2.svg">Original-language diagram</a></small></figcaption></figure><h2>Method</h2><p>From the line of the model, first take the number Ne, then the number Ti. ILE gives (1,2), LII — (2,1): if you forget the order, the two types will merge. All 16 ordered pairs are different, so any class can be specified by a list of its members codes.</p><h2>Result</h2><p>Six recovered files and a note are read with the correct CRC. The text catalogue coincides by byte with A0208, the formal description coincides with A0047.</p><h2>Scope and limitations</h2><p>V. A0184 not described in README file catalogue.json. In the damaged A0185, the 170 class records are read, but the flow is cut off on the partition transfers. The integrity of the entire catalog and the re-launch have not been confirmed.</p><h2>Open questions</h2><p>You need an undamaged source catalogue.json to compare all variants.</p><details class="audit"><summary>Sources and scope of checks</summary><p>The, README note, statistics and formal description of the relevant A0047 have been read. Checked inputs.json and catalog lines. The archive program was not launched.</p><p>Models and traits are compared with the primary table, 16 of different pairs are retrieved. The numbers 100, 116 and 48 are checked against the statistics; executed testzip.</p></details><footer id="materials"><h2>Materials</h2><p>Archive: invariants-audit-vosstanovlenie</p><a href="../markdown.html?file=catalog%2Fartifacts%2FA0184%2Fcard.md&amp;lang=en&amp;back=A0184">Original catalogue card (Russian)</a><a href="../../agent-researches/vospolnenie_issledovaniy_2026-12-13/invariants-audit-vosstanovlenie.zip" download>Download: invariants-audit-vosstanovlenie.zip</a><a href="../markdown.html?file=agent-researches%2Fvospolnenie_issledovaniy_2026-12-13%2F%D0%94%D1%80%D1%83%D0%B3%D0%B8%D0%B5_%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8%2Fcatalogue.md&amp;lang=en&amp;back=A0184">Read source: catalogue.md</a><a href="../markdown.html?file=agent-researches%2Finvariants-dichotomies-tetrachotomies.md&amp;lang=en&amp;back=A0184">Read source: invariants-dichotomies-tetrachotomies.md</a></footer><nav aria-label="Research navigation"><a rel="prev" href="A0183.html">← A0183</a><a href="index.html">Catalogue</a><a rel="next" href="A0185.html">A0185 →</a></nav></article><dialog aria-label="Diagram viewer"><div class="tools"><button aria-label="Zoom out">−</button><button>100%</button><button aria-label="Zoom in">+</button><button>Fit width</button><button autofocus>Close</button></div><div class="canvas" tabindex="0"></div></dialog></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Showing ${found} of ${rows.length}` : 'No matching items';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script></body></html>

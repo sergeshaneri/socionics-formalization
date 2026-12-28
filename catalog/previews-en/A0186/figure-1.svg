@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="196" viewBox="0 0 800 196" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="58" fill="#C7A7FF" font-size="11.70">Recording.</text>
+<text x="220" y="45" fill="#C7A7FF" font-size="14.98">Date.</text>
+<text x="220" y="71" fill="#C7A7FF">source</text>
+<text x="412" y="58" fill="#C7A7FF">Detection</text>
+<text x="604" y="58" fill="#C7A7FF" font-size="11.70">Discussion</text>
+<path d="M16 88H784" stroke="#34294E" />
+<text x="28" y="117" fill="#F0EEF5">Q011 → R023</text>
+<text x="220" y="117" fill="#F0EEF5">25.08.2018</text>
+<text x="412" y="117" fill="#F0EEF5">27.11.2026</text>
+<text x="604" y="117" fill="#F0EEF5">04.12.2026</text>
+<path d="M16 134H784" stroke="#34294E" />
+<text x="28" y="163" fill="#F0EEF5">R024</text>
+<text x="220" y="163" fill="#F0EEF5">11.10.2026</text>
+<text x="412" y="163" fill="#F0EEF5">11.12.2026</text>
+<text x="604" y="163" fill="#F0EEF5">11.12.2026</text>
+<rect x="16" y="16" width="768" height="164" fill="none" stroke="#34294E" />
+</svg>

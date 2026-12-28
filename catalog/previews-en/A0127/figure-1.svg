@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="294" viewBox="0 0 800 294" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF">Text</text>
+<text x="284" y="45" fill="#C7A7FF" font-size="14.04">What's changing?</text>
+<text x="540" y="45" fill="#C7A7FF" font-size="13.10">What do you compare?</text>
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="91" fill="#F0EEF5">Original</text>
+<text x="284" y="91" fill="#F0EEF5">All words available.</text>
+<text x="540" y="91" fill="#F0EEF5">Elementary level</text>
+<rect x="16" y="108" width="768" height="98" fill="#162531" />
+<path d="M16 108H784" stroke="#34294E" />
+<text x="28" y="163" fill="#82DFEC">Random mask</text>
+<text x="284" y="137" fill="#82DFEC">Hidden comparable</text>
+<text x="284" y="163" fill="#82DFEC">volume</text>
+<text x="284" y="189" fill="#82DFEC">non-selective</text>
+<text x="540" y="163" fill="#82DFEC">With source text</text>
+<path d="M16 206H784" stroke="#34294E" />
+<text x="28" y="248" fill="#F0EEF5">Target mask</text>
+<text x="284" y="235" fill="#F0EEF5">Hidden terms</text>
+<text x="284" y="261" fill="#F0EEF5">MBTI</text>
+<text x="540" y="248" fill="#F0EEF5">With a random mask.</text>
+<rect x="16" y="16" width="768" height="262" fill="none" stroke="#34294E" />
+</svg>

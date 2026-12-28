@@ -1,0 +1,17 @@
+// Local DOM test; pass the path to an isolated jsdom installation as argument.
+const fs=require('fs'),path=require('path'),{JSDOM,VirtualConsole}=require(process.argv[2]);const root=path.join(__dirname,'../catalog');
+const errors=[];const pause=()=>new Promise(r=>setTimeout(r,10));
+function open(file){let vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(file+': '+e.message));return new JSDOM(fs.readFileSync(file,'utf8'),{runScripts:'dangerously',virtualConsole:vc,url:'https://example.invalid/catalog/en/'+path.basename(file),pretendToBeVisual:true});}
+function assert(v,m){if(!v)throw Error(m);}
+function values(doc){return [...doc.querySelectorAll('#lab select')].map(x=>({value:x.value,options:[...x.options].map(o=>o.value)}));}
+(async()=>{
+ const home=open(path.join(root,'reader-en/index.html'));await pause();let doc=home.window.document;assert(doc.querySelectorAll('[data-id]').length===256,'card count');let input=doc.querySelector('input[type=search]');input.value='A0257';input.dispatchEvent(new home.window.Event('input',{bubbles:true}));assert([...doc.querySelectorAll('[data-id]')].filter(x=>!x.hidden).length===1,'search by ID');assert(doc.querySelector('[data-id=A0257]').hidden===false,'wrong search result');doc.querySelector('#filters button').click();assert([...doc.querySelectorAll('[data-id]')].filter(x=>!x.hidden).length===256,'reset');doc.querySelector('#labs-only').checked=true;doc.querySelector('#labs-only').dispatchEvent(new home.window.Event('change',{bubbles:true}));assert([...doc.querySelectorAll('[data-id]')].filter(x=>!x.hidden).length===10,'interactive filter');home.window.close();
+ const report=[];
+ for(const f of fs.readdirSync(path.join(root,'reader_assets/labs')).filter(x=>x.endsWith('.js'))){const id=f.slice(0,-3);const ru=open(path.join(root,'reader',id+'.html'));const en=open(path.join(root,'reader-en',id+'.html')); await pause();
+  const d1=ru.window.document,d2=en.window.document; assert(d2.getElementById('lab')?.children.length,id+' lab not rendered');assert(JSON.stringify(values(d1))===JSON.stringify(values(d2)),id+' translated control values differ');
+  const selectors='#lab select'; let s1=d1.querySelector(selectors),s2=d2.querySelector(selectors); if(s1&&s1.options.length>1){const ix=(s1.selectedIndex+1)%s1.options.length;s1.selectedIndex=ix;s2.selectedIndex=ix;s1.dispatchEvent(new ru.window.Event('change',{bubbles:true}));s2.dispatchEvent(new en.window.Event('change',{bubbles:true}));await pause();assert(JSON.stringify(values(d1))===JSON.stringify(values(d2)),id+' change: control values differ');}
+  const b1=[...d1.querySelectorAll('#lab button')],b2=[...d2.querySelectorAll('#lab button')];assert(b1.length===b2.length,id+' button count');if(b1.length){b1[0].click();b2[0].click();await pause();assert(JSON.stringify(values(d1))===JSON.stringify(values(d2)),id+' click: control values differ');}
+  const before=d1.getElementById('lab').innerText||d1.getElementById('lab').textContent;const after=d2.getElementById('lab').innerText||d2.getElementById('lab').textContent;let n=s=>(s.match(/[А-Яа-яЁё]/g)||[]).length;report.push({id,sourceCyrillic:n(before),enCyrillic:n(after),selects:values(d2).length,buttons:b2.length});ru.window.close();en.window.close();
+ }
+ console.log(JSON.stringify({index:'search and interactive filter passed',labs:report,errors},null,2));assert(errors.length===0,'JS runtime errors');
+})().catch(e=>{console.error(e.stack);console.error(errors);process.exitCode=1;});

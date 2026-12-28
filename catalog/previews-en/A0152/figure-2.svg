@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="268" viewBox="0 0 800 268" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF" font-size="11.70">Recording.</text>
+<text x="284" y="45" fill="#C7A7FF" font-size="16.64">Materials</text>
+<text x="540" y="45" fill="#C7A7FF" font-size="16.05">Status.</text>
+<rect x="16" y="62" width="768" height="46" fill="#162531" />
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="91" fill="#82DFEC" font-size="16.52">Xian, 26 November</text>
+<text x="284" y="91" fill="#82DFEC">Real interviews</text>
+<text x="540" y="91" fill="#82DFEC">External AUC</text>
+<path d="M16 108H784" stroke="#34294E" />
+<text x="28" y="150" fill="#F0EEF5" font-size="15.91">Kö nigs, 30 November</text>
+<text x="284" y="137" fill="#F0EEF5">12 facet LPFS,</text>
+<text x="284" y="163" fill="#F0EEF5">scale 0–4</text>
+<text x="540" y="137" fill="#F0EEF5">Fictional</text>
+<text x="540" y="163" fill="#F0EEF5" font-size="16.38">examples</text>
+<path d="M16 180H784" stroke="#34294E" />
+<text x="28" y="209" fill="#F0EEF5">UMIN000063837, 3</text>
+<text x="28" y="235" fill="#F0EEF5" font-size="16.38">December</text>
+<text x="284" y="209" fill="#F0EEF5">A model for therapy</text>
+<text x="284" y="235" fill="#F0EEF5">depression</text>
+<text x="540" y="209" fill="#F0EEF5">Registry</text>
+<text x="540" y="235" fill="#F0EEF5">flat-out</text>
+<rect x="16" y="16" width="768" height="236" fill="none" stroke="#34294E" />
+</svg>

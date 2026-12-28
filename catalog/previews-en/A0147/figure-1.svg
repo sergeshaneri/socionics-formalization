@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="346" viewBox="0 0 800 346" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF" font-size="15.60">Author</text>
+<text x="284" y="45" fill="#C7A7FF" font-size="11.70">Subject matter</text>
+<text x="540" y="45" fill="#C7A7FF">Ground</text>
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="117" fill="#F0EEF5">Rösler</text>
+<text x="284" y="104" fill="#F0EEF5">Process</text>
+<text x="284" y="130" fill="#F0EEF5">transformation</text>
+<text x="540" y="91" fill="#F0EEF5" font-size="11.70">The old ones.</text>
+<text x="540" y="117" fill="#F0EEF5">research,</text>
+<text x="540" y="143" fill="#F0EEF5">data-free</text>
+<path d="M16 160H784" stroke="#34294E" />
+<text x="28" y="215" fill="#F0EEF5" font-size="12.48">Lou</text>
+<text x="284" y="202" fill="#F0EEF5" font-size="11.70">Meaning of the concept</text>
+<text x="284" y="228" fill="#F0EEF5">"face"</text>
+<text x="540" y="189" fill="#F0EEF5" font-size="14.04">Author's archive</text>
+<text x="540" y="215" fill="#F0EEF5">culturally</text>
+<text x="540" y="241" fill="#F0EEF5">reading</text>
+<path d="M16 258H784" stroke="#34294E" />
+<text x="28" y="300" fill="#F0EEF5">Ajuonuma</text>
+<text x="284" y="287" fill="#F0EEF5">Narrative.</text>
+<text x="284" y="313" fill="#F0EEF5">structure</text>
+<text x="540" y="287" fill="#F0EEF5" font-size="15.84">philosophical</text>
+<text x="540" y="313" fill="#F0EEF5">argumentation</text>
+<rect x="16" y="16" width="768" height="314" fill="none" stroke="#34294E" />
+</svg>

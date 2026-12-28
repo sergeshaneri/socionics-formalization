@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deriving intersection numbers from six orbitals · Research catalogue</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+
+.lang-switch{display:flex;gap:1rem;align-items:center}.lang-switch a{font-size:.95rem}.translation-note{font-size:.9rem;color:var(--soft);border-left:2px solid var(--rule);padding-left:.9rem;margin:1rem 0;max-width:74ch}.read-list li{padding:.6rem 0}.read-list small{margin-top:.25rem}.source-locator{color:var(--soft);font-size:.9rem}.lab-original{font-size:.95rem}</style></head>
+<body><header><a href="index.html">Formal Socionics · Research catalogue</a><div class="lang-switch"><span lang="en">EN</span><a href="../reader/A0070.html" hreflang="ru" lang="ru">RU · Русский</a></div></header><p class="translation-note">English edition · machine-translated preview; source reports retain their original language. The translation is preliminary and is not a mathematical verification.</p><main><article><nav aria-label="Research navigation"><a rel="prev" href="A0069.html">← A0069</a><a href="index.html">Catalogue</a><a rel="next" href="A0071.html">A0071 →</a></nav><div class="jumps"><span class="number">A0070</span> · <a href="#materials">Materials</a></div><h1>Deriving intersection numbers from six orbitals</h1><p>The 8T9 group moves eight positions. The ordered pair is subject to the same permutation in both coordinates: (x, y) ах (gx, gy). All images of one pair make up its orbit, the orbital. To see why there are six orbitals, we move the pair to 1.</p><figure><h2><span class="number">Fig. 1</span> Class of each of the 64 directed pairs</h2><a class="expand" href="../previews-en/A0070/figure-1.svg"><img src="../previews-en/A0070/figure-1.svg" alt="The first line contains 0, 1, 2, 1, 3, 4, 5, 4."><span>View full-size diagram</span></a><figcaption>The line sets the beginning, the column sets the end. Inside the layer, gray 0 stands for coincidence, lavender 1 stands for neighborhood, and blue 2 stands for opposite. Between the layers, the same distances correspond to gold 3, green 4 and pink 5. From 1 neighbors in the other layer are 6 and 8.<small>Source (original reference): 8T9_orbitals_association_scheme_computations.zip, orbitals.csv, ordered_pairs; adjacency_R0.csv … adjacency_R5.csv</small><small><a href="../previews/A0070/figure-1.svg">Original-language diagram</a></small></figcaption></figure><figure><h2><span class="number">Fig. 2</span> Two steps on the ribs of one square</h2><a class="expand" href="../previews-en/A0070/figure-2.svg"><img src="../previews-en/A0070/figure-2.svg" alt="Twos stand on the diagonal and on opposite vertices of the same layer."><span>View full-size diagram</span></a><figcaption>Blue deuces count the permissible intermediate peaks, gray zeros mark the ends unattainable in two steps. The twos are exactly the same as the classes 0 and 2 of the first figure. Therefore, the square of the neighborhood matrix is equal to twice the sum of the matrices of these classes.<small>Source (original reference): 8T9_orbitals_association_scheme_computations.zip, intersection_numbers.json, R1*R1; 8T9_orbitals_association_scheme.md, § 5</small><small><a href="../previews/A0070/figure-2.svg">Original-language diagram</a></small></figcaption></figure><h2>Method</h2><p>After that, you can use only the stabilizer 1 - permutations that save 1. It is the identity and kinship relationship (2 4)(6 8). There are six orbits left for the end of the pair: {1}, {2,4}, {3}, {5}, {6,8}, {7}. On the squares 1234 and 5678 according to 1 ↔ 5, 2 ↔ 6, 3 ↔ 7, 4 ↔ 8, they are given by the square distance and the layer change. The matrix of each class puts 1 on its pairs and 0 outside them.</p><h2>Result</h2><p>The number of intersections is the number of paths x → u → y with given classes of steps. It is constantly on the orbital ends: the pair transfers bijectively and all suitable u. For the two steps inside the square from 1 to 3, 2 and 4 are suitable, as are for the return to 1. All the 36 matrices are symmetrical in the order of the multipliers; the six matrices are independent because their units do not overlap.</p><h2>Scope and limitations</h2><p>The numbering R0–R5 refers to this implementation. When combining colors, the constancy of coefficients on enlarged classes must be checked again.</p><details class="audit"><summary>Sources and scope of checks</summary><p>No separate README. Read §§ 1–11 of the attached text (byte copy A0069), orbitals.csv, six adjacency matrices and intersection_numbers.json processed in full.</p><p>CRC passed. Pair lists and six matrices were compared, and a single coating of all 64 cells was tested. For all 36 products, the 64 values of each are recalculated and checked against JSON, including the entire matrix of the second figure. All six orbits of pairs were re-created from the three forming § 1.</p></details><footer id="materials"><h2>Materials</h2><p>Archive: 8T9_orbitals_association_scheme_computations</p><a href="../markdown.html?file=catalog%2Fartifacts%2FA0070%2Fcard.md&amp;lang=en&amp;back=A0070">Original catalogue card (Russian)</a><a href="../../agent-researches/8T9_orbitals_association_scheme_computations.zip" download>Download: 8T9_orbitals_association_scheme_computations.zip</a><a href="../markdown.html?file=agent-researches%2F8T9_orbitals_association_scheme.md&amp;lang=en&amp;back=A0070">Read source: 8T9_orbitals_association_scheme.md</a></footer><nav aria-label="Research navigation"><a rel="prev" href="A0069.html">← A0069</a><a href="index.html">Catalogue</a><a rel="next" href="A0071.html">A0071 →</a></nav></article><dialog aria-label="Diagram viewer"><div class="tools"><button aria-label="Zoom out">−</button><button>100%</button><button aria-label="Zoom in">+</button><button>Fit width</button><button autofocus>Close</button></div><div class="canvas" tabindex="0"></div></dialog></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Showing ${found} of ${rows.length}` : 'No matching items';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script></body></html>

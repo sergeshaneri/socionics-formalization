@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="392" viewBox="0 0 800 392" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF" font-size="14.04">Question</text>
+<text x="284" y="45" fill="#C7A7FF">What to check</text>
+<text x="540" y="45" fill="#C7A7FF" font-size="14.04">What do we know?</text>
+<rect x="16" y="62" width="768" height="98" fill="#162531" />
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="117" fill="#82DFEC" font-size="12.11">What's the score?</text>
+<text x="284" y="117" fill="#82DFEC" font-size="16.38">Consent with PCL</text>
+<text x="540" y="91" fill="#82DFEC">Advantage</text>
+<text x="540" y="117" fill="#82DFEC">ensemble</text>
+<text x="540" y="143" fill="#82DFEC">abstracted</text>
+<path d="M16 160H784" stroke="#34294E" />
+<text x="28" y="202" fill="#F0EEF5" font-size="16.64">What's the signal?</text>
+<text x="284" y="189" fill="#F0EEF5" font-size="14.04">The lexicon of symptoms,</text>
+<text x="284" y="215" fill="#F0EEF5" font-size="14.04">length and questions</text>
+<text x="540" y="189" fill="#F0EEF5" font-size="12.21">We need a separate one.</text>
+<text x="540" y="215" fill="#F0EEF5">control</text>
+<path d="M16 232H784" stroke="#34294E" />
+<text x="28" y="274" fill="#F0EEF5" font-size="14.98">Is there a transfer?</text>
+<text x="284" y="261" fill="#F0EEF5">Another site,</text>
+<text x="284" y="287" fill="#F0EEF5" font-size="13.02">language and population</text>
+<text x="540" y="261" fill="#F0EEF5" font-size="11.70">In the review</text>
+<text x="540" y="287" fill="#F0EEF5">not confirmed</text>
+<path d="M16 304H784" stroke="#34294E" />
+<text x="28" y="333" fill="#F0EEF5" font-size="15.84">Does it help?</text>
+<text x="28" y="359" fill="#F0EEF5">application?</text>
+<text x="284" y="333" fill="#F0EEF5" font-size="14.47">Outcomes for different</text>
+<text x="284" y="359" fill="#F0EEF5">relief</text>
+<text x="540" y="333" fill="#F0EEF5" font-size="13.84">Expenditure projections</text>
+<text x="540" y="359" fill="#F0EEF5" font-size="16.05">insufficiently</text>
+<rect x="16" y="16" width="768" height="360" fill="none" stroke="#34294E" />
+</svg>

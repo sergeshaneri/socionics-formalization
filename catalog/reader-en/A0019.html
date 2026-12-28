@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Checking relabelings simultaneously on three sets · Research catalogue</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+
+.lang-switch{display:flex;gap:1rem;align-items:center}.lang-switch a{font-size:.95rem}.translation-note{font-size:.9rem;color:var(--soft);border-left:2px solid var(--rule);padding-left:.9rem;margin:1rem 0;max-width:74ch}.read-list li{padding:.6rem 0}.read-list small{margin-top:.25rem}.source-locator{color:var(--soft);font-size:.9rem}.lab-original{font-size:.95rem}</style></head>
+<body><header><a href="index.html">Formal Socionics · Research catalogue</a><div class="lang-switch"><span lang="en">EN</span><a href="../reader/A0019.html" hreflang="ru" lang="ru">RU · Русский</a></div></header><p class="translation-note">English edition · machine-translated preview; source reports retain their original language. The translation is preliminary and is not a mathematical verification.</p><main><article><nav aria-label="Research navigation"><a rel="prev" href="A0018.html">← A0018</a><a href="index.html">Catalogue</a><a rel="next" href="A0020.html">A0020 →</a></nav><div class="jumps"><span class="number">A0019</span> · <a href="#materials">Materials</a></div><h1>Checking relabelings simultaneously on three sets</h1><p>The packet stores a three 104 for the transition D01 → D04. Its effect on types has the number 128, but one type permutation is not enough to check compatibility with the aspect table.</p><figure><h2><span class="number">Fig. 1</span> Transformation of functions α</h2><a class="expand" href="../previews-en/A0019/figure-1.svg"><img src="../previews-en/A0019/figure-1.svg" alt="They change places 2 and 8, 4 and 6. Odd positions remain."><span>View full-size diagram</span></a><figcaption>The arrows lead from the original function to the new. Array indices are increased by one. The 1 → 1 straight arrow gives the position to check ILE → ILI.<small>Source (original reference): 2026-09-09_model-a_automorphisms_orbits_computations.zip · results/table_automorphisms1024.json → 104.alpha</small><small><a href="../previews/A0019/figure-1.svg">Original-language diagram</a></small></figcaption></figure><figure><h2><span class="number">Fig. 2</span> Agreed replacement of aspects β</h2><a class="expand" href="../previews-en/A0019/figure-2.svg"><img src="../previews-en/A0019/figure-2.svg" alt="Ne is exchanged with Ni, Se with Si. Logic and ethics remain in place as aspects."><span>View full-size diagram</span></a><figcaption>The indexes β are read in the order of aspects ILE. The arrow Ne → Ni explains the replacement of the contents of the first position at the same function number.<small>Source (original reference): 2026-09-09_model-a_automorphisms_orbits_computations.zip · results/table_automorphisms1024.json → 104.beta; models.txt, ИЛЭ и ИЛИ</small><small><a href="../previews/A0019/figure-2.svg">Original-language diagram</a></small></figcaption></figure><figure><h2><span class="number">Fig. 3</span> The price of fixing different parts of the table</h2><a class="expand" href="../previews-en/A0019/figure-3.svg"><img src="../previews-en/A0019/figure-3.svg" alt="Number of orbits for the five modes: 9, 14, 15, 15 and 24."><span>View full-size diagram</span></a><figcaption>Lavender bands count the orbits of systems under individual constraints. If each function is fixed, the 104 triple is no longer available due to the exchange of 2 and 8. When the seven initial traits are fixed with poles and functions and aspects, there are no non-trivial permutations of types.<small>Source (original reference): 2026-09-09_model-a_automorphisms_orbits_computations.zip · results/equivalence_levels.json → full, reference_ILE, functions_pointwise, aspects_pointwise, all_traits_oriented</small><small><a href="../previews/A0019/figure-3.svg">Original-language diagram</a></small></figcaption></figure><h2>Method</h2><p>Let&#x27;s look at the first function ILE. It&#x27;s got Ne on it. The triple translates ILE to ILI, stores the number 1 and replaces Ne with Ni. In the string ILI really stands Ni on the first function. This compares two routes: first read the aspect and rename it, or first replace the type and function and read the new cell.</p><h2>Result</h2><p>For each of the 256 actions on types, there are four triples. Restrictions on functions and aspects should be applied to the triplets themselves before the orbits are counted.</p><h2>Scope and limitations</h2><p>Of the eight modes of the report, five are shown, rather than sequential steps of a single selection. Fixing functions leaves left shifts, fixing aspects – right. Both actions have 15 orbits, but the composition of the orbits differs.</p><details class="audit"><summary>Sources and scope of checks</summary><p>README.md and REPORT.md in full (§§1–16, text A0018); models, model_coordinates, group_generators, table_automorphisms1024, systems24, system witnesses and five modes equivalence_levels.</p><p>CRC archive without errors. Both permutations of the three 104 were checked, the action of all threes on 128 cells of each was checked, the orbits of five lists of allowed threes were recalculated. The 40 320 function permutations are independently oversized. The circuits of the packet generators coincided with the normalizer of the 64 elements and the group of 256 actions on the types.</p></details><footer id="materials"><h2>Materials</h2><p>Computational package for Model A automorphisms and system orbits</p><a href="../markdown.html?file=catalog%2Fartifacts%2FA0019%2Fcard.md&amp;lang=en&amp;back=A0019">Original catalogue card (Russian)</a><a href="../markdown.html?file=catalog%2Fen%2Fartifacts%2FA0019%2Fcard.md&amp;lang=en&amp;back=A0019">Earlier English card (historical edition)</a><a href="../../agent-researches/2026-09-09_model-a_automorphisms_orbits_computations.zip" download>Download: 2026-09-09_model-a_automorphisms_orbits_computations.zip</a><a href="../markdown.html?file=agent-researches%2F2026-09-09_model-a_automorphisms_orbits.md&amp;lang=en&amp;back=A0019">Read source: 2026-09-09_model-a_automorphisms_orbits.md</a><a href="../markdown.html?file=agent-researches%2F2026-09-09_model-a_automorphisms_orbits%20%281%29.md&amp;lang=en&amp;back=A0019">Read source: 2026-09-09_model-a_automorphisms_orbits (1).md</a></footer><nav aria-label="Research navigation"><a rel="prev" href="A0018.html">← A0018</a><a href="index.html">Catalogue</a><a rel="next" href="A0020.html">A0020 →</a></nav></article><dialog aria-label="Diagram viewer"><div class="tools"><button aria-label="Zoom out">−</button><button>100%</button><button aria-label="Zoom in">+</button><button>Fit width</button><button autofocus>Close</button></div><div class="canvas" tabindex="0"></div></dialog></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Showing ${found} of ${rows.length}` : 'No matching items';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script></body></html>

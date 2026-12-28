@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="222" viewBox="0 0 800 222" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF" font-size="11.70">Subject matter</text>
+<text x="284" y="45" fill="#C7A7FF">Publication</text>
+<text x="540" y="45" fill="#C7A7FF" font-size="16.05">Status.</text>
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="91" fill="#F0EEF5">Temporal Mapper</text>
+<text x="284" y="91" fill="#F0EEF5">22 January 2026</text>
+<text x="540" y="91" fill="#F0EEF5" font-size="11.70">Outside the interval.</text>
+<path d="M16 108H784" stroke="#34294E" />
+<text x="28" y="137" fill="#F0EEF5">Dynamic.</text>
+<text x="28" y="163" fill="#F0EEF5" font-size="14.04">immunological complexity</text>
+<text x="28" y="189" fill="#F0EEF5">activity</text>
+<text x="284" y="163" fill="#F0EEF5">20 June 2022</text>
+<text x="540" y="163" fill="#F0EEF5" font-size="11.70">Outside the interval.</text>
+<rect x="16" y="16" width="768" height="190" fill="none" stroke="#34294E" />
+</svg>

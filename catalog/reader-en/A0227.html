@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How four poles determine all eight function indices · Research catalogue</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+
+.lang-switch{display:flex;gap:1rem;align-items:center}.lang-switch a{font-size:.95rem}.translation-note{font-size:.9rem;color:var(--soft);border-left:2px solid var(--rule);padding-left:.9rem;margin:1rem 0;max-width:74ch}.read-list li{padding:.6rem 0}.read-list small{margin-top:.25rem}.source-locator{color:var(--soft);font-size:.9rem}.lab-original{font-size:.95rem}</style></head>
+<body><header><a href="index.html">Formal Socionics · Research catalogue</a><div class="lang-switch"><span lang="en">EN</span><a href="../reader/A0227.html" hreflang="ru" lang="ru">RU · Русский</a></div></header><p class="translation-note">English edition · machine-translated preview; source reports retain their original language. The translation is preliminary and is not a mathematical verification.</p><main><article><nav aria-label="Research navigation"><a rel="prev" href="A0226.html">← A0226</a><a href="index.html">Catalogue</a><a rel="next" href="A0228.html">A0228 →</a></nav><div class="jumps"><span class="number">A0227</span> · <a href="#materials">Materials</a></div><h1>How four poles determine all eight function indices</h1><p>An audit checks how many bijections of aspects into a function are allowed by Jung’s four conditions. Of the 40 320 placements, 16 are suitable, one for each profile. Type names and ready-made models are not needed to select positions.</p><p class="lab-original">Interactive demonstration · translated labels; generated annotations may retain their source terminology. <a href="../reader/A0227.html#lab">Russian original</a>.</p><section id="lab"></section><figure><h2><span class="number">Fig. 1</span> EIE: Position addresses after comparison</h2><a class="expand" href="../previews-en/A0227/figure-1.svg"><img src="../previews-en/A0227/figure-1.svg" alt="Fe has three lines 111, Ne has 101, and eight lines are different in pairs."><span>View full-size diagram</span></a><figcaption>The blue unit represents the positive pole of the function, the lavender zero the opposite. For the 1010 profile, the Fe aspect with the 100 code saves vertness, changes nality, and compares the last zero to the zero of logic: comes out 111. For Ne, instead of logic, there is a unit of intuition.<small>Source (original reference): audits/jung-basis-construction/inputs.json, aspects и functions; 04-jung-basis-construction.md, §4.5.</small><small><a href="../previews/A0227/figure-1.svg">Original-language diagram</a></small></figcaption></figure><figure><h2><span class="number">Fig. 2</span> From addresses to function numbers</h2><a class="expand" href="../previews-en/A0227/figure-2.svg"><img src="../previews-en/A0227/figure-2.svg" alt="In the order of aspects of the journal, the images EIE are equal to 8, 4, 1, 5, 3, 7, 6, 2."><span>View full-size diagram</span></a><figcaption>Each arrow leads to a number with the same three in the function table. The address 111 belongs to the position 1, so it is Fe. The numbers on the right are in ascending order, not in the order of the lines of the original matrix.<small>Source (original reference): audits/jung-basis-construction/summary.json, aspect_order и profiles: profile 1010, images; inputs.json, functions.</small><small><a href="../previews/A0227/figure-2.svg">Original-language diagram</a></small></figcaption></figure><h2>Method</h2><p>The profile is set by columns of types 2, 15, 4, 8: vertness, nality (1 - irrationality, intuition, logic. For each aspect take columns 2, 7, 4. The first two bits are compared by XNOR to vertness and nality type: the type unit retains the pole, the zero changes it to the opposite. This is how the images of both fours of each trait are set. The third bit is compared to intuition for the irrational and logic for the rational. In a unit of the type, the dyad of intuition or logic falls into strong positions 1, 2, 7, 8, the paired dyad of sensory or ethics falls into weak positions 3, 4, 5, 6. At zero, the appointments change places.</p><h2>Result</h2><p>Analytically, nality separates two four images. Within each independent address, the two remaining bits retain the distinctiveness of the four addresses. All eight functional triples meet exactly once: the solution exists and is forced. After construction, all 16 solutions coincided with the primary models.</p><h2>Scope and limitations</h2><p>The journal checks the given conditions 4→4 and 2→4. From it does not follow either the choice of these conditions, the recognition of the other ARP, or the uniqueness of the code base.</p><details class="audit"><summary>Sources and scope of checks</summary><p>Read the entire chapter 4, the entrances, manifesto and summary of the package. The entire journal is programmed. Separately, the tables of the chapter 2 with the primary data are compared. The archive program was not launched.</p><p>The sizes and SHA-256 of four files, triples with primary tables, were checked. The addresses of all profiles are independently constructed and both dyads of each branch and both poles of fours are checked on all 40 320 of different records. All failures and 16 decisions matched, including the eight arrows EIE. A separate check of the full chapter formulas 2 on these models yielded a match of all 16 columns, including the constant.</p></details><footer id="materials"><h2>Materials</h2><p>Building Model A on a Jung base: a final check package</p><a href="../markdown.html?file=catalog%2Fartifacts%2FA0227%2Fcard.md&amp;lang=en&amp;back=A0227">Original catalogue card (Russian)</a><a href="../../audits/jung-basis-construction/summary.json">Open file: summary.json</a></footer><nav aria-label="Research navigation"><a rel="prev" href="A0226.html">← A0226</a><a href="index.html">Catalogue</a><a rel="next" href="A0228.html">A0228 →</a></nav></article><dialog aria-label="Diagram viewer"><div class="tools"><button aria-label="Zoom out">−</button><button>100%</button><button aria-label="Zoom in">+</button><button>Fit width</button><button autofocus>Close</button></div><div class="canvas" tabindex="0"></div></dialog></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Showing ${found} of ${rows.length}` : 'No matching items';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script><script>(() => {
+  'use strict';
+  const root = document.getElementById('lab');
+  if (!root) return;
+  // inputs.json: столбцы 2, 7, 4. Номера функций в обычном порядке.
+  const I = {ЧИ:'111', БС:'010', ЧЭ:'100', БЛ:'001', ЧЛ:'101', БЭ:'000', ЧС:'110', БИ:'011'};
+  const F = ['111','001','110','000','010','100','011','101'];
+  const names = 'ЭСИ ЛСИ ЭИИ ЛИИ СЭИ СЛИ ИЭИ ИЛИ ЭСЭ ЛСЭ ЭИЭ ЛИЭ СЭЭ СЛЭ ИЭЭ ИЛЭ'.split(' ');
+  const poles = [['Интроверсия','Экстраверсия'],['Рациональность','Иррациональность'],['Сенсорика','Интуиция'],['Этика','Логика']];
+  const glyphs = {
+    И:['#bba8e2','Интуиция','M14 3L26 25H2Z'], С:['#d8b68a','Сенсорика','M14 3a11 11 0 1 0 .01 0Z'],
+    Л:['#88bcb6','Логика','M4 4H24V24H4Z'], Э:['#d49cad','Этика','M3 3H11V17H25V25H3Z']
+  };
+  const icon = a => {
+    const [color,,path] = glyphs[a[1]];
+    return `<svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><path d="${path}" stroke="${color}" stroke-width="2" stroke-linejoin="round" fill="${a[0]==='Ч'?'none':color}"/></svg>`;
+  };
+  const bits = [1,0,1,0], order = [1,2,4,3,6,5,7,8];
+  let chosen = 'ЧЭ';
+  const branch = a => I[a][1]==='1' ? 2 : 3;
+  const address = a => [...I[a]].map((b,k)=>+(+b===bits[k===2?branch(a):k])).join('');
+  const digit = b => `<span style="color:${+b?'#82dfec':'#c7a7ff'}">${b}</span>`;
+  const code = s => [...s].map(digit).join('');
+  root.innerHTML = `<style>
+    #lab{container-type:inline-size;background:linear-gradient(125deg,#191426,#100e1b);border:1px solid #34294e;border-radius:14px;padding:clamp(10px,2vw,22px);margin:24px 0;font:400 17px/1.45 'Segoe UI',sans-serif;color:#f0eef5;font-variant-numeric:tabular-nums}
+    #lab .headline{font-size:21px;margin-bottom:10px;color:#f0eef5}
+    #lab button{font:inherit;cursor:pointer;border:1px solid #594975;background:#151122;color:#f0eef5;padding:7px;border-radius:9px;min-height:46px;display:flex;align-items:center;justify-content:center;gap:9px}
+    #lab button:hover,#lab button[aria-pressed=true]{background:#32254a;border-color:#c7a7ff}
+    #lab :focus-visible{outline:2px solid #82dfec;outline-offset:2px}
+    #lab .traits,#lab .board,#lab .work{display:grid;gap:8px}
+    #lab .traits{grid-template-columns:repeat(4,1fr)}
+    #lab .work{grid-template-columns: minmax(250px,2fr) 3fr;gap:24px;margin:18px 0;align-items:center}
+    #lab .board{grid-template-columns:1fr 1fr}
+    #lab .board button{min-height:54px;background-color:transparent;border-color:transparent}
+    #lab .board button:hover,#lab .board button[aria-pressed=true]{border-color:#c7a7ff;background:#302348}
+    #lab .board span{color:#c4bed4;margin-right:6px}
+    #lab .line{display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid #34294e;padding:7px 0}
+    #lab .result{margin-top:10px;font-size:19px}
+    #lab .note,#lab details{color:#c4bed4}
+    #lab summary{cursor:pointer;color:#c7a7ff;padding:10px 0}
+    #lab .key{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+    #lab .key span{display:flex;align-items:center;gap:6px}
+    @container(max-width:790px){#lab .traits{grid-template-columns:1fr 1fr}}
+    @container(max-width:570px){#lab .work{grid-template-columns:1fr;gap:14px}}
+    @container(max-width:470px){#lab .traits{grid-template-columns:1fr}#lab .traits button{justify-content:start;padding-left:18px;gap:20px}}
+  </style>
+  <div class="headline">Модель А по признакам Юнга</div>
+  <div class="traits">${poles.map(()=>'<button type="button"></button>').join('')}</div>
+  <div class="work"><div><div class="headline" id="jung-type"></div><div class="board">${order.map(f=>`<button type="button" data-f="${f}"></button>`).join('')}</div></div>
+  <div><div class="note">Выберите аспект в модели.</div><div class="trace" aria-live="polite" aria-atomic="true"></div></div></div>
+  <div class="note">Слева от ⊙ стоит бит аспекта, справа — бит типа. При совпадении получаем ${digit(1)}, при различии — ${digit(0)}.</div>
+  <details><summary>Обозначения и единственность позиции</summary>
+  <div class="key">${Object.keys(glyphs).map(k=>`<span>${icon('Ч'+k)}${icon('Б'+k)} ${glyphs[k][1]}</span>`).join('')}</div>
+  Ч — контур, Б — заливка. Модель t: I → F ставит каждому из восьми аспектов i в соответствие позицию t(i) от 1 до 8.
+  <p>Профиль (v, n, u, l) задают столбцы типа 2, 15, 4, 8. Единицы означают экстраверсию, иррациональность, интуицию и логику. На аспектах и функциях читаем столбцы 2, 7, 4. Знак ∂ обозначает признак, индекс — столбец.</p>
+  <p>Биты v и n действуют на обе четвёрки каждого разбиения. Бит u распределяет интуицию и сенсорику между сильными и слабыми позициями, l так же распределяет логику и этику. Сила 1 означает сильную позицию.</p>
+  <p>В таблице F каждая тройка встречается один раз. Разные нальности после сравнения с n остаются разными. Внутри каждой нальности два других бита сохраняются или меняются на противоположные у всех четырёх аспектов одинаково. Поэтому адреса не повторяются.</p>
+  Для этих таблиц и четырёх условий из 8! = 40 320 биекций подходят 16. Название типа служит подписью. Источник: A0227, inputs.json и summary.json; «Построение модели А по базису Юнга», §§ 4.1–4.5.</details>`;
+  const buttons = [...root.querySelectorAll('.traits button')];
+  const cells = [...root.querySelectorAll('.board button')];
+  function draw(){
+    const model = {};
+    for(const a in I) model[F.indexOf(address(a))+1]=a;
+    buttons.forEach((b,k)=>{
+      b.innerHTML=`<span>${'vnul'[k]} = ${digit(bits[k])}</span> ${poles[k][bits[k]]}`;
+      b.title=`Переключить на полюс «${poles[k][1-bits[k]]}»`;
+    });
+    cells.forEach((b,k)=>{
+      const a=model[order[k]];
+      b.innerHTML=`<span>${order[k]}</span>${icon(a)}${a}`;
+      b.setAttribute('aria-pressed',String(a===chosen));
+      b.onclick=()=>{chosen=a;draw();};
+    });
+    const profile=bits.join(''), addr=address(chosen), j=branch(chosen);
+    root.querySelector('#jung-type').innerHTML=`${names[parseInt(profile,2)]} · ${code(profile)}`;
+    root.querySelector('.trace').innerHTML=`<div class="result">${chosen} · ${code(I[chosen])}</div>
+      ∂<sub>7</sub><sup>I</sup>(${chosen}) = ${I[chosen][1]}, поэтому для силы берём ${j===2?'интуицию (u)':'логику (l)'}.
+      ${[0,1,j].map((k,m)=>`<div class="line"><span>${['Вертность','Нальность','Сила'][m]} (${ 'vnul'[k] })</span><span>${I[chosen][m]} ⊙ ${bits[k]} = ${digit(addr[m])}</span></div>`).join('')}
+      <div class="result">Адрес ${code(addr)} → t(${chosen}) = ${F.indexOf(addr)+1}</div>`;
+  }
+  buttons.forEach((b,k)=>b.onclick=()=>{bits[k]^=1; draw();});
+  draw();
+})();
+</script><script>window.__EN_LAB_LABELS__={", поэтому для силы берём": "So we take it for strength.", ", при различии —": ", with difference —", "Адрес": "Address", "Б": "B.", "Биты v и n действуют на обе четвёрки каждого разбиения. Бит u распределяет интуицию и сенсорику между сильными и слабыми позициями, l так же распределяет логику и этику. Сила 1 означает сильную позицию.": "The bits v and n act on both fours of each partition. The bit u distributes intuition and sensory between strong and weak positions, l also distributes logic and ethics. A strength 1 means a strong position.", "В таблице F каждая тройка встречается один раз. Разные нальности после сравнения с n остаются разными. Внутри каждой нальности два других бита сохраняются или меняются на противоположные у всех четырёх аспектов одинаково. Поэтому адреса не повторяются.": "In the table F, each three occurs once. The different nality after comparison with n remain different. Within each nality, the other two bits are stored or changed to opposites in all four aspects in the same way. So the addresses don't repeat.", "Вертность": "vertness", "Выберите аспект в модели.": "Select an aspect in the model.", "Для этих таблиц и четырёх условий из 8! = 40 320 биекций подходят 16. Название типа служит подписью. Источник: A0227, inputs.json и summary.json; «Построение модели А по базису Юнга», §§ 4.1–4.5.": "For these tables and the four conditions of 8! = 40 320 bijections, 16 are suitable. The name of the type serves as a signature. Source: A0227, inputs.json and summary.json; \"Building Model A on the Jung Base\", §§ 4.1–4.5.", "Интроверсия": "Introversion", "Интуиция": "Intuition.", "Иррациональность": "Irrationality", "Логика": "Logic", "Модель А по признакам Юнга": "Model A on the basis of Jung.", "Нальность": "nality", "Обозначения и единственность позиции": "Symbols and uniqueness of position", "Переключить на полюс «": "Switch to the pole.", "Профиль (v, n, u, l) задают столбцы типа 2, 15, 4, 8. Единицы означают экстраверсию, иррациональность, интуицию и логику. На аспектах и функциях читаем столбцы 2, 7, 4. Знак ∂ обозначает признак, индекс — столбец.": "Profile (v, n, u, l) is given by columns of type 2, 15, 4, 8. Units mean extraversion, irrationality, intuition and logic. On aspects and functions we read the columns 2, 7, 4. The sign ∂ denotes the feature, the index — column.", "Рациональность": "Rationality", "Сенсорика": "Sensory", "Сила": "Strength", "Слева от ⊙ стоит бит аспекта, справа — бит типа. При совпадении получаем": "To the left of ⊙ is the aspect bit, to the right of — is the type bit. By coincidence, we get", "Ч": "CH", "Ч — контур, Б — заливка. Модель t: I → F ставит каждому из восьми аспектов i в соответствие позицию t(i) от 1 до 8.": "— contour, B — pouring. The t: I → F model aligns each of the eight aspects of i with the t(i) position from 1 to 8.", "ЧЭ": "Fe", "ЭСИ ЛСИ ЭИИ ЛИИ СЭИ СЛИ ИЭИ ИЛИ ЭСЭ ЛСЭ ЭИЭ ЛИЭ СЭЭ СЛЭ ИЭЭ ИЛЭ": "ESI LSI EII LII SEI SLI IEI ILI ESE LSE EIE LIE SEE SLE IEE ILE", "Экстраверсия": "Extraversion", "Этика": "Ethics", "интуицию (u)": "intuition (u)", "логику (l)": "logic (l)", "ИЛЭ": "ILE", "СЭИ": "SEI", "ЭСЭ": "ESE", "ЛИИ": "LII", "ЭИЭ": "EIE", "ЛСИ": "LSI", "СЛЭ": "SLE", "ИЭИ": "IEI", "ЛИЭ": "LIE", "ЭСИ": "ESI", "СЭЭ": "SEE", "ИЛИ": "ILI", "ИЭЭ": "IEE", "СЛИ": "SLI", "ЛСЭ": "LSE", "ЭИИ": "EII", "ЧИ": "Ne", "БИ": "Ni", "ЧС": "Se", "БС": "Si", "ЧЛ": "Te", "БЛ": "Ti", "БЭ": "Fi", "и": "and", "или": "or", "из": "of", "затем в": "then in", "По всем восьми позициям композиция даёт π типа": "Across all eight function indices, composition gives π of type", "После": "After", "идёт пара": "is followed by the pair", "Шаг": "Step", "Неподвижных классов (↺):": "Fixed classes (↺):", "Расстояние по кругу": "Cyclic distance", "четырёх мест": "four indices", "Оба признака сохраняются": "Both traits are preserved", "Для каждой": "For each", "первых позиций": "initial function indices", "по модулю": "modulo", "столбец": "column", "Угол": "Corner", "поэтому для силы берём": "so for strength we take"};</script><script>/* English labels only: original lab scripts, arithmetic and control values are unchanged. */
+(() => {
+  const lab=document.getElementById('lab'); if(!lab) return;
+  const dict=window.__EN_LAB_LABELS__ || {};
+  const escRE=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/\s+/g,'\\s+');
+  const keys=Object.keys(dict).filter(k=>k.trim()).sort((a,b)=>b.length-a.length);
+  if(!keys.length) return;
+  const rx=new RegExp('(?<![\\p{L}\\p{N}])(?:'+keys.map(escRE).join('|')+')(?![\\p{L}\\p{N}])','gu');
+  const translate=s=>s.replace(rx,m=>dict[m.replace(/\s+/g,' ')]??m);
+  const cyr=/[А-Яа-яЁё]/u;
+  let observer;
+  function localize() {
+    if(observer) observer.disconnect();
+    // Preserve the computational option value when the source omitted a value attribute.
+    for(const o of lab.querySelectorAll('option:not([value])'))o.setAttribute('value',o.value);
+    const walker=document.createTreeWalker(lab,NodeFilter.SHOW_TEXT); let node;
+    while((node=walker.nextNode())) {
+      if(!node.parentElement || ['SCRIPT','STYLE'].includes(node.parentElement.tagName))continue;
+      if(cyr.test(node.data)){const v=translate(node.data);if(v!==node.data)node.data=v;}
+    }
+    for(const el of [lab,...lab.querySelectorAll('[title],[aria-label],[placeholder],[alt]')]) {
+      for(const a of ['title','aria-label','placeholder','alt']){const v=el.getAttribute(a);if(v&&cyr.test(v)){const en=translate(v);if(en!==v)el.setAttribute(a,en);}}
+    }
+    if(observer)observer.observe(lab,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['title','aria-label','placeholder','alt']});
+  }
+  observer=new MutationObserver(localize); localize();
+})();
+</script></body></html>

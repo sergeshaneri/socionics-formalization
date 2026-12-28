@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="314" viewBox="0 0 800 314" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF" font-size="11.70">Footage</text>
+<text x="284" y="45" fill="#C7A7FF">Contents</text>
+<text x="540" y="45" fill="#C7A7FF" font-size="13.52">Limit of inference</text>
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="91" fill="#F0EEF5">1</text>
+<text x="284" y="91" fill="#F0EEF5">Paul claims p</text>
+<text x="540" y="91" fill="#F0EEF5" font-size="16.22">Paul's position</text>
+<path d="M16 108H784" stroke="#34294E" />
+<text x="28" y="150" fill="#F0EEF5">2</text>
+<text x="284" y="137" fill="#F0EEF5" font-size="14.98">Irina transmits the words</text>
+<text x="284" y="163" fill="#F0EEF5">Paula</text>
+<text x="540" y="150" fill="#F0EEF5">Source named</text>
+<rect x="16" y="180" width="768" height="46" fill="#162531" />
+<path d="M16 180H784" stroke="#34294E" />
+<text x="28" y="209" fill="#82DFEC">3</text>
+<text x="284" y="209" fill="#82DFEC" font-size="12.96">Did you check it yourself?</text>
+<text x="540" y="209" fill="#82DFEC" font-size="14.26">The answer is unknown</text>
+<path d="M16 226H784" stroke="#34294E" />
+<text x="28" y="268" fill="#F0EEF5">4</text>
+<text x="284" y="268" fill="#F0EEF5">Paul reported p</text>
+<text x="540" y="255" fill="#F0EEF5">Samo p</text>
+<text x="540" y="281" fill="#F0EEF5">not established</text>
+<rect x="16" y="16" width="768" height="282" fill="none" stroke="#34294E" />
+</svg>

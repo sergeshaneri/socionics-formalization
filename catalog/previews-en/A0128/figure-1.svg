@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="346" viewBox="0 0 800 346" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF">Role</text>
+<text x="284" y="45" fill="#C7A7FF" font-size="14.26">What's being compared</text>
+<text x="540" y="45" fill="#C7A7FF" font-size="14.98">Monitoring</text>
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="117" fill="#F0EEF5">Coder</text>
+<text x="284" y="117" fill="#F0EEF5">Interview tags</text>
+<text x="540" y="91" fill="#F0EEF5">New material</text>
+<text x="540" y="117" fill="#F0EEF5">independent</text>
+<text x="540" y="143" fill="#F0EEF5">marking</text>
+<rect x="16" y="160" width="768" height="72" fill="#162531" />
+<path d="M16 160H784" stroke="#34294E" />
+<text x="28" y="202" fill="#82DFEC">Predictor</text>
+<text x="284" y="189" fill="#82DFEC" font-size="14.04">People's answers</text>
+<text x="284" y="215" fill="#82DFEC">forecast</text>
+<text x="540" y="189" fill="#82DFEC">Deferred people</text>
+<text x="540" y="215" fill="#82DFEC">task</text>
+<path d="M16 232H784" stroke="#34294E" />
+<text x="28" y="287" fill="#F0EEF5">Simulator</text>
+<text x="284" y="274" fill="#F0EEF5" font-size="16.38">Reaction</text>
+<text x="284" y="300" fill="#F0EEF5">conditionalities</text>
+<text x="540" y="261" fill="#F0EEF5">Pre-set</text>
+<text x="540" y="287" fill="#F0EEF5">shifting</text>
+<text x="540" y="313" fill="#F0EEF5">instruction</text>
+<rect x="16" y="16" width="768" height="314" fill="none" stroke="#34294E" />
+</svg>

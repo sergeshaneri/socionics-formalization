@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="264" viewBox="0 0 800 264"><defs><linearGradient id="bg" x2="100%" y2="90%"><stop stop-color="#191426" /><stop offset="1" stop-color="#0B0912" /></linearGradient></defs><rect width="800" height="264" fill="url(#bg)" /><g font-family="Segoe UI, sans-serif" font-size="19"><path d="M455 40V245" fill="none" stroke="#C4BED4" stroke-width="2" /><text x="455" y="30" fill="#F0EEF5" text-anchor="middle">0</text>
+<text x="22" y="71" fill="#82DFEC" text-anchor="start">Best outcome.</text>
+<line x1="455" y1="65" x2="670.0" y2="65" stroke="#82DFEC" stroke-width="12" /><text x="709.0" y="71" fill="#F0EEF5" text-anchor="middle">0,43</text>
+<text x="22" y="124" fill="#82DFEC" text-anchor="start">Best outcome.</text>
+<line x1="455" y1="118" x2="630.0" y2="118" stroke="#82DFEC" stroke-width="12" /><text x="669.0" y="124" fill="#F0EEF5" text-anchor="middle">0,35</text>
+<text x="22" y="177" fill="#C7A7FF" text-anchor="start">Another case</text>
+<line x1="455" y1="171" x2="270.0" y2="171" stroke="#C7A7FF" stroke-width="12" /><text x="231.0" y="177" fill="#F0EEF5" text-anchor="middle">−0,37</text>
+<text x="22" y="230" fill="#C7A7FF" text-anchor="start">Another case</text>
+<line x1="455" y1="224" x2="485.0" y2="224" stroke="#C7A7FF" stroke-width="12" /><text x="524.0" y="230" fill="#F0EEF5" text-anchor="middle">0,06</text>
+</g></svg>

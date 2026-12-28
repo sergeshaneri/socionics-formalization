@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How four poles determine one model among 40 320 bijections · Research catalogue</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+
+.lang-switch{display:flex;gap:1rem;align-items:center}.lang-switch a{font-size:.95rem}.translation-note{font-size:.9rem;color:var(--soft);border-left:2px solid var(--rule);padding-left:.9rem;margin:1rem 0;max-width:74ch}.read-list li{padding:.6rem 0}.read-list small{margin-top:.25rem}.source-locator{color:var(--soft);font-size:.9rem}.lab-original{font-size:.95rem}</style></head>
+<body><header><a href="index.html">Formal Socionics · Research catalogue</a><div class="lang-switch"><span lang="en">EN</span><a href="../reader/A0075.html" hreflang="ru" lang="ru">RU · Русский</a></div></header><p class="translation-note">English edition · machine-translated preview; source reports retain their original language. The translation is preliminary and is not a mathematical verification.</p><main><article><nav aria-label="Research navigation"><a rel="prev" href="A0074.html">← A0074</a><a href="index.html">Catalogue</a><a rel="next" href="A0076.html">A0076 →</a></nav><div class="jumps"><span class="number">A0075</span> · <a href="#materials">Materials</a></div><h1>How four poles determine one model among 40 320 bijections</h1><p>The November 3 audit distinguishes between building Model A and recognizing trait on finished models. For each profile vertness, nality, intuition and logic, exactly one model is obtained. For a single trait outside this family, a third outcome is possible: no pole.</p><figure><h2><span class="number">Fig. 1</span> Two rules for the third coordinate EIE</h2><a class="expand" href="../previews-en/A0075/figure-1.svg"><img src="../previews-en/A0075/figure-1.svg" alt="Images of aspects in order of the table: 8, 4, 1, 5, 3, 7, 6, 2."><span>View full-size diagram</span></a><figcaption>Cyan highlights the irrational aspects for which the third bit is preserved, lavender the rational aspects for which it appeals. The images of the two layers differ in the second bit. Within each layer, fixed inversions do not stick different triplets together.<small>Source (original reference): audit_reinin_2026-11-03.pdf — с. 8–9, §3.2, формула (1); markdown таблицы.md, Аспектон, Функцион и строка ЭИЭ</small><small><a href="../previews/A0075/figure-1.svg">Original-language diagram</a></small></figcaption></figure><figure><h2><span class="number">Fig. 2</span> Area of definition vertness</h2><a class="expand" href="../previews-en/A0075/figure-2.svg"><img src="../previews-en/A0075/figure-2.svg" alt="By 576 the bijections preserve and change the poles; 39 168 do neither."><span>View full-size diagram</span></a><figcaption>The lavender stripes show three non-intersecting parts of a set of bijections. When the given correspondence of two fours remains 4! × 4! permutations inside the blocks. Block mixing violates both conditions.<small>Source (original reference): audit_reinin_2026-11-03.pdf — с. 8, §3.1, пример вертности</small><small><a href="../previews/A0075/figure-2.svg">Original-language diagram</a></small></figcaption></figure><h2>Method</h2><p>On aspects and functions, we read the column additions 2, 7, 4 as the three (a,b,c). To the first two bits we add the 2 module of the vertness and nality type additions. When b = 0 to the third bit add the addition of intuition, with b = 1 — the addition of logic. In EIE the 1010: Ne profile with the 000 triple gets 010, that is, the 8 position. For Fe with a triple 011, the second and third bits change immediately, and 000 is the position 1.</p><h2>Result</h2><p>The difference between threes proves biectivity, and the specificity of each image is unique. The search confirmed exactly 16 models. In §3.3, another criterion is obtained: the four paired lines of democracy carry generative directions, so at a given pole only the image of zero - eight options - is free.</p><h2>Scope and limitations</h2><p>Conservation denial vertness includes 39 744 bijections, of which only 576 give exchange. If both input traits are not defined, XNOR two false positive predicates will give 1, although neither pole of the paired product of §3.5 is fulfilled.</p><details class="audit"><summary>Sources and scope of checks</summary><p>External PDF: detailed §§3.1–3.3 and selectively §§3.4–3.5, 6.3. The extracted text of all 47 pages was compared with PDF from A0086: the output of pdftotext -layout matched page by page, despite the different file sizes. Visual identity has not been tested.</p><p>From the primary tables, 128 images were restored and 40 320 bijections were independently sorted by coordinate shifts. We obtained 16 of the original models and partition 576 + 576 + 39 168. Checking the transfer of the 32 circuits was not repeated here.</p></details><footer id="materials"><h2>Materials</h2><p>PDF: audit_reinin_2026-11-03</p><a href="../markdown.html?file=catalog%2Fartifacts%2FA0075%2Fcard.md&amp;lang=en&amp;back=A0075">Original catalogue card (Russian)</a><a href="../../agent-researches/audit_reinin_2026-11-03.pdf">Open file: audit_reinin_2026-11-03.pdf</a></footer><nav aria-label="Research navigation"><a rel="prev" href="A0074.html">← A0074</a><a href="index.html">Catalogue</a><a rel="next" href="A0076.html">A0076 →</a></nav></article><dialog aria-label="Diagram viewer"><div class="tools"><button aria-label="Zoom out">−</button><button>100%</button><button aria-label="Zoom in">+</button><button>Fit width</button><button autofocus>Close</button></div><div class="canvas" tabindex="0"></div></dialog></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Showing ${found} of ${rows.length}` : 'No matching items';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script></body></html>

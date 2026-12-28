@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="294" viewBox="0 0 800 294" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF">Line.</text>
+<text x="284" y="45" fill="#C7A7FF" font-size="11.70">Entrance</text>
+<text x="540" y="45" fill="#C7A7FF" font-size="14.98">Operation.</text>
+<rect x="16" y="62" width="768" height="72" fill="#162531" />
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="104" fill="#82DFEC">05</text>
+<text x="284" y="91" fill="#82DFEC">Oriented</text>
+<text x="284" y="117" fill="#82DFEC" font-size="15.60">scheme</text>
+<text x="540" y="104" fill="#82DFEC">Adding five bits</text>
+<rect x="16" y="134" width="768" height="72" fill="#162531" />
+<path d="M16 134H784" stroke="#34294E" />
+<text x="28" y="176" fill="#82DFEC">10</text>
+<text x="284" y="176" fill="#82DFEC">Model signs</text>
+<text x="540" y="163" fill="#82DFEC" font-size="15.32">Multiplication in each</text>
+<text x="540" y="189" fill="#82DFEC">point</text>
+<path d="M16 206H784" stroke="#34294E" />
+<text x="28" y="248" fill="#F0EEF5">11</text>
+<text x="284" y="248" fill="#F0EEF5" font-size="14.47">Functions in the group</text>
+<text x="540" y="235" fill="#F0EEF5">Sum</text>
+<text x="540" y="261" fill="#F0EEF5" font-size="15.42">decompositionally</text>
+<rect x="16" y="16" width="768" height="262" fill="none" stroke="#34294E" />
+</svg>

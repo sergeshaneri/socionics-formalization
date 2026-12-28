@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Why the first model does not suffice to choose generators · Research catalogue</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+
+.lang-switch{display:flex;gap:1rem;align-items:center}.lang-switch a{font-size:.95rem}.translation-note{font-size:.9rem;color:var(--soft);border-left:2px solid var(--rule);padding-left:.9rem;margin:1rem 0;max-width:74ch}.read-list li{padding:.6rem 0}.read-list small{margin-top:.25rem}.source-locator{color:var(--soft);font-size:.9rem}.lab-original{font-size:.95rem}</style></head>
+<body><header><a href="index.html">Formal Socionics · Research catalogue</a><div class="lang-switch"><span lang="en">EN</span><a href="../reader/A0016.html" hreflang="ru" lang="ru">RU · Русский</a></div></header><p class="translation-note">English edition · machine-translated preview; source reports retain their original language. The translation is preliminary and is not a mathematical verification.</p><main><article><nav aria-label="Research navigation"><a rel="prev" href="A0015.html">← A0015</a><a href="index.html">Catalogue</a><a rel="next" href="A0017.html">A0017 →</a></nav><div class="jumps"><span class="number">A0016</span> · <a href="#materials">Materials</a></div><h1>Why the first model does not suffice to choose generators</h1><p>The ordered basis B specifies the inheritance of traits of types, and a separate basis C relates the third level to named aspects. At constant poles, any such pair begins with ILE and Ne. Only a comparison of the transferred formulas with the whole table distinguishes one pair.</p><figure><h2><span class="number">Fig. 1</span> Third step with the generator 12</h2><a class="expand" href="../previews-en/A0016/figure-1.svg"><img src="../previews-en/A0016/figure-1.svg" alt="The masks 0, 1, 2, 3 are added 12, 13, 14, 15."><span>View full-size diagram</span></a><figcaption>The column sets the parent. The lavender line retains the old level, the turquoise line adds 12 bitwise in modulus two. For example, the descendant 3 is equal to 15. The mask 12 is outside the old space, so the two lines don&#x27;t overlap.<small>Source (original reference): README.md · §§2, 8, строки 58–85, 239–247</small><small><a href="../previews/A0016/figure-1.svg">Original-language diagram</a></small></figcaption></figure><figure><h2><span class="number">Fig. 2</span> All Solutions to the Global Condition</h2><a class="expand" href="../previews-en/A0016/figure-2.svg"><img src="../previews-en/A0016/figure-2.svg" alt="Three base pairs allow for four orientations. Only 0:0 will pass through z = 0."><span>View full-size diagram</span></a><figcaption>Lines are the numbers B:C from the list of solutions, columns are the masks z of the revolutions of the four poles. Turquoise 1 means agreement on 15 attributes of all 16 types, muted 0 means divergence. In the 0 column, replacing 4 with 12 takes us from the first line to the second line and destroys consent.<small>Source (original reference): README.md · §6, таблица глобальных конфигураций; results/global_formula_compatibility.json → successes</small><small><a href="../previews/A0016/figure-2.svg">Original-language diagram</a></small></figcaption></figure><h2>Method</h2><p>At each step, a copy is added to the old subspace with a shift to an independent vector. In binary coordinates, this is addition without transfers. We will replace B = (1,2,4,8) with the gaiety with the mask 4 with the sanity with the mask 12, leaving C = (1,2,4). The equation Bx = 0 still has only a zero solution; the order of the aspects has not changed. All eight functions ILE coincide, although the other types differ. For example, SLE has a code 8. His scalar product modulo two with a mask 4 is equal to 0 and with a mask 12 is equal to 1. The sign changes, although at the same C and zero shift the formula remains the same.</p><h2>Result</h2><p>In the report, the 20 160 basis of the types, 168 of the basis of the aspects and 16 of the orientations are sorted out. With free orientations, 12 configurations pass. SLE, IEI, IEE and SLI would need different common generator signs on two levels for the first place.</p><h2>Scope and limitations</h2><p>The first three bits of orientation are common to types and aspects. Enterprise exhausts linear bases for fixed functions and transfers only the aspect part of the formulas. Independent aspect marks and nonlinear substitutions have not been tested.</p><details class="audit"><summary>Sources and scope of checks</summary><p>README.md in its entirety, including §§1–11; normalized_data, both lists of bases, outcomes and successes; cases 0_0_0 and 68_0_0.</p><p>According to normalized models and formulas, the uniqueness of the positive solution among 8! bijections, all bases and both masks in 322 560 lines were tested. For those who passed the local selection, the signs were recalculated and the same 12 triples were obtained. Archival programs were not launched.</p></details><footer id="materials"><h2>Materials</h2><p>Enumeration of generators of fractal inheritance</p><a href="../markdown.html?file=catalog%2Fartifacts%2FA0016%2Fcard.md&amp;lang=en&amp;back=A0016">Original catalogue card (Russian)</a><a href="../markdown.html?file=catalog%2Fen%2Fartifacts%2FA0016%2Fcard.md&amp;lang=en&amp;back=A0016">Earlier English card (historical edition)</a><a href="../markdown.html?file=agent-researches%2F2026-09-09_fractal-generator-enumeration%2FREADME.md&amp;lang=en&amp;back=A0016">Read source: README.md</a><a href="../markdown.html?file=agent-researches%2F2026-09-09_fractal-generator-enumeration%2FWITNESSES.md&amp;lang=en&amp;back=A0016">Read source: WITNESSES.md</a><a href="../markdown.html?file=agent-researches%2F2026-09-09_fractal-generator-enumeration%2FREPORT_TEMPLATE.md&amp;lang=en&amp;back=A0016">Read source: REPORT_TEMPLATE.md</a></footer><nav aria-label="Research navigation"><a rel="prev" href="A0015.html">← A0015</a><a href="index.html">Catalogue</a><a rel="next" href="A0017.html">A0017 →</a></nav></article><dialog aria-label="Diagram viewer"><div class="tools"><button aria-label="Zoom out">−</button><button>100%</button><button aria-label="Zoom in">+</button><button>Fit width</button><button autofocus>Close</button></div><div class="canvas" tabindex="0"></div></dialog></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Showing ${found} of ${rows.length}` : 'No matching items';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script></body></html>

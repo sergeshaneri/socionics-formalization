@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF">Work.</text>
+<text x="284" y="45" fill="#C7A7FF" font-size="11.70">Subject matter</text>
+<text x="540" y="45" fill="#C7A7FF" font-size="11.70">The hypothesis.</text>
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="117" fill="#F0EEF5" font-size="14.98">Sacco and co-authors</text>
+<text x="284" y="117" fill="#F0EEF5" font-size="14.65">Organization of meaning</text>
+<text x="540" y="91" fill="#F0EEF5">Restrictions</text>
+<text x="540" y="117" fill="#F0EEF5">top-level,</text>
+<text x="540" y="143" fill="#F0EEF5" font-size="16.64">recursion</text>
+<path d="M16 160H784" stroke="#34294E" />
+<text x="28" y="202" fill="#F0EEF5">Major</text>
+<text x="284" y="189" fill="#F0EEF5">Archetype as</text>
+<text x="284" y="215" fill="#F0EEF5">configuration</text>
+<text x="540" y="189" fill="#F0EEF5">Stabilization</text>
+<text x="540" y="215" fill="#F0EEF5" font-size="16.05">configurations</text>
+<path d="M16 232H784" stroke="#34294E" />
+<text x="28" y="274" fill="#F0EEF5">Skar</text>
+<text x="284" y="261" fill="#F0EEF5">Complexes</text>
+<text x="284" y="287" fill="#F0EEF5">interactions</text>
+<text x="540" y="261" fill="#F0EEF5" font-size="16.52">Self-organization</text>
+<text x="540" y="287" fill="#F0EEF5">form</text>
+<rect x="16" y="16" width="768" height="288" fill="none" stroke="#34294E" />
+</svg>

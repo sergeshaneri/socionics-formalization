@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="262" viewBox="0 0 800 262" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF">v n d</text>
+<text x="284" y="45" fill="#C7A7FF">Aspect</text>
+<text x="540" y="45" fill="#C7A7FF" font-size="16.38">Position</text>
+<rect x="16" y="62" width="768" height="46" fill="#162531" />
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="91" fill="#82DFEC">000</text>
+<text x="284" y="91" fill="#82DFEC">Ti</text>
+<text x="540" y="91" fill="#82DFEC">2</text>
+<path d="M16 108H784" stroke="#34294E" />
+<text x="28" y="137" fill="#F0EEF5">011</text>
+<text x="284" y="137" fill="#F0EEF5">Si</text>
+<text x="540" y="137" fill="#F0EEF5">5</text>
+<path d="M16 154H784" stroke="#34294E" />
+<text x="28" y="183" fill="#F0EEF5">101</text>
+<text x="284" y="183" fill="#F0EEF5">Te</text>
+<text x="540" y="183" fill="#F0EEF5">8</text>
+<path d="M16 200H784" stroke="#34294E" />
+<text x="28" y="229" fill="#F0EEF5">111</text>
+<text x="284" y="229" fill="#F0EEF5">Ne</text>
+<text x="540" y="229" fill="#F0EEF5">1</text>
+<rect x="16" y="16" width="768" height="230" fill="none" stroke="#34294E" />
+</svg>

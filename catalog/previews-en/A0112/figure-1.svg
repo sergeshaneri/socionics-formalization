@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF">№</text>
+<text x="105" y="45" fill="#C7A7FF">traits.</text>
+<text x="335" y="45" fill="#C7A7FF">Types DOCX</text>
+<text x="566" y="45" fill="#C7A7FF">Annulator</text>
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="91" fill="#F0EEF5">21</text>
+<text x="105" y="91" fill="#F0EEF5">0, 4, 10, 14</text>
+<text x="335" y="91" fill="#F0EEF5">0, 2, 9, 11</text>
+<text x="566" y="91" fill="#F0EEF5">0, 1, 10, 11</text>
+<path d="M16 108H784" stroke="#34294E" />
+<text x="28" y="137" fill="#F0EEF5">23</text>
+<text x="105" y="137" fill="#F0EEF5">0, 4, 11, 15</text>
+<text x="335" y="137" fill="#F0EEF5">3, 9, 10</text>
+<text x="566" y="137" fill="#F0EEF5">0, 3, 9, 10</text>
+<rect x="16" y="16" width="768" height="138" fill="none" stroke="#34294E" />
+</svg>

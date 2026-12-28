@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="262" viewBox="0 0 800 262" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF">k; e</text>
+<text x="220" y="45" fill="#C7A7FF">nality</text>
+<text x="412" y="45" fill="#C7A7FF">Democracy</text>
+<text x="604" y="45" fill="#C7A7FF">product</text>
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="91" fill="#F0EEF5">0 or 2; 0</text>
+<text x="220" y="91" fill="#F0EEF5">+1</text>
+<text x="412" y="91" fill="#F0EEF5">+1</text>
+<text x="604" y="91" fill="#F0EEF5">+1</text>
+<path d="M16 108H784" stroke="#34294E" />
+<text x="28" y="137" fill="#F0EEF5">0 or 2; 1</text>
+<text x="220" y="137" fill="#F0EEF5">+1</text>
+<text x="412" y="137" fill="#F0EEF5">−1</text>
+<text x="604" y="137" fill="#F0EEF5">−1</text>
+<path d="M16 154H784" stroke="#34294E" />
+<text x="28" y="183" fill="#F0EEF5">1 or 3; 0</text>
+<text x="220" y="183" fill="#F0EEF5">−1</text>
+<text x="412" y="183" fill="#F0EEF5">−1</text>
+<text x="604" y="183" fill="#F0EEF5">+1</text>
+<rect x="16" y="200" width="768" height="46" fill="#162531" />
+<path d="M16 200H784" stroke="#34294E" />
+<text x="28" y="229" fill="#82DFEC">1 or 3; 1</text>
+<text x="220" y="229" fill="#82DFEC">−1</text>
+<text x="412" y="229" fill="#82DFEC">+1</text>
+<text x="604" y="229" fill="#82DFEC">−1</text>
+<rect x="16" y="16" width="768" height="230" fill="none" stroke="#34294E" />
+</svg>

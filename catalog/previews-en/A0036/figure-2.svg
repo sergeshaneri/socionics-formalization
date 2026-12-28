@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912" /><stop offset="1" stop-color="#191426" /></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)" />
+<text x="28" y="45" fill="#C7A7FF">gV / Uh</text>
+<text x="284" y="45" fill="#C7A7FF">№ 8.1</text>
+<text x="540" y="45" fill="#C7A7FF">№ 8.2</text>
+<path d="M16 62H784" stroke="#34294E" />
+<text x="28" y="91" fill="#F0EEF5">№ 12.1</text>
+<text x="284" y="91" fill="#F0EEF5">0, 1</text>
+<text x="540" y="91" fill="#F0EEF5">12, 13</text>
+<path d="M16 108H784" stroke="#34294E" />
+<text x="28" y="137" fill="#F0EEF5">№ 12.2</text>
+<text x="284" y="137" fill="#F0EEF5">8, 9</text>
+<text x="540" y="137" fill="#F0EEF5">4, 5</text>
+<rect x="16" y="16" width="768" height="138" fill="none" stroke="#34294E" />
+</svg>
