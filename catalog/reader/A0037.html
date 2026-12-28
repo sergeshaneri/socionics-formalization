@@ -148,6 +148,31 @@ if (viewer?.showModal) {
   }
 }
 
+/* On the web, open Markdown in the typeset reader. Without JavaScript, or when
+ * viewing a local file:// export, original report links remain usable. */
+(() => {
+  if (!/^https?:$/.test(location.protocol)) return;
+  const root = new URL('../../', location.href);
+  const viewer = new URL('../markdown.html', location.href);
+  const lang = document.documentElement.lang === 'en' ? 'en' : 'ru';
+  const back = /\/(A\d+)\.html$/u.exec(location.pathname)?.[1];
+  for (const a of document.querySelectorAll('a[href]')) {
+    try {
+      const target = new URL(a.getAttribute('href'), location.href);
+      if (target.origin !== root.origin || !target.pathname.startsWith(root.pathname)) continue;
+      const file = decodeURIComponent(target.pathname.slice(root.pathname.length));
+      if (!/\.md$/iu.test(file) || file.split('/').some(p => !p || p.startsWith('.'))) continue;
+      const view = new URL(viewer);
+      view.searchParams.set('file', file);
+      view.searchParams.set('lang', lang);
+      if (back) view.searchParams.set('back', back);
+      view.hash = target.hash;
+      a.href = view.href;
+      a.title = lang === 'en' ? 'Read formatted Markdown' : 'Читать с форматированием и формулами';
+      a.removeAttribute('download');
+    } catch (_) { /* Preserve malformed historical links unchanged. */ }
+  }
+})();
 </script><script>(() => {
  const root=document.getElementById('lab');
  if(!root) return;

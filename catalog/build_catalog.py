@@ -654,6 +654,12 @@ def main() -> int:
     ]
     write_text(CATALOG / "README.md", "\n".join(readme))
     preview_build.publish_local(CATALOG, entries)
+    if (CATALOG / "markdown.html").is_file():
+        try:
+            from . import markdown_manifest
+        except ImportError:
+            import markdown_manifest
+        markdown_manifest.build(CATALOG.parent)
     validate_catalog_links()
 
     pending = [x["path"] for x in inventory if x["catalog_status"] == "pending_review"]

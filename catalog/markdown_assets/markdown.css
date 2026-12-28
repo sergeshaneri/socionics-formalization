@@ -1,0 +1,56 @@
+:root {
+  color-scheme:dark;
+  --page:#0b0912; --paper:#15101f; --text:#eeeaf3; --muted:#bcb1cb;
+  --accent:#c6a8f5; --rule:#3e3151; --wash:#1c152a;
+  font-family:"Segoe UI",system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--page);color:var(--text);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;line-height:1.65}
+a{color:var(--accent);text-underline-offset:.25em}
+a:hover{color:#e1d0ff}
+a:focus-visible,summary:focus-visible{outline:2px solid #82dfec;outline-offset:4px}
+.masthead{max-width:76rem;margin:auto;padding:1rem clamp(1rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1px solid var(--rule)}
+.masthead a{text-decoration:none;padding:.3rem 0;white-space:nowrap}
+.masthead>a{font-weight:600}
+#document-actions{display:flex;align-items:center;gap:1.15rem;font-size:.9rem;flex-wrap:wrap}
+#language{border-left:1px solid var(--rule);padding-left:1rem}
+main{max-width:64rem;padding:clamp(1rem,4vw,3rem) clamp(1rem,4vw,4rem) 5rem;margin:0 auto;min-width:0}
+.document-meta{font-size:.82rem;color:var(--muted);overflow-wrap:anywhere;margin-bottom:1.2rem}
+.notice{padding:.7rem .95rem;background:var(--wash);color:var(--muted);border-left:2px solid var(--accent);font-size:.9rem}
+#status{font-size:1.05rem;color:var(--muted)}
+#status.error{color:#ffb0b0}
+#toc{padding:.7rem 1rem;border:1px solid var(--rule);border-radius:.4rem;background:var(--paper);margin-bottom:2rem}
+#toc summary{cursor:pointer;color:var(--accent);font-weight:600}
+#toc-links{display:flex;flex-direction:column;max-height:21rem;overflow:auto;margin-top:.65rem;gap:.25rem;font-size:.9rem}
+#toc-links a{padding:.25rem .2rem;text-decoration:none;overflow-wrap:anywhere;}
+#toc-links a[data-level="3"]{padding-left:1rem}
+.markdown{max-width:50rem;margin:auto;font-size:clamp(1rem,1.3vw + .5rem,1.15rem);line-height:1.76;overflow-wrap:anywhere;min-width:0}
+.markdown h1,.markdown h2,.markdown h3,.markdown h4{line-height:1.24;scroll-margin-top:1.4rem;color:#f3eff8;font-weight:600;text-wrap:balance}
+.markdown h1{font:normal clamp(1.9rem,4vw,2.75rem)/1.25 Georgia,"Times New Roman",serif;margin:.1em 0 .8em}
+.markdown h2{font:normal clamp(1.5rem,3vw,2rem)/1.33 Georgia,"Times New Roman",serif;margin:2.1em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--rule)}
+.markdown h3{font-size:1.24em;margin:1.8em 0 .5em}
+.markdown h4{font-size:1.1em;margin:1.55em 0 .6em}
+.markdown p,.markdown li{margin:.75em 0}
+.markdown ul,.markdown ol{padding-left:1.6em;margin:1.1em 0;list-style-position:outside}
+.markdown li{padding-left:.15em}
+.markdown blockquote{margin:1.3em 0;padding:.2em 1.1em;border-left:3px solid #8965b9;background:var(--wash);color:#d8cde7}
+.markdown hr{border:none;border-top:1px solid var(--rule);margin:2.4em 0}
+.markdown code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.87em;background:#20192d;border-radius:.25em;padding:.1em .3em;color:#e6d4ff}
+.markdown pre{background:var(--paper);border:1px solid var(--rule);border-radius:.4rem;overflow-x:auto;padding:1.1rem;line-height:1.5}
+.markdown pre code{background:transparent;padding:0;white-space:pre;color:var(--text);word-break:normal;overflow-wrap:normal}
+.table-scroll{overflow-x:auto;margin:1.6em 0;border:1px solid var(--rule);border-radius:.3rem}
+.markdown table{border-collapse:collapse;width:100%;font-size:.88em;line-height:1.5;min-width:max-content}
+.markdown th,.markdown td{border-bottom:1px solid var(--rule);border-right:1px solid var(--rule);padding:.6em .85em;text-align:left;max-width:27rem;white-space:normal;vertical-align:top}
+.markdown th{background:#231a30;color:#f4effb;font-weight:600}
+.markdown td:last-child,.markdown th:last-child{border-right:0}
+.markdown tr:last-child td{border-bottom:0}
+.markdown tr:nth-child(even) td{background:#171222}
+.markdown img{display:block;max-width:100%;height:auto;margin:1.7em auto;border-radius:.2rem}
+.markdown .katex{font-size:1.02em;overflow-wrap:normal}
+.markdown .katex-display{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:.4rem 0}
+.markdown eqn{display:block;overflow-x:auto!important;overflow-y:hidden}
+.markdown section.eqno{display:flex;align-items:center;gap:1em;overflow-x:auto}
+.markdown .line-target{box-shadow:-3px 0 #c6a8f5}
+@media(max-width:38rem){body{line-height:1.55}.masthead{gap:.35rem}.masthead a{font-size:.9rem}#document-actions{gap:.85rem}main{padding-top:1.2rem}.markdown{line-height:1.67}.markdown th,.markdown td{max-width:15rem}.markdown h2{margin-top:1.6em}}
