@@ -70,6 +70,36 @@ related_artifacts:
 
 # source_tables
 
+[Читать с иллюстрациями](../../reader/A0220.html) · [source\_tables.md](<../../../agent-researches/%D0%94%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F_%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%8B_%D0%98%D0%A2%D0%9E_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%8F_%D1%81%D1%85%D0%B5%D0%BC%D1%8B_%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0/socionics_actions/source_tables.md>) · [Архив · A0061](<../../../agent-researches/2026-10-01_8T9-permutation-passport.zip>) · [Архив · A0062](<../../../agent-researches/2026-10-02_hadamard-layouts-computations.zip>) · [Архив · A0064](<../../../agent-researches/2026-10-02_superego-cocycle-computations.zip>) · [Архив · A0068](<../../../agent-researches/2026-10-27_harmonic_analysis_socionics.zip>) · [Архив · A0073](<../../../agent-researches/arp4-proverka-i-ispravleniya.zip>) · [Архив · A0084](<../../../agent-researches/pc-rz-additional-tacts.zip>) · [Архив · A0086](<../../../agent-researches/reinin_audit_reproducible.zip>) · [Архив · A0087](<../../../agent-researches/socio_class_invariants_verification.zip>) · [Архив · A0088](<../../../agent-researches/socion-affine-checks.zip>) · [Архив · A0091](<../../../agent-researches/socion-braces.zip>) · [Архив · A0092](<../../../agent-researches/socion-research.zip>) · [Архив · A0118](<../../../agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-24-subgroup-actions.zip>) · [Архив · A0120](<../../../agent-researches/vospolnenie_issledovaniy_2026-12-13/2026-09-28-classification-status.zip>) · [Архив · A0179](<../../../agent-researches/vospolnenie_issledovaniy_2026-12-13/degree16-block-systems-computations.zip>) · [Архив · A0187](<../../../agent-researches/vospolnenie_issledovaniy_2026-12-13/minaev_E8_algebra_package.zip>) · [Архив · A0191](<../../../agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-axiomatic-reconstruction-computations.zip>) · [Архив · A0193](<../../../agent-researches/vospolnenie_issledovaniy_2026-12-13/socionics-model-theory-computations.zip>) · [Архив · A0224](<../../../agent-researches/%D0%94%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F_%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%8B_%D0%98%D0%A2%D0%9E_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%8F_%D1%81%D1%85%D0%B5%D0%BC%D1%8B_%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0.zip>)
+
+## Как получить строку ИТО из двух моделей А
+
+В исходных таблицах направление перехода можно восстановить по самому расположению аспектов. От ИЛЭ к ЭИЭ получается приём заказа; перестановка в обратную сторону даёт передачу заказа.
+
+Модель μ ставит аспекту в соответствие номер позиции. В композиции μЭИЭ ∘ μИЛЭ⁻¹ сначала находим аспект по старому номеру, затем ищем его новый номер. Так, на позиции 2 стояла БЛ, а в ЭИЭ она стоит на 5. В таблице ИТО аргумент 2 записан четвёртым, поэтому там нужно читать четвёртый образ.
+
+### Один аспект на двух позициях
+
+![ЧИ идёт из 1 в 8, БЛ из 2 в 5; все восемь образов: 85674123.](../../previews/A0220/figure-1.svg)
+
+Бирюзовые стрелки идут из ментальных позиций 1–4, лавандовые из витальных 5–8. На концах каждой стрелки совпадает аспект. Четвёрки целиком меняются местами.
+
+[Открыть SVG](../../previews/A0220/figure-1.svg) · Источник: source\_tables.md, строки 6–24 и 72–89, ИЛЭ, ЭИЭ и Прием Заказа
+
+### Образы позиций относительно ИЛЭ
+
+![В каждой из 16 строк записаны новые номера для аспектов ИЛЭ в порядке позиций 1–8.](../../previews/A0220/figure-2.svg)
+
+Строка обозначает целевой тип, столбец — старую позицию. Бирюзовые числа 1–4 и лавандовые 5–8 различают новые кольца. У ЛСЭ строка 67852341 возвращает каждый образ строки ЭИЭ на исходное место.
+
+[Открыть SVG](../../previews/A0220/figure-2.svg) · Источник: source\_tables.md, таблица ИТО, строки 72–89; сводная таблица моделей
+
+**Результат.** При опоре ИЛЭ получены все 16 разных операторов таблицы. Строка ЭИЭ в порядке аргументов 1,5,6,2,8,4,3,7 читается как 84153762. Это та же биекция, что на первой схеме. Для перехода от произвольного типа a к b надо применить обратную строку a, затем строку b. Например, ЭИЭ → ИЛЭ даёт 67852341, то есть передачу заказа.
+
+**Границы вывода.** Таблицы задают входные данные. Совпадение с перечнем операторов опирается на модели, а не только на двоичные коды признаков.
+
+---
+
 ## Описание
 
 Исходные таблицы для вычислений о групповых действиях в соционической модели; данные предназначены для чтения вместе с программой проверки.

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="346" viewBox="0 0 800 346" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912"/><stop offset="1" stop-color="#191426"/></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)"/>
+<text x="28" y="45" fill="#C7A7FF">Роль</text>
+<text x="284" y="45" fill="#C7A7FF">Что сопоставляют</text>
+<text x="540" y="45" fill="#C7A7FF">Контроль</text>
+<path d="M16 62H784" stroke="#34294E"/>
+<text x="28" y="117" fill="#F0EEF5">Кодировщик</text>
+<text x="284" y="117" fill="#F0EEF5">Метки интервью</text>
+<text x="540" y="91" fill="#F0EEF5">Новые материалы</text>
+<text x="540" y="117" fill="#F0EEF5">и независимая</text>
+<text x="540" y="143" fill="#F0EEF5">разметка</text>
+<rect x="16" y="160" width="768" height="72" fill="#162531"/>
+<path d="M16 160H784" stroke="#34294E"/>
+<text x="28" y="202" fill="#82DFEC">Предсказатель</text>
+<text x="284" y="189" fill="#82DFEC">Ответы людей</text>
+<text x="284" y="215" fill="#82DFEC">и прогноз</text>
+<text x="540" y="189" fill="#82DFEC">Отложенные люди</text>
+<text x="540" y="215" fill="#82DFEC">или задачи</text>
+<path d="M16 232H784" stroke="#34294E"/>
+<text x="28" y="287" fill="#F0EEF5">Симулятор</text>
+<text x="284" y="274" fill="#F0EEF5">Реакцию</text>
+<text x="284" y="300" fill="#F0EEF5">на изменение условий</text>
+<text x="540" y="261" fill="#F0EEF5">Заранее заданный</text>
+<text x="540" y="287" fill="#F0EEF5">эффект и смена</text>
+<text x="540" y="313" fill="#F0EEF5">инструкции</text>
+<rect x="16" y="16" width="768" height="314" fill="none" stroke="#34294E"/>
+</svg>

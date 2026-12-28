@@ -1,0 +1,116 @@
+{
+  "artifact_id": "A0245",
+  "artifact_title": "W0022. Подгруппы ИТО и полные наборы знаков АРП",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0022b/W0022b.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 8898,
+      "sha256": "8178cfdf52bcf4d064ee75ec3d343f794668cb021c6281fbaff1a602939e0553"
+    },
+    {
+      "path": "agent-researches/future-research/W0022b/W0022b.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 12061,
+      "sha256": "b2f55dd91b9c77db87577c6830abdb4305030592324f529e345d2c2c68484a3d"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0022b/W0022b.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 10,
+      "uncompressed_bytes": 53471,
+      "members": [
+        {
+          "path": "W0022/W0022.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 8898,
+          "compressed_bytes": 3619,
+          "sha256": "8178cfdf52bcf4d064ee75ec3d343f794668cb021c6281fbaff1a602939e0553",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0022b/W0022b.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0022/check.py",
+          "role": "program_source",
+          "size_bytes": 4131,
+          "compressed_bytes": 1923,
+          "sha256": "39d36d705933a9686b80f243ae2de95bc1d320f419db7397099e39d3733e4495",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0022/results/cosets.csv",
+          "role": "saved_result",
+          "size_bytes": 29371,
+          "compressed_bytes": 2645,
+          "sha256": "9f0b60b47a04fb592845338f2dabd46af085feadfb580a9fc1ce9ee0eb3ea22b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0022/results/groups.csv",
+          "role": "saved_result",
+          "size_bytes": 2490,
+          "compressed_bytes": 657,
+          "sha256": "83b9f73415196814485f58ee29b5bebfb041b75a3ad04a7e2ecc752430d7c91f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0022/results/mapping.csv",
+          "role": "saved_result",
+          "size_bytes": 427,
+          "compressed_bytes": 199,
+          "sha256": "d932f74aa9e67f2b953c2a31b4ac5049cf37f47520a7504166f453b3c0e58451",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0022/results/traits.csv",
+          "role": "saved_result",
+          "size_bytes": 447,
+          "compressed_bytes": 277,
+          "sha256": "0a635ea9cf82b8cd7bcaa99d0b4c45201356083a8abca810f58868c6643c5220",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0022/source.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0022/test.py",
+          "role": "program_source",
+          "size_bytes": 457,
+          "compressed_bytes": 299,
+          "sha256": "e9a0f38ee317381fc1cd7193d4bfaebdece4891ad1fe79bb6a013b838aa7abfc",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

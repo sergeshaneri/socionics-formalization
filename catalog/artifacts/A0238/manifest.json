@@ -1,0 +1,103 @@
+{
+  "artifact_id": "A0238",
+  "artifact_title": "Сплетение в Модели А. От четырёх тактов к кольцу заказа",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0017/W0017.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 12719,
+      "sha256": "1f7b2a60c4186146720cee1bd402124a05f9ac86a835ae2e0f974b27015b7b4e"
+    },
+    {
+      "path": "agent-researches/future-research/W0017/W0017.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 7453,
+      "sha256": "dbcc7f70ba64014446cc6e5a2562c02448274cc3a5aebfed435a847094c5850b"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0017/W0017.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 7,
+      "uncompressed_bytes": 15867,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 1213,
+          "compressed_bytes": 678,
+          "sha256": "bab272c8f55681022a6323009688e878e36ff454c14918999a2b62c149f6a60d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0017.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 12719,
+          "compressed_bytes": 4638,
+          "sha256": "1f7b2a60c4186146720cee1bd402124a05f9ac86a835ae2e0f974b27015b7b4e",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0017/W0017.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "check.py",
+          "role": "program_source",
+          "size_bytes": 526,
+          "compressed_bytes": 314,
+          "sha256": "4e981df4fd7a96b3c32ec9a51b5a4657ca8370235ff31ba683f348d5a2abdaf5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test_example.py",
+          "role": "program_source",
+          "size_bytes": 633,
+          "compressed_bytes": 275,
+          "sha256": "ed2296f5b7a87580ff2e61f703396229e2483e05686eee0932a71246e4107f30",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 222,
+          "compressed_bytes": 123,
+          "sha256": "20dab2a70d0bf8c7c27fa1e8fa96fed5e9f2af588a7af10bb17693bffee0a269",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "output.txt",
+          "role": "package_member",
+          "size_bytes": 92,
+          "compressed_bytes": 59,
+          "sha256": "4bbd367829265606404e182a89b2d9862f888e53b7941bef6cbf68106e567d3f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 462,
+          "compressed_bytes": 308,
+          "sha256": "46ef1002ce1b07c2e5d40d3ff393b262fcef6944014e1099246a07b39b82904c",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

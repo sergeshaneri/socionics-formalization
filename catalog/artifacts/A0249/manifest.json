@@ -1,0 +1,193 @@
+{
+  "artifact_id": "A0249",
+  "artifact_title": "R0015 · Функции Модели А и психические функции",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0015/R0015-EN.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 114823,
+      "sha256": "9c3ea6395af5576047708757926073de2ba0ebb3a7084036e1dc230fb331543f"
+    },
+    {
+      "path": "agent-researches/future-research/R0015/R0015-RU.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 139058,
+      "sha256": "f76f9bfe57c822071e2c60e059e9bd0d8601d19f70b8d899ffd4f03553cd3756"
+    },
+    {
+      "path": "agent-researches/future-research/R0015/R0015.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 120573,
+      "sha256": "db95a6e1e79151837d6db802f2b741f21d892c27c72c386e28c3cbb82b55a0e9"
+    },
+    {
+      "path": "agent-researches/future-research/R0015/R0015.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 76,
+      "sha256": "c0fe0c332abed149acc6b98c0ee58a6ac0100a595b97fd2a8573ae441e3b5610"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/R0015/R0015.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 15,
+      "uncompressed_bytes": 1309550,
+      "members": [
+        {
+          "path": "R0015/R0015-Bibliography.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 51791,
+          "compressed_bytes": 4778,
+          "sha256": "89eda6481546117543290d8021329f622ace3e4005c82d0ddd063fae58566f70",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/R0015-EN.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 114823,
+          "compressed_bytes": 15936,
+          "sha256": "9c3ea6395af5576047708757926073de2ba0ebb3a7084036e1dc230fb331543f",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0015/R0015-EN.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/R0015-RU.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 139058,
+          "compressed_bytes": 18071,
+          "sha256": "f76f9bfe57c822071e2c60e059e9bd0d8601d19f70b8d899ffd4f03553cd3756",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0015/R0015-RU.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/R0015.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 360090,
+          "compressed_bytes": 23793,
+          "sha256": "893522a183ddef5d35e9e3c882db0ed7ad3842cf075ec2db1253ade19fc6c60d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/R0015.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 557158,
+          "compressed_bytes": 27317,
+          "sha256": "d85abb4913dfeea3021db9fe41f0058984f1476d295e7a24e874c8a08c2aa8ec",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/README.md",
+          "role": "package_readme",
+          "size_bytes": 2549,
+          "compressed_bytes": 1434,
+          "sha256": "9185ef33270c1861e664af3e0f9ba6a040361cf355f3bb23810a8dfefd9988f5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/build.py",
+          "role": "program_source",
+          "size_bytes": 42321,
+          "compressed_bytes": 16548,
+          "sha256": "305ac5998bbfabdad4e7b028fc511c662a99c66e3a30971ce2d6ab390d668121",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/checks.txt",
+          "role": "package_member",
+          "size_bytes": 356,
+          "compressed_bytes": 248,
+          "sha256": "8b0d7512dc9208a716a9f8a197836163fd4aedce3323bcc8d87d783d679c6ab7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/evidence.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 29920,
+          "compressed_bytes": 6424,
+          "sha256": "2ccc2a282e467b348f7be952bd4a33740998240e1fb2549d6436b55f98b322a2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/extract.py",
+          "role": "program_source",
+          "size_bytes": 1107,
+          "compressed_bytes": 657,
+          "sha256": "c4ac75b0b48ac5d3e6af9c0c219818f12cafe595c7823c4e81a6a47897a3fc63",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/fetch.py",
+          "role": "program_source",
+          "size_bytes": 930,
+          "compressed_bytes": 515,
+          "sha256": "e69995b2c6b322fa25c1ce9873ad12247a24aea2cf2eebe94a11bcc98a3b4fff",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/screening.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 1907,
+          "compressed_bytes": 988,
+          "sha256": "be84120dc62aef101c0fe4c3eecd6d3f049f19b091816a6002d62a65783b4f1f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/urls",
+          "role": "package_member",
+          "size_bytes": 5401,
+          "compressed_bytes": 998,
+          "sha256": "d4681c235691a12d4396a61a7768b37e92bee28d6bbbc11f7ce10c5bfbc37289",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/verify.py",
+          "role": "program_source",
+          "size_bytes": 1056,
+          "compressed_bytes": 552,
+          "sha256": "724c9156020400e9aa440f0cc86ff25fdd27e02c35767b81a4724be886707028",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0015/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1083,
+          "compressed_bytes": 662,
+          "sha256": "1799efe2f433de4505a3824d96fddf459725fa8f08219ff2ffe4c183fd5a29ec",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

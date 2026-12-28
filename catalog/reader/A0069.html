@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Какие перестановки восьми позиций сохраняют все шесть орбиталов · Obsidian Violet</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+</style></head>
+<body><header><a href="index.html">Формальная соционика</a>
+<a href="../previews/REGISTER.md">Реестр · MD</a></header>
+<main><article>
+    <nav aria-label="Исследования"><a rel="prev" href="A0068.html">← A0068</a><a href="index.html">Каталог</a><a rel="next" href="A0070.html">A0070 →</a></nav>
+    <div class="jumps"><span class="number">A0069</span> · <a href="#materials">Материалы</a><span class="lab-jump"> · <a href="#lab">Интерактив</a></span></div>
+    <h1>Какие перестановки восьми позиций сохраняют все шесть орбиталов</h1><p>Оператор g действует на обе позиции одновременно: (x, y) ↦ (g(x), g(y)). На восьми позициях группа 8T9 разбивает 64 упорядоченные пары на шесть орбит — орбиталов. Они различают, например, два вида рёбер куба: переход от 1 к 2 и переход от 1 к 5 имеют одинаковую длину, но ни один оператор не переводит первую пару во вторую.</p>
+    <figure>
+    <h2><span class="number">Рис. 1</span> Какой орбитал содержит пару позиций</h2>
+    <a class="expand" href="../previews/A0069/figure-1.svg"><img src="../previews/A0069/figure-1.svg" alt="Симметричная таблица восьми позиций. От 1 отношение I ведёт к 1, A к 2 и 4, O к 3, V к 5, AV к 6 и 8, OV к 7. Остальные строки получаются совместным поворотом циклов и обменом слоёв.">
+    <span>Открыть в полном размере</span></a>
+    <figcaption>Строка задаёт начало x, столбец — конец y. Лавандовые I, A, O означают совпадение, соседство и противоположность на одном цикле. Голубые V, AV, OV сохраняют те же расстояния по циклу при смене слоя. Если объединить A с V, а O с AV, останутся расстояния куба: 0 для I, 1 и 2 для объединений, 3 для OV.<small>Источник: A0069, §§ 1–3, 6 и 9, подраздел «Кубическая схема Хэмминга»; A0070, orbitals.csv и adjacency_R0.csv — adjacency_R5.csv.</small></figcaption>
+    </figure><section id="lab"></section><figure>
+    <h2><span class="number">Рис. 2</span> Совместные собственные значения шести матриц смежности</h2>
+    <a class="expand" href="../previews/A0069/figure-2.svg"><img src="../previews/A0069/figure-2.svg" alt="Столбцы P идут в порядке I, A, O, V, AV, OV. Для каждого знака V, сначала плюс, затем минус, значения A равны 2, 0, −2, значения O равны 1, −1, 1. Столбец I состоит из единиц, AV и OV получаются умножением на знак V. Размерности подпространств равны 1, 2, 1 в каждой тройке.">
+    <span>Открыть в полном размере</span></a>
+    <figcaption>Шесть числовых столбцов от I до OV составляют матрицу P. Каждая строка описывает общее собственное подпространство, справа за чертой стоит его размерность. «В фазе» означает одинаковые значения на соответствующих позициях двух слоёв, противофаза — противоположные. Из 1 за два шага A можно попасть в 1 или 3 через любую из позиций 2 и 4. Поэтому A² = 2I + 2O, и при собственном значении A, равном нулю, значение O равно −1. Эти две строки выделены. Для второй собственной матрицы Q выполнено PQ = 8I₆. В выбранном порядке P² = 8I₆, откуда Q = P.<small>Источник: A0069, §§ 5–7, матрица P; A0070, intersection_numbers.json, произведение R1*R1.</small></figcaption>
+    </figure><h2>Метод</h2><p>Расположим позиции на двух циклах 1–2–3–4–1 и 5–6–7–8–5. Группа порождена одновременным поворотом обоих циклов на шаг, отражением с перестановками 2 ↔ 4 и 6 ↔ 8 и обменом слоёв 1 ↔ 5, 2 ↔ 6, 3 ↔ 7, 4 ↔ 8. Поворотом и обменом слоёв приведём начало пары к 1. Стабилизатор 1 состоит из тождества и отражения, поэтому различает расстояния 0, 1, 2 по циклу, но не направления обхода. Слой конца относительно начала даёт ещё два варианта. Отсюда шесть симметричных отношений. Для любых двух пар одного орбитала групповой перенос взаимно однозначно сопоставляет промежуточные точки путей заданных двух цветов. Поэтому числа пересечений постоянны на каждом орбитале — это условие ассоциативной схемы.</p><h2>Результат</h2><p>Схема ранга 6 есть произведение дистанционных схем четырёхцикла и двухточечного графа. Из неё можно восстановить все инвариантные разбиения позиций: отношение принадлежности одному блоку обязано быть объединением орбиталов. Кроме двух тривиальных случаев получаются три разбиения на пары и три дихотомии. Блоки, содержащие 1, у тальности, вертности и нальности равны соответственно {1,2,3,4}, {1,3,6,8} и {1,3,5,7}; вторые блоки — их дополнения. Разбиение на пары {1,3}, {2,4}, {5,7}, {6,8} уточняет сразу все три. Полный перебор показывает и обратный результат: перестановки, сохраняющие каждый из шести цветов пар, составляют ровно исходную группу из 16 операторов. Это 2-замкнутость данного действия.</p><h2>Границы вывода</h2><p>Восстановление требует сохранения каждого отношения по отдельности. После слияния до схемы Хэмминга различие между шагом вдоль цикла и сменой слоя теряется. Вывод относится к перестановкам позиций в заданном семействе моделей; психологическая интерпретация из него не следует.</p><h2>Открытые вопросы</h2><p>Классификация всех слияний с точностью до изоморфизма из § 9 независимо не проверялась.</p><details class="audit"><summary>Источники и объём проверки</summary><p>Полностью прочитан отчёт A0069, §§ 1–11. Его копия в A0070 побайтово совпадает с отдельным файлом. Прочитана первая таблица моделей в «markdown таблицы.md». Из A0070 программно прочитаны целиком orbitals.csv, шесть матриц смежности, intersection_numbers.json и block_systems.csv; fusion_schemes.csv просмотрен частично. Архивный код не запускался.</p><p>Рисунок 1: для каждой из 16 моделей вычислен переход от ИЛЭ по позициям одних и тех же аспектов. Проверена замкнутость при композиции. Орбиты пар имеют размеры 8, 16, 8, 8, 16, 8; все 64 клетки SVG и шесть списков целей совпали с пересчётом, пары и матрицы — с архивом. Рисунок 2: все 36 значений SVG сверены с P в § 7. На восьми базисных векторах двух слоёв проверены действия всех шести матриц, получены кратности 1, 2, 1, 1, 2, 1; отдельно проверено P² = 8I₆. Пересчитаны 216 чисел пересечений, расхождений с архивом нет. Из 30 нетривиальных объединений с диагональю получены те же шесть систем блоков, что в block_systems.csv. Среди 40 320 перестановок ровно 16 сохраняют цвета; множество совпало с исходным. Обе SVG отрисованы и осмотрены в браузере.</p></details>
+    <footer id="materials"><h2>Материалы</h2>Орбиталы и ассоциативная схема действия 8T9 на функциях модели А
+    <a href="../artifacts/A0069/card.md">Исходная карточка · MD</a><a href="../../agent-researches/8T9_orbitals_association_scheme.md">8T9_orbitals_association_scheme.md</a><a href="../../agent-researches/8T9_orbitals_association_scheme_computations.zip" download>Скачать: Архив · A0070</a></footer>
+    <nav aria-label="Продолжить чтение"><a rel="prev" href="A0068.html">← A0068</a><a href="index.html">Каталог</a><a rel="next" href="A0070.html">A0070 →</a></nav></article>
+    <dialog aria-label="Просмотр рисунка">
+    <div class="tools"><button aria-label="Уменьшить">−</button><button>100%</button>
+    <button aria-label="Увеличить">+</button><button>По ширине</button>
+    <button autofocus>Закрыть</button></div>
+    <div class="canvas" tabindex="0"></div></dialog></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Показано: ${found} из ${rows.length}` : 'Ничего не найдено';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script><script>(() => {
+  'use strict';
+  const lab = document.getElementById('lab');
+  if (!lab) return;
+  // A0069, §§ 1–3. Each digit is the image of a position, in order 1…8.
+  const generators = {r: '23416785', s: '14325876', t: '56781234'};
+  const apply = (p, g) => generators[g][p[0]-1] + generators[g][p[1]-1];
+  const pair = p => `(${p[0]}, ${p[1]})`;
+  const distance = p => Math.min(Math.abs(p[0]-p[1]) % 4, 4 - Math.abs(p[0]-p[1]) % 4);
+  const across = p => (p[0] > 4) !== (p[1] > 4);
+  const relation = p => (across(p) ? ['V','AV','OV'] : ['I','A','O'])[distance(p)];
+
+  function paths(start) {
+    const words = new Map([[start, '']]);
+    // Map iteration visits newly inserted pairs in breadth-first order.
+    for (const [p, word] of words) {
+      for (const g of Object.keys(generators)) {
+        const next = apply(p, g);
+        if (!words.has(next)) words.set(next, word + g);
+      }
+    }
+    return words;
+  }
+
+  lab.innerHTML = `<style>
+    #lab {container-type:inline-size; margin:1.5rem 0; padding:clamp(7px,1.6vw,16px); border:1px solid #34294e; border-radius:14px; background:linear-gradient(145deg,#211a32,#13101e); box-shadow:inset 0 1px #392e50,0 8px 24px #08061055; color:#f0eef5; font:18px/1.45 'Segoe UI',sans-serif}
+    #lab h2 {margin:0 0 6px; font:600 22px/1.3 'Segoe UI',sans-serif; color:#c7a7ff}
+    #lab .layout {display:grid; gap:18px; margin:12px 0; align-items:start}
+    #lab .matrix {display:grid; grid-template-columns:.7fr repeat(8,minmax(0,1fr)); gap:3px; align-items:center; text-align:center; color:#c4bed4; width:100%; max-width:440px; margin:auto}
+    #lab button {min-width:0; padding:4px 8px; font:inherit; color:#f0eef5; background:#191426; border:1px solid #594975; border-radius:6px; cursor:pointer}
+    #lab .matrix button {padding:0; min-height:38px; aspect-ratio:1; width:100%; white-space:nowrap; color:#c4bed4; border-color:#403457; background:#100d1b}
+    #lab .matrix .orbit {border-color:#c7a7ff; background:#453061; color:white}
+    #lab .matrix [aria-pressed=true] {background:#c7a7ff; color:#0b0912; font-weight:600}
+    #lab .matrix .current {box-shadow:inset 0 0 0 2px #82dfec; border-color:#0b0912}
+    #lab button:hover {border-color:#fff}
+    #lab button:focus-visible {outline:3px solid white; outline-offset:0; z-index:1}
+    #lab .actions {display:flex; flex-wrap:wrap; gap:6px; margin:10px 0}
+    #lab [data-gen] {flex:1; color:#82dfec; font-weight:600}
+    #lab .result {font-weight:600; color:#c7a7ff; font-size:21px}
+    #lab .step {background:#0b0912; border-radius:10px; padding:10px; color:#82dfec; margin-bottom:10px}
+    #lab .note {color:#c4bed4}
+    #lab details {border-top:1px solid #34294e; padding-top:10px}
+    #lab summary {cursor:pointer; color:#c7a7ff}
+    #lab .routes {display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
+    @container (min-width:710px) {#lab .layout {grid-template-columns:1.1fr 1fr}}
+    @container (max-width:365px) {#lab .matrix {gap:2px} #lab .matrix button {font-size:clamp(14px,5.15cqi,18px)}}
+  </style>
+  <h2>Как получить орбиту пары?</h2>
+  <div>Выберите клетку: строка задаёт x, столбец — y. С клавиатуры — стрелки и Enter.</div>
+  <div class="layout">
+    <div><div class="matrix" role="group" aria-label="Упорядоченные пары позиций"></div>
+    <div class="note">Светлая клетка — начало, фиолетовые — вся орбита. Бирюзовая рамка отмечает текущую пару.</div></div>
+    <div><div aria-live="polite" aria-atomic="true"><div class="result"></div><div class="why"></div></div>
+    <div class="actions"><button type="button" data-gen="r" aria-label="r — поворот">r</button><button type="button" data-gen="s" aria-label="s — отражение">s</button><button type="button" data-gen="t" aria-label="t — обмен слоями">t</button><button type="button" class="reset">К началу</button></div>
+    <div class="step" aria-live="polite"></div>
+    <div>На каждом шаге одна перестановка действует на обе позиции:</div>
+    <div>r — поворот на шаг по циклам (1 2 3 4) и (5 6 7 8);</div>
+    <div>s — отражение: 2 ↔ 4, 6 ↔ 8;</div>
+    <div>t — обмен слоями: 1 ↔ 5, 2 ↔ 6, 3 ↔ 7, 4 ↔ 8.</div></div>
+  </div>
+  <details><summary>Как дойти до каждой пары?</summary>
+  К каждой новой паре применяем r, s и t. Когда новых пар нет, орбита полна: обратный поворот дают три поворота, а s и t обратны сами себе. Выберите цель, чтобы увидеть кратчайший путь от начала.
+  <div class="routes"></div></details>`;
+  const find = selector => lab.querySelector(selector);
+  const matrix = find('.matrix');
+  const cells = new Map();
+  let start, current, words, count;
+  for (let x = 0; x <= 8; x++) {
+    for (let y = 0; y <= 8; y++) {
+      if (!x || !y) {
+        const label = document.createElement('span');
+        label.textContent = x || y || '↘';
+        matrix.append(label);
+        continue;
+      }
+      const p = `${x}${y}`;
+      const cell = document.createElement('button');
+      cell.type = 'button';
+      cell.dataset.pair = p;
+      cell.textContent = relation(p);
+      cell.onclick = () => choose(p);
+      cell.onkeydown = event => {
+        const next = {ArrowLeft:[x,y-1], ArrowRight:[x,y+1], ArrowUp:[x-1,y], ArrowDown:[x+1,y]}[event.key];
+        if (!next) return;
+        event.preventDefault();
+        const target = cells.get(next.join(''));
+        if (target) {
+          cell.tabIndex = -1;
+          target.tabIndex = 0;
+          target.focus();
+        }
+      };
+      cells.set(p, cell);
+      matrix.append(cell);
+    }
+  }
+
+  function show(p, text) {
+    cells.get(current)?.classList.remove('current');
+    current = p;
+    cells.get(p).classList.add('current');
+    find('.step').textContent = text;
+  }
+
+  function choose(p) {
+    start = p;
+    words = paths(p);
+    count = 0;
+    for (const [key, cell] of cells) {
+      cell.tabIndex = key === p ? 0 : -1;
+      cell.setAttribute('aria-pressed', String(key === p));
+      cell.classList.toggle('orbit', words.has(key));
+      cell.setAttribute('aria-label', `Пара ${pair(key)}, ${relation(key)}${words.has(key) ? ', в орбите' : ''}`);
+    }
+    find('.result').textContent = `${pair(p)} · ${relation(p)} · ${words.size} пар`;
+    const d = distance(p);
+    find('.why').textContent = `Слои ${across(p) ? 'разные' : 'совпадают'}. Расстояние по кругу из четырёх мест: ${d}. Оба признака сохраняются. Для каждой из 8 первых позиций ${d === 1 ? 'есть два соседа на выбор' : 'вторая позиция определена однозначно'}.`;
+    show(p, `Начало: ${pair(p)}. Выберите r, s или t.`);
+    const routes = find('.routes');
+    routes.replaceChildren();
+    for (const [goal, word] of words) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = pair(goal);
+      button.onclick = () => {
+        let q = start, route = pair(q);
+        for (const g of word) {
+          q = apply(q, g);
+          route += ` → ${g} → ${pair(q)}`;
+        }
+        count = word.length;
+        show(q, `От начала: ${route}`);
+      };
+      routes.append(button);
+    }
+  }
+  for (const button of lab.querySelectorAll('[data-gen]')) {
+    button.onclick = () => {
+      const g = button.dataset.gen;
+      const next = apply(current, g);
+      show(next, `Шаг ${++count} · ${g}: ${pair(current)} → ${pair(next)}. ${next === current ? 'Обе позиции остались на месте.' : `x: ${current[0]} → ${next[0]}, y: ${current[1]} → ${next[1]}.`}`);
+    };
+  }
+  find('.reset').onclick = () => choose(start);
+  choose('16');
+})();
+</script></body></html>

@@ -1,0 +1,257 @@
+{
+  "artifact_id": "A0252",
+  "artifact_title": "R0018 · Признаки в соционике",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0018/R0018-EN.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 40899,
+      "sha256": "4e3daa1e92b1e7e1afe03b3998c46a20cffdc378215eb0fa16a551c9c7b308f3"
+    },
+    {
+      "path": "agent-researches/future-research/R0018/R0018-RU.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 54614,
+      "sha256": "f29490d6b9f0d916c0c50d6f138ea44b496e51605bf707d52f3679a5a2190d1c"
+    },
+    {
+      "path": "agent-researches/future-research/R0018/R0018.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 169521,
+      "sha256": "168beb899f1d5019060a70c10be6262139bb58f1f42cba789ba9f9360575f929"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/R0018/R0018.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 23,
+      "uncompressed_bytes": 1814845,
+      "members": [
+        {
+          "path": "R0018-EN.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 40899,
+          "compressed_bytes": 12748,
+          "sha256": "4e3daa1e92b1e7e1afe03b3998c46a20cffdc378215eb0fa16a551c9c7b308f3",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0018/R0018-EN.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0018-RU.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 54614,
+          "compressed_bytes": 14861,
+          "sha256": "f29490d6b9f0d916c0c50d6f138ea44b496e51605bf707d52f3679a5a2190d1c",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0018/R0018-RU.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 3092,
+          "compressed_bytes": 1675,
+          "sha256": "1a4526edd6be51caea9e7d13d2296a057f05eaa7201a406a5dfaa9b597ec5fb9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit.py",
+          "role": "program_source",
+          "size_bytes": 1665,
+          "compressed_bytes": 820,
+          "sha256": "48512067b7b2750e2e2bc7e700c966ca4a1a09e83b2b20e98828b267b072b695",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "bibliography.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 14359,
+          "compressed_bytes": 6160,
+          "sha256": "7366cb0249c2a4c8b6650c363eeebf0589723ba6fd74d51c281d7df65993fe68",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "bibliography.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 21382,
+          "compressed_bytes": 6468,
+          "sha256": "49881a0184847cde000ec257ad93697e3f9dbb2a6d84e0d6c28abfa75d9816e0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "build.py",
+          "role": "program_source",
+          "size_bytes": 12811,
+          "compressed_bytes": 5527,
+          "sha256": "2c227461f40227d0b3398909bba903dd827144b0dad9dd927d6d457f35059ae7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "coverage.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 8873,
+          "compressed_bytes": 1410,
+          "sha256": "bfb606a1c1d79b1acbf2212edeea80264dd32087b2c6e5076dc11b5fa4e8797c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "coverage.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 34302,
+          "compressed_bytes": 1754,
+          "sha256": "9e0c2de7b9869c291990871e097d2a0a4d26da9f90aabc603db691e85066f4cd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "evidence.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 85756,
+          "compressed_bytes": 10516,
+          "sha256": "e6f33bdb85ff8b6d6f4b17f94db8f7524e48a3ac2fc0829dac74a193b52fc846",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "extract.py",
+          "role": "program_source",
+          "size_bytes": 2001,
+          "compressed_bytes": 1079,
+          "sha256": "8048d0665849e4c27aacb775feea80a54924c12ccfe0af1fb9e2e987f117cab0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "index.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 566130,
+          "compressed_bytes": 39176,
+          "sha256": "884115f1de508c44e2740f18482f98ebc5835cc0965d0c1a17fa45ac71e26317",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "index.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 927070,
+          "compressed_bytes": 46350,
+          "sha256": "76477bdd38de61b3fe468207f7add4baad081cf6cf1e449205915814c0208f9b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "intro.en",
+          "role": "package_member",
+          "size_bytes": 5743,
+          "compressed_bytes": 2850,
+          "sha256": "39c7fdd5c92ba7c00e4f18cad78b564b5bb0ed00c7da687f486b7f552bde1f4c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "intro.ru",
+          "role": "package_member",
+          "size_bytes": 10834,
+          "compressed_bytes": 4004,
+          "sha256": "e735976a12813d43d7c7e6085f0d23130098fb643c473bf7f91e767ad450c1bf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "notes.psv",
+          "role": "package_member",
+          "size_bytes": 3657,
+          "compressed_bytes": 1873,
+          "sha256": "2a6ffe18e9858edc58f341fc21e4978f82328dc1cd3557fdf1a92a1560927b5d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "pack.py",
+          "role": "program_source",
+          "size_bytes": 729,
+          "compressed_bytes": 410,
+          "sha256": "8bedaeceff120886fd231750a6dde60fb8962358ff470a8ba85354d15e1065f6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "report.py",
+          "role": "program_source",
+          "size_bytes": 4018,
+          "compressed_bytes": 1953,
+          "sha256": "220f5609970fee8a6ea3cf077adeeadc7b1b837ae7493644d4ff055bba605a58",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "sources.psv",
+          "role": "package_member",
+          "size_bytes": 10067,
+          "compressed_bytes": 4159,
+          "sha256": "8baa5d8388cc913f75724d12dbc8b4ebff88dcbc060b621616c0790cb765aa05",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1621,
+          "compressed_bytes": 758,
+          "sha256": "52e6a3d2ef064bd73cb013db4ec0774380ad0d90ed90c812a249c98a7ec7d0de",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tests.log",
+          "role": "package_member",
+          "size_bytes": 349,
+          "compressed_bytes": 127,
+          "sha256": "0ff1dc620db087720f019a6dfee3a1649002a4123f3539d387cb5c9a02495c18",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "traits.psv",
+          "role": "package_member",
+          "size_bytes": 3174,
+          "compressed_bytes": 1597,
+          "sha256": "4904bc9dd66b6afc92a6c84df0c781ed96dc3b8f5b095415534a4fcced13676f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1699,
+          "compressed_bytes": 1006,
+          "sha256": "4f0e018cda324287735cb974ccdff70ac9c0697183f1f52996ab0e326aae5dca",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

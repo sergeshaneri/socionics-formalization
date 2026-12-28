@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="216" viewBox="0 0 800 216" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912"/><stop offset="1" stop-color="#191426"/></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)"/>
+<text x="28" y="45" fill="#C7A7FF">Величина</text>
+<text x="284" y="45" fill="#C7A7FF">На с. 53 R019</text>
+<text x="540" y="45" fill="#C7A7FF">Исправление</text>
+<path d="M16 62H784" stroke="#34294E"/>
+<text x="28" y="91" fill="#F0EEF5">Базисы без порядка</text>
+<text x="284" y="91" fill="#F0EEF5">326 918 592 000</text>
+<text x="540" y="91" fill="#F0EEF5">54 486 432 000</text>
+<path d="M16 108H784" stroke="#34294E"/>
+<text x="28" y="137" fill="#F0EEF5">Полные системы</text>
+<text x="284" y="137" fill="#F0EEF5">389 188 800</text>
+<text x="540" y="137" fill="#F0EEF5">64 864 800</text>
+<path d="M16 154H784" stroke="#34294E"/>
+<text x="28" y="183" fill="#F0EEF5">Через один признак</text>
+<text x="284" y="183" fill="#F0EEF5">60 480</text>
+<text x="540" y="183" fill="#F0EEF5">151 200</text>
+<rect x="16" y="16" width="768" height="184" fill="none" stroke="#34294E"/>
+</svg>

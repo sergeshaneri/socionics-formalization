@@ -1,0 +1,2 @@
+271 entries, 19 sources, 171 ru, 100 en
+PASS 16 types, 128 G and 64 Yu matches, ILE and ESE anchors, 6 complete A sets, 14 complementary poles, S/O partitions, 64 homogeneous pairs, CSV readback.

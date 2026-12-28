@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="268" viewBox="0 0 800 268" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912"/><stop offset="1" stop-color="#191426"/></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)"/>
+<text x="28" y="45" fill="#C7A7FF">Запись</text>
+<text x="284" y="45" fill="#C7A7FF">Материал</text>
+<text x="540" y="45" fill="#C7A7FF">Статус</text>
+<rect x="16" y="62" width="768" height="46" fill="#162531"/>
+<path d="M16 62H784" stroke="#34294E"/>
+<text x="28" y="91" fill="#82DFEC">Xian, 26 ноября</text>
+<text x="284" y="91" fill="#82DFEC">Реальные интервью</text>
+<text x="540" y="91" fill="#82DFEC">Внешняя AUC</text>
+<path d="M16 108H784" stroke="#34294E"/>
+<text x="28" y="150" fill="#F0EEF5">Königs, 30 ноября</text>
+<text x="284" y="137" fill="#F0EEF5">12 фасет LPFS,</text>
+<text x="284" y="163" fill="#F0EEF5">шкала 0–4</text>
+<text x="540" y="137" fill="#F0EEF5">Вымышленные</text>
+<text x="540" y="163" fill="#F0EEF5">примеры</text>
+<path d="M16 180H784" stroke="#34294E"/>
+<text x="28" y="209" fill="#F0EEF5">UMIN000063837, 3</text>
+<text x="28" y="235" fill="#F0EEF5">декабря</text>
+<text x="284" y="209" fill="#F0EEF5">Модель для терапии</text>
+<text x="284" y="235" fill="#F0EEF5">депрессии</text>
+<text x="540" y="209" fill="#F0EEF5">Регистрация</text>
+<text x="540" y="235" fill="#F0EEF5">без исходов</text>
+<rect x="16" y="16" width="768" height="236" fill="none" stroke="#34294E"/>
+</svg>

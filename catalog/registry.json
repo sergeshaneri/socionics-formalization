@@ -9917,6 +9917,1630 @@
       "limitations": [
         "Сохранённый результат сам по себе не подтверждает независимый повтор запуска."
       ]
+    },
+    {
+      "id": "A0228",
+      "title": "W0020. Эквивалентность подмножеств регулярного множества типов при фиксированном действии на функциях Модели А",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0020",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0020/W0020.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0020/W0020.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "65 536 подмножеств: 4 276 классов сдвигов, 673 класса действия на функциях и 301 класс нормализатора. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "65 536 подмножеств: 4 276 классов сдвигов, 673 класса действия на функциях и 301 класс нормализатора.",
+          "basis": "Отчёт W0020.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0020/W0020.md",
+        "agent-researches/future-research/W0020/W0020.zip"
+      ],
+      "topics": [
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0020, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0229",
+      "title": "W0025. Регулярное действие группы отношений в базисах Уолша. Зависимость от выбора сечения",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0025",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0025/W0025.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0025/W0025.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Для 128 нормированных сечений найдено 64 реализации знаковыми перестановками и 16, сохраняющих двумерные блоки. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Для 128 нормированных сечений найдено 64 реализации знаковыми перестановками и 16, сохраняющих двумерные блоки.",
+          "basis": "Отчёт W0025.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0025/W0025.md",
+        "agent-researches/future-research/W0025/W0025.zip"
+      ],
+      "topics": [
+        "group-cocycles"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0025, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0230",
+      "title": "W0023. Определимость переходов и полюсов в трёхсортной таблице Модели А",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0023",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0023/W0023.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0023/W0023.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "256 относительных перестановок; достаточно трёх ориентированных соответствий либо четырёх при неизвестной ориентации в указанных условиях. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "256 относительных перестановок; достаточно трёх ориентированных соответствий либо четырёх при неизвестной ориентации в указанных условиях.",
+          "basis": "Отчёт W0023.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0023/W0023.md",
+        "agent-researches/future-research/W0023/W0023.zip"
+      ],
+      "topics": [
+        "formalization"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0023, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0231",
+      "title": "W0022. Самоподобие конечных знаковых таблиц и совместимость двух проекций социона",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0022",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0022/W0022.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0022/W0022.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Из 12 870 восьмёрок 2 790 допускают матрицу Адамара меньшего порядка, 30 сохраняют все 29 дихотомических признаков; 1 184 совместимых пары проекций сохраняют композицию. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Из 12 870 восьмёрок 2 790 допускают матрицу Адамара меньшего порядка, 30 сохраняют все 29 дихотомических признаков; 1 184 совместимых пары проекций сохраняют композицию.",
+          "basis": "Отчёт W0022.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0022/W0022.md",
+        "agent-researches/future-research/W0022/W0022.zip"
+      ],
+      "topics": [
+        "formalization"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0022, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0232",
+      "title": "W0019. В каком смысле типы изоморфны интертипным отношениям?",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0019",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0019/W0019.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0019/W0019.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Проверены 256 относительных перестановок; из 455 троек 224 определяют соответствие при известной ориентации, из 1 365 четвёрок 320 при неизвестной. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Проверены 256 относительных перестановок; из 455 троек 224 определяют соответствие при известной ориентации, из 1 365 четвёрок 320 при неизвестной.",
+          "basis": "Отчёт W0019.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0019/W0019.md",
+        "agent-researches/future-research/W0019/W0019.zip"
+      ],
+      "topics": [
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0019, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0233",
+      "title": "W0024. Совместимость признаков Аспектона и подгрупповых усреднений",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0024",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0024/W0024.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0024/W0024.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "35 подгрупп дают 24 различных проектора; 288 из 465 пар совместимы, найдено 21 максимальное семейство. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "35 подгрупп дают 24 различных проектора; 288 из 465 пар совместимы, найдено 21 максимальное семейство.",
+          "basis": "Отчёт W0024.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0024/W0024.md",
+        "agent-researches/future-research/W0024/W0024.zip"
+      ],
+      "topics": [
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0024, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0234",
+      "title": "W0021. Что обозначают знаки функций Модели А и когда совпадают их расстановки",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0021",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0021/W0021.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0021/W0021.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0021/W0021.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Сопоставлены пять схем знаков; схемы Ермака и Трехова совпадают в ментальном кольце и расходятся в витальном; формулы статики/динамики отличаются в 64 из 128 ячеек. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Сопоставлены пять схем знаков; схемы Ермака и Трехова совпадают в ментальном кольце и расходятся в витальном; формулы статики/динамики отличаются в 64 из 128 ячеек.",
+          "basis": "Отчёт W0021.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0021/W0021.md",
+        "agent-researches/future-research/W0021/W0021.zip"
+      ],
+      "topics": [
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0021, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0235",
+      "title": "W0026. Психонимические ядра восьми информационных аспектов",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0026",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0026/W0026.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0026/W0026.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Из 2 340 словарных позиций выделено 238 прямых и 200 пограничных кандидатов в психонимы. Эмпирическая валидация не проведена. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Из 2 340 словарных позиций выделено 238 прямых и 200 пограничных кандидатов в психонимы. Эмпирическая валидация не проведена.",
+          "basis": "Отчёт W0026.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0026/W0026.md",
+        "agent-researches/future-research/W0026/W0026.zip"
+      ],
+      "topics": [
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0026, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0236",
+      "title": "W0029. Признаки Рейнина в представлениях авторских текстов",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0029",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0029/W0029.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0029/W0029.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0029/W0029.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Проверены 65 534 подмножества; предложен сбалансированный план из 16 тестов (каждый ТИМ 6 раз, каждая пара 2 раза). Тексты людей и эмбеддинги не обрабатывались. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Проверены 65 534 подмножества; предложен сбалансированный план из 16 тестов (каждый ТИМ 6 раз, каждая пара 2 раза). Тексты людей и эмбеддинги не обрабатывались.",
+          "basis": "Отчёт W0029.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0029/W0029.md",
+        "agent-researches/future-research/W0029/W0029.zip"
+      ],
+      "topics": [
+        "research-planning"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0029, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0237",
+      "title": "W0010. Как проверять соционические интерпретации фактов",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0010",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0010/W0010.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0010/W0010.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Перебраны 3 003 искусственные таблицы; найдено 40 пар с противоположными сравнительными значениями точной и взвешенной каппы при одинаковых маргинальных распределениях. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Перебраны 3 003 искусственные таблицы; найдено 40 пар с противоположными сравнительными значениями точной и взвешенной каппы при одинаковых маргинальных распределениях.",
+          "basis": "Отчёт W0010.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0010/W0010.md",
+        "agent-researches/future-research/W0010/W0010.zip"
+      ],
+      "topics": [
+        "research-planning"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0010, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0238",
+      "title": "Сплетение в Модели А. От четырёх тактов к кольцу заказа",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0017",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0017/W0017.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0017/W0017.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Четыре такта, восемь функций Модели А, направления колец и групповая структура; определение полутактов требует авторской сверки. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Четыре такта, восемь функций Модели А, направления колец и групповая структура; определение полутактов требует авторской сверки.",
+          "basis": "Отчёт W0017.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0017/W0017.md",
+        "agent-researches/future-research/W0017/W0017.zip"
+      ],
+      "topics": [
+        "weaving-theory"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0017, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0239",
+      "title": "W0009. Композиционная семантика аспектов и функций Модели А",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0009",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0009/W0009.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0009/W0009.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Разложение таблицы 8×8 на 1+7+7+49 компонент; при одной пропущенной ячейке идентифицируемы 48 независимых смешанных комбинаций. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Разложение таблицы 8×8 на 1+7+7+49 компонент; при одной пропущенной ячейке идентифицируемы 48 независимых смешанных комбинаций.",
+          "basis": "Отчёт W0009.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0009/W0009.md",
+        "agent-researches/future-research/W0009/W0009.zip"
+      ],
+      "topics": [
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0009, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0240",
+      "title": "W0018. Продолжение локального ориентационного характера",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0018",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0018/W0018-chi.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0018/W0018-chi.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Критерий продолжения характера подгруппы; из 123 пар 19 не допускают продолжения, 104 допускают. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Критерий продолжения характера подгруппы; из 123 пар 19 не допускают продолжения, 104 допускают.",
+          "basis": "Отчёт W0018-chi.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0018/W0018-chi.md",
+        "agent-researches/future-research/W0018/W0018-chi.zip"
+      ],
+      "topics": [
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0018, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0241",
+      "title": "Четыре признака четвёртого поколения по локальным условиям Модели А",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0018b",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0018b/Fourth-generation.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0018b/Fourth-generation.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/W0018b/Fourth-generation.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Локальные условия на соседних макроаспектах определяют четыре признака четвёртого поколения в фиксированном семействе 16 моделей; 272 минимальные конфигурации из четырёх пар. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Локальные условия на соседних макроаспектах определяют четыре признака четвёртого поколения в фиксированном семействе 16 моделей; 272 минимальные конфигурации из четырёх пар.",
+          "basis": "Отчёт Fourth-generation.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0018b/Fourth-generation.md",
+        "agent-researches/future-research/W0018b/Fourth-generation.zip"
+      ],
+      "topics": [
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0018b, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0242",
+      "title": "W0023. От разбиений к категории орбит 8T9",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0023b",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0023b/W0023(1).md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0023b/W0023(1).zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/W0023b/W0023.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "35 систем разбиений, 27 классов изоморфизма, 671 эквивариантное отображение; проверены 182 311 ассоциативных троек. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "35 систем разбиений, 27 классов изоморфизма, 671 эквивариантное отображение; проверены 182 311 ассоциативных троек.",
+          "basis": "Отчёт W0023(1).md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0023b/W0023(1).md",
+        "agent-researches/future-research/W0023b/W0023(1).zip"
+      ],
+      "topics": [
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0023b, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0243",
+      "title": "Что именно различают классификации 35 подгрупп ИТО",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0020b",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0020b/W0020-refinement.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0020b/W0020-refinement.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "35 подгрупп образуют 8 классов изоморфизма, 12 классов автоморфизмов, 27 классов сопряжения, 31 класс при обмене полюсов. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "35 подгрупп образуют 8 классов изоморфизма, 12 классов автоморфизмов, 27 классов сопряжения, 31 класс при обмене полюсов.",
+          "basis": "Отчёт W0020-refinement.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0020b/W0020-refinement.md",
+        "agent-researches/future-research/W0020b/W0020-refinement.zip"
+      ],
+      "topics": [
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0020b, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0244",
+      "title": "W0024 · Алгебра подгрупповых усреднений 8T9",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0024b",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0024b/W0024(1).md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0024b/W0024(1).zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/W0024b/W0024.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Подгрупповые проекторы порождают алгебру R^8 ⊕ M₂(R)^2, размерность 16, центр размерности 10; 64 минимальные тройки при наличии единицы. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Подгрупповые проекторы порождают алгебру R^8 ⊕ M₂(R)^2, размерность 16, центр размерности 10; 64 минимальные тройки при наличии единицы.",
+          "basis": "Отчёт W0024(1).md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0024b/W0024(1).md",
+        "agent-researches/future-research/W0024b/W0024(1).zip"
+      ],
+      "topics": [
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0024b, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0245",
+      "title": "W0022. Подгруппы ИТО и полные наборы знаков АРП",
+      "kind": "research_package",
+      "documented_date": "2026-12-27",
+      "research_task_id": "W0022b",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0022b/W0022b.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0022b/W0022b.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Все 35 подгрупп, включая 16 ненормальных, проверены: на смежном классе порядка k получаются k ограничений знаковых функций с точностью до общего знака, кратность 16/k. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Все 35 подгрупп, включая 16 ненормальных, проверены: на смежном классе порядка k получаются k ограничений знаковых функций с точностью до общего знака, кратность 16/k.",
+          "basis": "Отчёт W0022b.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0022b/W0022b.md",
+        "agent-researches/future-research/W0022b/W0022b.zip"
+      ],
+      "topics": [
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0022b, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0246",
+      "title": "R0012 · Названия направленных интертипных отношений",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0012",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0012/R0012-EN.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0012/R0012-RU.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0012/R0012.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0012/R0012.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "249 терминологических записей, 256 направленных пар ТИМов; 12 самообратных ИТО и две взаимно обратные пары. Глава 12 Чурюмова непосредственно не сверена. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "249 терминологических записей, 256 направленных пар ТИМов; 12 самообратных ИТО и две взаимно обратные пары. Глава 12 Чурюмова непосредственно не сверена.",
+          "basis": "Отчёт R0012-RU.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0012/R0012-RU.md",
+        "agent-researches/future-research/R0012/R0012-EN.md",
+        "agent-researches/future-research/R0012/R0012.zip"
+      ],
+      "topics": [
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0012, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0247",
+      "title": "R0013. Варианты терминологии соционики",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0013",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0013/R0013-en.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0013/R0013-ru.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0013/R0013.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0013/R0013.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "741 запись из 18 документов; охвачены восемь аспектов, 16 ТИМов, восемь функций и структурные объекты. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "741 запись из 18 документов; охвачены восемь аспектов, 16 ТИМов, восемь функций и структурные объекты.",
+          "basis": "Отчёт R0013-ru.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0013/R0013-ru.md",
+        "agent-researches/future-research/R0013/R0013-en.md",
+        "agent-researches/future-research/R0013/R0013.zip"
+      ],
+      "topics": [
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0013, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0248",
+      "title": "R0014 · Восемь информационных аспектов",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0014",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0014/R0014.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0014/R0014.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0014/R0014_EN.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0014/R0014_RU.md",
+          "role": "research_text"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "120 записей по 23 источникам, 10 подписанных публикаций; отдельно учтены переводы, редакции и ИИ-тезаурусы. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "120 записей по 23 источникам, 10 подписанных публикаций; отдельно учтены переводы, редакции и ИИ-тезаурусы.",
+          "basis": "Отчёт R0014_RU.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0014/R0014_RU.md",
+        "agent-researches/future-research/R0014/R0014_EN.md",
+        "agent-researches/future-research/R0014/R0014.zip"
+      ],
+      "topics": [
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0014, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0249",
+      "title": "R0015 · Функции Модели А и психические функции",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0015",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0015/R0015-EN.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0015/R0015-RU.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0015/R0015.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0015/R0015.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "401 запись из 49 источников и версий; охвачены все 64 сочетания функций Модели А и аспектов в двух сериях. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "401 запись из 49 источников и версий; охвачены все 64 сочетания функций Модели А и аспектов в двух сериях.",
+          "basis": "Отчёт R0015-RU.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0015/R0015-RU.md",
+        "agent-researches/future-research/R0015/R0015-EN.md",
+        "agent-researches/future-research/R0015/R0015.zip"
+      ],
+      "topics": [
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0015, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0250",
+      "title": "R0016 · Описания 16 типов информационного метаболизма",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0016",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0016/R0016.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0016/R0016_EN.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0016/R0016_RU.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0016-merge/crosswalk.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0016-merge/merge-report.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0016-merge/merge-results.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0016-merge/merge-stats.json",
+          "role": "supplementary_data"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "112 записей о 16 ТИМах из семи серий; авторские, нейросетевые, переводные и компилятивные материалы разделены. Визуализации не подготовлены. Объединено с Semant: 2 104 учитываемые записи (1 692 соционические); 64 совпадения и 48 новых ссылок.",
+      "reported_results": [
+        {
+          "text": "112 записей о 16 ТИМах из семи серий; авторские, нейросетевые, переводные и компилятивные материалы разделены.",
+          "basis": "Отчёт R0016_RU.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        },
+        {
+          "text": "Сверка с Semant: 64 совпадения по URL, ТИМу и языку и 48 добавленных библиографических карточек; 2 104 учитываемые записи, включая 1 692 соционические.",
+          "basis": "merge-report.md, crosswalk.csv, merge-stats.json; локальная проверка 28.12"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0016-merge/merge-report.md",
+        "agent-researches/future-research/R0016/R0016_RU.md",
+        "agent-researches/future-research/R0016/R0016_EN.md",
+        "agent-researches/future-research/R0016/R0016.zip"
+      ],
+      "topics": [
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0016, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают.",
+        "Сверка Semant: 2 105 согласованных записей JSON/CSV/HTML, 2 057 локальных путей и 112 записей R0016; внешние тексты сохранены только локально.",
+        "В публичной копии отчёта скрыт абсолютный локальный путь. Исходные материалы сохранены без изменений.",
+        "Публичная копия merge-results.zip содержит отредактированный отчёт; полный корпус текстов хранится локально и не публикуется."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0251",
+      "title": "R0017 · Указатель описаний интертипных отношений",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0017",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0017/R0017.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0017/R0017_EN.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0017/R0017_RU.md",
+          "role": "research_text"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "915 записей, 403 общих и 512 парных описаний и версий; русскоязычные материалы по 136 парам, англоязычные по 81. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "915 записей, 403 общих и 512 парных описаний и версий; русскоязычные материалы по 136 парам, англоязычные по 81.",
+          "basis": "Отчёт R0017_RU.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0017/R0017_RU.md",
+        "agent-researches/future-research/R0017/R0017_EN.md",
+        "agent-researches/future-research/R0017/R0017.zip"
+      ],
+      "topics": [
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0017, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0252",
+      "title": "R0018 · Признаки в соционике",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0018",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0018/R0018-EN.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0018/R0018-RU.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0018/R0018.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "814 записей по 26 источникам и редакциям; охвачены 35 тетрахотомий, 15 октохотомий и 1 108 числовых условий. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "814 записей по 26 источникам и редакциям; охвачены 35 тетрахотомий, 15 октохотомий и 1 108 числовых условий.",
+          "basis": "Отчёт R0018-RU.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0018/R0018-RU.md",
+        "agent-researches/future-research/R0018/R0018-EN.md",
+        "agent-researches/future-research/R0018/R0018.zip"
+      ],
+      "topics": [
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0018, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0253",
+      "title": "W0057. Библиотека соционических и психологических источников",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "W0057",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0057/W0057.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0057/W0057.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0057/W0057.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0057/W0057.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "698 документов, 703 URL, 34 библиографические записи для 22 работ; 46 случаев требуют сверки доступности глав. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "698 документов, 703 URL, 34 библиографические записи для 22 работ; 46 случаев требуют сверки доступности глав.",
+          "basis": "Отчёт W0057.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0057/W0057.md",
+        "agent-researches/future-research/W0057/W0057.zip"
+      ],
+      "topics": [
+        "source-audits"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0057, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0254",
+      "title": "W0058. Сопоставление русской и английской редакций «Фрактальной соционики»",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "W0058",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0058/W0058.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0058/W0058.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "164 русскоязычные страницы без кандидата английского перевода; 49 подозрительных числовых записей в пяти статьях, 42 пары страниц 3D и 560 совпавших ячеек таблиц. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "164 русскоязычные страницы без кандидата английского перевода; 49 подозрительных числовых записей в пяти статьях, 42 пары страниц 3D и 560 совпавших ячеек таблиц.",
+          "basis": "Отчёт W0058.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0058/W0058.md",
+        "agent-researches/future-research/W0058/W0058.zip"
+      ],
+      "topics": [
+        "source-audits"
+      ],
+      "relations": [],
+      "origin_note": "Задача W0058, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0255",
+      "title": "R0007. Как отличить распознавание аспекта высказывания от узнавания слова",
+      "kind": "research_report",
+      "documented_date": "2026-12-27",
+      "research_task_id": "R0007",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0007/demo.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0007/R0007.md",
+          "role": "research_text"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Протокол различения распознавания аспекта и ключевых слов: 25 демонстрационных записей в семи семействах; эксперимент не запускался. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Протокол различения распознавания аспекта и ключевых слов: 25 демонстрационных записей в семи семействах; эксперимент не запускался.",
+          "basis": "Отчёт R0007.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0007/R0007.md"
+      ],
+      "topics": [
+        "research-planning"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0007, 2026-12-27. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "research_protocol",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD и SHA-256 файлов. Эксперимент не выполнялся.",
+        "В публичной копии отчёта скрыт абсолютный локальный путь. Исходные материалы сохранены без изменений."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0256",
+      "title": "R0009. Когда смена исходного ТИМа меняет таблицу 2-коцикла",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0009",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0009/bases.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0009/check.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0009/input.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0009/orbits.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0009/R0009.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0009/R0009.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0009/R0009.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0009/sections.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0009/SHA256SUMS",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "64 из 128 сечений инвариантны при всех 16 исходных ТИМах; 26 односторонних и 12 объединённых классов; проверены 131 072 произведения. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "64 из 128 сечений инвариантны при всех 16 исходных ТИМах; 26 односторонних и 12 объединённых классов; проверены 131 072 произведения.",
+          "basis": "Отчёт R0009.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0009/R0009.md",
+        "agent-researches/future-research/R0009/R0009.zip"
+      ],
+      "topics": [
+        "group-cocycles"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0009, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0257",
+      "title": "R0011 · Как читать названия функций Модели А",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0011",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0011/build.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/checks.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/en.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/extract.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/G.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/inputs.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/manifest.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/models.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/R0011.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/report.en.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/report.ru.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/ru.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/SHA256SUMS.txt",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/sources.psv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0011/terms.csv",
+          "role": "supplementary_data"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "271 термин из 19 источников (171 RU и 100 EN), сопоставлены функции моделей А и G и четыре психические функции Юнга. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "271 термин из 19 источников (171 RU и 100 EN), сопоставлены функции моделей А и G и четыре психические функции Юнга.",
+          "basis": "Отчёт report.ru.md; результаты исследовательской задачи, независимая содержательная проверка ожидается"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0011/report.ru.md",
+        "agent-researches/future-research/R0011/report.en.md",
+        "agent-researches/future-research/R0011/R0011.zip"
+      ],
+      "topics": [
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "Задача R0011, 2026-12-28. GPT Astra Medium, standard; локальная регистрация 2026-12-28.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Проверена читаемость MD, SHA-256 файлов и CRC ZIP; доступные исходные контрольные суммы совпадают."
+      ],
+      "limitations": [
+        "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
+        "Визуализации пока не готовы."
+      ]
     }
   ]
 }

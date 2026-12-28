@@ -1,0 +1,23 @@
+{
+  "semant_rows_raw": 2057,
+  "semant_counted": 2056,
+  "cloud_rows": 112,
+  "overlap": 64,
+  "new_references": 48,
+  "merged_rows_raw": 2105,
+  "merged_counted": 2104,
+  "counted_by_system": {
+    "Соционика": 1692,
+    "MBTI": 365,
+    "16Personalities": 32,
+    "Смешанные": 15
+  },
+  "new_by_series": {
+    "F": 16,
+    "C": 16,
+    "A": 16
+  },
+  "local_text_paths_verified": 2057,
+  "original_zip_sha256": "8f5b0dc4d69bde40cfbb1cd01896adc1a758dc40e66523053a0827573142376a",
+  "R0016_zip_sha256": "7c8928d431b9cc354a2caed73fe80c6ece3e30b0b97914e5bdcefe99eb1b3ff6"
+}

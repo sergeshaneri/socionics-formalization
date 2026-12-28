@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог исследований · Obsidian Violet</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+</style></head>
+<body><header><a href="index.html">Формальная соционика</a>
+<a href="../previews/REGISTER.md">Реестр · MD</a></header>
+<main><h1>Каталог исследований</h1>
+    <div hidden id="filters" role="search">
+    <input type="search" aria-label="Поиск по каталогу" placeholder="Название или ID">
+    <select id="topic" aria-label="Тема"><option value="">Все темы</option><option value="source-audits">Аудиты исходных формул и данных</option><option value="group-cocycles">Группы, 2-коциклы и перестановки модели А</option><option value="dual-tetrads">Двойственность тетрахотомий</option><option value="presentation-planning">Доклады и учебные материалы</option><option value="ai-content-literature">ИИ в обучении и создании контента</option><option value="ai-psychology-literature">ИИ и психологические исследования</option><option value="other-artifacts">Материалы и приложения без уточнённой связи</option><option value="model-a-subgroups">Модель А, перестановки и подгруппы</option><option value="permutation-literature">Обзоры исследований групп перестановок</option><option value="periodical-reviews">Обзоры литературы по математической соционике</option><option value="research-planning">Планы и постановки исследований</option><option value="tencer-minaev">Признаки Тенсера—Минаева</option><option value="semantics-literature">Семантика и семиотика</option><option value="trait-systems">Системы признаков и вафельные разбиения</option><option value="weaving-theory">Теория сплетения</option><option value="tetrad-classification">Тетрахотомии и классификация тетрад</option><option value="philosophy-literature">Философия науки и эпистемология</option><option value="formalization">Формализация конечных моделей</option><option value="fractal-psychology">Фрактальная психология и нелинейная динамика</option><option value="jung-literature">Юнгианство и постъюнгианство</option></select>
+    <label><input id="labs-only" type="checkbox"> С интерактивом</label>
+    <button>Сбросить</button></div>
+    <p role="status">Всего: 256</p><ul><li data-id="A0001" data-lab="0" data-topics="model-a-subgroups research-planning"><a href="A0001.html">
+    <span class="number">A0001</span><span>Как две орбиты различают элементы одной группы<small>Действия подгрупп D8 × C2 на восьми функциях: постановка исследования</small>
+    <small>Модель А, перестановки и подгруппы · Планы и постановки исследований</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_plan model-a-subgroups research-planning</span></li><li data-id="A0002" data-lab="0" data-topics="tetrad-classification model-a-subgroups"><a href="A0002.html">
+    <span class="number">A0002</span><span>Почему отдельных позиций недостаточно для 24 тетрад<small>Полная конечная классификация тетрахотомий и тетрад в модели А</small>
+    <small>Тетрахотомии и классификация тетрад · Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report tetrad-classification model-a-subgroups</span></li><li data-id="A0003" data-lab="0" data-topics="tetrad-classification model-a-subgroups"><a href="A0003.html">
+    <span class="number">A0003</span><span>Что меняют перестановка диад и обращение цикла<small>Вычислительный пакет классификации тетрахотомий и тетрад (2026-09-28)</small>
+    <small>Тетрахотомии и классификация тетрад · Модель А, перестановки и подгруппы</small></span><small>Рисунки: 3</small></a>
+    <span hidden>computational_package tetrad-classification model-a-subgroups</span></li><li data-id="A0004" data-lab="0" data-topics="tencer-minaev tetrad-classification"><a href="A0004.html">
+    <span class="number">A0004</span><span>Обращение моделей сохраняет семь дихотомий Рейнина<small>Признаки Тенсера—Минаева: дихотомии, тетрахотомии и октохотомии</small>
+    <small>Признаки Тенсера—Минаева · Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report tencer-minaev tetrad-classification</span></li><li data-id="A0005" data-lab="0" data-topics="tencer-minaev"><a href="A0005.html">
+    <span class="number">A0005</span><span>Где обрывается структура исходного ZIP<small>Повреждённый ZIP пакета аудита Тенсера—Минаева</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 1</small></a>
+    <span hidden>damaged_archive tencer-minaev</span></li><li data-id="A0006" data-lab="0" data-topics="tencer-minaev tetrad-classification"><a href="A0006.html">
+    <span class="number">A0006</span><span>Что можно перепроверить в выпуске FIXED<small>Исправленный пакет аудита Тенсера—Минаева</small>
+    <small>Признаки Тенсера—Минаева · Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package tencer-minaev tetrad-classification</span></li><li data-id="A0007" data-lab="0" data-topics="group-cocycles model-a-subgroups"><a href="A0007.html">
+    <span class="number">A0007</span><span>Две таблицы для произведения и перехода<small>Воспроизводимый пакет: признаки Рейнина и отношения модели А</small>
+    <small>Группы, 2-коциклы и перестановки модели А · Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package group-cocycles model-a-subgroups</span></li><li data-id="A0008" data-lab="0" data-topics="group-cocycles model-a-subgroups"><a href="A0008.html">
+    <span class="number">A0008</span><span>Почему перестановка двух координат меняет произведение<small>Признаки Рейнина и группа отношений модели А</small>
+    <small>Группы, 2-коциклы и перестановки модели А · Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report group-cocycles model-a-subgroups</span></li><li data-id="A0009" data-lab="1" data-topics="group-cocycles model-a-subgroups"><a href="A0009.html">
+    <span class="number">A0009</span><span>Какой бит теряется при переходе к факторгруппе<small>Поправка к разности кодов: 2-коцикл и группа моделей А</small>
+    <small>Группы, 2-коциклы и перестановки модели А · Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>research_report group-cocycles model-a-subgroups</span></li><li data-id="A0010" data-lab="0" data-topics="trait-systems group-cocycles"><a href="A0010.html">
+    <span class="number">A0010</span><span>Какие координаты сохраняют все 16 моделей А<small>Множество систем признаков модели А: интерпретация, инварианты и алгебраическая программа</small>
+    <small>Системы признаков и вафельные разбиения · Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report trait-systems group-cocycles</span></li><li data-id="A0011" data-lab="0" data-topics="trait-systems group-cocycles"><a href="A0011.html">
+    <span class="number">A0011</span><span>Как часто селектор меняет центральный бит<small>Вычислительный пакет: 16 систем признаков и модель А</small>
+    <small>Системы признаков и вафельные разбиения · Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package trait-systems group-cocycles</span></li><li data-id="A0012" data-lab="0" data-topics="trait-systems group-cocycles"><a href="A0012.html">
+    <span class="number">A0012</span><span>Почему одной поправки суперэго бывает недостаточно<small>Другие системы признаков, селекторы суперэго и модель А</small>
+    <small>Системы признаков и вафельные разбиения · Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report trait-systems group-cocycles</span></li><li data-id="A0013" data-lab="0" data-topics="group-cocycles trait-systems"><a href="A0013.html">
+    <span class="number">A0013</span><span>Как рациональность переставляет два бита второго кода<small>Признаки, модели А и отношения: подробное объяснение 2-коцикла, суперэго и брейса</small>
+    <small>Группы, 2-коциклы и перестановки модели А · Системы признаков и вафельные разбиения</small></span><small>Рисунки: 2</small></a>
+    <span hidden>explanatory_note group-cocycles trait-systems</span></li><li data-id="A0014" data-lab="0" data-topics="trait-systems"><a href="A0014.html">
+    <span class="number">A0014</span><span>От пары систем к размерам полюсов<small>Вычислительный пакет произведений 16 систем признаков</small>
+    <small>Системы признаков и вафельные разбиения</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package trait-systems</span></li><li data-id="A0015" data-lab="0" data-topics="trait-systems tetrad-classification"><a href="A0015.html">
+    <span class="number">A0015</span><span>Как обращение отношений спаривает системы<small>Произведения 16 систем признаков: вафельные восьмёрки и парность</small>
+    <small>Системы признаков и вафельные разбиения · Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report trait-systems tetrad-classification</span></li><li data-id="A0016" data-lab="0" data-topics="formalization model-a-subgroups trait-systems"><a href="A0016.html">
+    <span class="number">A0016</span><span>Почему первой модели недостаточно для выбора генераторов<small>Перебор генераторов фрактального наследования</small>
+    <small>Формализация конечных моделей · Модель А, перестановки и подгруппы · Системы признаков и вафельные разбиения</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization model-a-subgroups trait-systems</span></li><li data-id="A0017" data-lab="0" data-topics="formalization model-a-subgroups trait-systems"><a href="A0017.html">
+    <span class="number">A0017</span><span>Как прочитать 54 190 080 раскладок из 322 560 строк<small>Вычислительный пакет перебора генераторов фрактального наследования</small>
+    <small>Формализация конечных моделей · Модель А, перестановки и подгруппы · Системы признаков и вафельные разбиения</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package formalization model-a-subgroups trait-systems</span></li><li data-id="A0018" data-lab="0" data-topics="model-a-subgroups trait-systems formalization"><a href="A0018.html">
+    <span class="number">A0018</span><span>Девять орбит систем при сохранении ролей модели А<small>Автоморфизмы модели А и орбиты 24 систем признаков</small>
+    <small>Модель А, перестановки и подгруппы · Системы признаков и вафельные разбиения · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report model-a-subgroups trait-systems formalization</span></li><li data-id="A0019" data-lab="0" data-topics="model-a-subgroups trait-systems formalization"><a href="A0019.html">
+    <span class="number">A0019</span><span>Как проверить переименование сразу на трёх множествах<small>Вычислительный пакет автоморфизмов модели А и орбит систем</small>
+    <small>Модель А, перестановки и подгруппы · Системы признаков и вафельные разбиения · Формализация конечных моделей</small></span><small>Рисунки: 3</small></a>
+    <span hidden>computational_package model-a-subgroups trait-systems formalization</span></li><li data-id="A0020" data-lab="0" data-topics="trait-systems model-a-subgroups formalization"><a href="A0020.html">
+    <span class="number">A0020</span><span>Один бит различает системы, но не их полюса<small>Полнота инвариантов новых систем модели А</small>
+    <small>Системы признаков и вафельные разбиения · Модель А, перестановки и подгруппы · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report trait-systems model-a-subgroups formalization</span></li><li data-id="A0021" data-lab="0" data-topics="trait-systems model-a-subgroups formalization"><a href="A0021.html">
+    <span class="number">A0021</span><span>Две восьмёрки с одинаковыми каталогами включений<small>Вычислительный пакет анализа полноты инвариантов новых систем</small>
+    <small>Системы признаков и вафельные разбиения · Модель А, перестановки и подгруппы · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package trait-systems model-a-subgroups formalization</span></li><li data-id="A0022" data-lab="0" data-topics="trait-systems tetrad-classification formalization"><a href="A0022.html">
+    <span class="number">A0022</span><span>Сколько аспектов необходимо для описания полюса<small>Минимальные инварианты восьми новых систем признаков модели А</small>
+    <small>Системы признаков и вафельные разбиения · Тетрахотомии и классификация тетрад · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report trait-systems tetrad-classification formalization</span></li><li data-id="A0023" data-lab="0" data-topics="trait-systems tetrad-classification formalization"><a href="A0023.html">
+    <span class="number">A0023</span><span>Что теряется при объединении аспектов<small>Вычислительный пакет минимальных инвариантов новых систем</small>
+    <small>Системы признаков и вафельные разбиения · Тетрахотомии и классификация тетрад · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package trait-systems tetrad-classification formalization</span></li><li data-id="A0024" data-lab="0" data-topics="weaving-theory research-planning"><a href="A0024.html">
+    <span class="number">A0024</span><span>Две поправки к последовательностям и тест на единственность<small>Теория сплетения в соционике: меморандум для независимой перепроверки</small>
+    <small>Теория сплетения · Планы и постановки исследований</small></span><small>Рисунки: 2</small></a>
+    <span hidden>review_memo weaving-theory research-planning</span></li><li data-id="A0025" data-lab="0" data-topics="weaving-theory formalization"><a href="A0025.html">
+    <span class="number">A0025</span><span>Как из локального правила получаются четыре кольца заказа<small>Теория сплетения в соционике: результат и границы исследования</small>
+    <small>Теория сплетения · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report weaving-theory formalization</span></li><li data-id="A0026" data-lab="0" data-topics="weaving-theory presentation-planning"><a href="A0026.html">
+    <span class="number">A0026</span><span>Что сохраняется при переходе от ИЛЭ к ЭИЭ<small>Теория сплетения в соционике: отредактированный транскрипт доклада</small>
+    <small>Теория сплетения · Доклады и учебные материалы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>transcript weaving-theory presentation-planning</span></li><li data-id="A0027" data-lab="0" data-topics="dual-tetrads tetrad-classification formalization"><a href="A0027.html">
+    <span class="number">A0027</span><span>Почему три тетрахотомии совпадают со своими аннуляторами<small>Двойственность тетрахотомий социона: аннуляторы и орбиты</small>
+    <small>Двойственность тетрахотомий · Тетрахотомии и классификация тетрад · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report dual-tetrads tetrad-classification formalization</span></li><li data-id="A0028" data-lab="0" data-topics="weaving-theory formalization"><a href="A0028.html">
+    <span class="number">A0028</span><span>Два правила пересечения на одной границе<small>Теория сплетения: ментал сверху и координаты тора</small>
+    <small>Теория сплетения · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report weaving-theory formalization</span></li><li data-id="A0029" data-lab="0" data-topics="weaving-theory formalization"><a href="A0029.html">
+    <span class="number">A0029</span><span>Четыре минимальных подъёма дают три числа оборотов<small>Вычислительный пакет дополнения о сплетении и координатах тора</small>
+    <small>Теория сплетения · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package weaving-theory formalization</span></li><li data-id="A0030" data-lab="0" data-topics="model-a-subgroups tetrad-classification formalization"><a href="A0030.html">
+    <span class="number">A0030</span><span>Нальность: два разных ядра на восьми функциях<small>Действия подгрупп социона на восьми функциях</small>
+    <small>Модель А, перестановки и подгруппы · Тетрахотомии и классификация тетрад · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report model-a-subgroups tetrad-classification formalization</span></li><li data-id="A0031" data-lab="0" data-topics="research-planning presentation-planning formalization"><a href="A0031.html">
+    <span class="number">A0031</span><span>Как по двум признакам определить класс их произведения<small>Инварианты АРП в модели А: исследовательские и дидактические задачи</small>
+    <small>Планы и постановки исследований · Доклады и учебные материалы · Формализация конечных моделей</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_plan research-planning presentation-planning formalization</span></li><li data-id="A0032" data-lab="0" data-topics="presentation-planning research-planning"><a href="A0032.html">
+    <span class="number">A0032</span><span>Как показать разницу между разбором фразы и проверкой инварианта<small>ИИ как инструмент работы с семантикой и структурой соционики: план доклада</small>
+    <small>Доклады и учебные материалы · Планы и постановки исследований</small></span><small>Рисунки: 1</small></a>
+    <span hidden>presentation_plan presentation-planning research-planning</span></li><li data-id="A0033" data-lab="0" data-topics="model-a-subgroups tetrad-classification formalization"><a href="A0033.html">
+    <span class="number">A0033</span><span>Две орбиты нальности связаны одним общим битом<small>Ядро действия на орбите и распределение тетрахотомий</small>
+    <small>Модель А, перестановки и подгруппы · Тетрахотомии и классификация тетрад · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report model-a-subgroups tetrad-classification formalization</span></li><li data-id="A0034" data-lab="0" data-topics="model-a-subgroups tetrad-classification formalization"><a href="A0034.html">
+    <span class="number">A0034</span><span>Как четыре тетрады № 12 порождают группу нальности<small>Вычислительный пакет ядер орбитальных действий</small>
+    <small>Модель А, перестановки и подгруппы · Тетрахотомии и классификация тетрад · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package model-a-subgroups tetrad-classification formalization</span></li><li data-id="A0035" data-lab="0" data-topics="formalization model-a-subgroups source-audits"><a href="A0035.html">
+    <span class="number">A0035</span><span>Семь ядер и восемь произведений подгрупп в 8T9<small>Дихотомические инварианты и подгруппы 8T9</small>
+    <small>Формализация конечных моделей · Модель А, перестановки и подгруппы · Аудиты исходных формул и данных</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization model-a-subgroups source-audits</span></li><li data-id="A0036" data-lab="0" data-topics="formalization model-a-subgroups source-audits"><a href="A0036.html">
+    <span class="number">A0036</span><span>Свидетель незамкнутости и два разбиения полюса беспечности<small>Вычислительный пакет дихотомических инвариантов и подгрупп 8T9</small>
+    <small>Формализация конечных моделей · Модель А, перестановки и подгруппы · Аудиты исходных формул и данных</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package formalization model-a-subgroups source-audits</span></li><li data-id="A0037" data-lab="1" data-topics="group-cocycles model-a-subgroups formalization"><a href="A0037.html">
+    <span class="number">A0037</span><span>Где композиция моделей отступает от сложения кодов<small>От матрицы Адамара к группе перестановок модели А</small>
+    <small>Группы, 2-коциклы и перестановки модели А · Модель А, перестановки и подгруппы · Формализация конечных моделей</small></span><small>Рисунки: 2<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>research_report group-cocycles model-a-subgroups formalization</span></li><li data-id="A0038" data-lab="0" data-topics="group-cocycles model-a-subgroups formalization"><a href="A0038.html">
+    <span class="number">A0038</span><span>Две таблицы дают одни и те же 16 операторов<small>Проверяемый пакет H16 и 8T9</small>
+    <small>Группы, 2-коциклы и перестановки модели А · Модель А, перестановки и подгруппы · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package group-cocycles model-a-subgroups formalization</span></li><li data-id="A0039" data-lab="0" data-topics="group-cocycles model-a-subgroups trait-systems"><a href="A0039.html">
+    <span class="number">A0039</span><span>Чётная перестановка может сменить чётность всех позиций<small>Чётность функций, действие 8T9 и связь группы отношений с признаками Рейнина</small>
+    <small>Группы, 2-коциклы и перестановки модели А · Модель А, перестановки и подгруппы · Системы признаков и вафельные разбиения</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report group-cocycles model-a-subgroups trait-systems</span></li><li data-id="A0040" data-lab="0" data-topics="group-cocycles model-a-subgroups trait-systems"><a href="A0040.html">
+    <span class="number">A0040</span><span>Из семи характеров только три задают разбиения позиций<small>Вычислительный пакет чётности функций и моста E16–8T9</small>
+    <small>Группы, 2-коциклы и перестановки модели А · Модель А, перестановки и подгруппы · Системы признаков и вафельные разбиения</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package group-cocycles model-a-subgroups trait-systems</span></li><li data-id="A0041" data-lab="0" data-topics="formalization model-a-subgroups"><a href="A0041.html">
+    <span class="number">A0041</span><span>Почему при сопряжении остаются десять независимых функций<small>Первый формальный слой: эквивариантная алгебра признаков на 8T9</small>
+    <small>Формализация конечных моделей · Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>formalization_report formalization model-a-subgroups</span></li><li data-id="A0042" data-lab="0" data-topics="formalization model-a-subgroups"><a href="A0042.html">
+    <span class="number">A0042</span><span>Беспечность: проверка двух включений и обратного полюса<small>Код и тесты эквивариантной алгебры признаков 8T9</small>
+    <small>Формализация конечных моделей · Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>computational_package formalization model-a-subgroups</span></li><li data-id="A0043" data-lab="0" data-topics="source-audits formalization model-a-subgroups"><a href="A0043.html">
+    <span class="number">A0043</span><span>Пять исправлений в формулах пар<small>Аудит соответствия авторских определений и формул дихотомий</small>
+    <small>Аудиты исходных формул и данных · Формализация конечных моделей · Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>audit_bundle source-audits formalization model-a-subgroups</span></li><li data-id="A0044" data-lab="0" data-topics="tetrad-classification formalization source-audits"><a href="A0044.html">
+    <span class="number">A0044</span><span>Как читать прямые и обратные условия каталога<small>Каталог 170 дихотомических и тетрахотомических инвариантов</small>
+    <small>Тетрахотомии и классификация тетрад · Формализация конечных моделей · Аудиты исходных формул и данных</small></span><small>Рисунки: 2</small></a>
+    <span hidden>readable_results_catalogue tetrad-classification formalization source-audits</span></li><li data-id="A0045" data-lab="0" data-topics="formalization research-planning"><a href="A0045.html">
+    <span class="number">A0045</span><span>Два размера образа: четвёрка и диада<small>Логическая формализация инвариантов АРП — черновик</small>
+    <small>Формализация конечных моделей · Планы и постановки исследований</small></span><small>Рисунки: 2</small></a>
+    <span hidden>draft_formalization formalization research-planning</span></li><li data-id="A0046" data-lab="0" data-topics="formalization tetrad-classification"><a href="A0046.html">
+    <span class="number">A0046</span><span>Два способа дополнить темпераментную тройку<small>Система дихотомий Гуленко—Ньюмана: формальная реконструкция</small>
+    <small>Формализация конечных моделей · Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 2</small></a>
+    <span hidden>source_based_reconstruction formalization tetrad-classification</span></li><li data-id="A0047" data-lab="0" data-topics="tetrad-classification formalization source-audits"><a href="A0047.html">
+    <span class="number">A0047</span><span>Почему 24 тетрады не выделяются включениями<small>Инварианты дихотомий и тетрахотомий: формальное описание и полнота</small>
+    <small>Тетрахотомии и классификация тетрад · Формализация конечных моделей · Аудиты исходных формул и данных</small></span><small>Рисунки: 2</small></a>
+    <span hidden>finite_classification_report tetrad-classification formalization source-audits</span></li><li data-id="A0048" data-lab="0" data-topics="dual-tetrads tetrad-classification formalization"><a href="A0048.html">
+    <span class="number">A0048</span><span>Почему 35 тетрахотомий распадаются на 7 и 28<small>Соответствие 35 тетрахотомий Рейнина и Тенсера—Минаева</small>
+    <small>Двойственность тетрахотомий · Тетрахотомии и классификация тетрад · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>correspondence_report dual-tetrads tetrad-classification formalization</span></li><li data-id="A0049" data-lab="0" data-topics="tetrad-classification dual-tetrads formalization"><a href="A0049.html">
+    <span class="number">A0049</span><span>Две постоянные позиции при переменном образе четвёрки<small>Инварианты восьми тетрахотомий с +/− и ?/!</small>
+    <small>Тетрахотомии и классификация тетрад · Двойственность тетрахотомий · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>finite_formula_catalogue tetrad-classification dual-tetrads formalization</span></li><li data-id="A0050" data-lab="0" data-topics="tetrad-classification formalization source-audits"><a href="A0050.html">
+    <span class="number">A0050</span><span>Суперэго: разбиение отделяет пару от двух лишних моделей<small>Октохотомии социона: классификация и инварианты моделей А</small>
+    <small>Тетрахотомии и классификация тетрад · Формализация конечных моделей · Аудиты исходных формул и данных</small></span><small>Рисунки: 2</small></a>
+    <span hidden>finite_classification_report tetrad-classification formalization source-audits</span></li><li data-id="A0051" data-lab="0" data-topics="dual-tetrads tetrad-classification formalization"><a href="A0051.html">
+    <span class="number">A0051</span><span>Зеркальные включения: почему нужны четыре места<small>Зеркальные инварианты 2→4 в пространствах Рейнина и Тенсера—Минаева</small>
+    <small>Двойственность тетрахотомий · Тетрахотомии и классификация тетрад · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report dual-tetrads tetrad-classification formalization</span></li><li data-id="A0052" data-lab="0" data-topics="dual-tetrads tetrad-classification formalization"><a href="A0052.html">
+    <span class="number">A0052</span><span>Четыре формулы на тетраду: сравнение R9 и TM9<small>Формулы 16 тетрахотомий Рейнина и Тенсера—Минаева</small>
+    <small>Двойственность тетрахотомий · Тетрахотомии и классификация тетрад · Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>finite_formula_catalogue dual-tetrads tetrad-classification formalization</span></li><li data-id="A0053" data-lab="0" data-topics="formalization"><a href="A0053.html">
+    <span class="number">A0053</span><span>Беспечность: две диады и два разных критерия полноты<small>Финальный инструментарий и методология формализации инвариантов модели А</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization</span></li><li data-id="A0054" data-lab="1" data-topics="other-artifacts"><a href="A0054.html">
+    <span class="number">A0054</span><span>Процесс и результат различаются направлением цикла дополнительных тактов<small>Дополнительный циклический инвариант процесса/результата</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0055" data-lab="0" data-topics="formalization"><a href="A0055.html">
+    <span class="number">A0055</span><span>Почему для четвёртого поколения недостаточно позиции одного аспекта<small>Аудит формализации связи признаков Рейнина с моделью А</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization</span></li><li data-id="A0056" data-lab="0" data-topics="other-artifacts"><a href="A0056.html">
+    <span class="number">A0056</span><span>Как проверить состав одной тетрады по четырём строкам<small>Архив: 2026-09-30_reinin_model_A_audit_python</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0057" data-lab="1" data-topics="model-a-subgroups"><a href="A0057.html">
+    <span class="number">A0057</span><span>Как стабилизатор отличает четыре действия 8T9<small>Четыре core-free стабилизатора и четыре маркированных действия 8T9 степени 8</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>research_report model-a-subgroups</span></li><li data-id="A0058" data-lab="0" data-topics="model-a-subgroups"><a href="A0058.html">
+    <span class="number">A0058</span><span>Шесть характеров связывают четыре маркировки<small>Архив: 2026-10-01_8T9-four-corefree-actions</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0059" data-lab="0" data-topics="model-a-subgroups"><a href="A0059.html">
+    <span class="number">A0059</span><span>Шесть нетривиальных разбиений восьми позиций<small>8T9 как перестановочная группа функций модели А: воспроизводимый паспорт</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report model-a-subgroups</span></li><li data-id="A0060" data-lab="0" data-topics="model-a-subgroups"><a href="A0060.html">
+    <span class="number">A0060</span><span>Три способа разделить позиции на два полюса<small>PDF: 2026-10-01_8T9-permutation-passport</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0061" data-lab="0" data-topics="model-a-subgroups"><a href="A0061.html">
+    <span class="number">A0061</span><span>От двух моделей к циклам отношения<small>Архив: 2026-10-01_8T9-permutation-passport</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0062" data-lab="0" data-topics="other-artifacts"><a href="A0062.html">
+    <span class="number">A0062</span><span>Два способа симметризовать таблицу Минаева<small>Архив: 2026-10-02_hadamard-layouts-computations</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0063" data-lab="0" data-topics="group-cocycles"><a href="A0063.html">
+    <span class="number">A0063</span><span>Три соответствия определяют матрицу Чурюмова<small>Расположения типов и признаков в матрице Адамара: суперэго и процесс/результат</small>
+    <small>Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report group-cocycles</span></li><li data-id="A0064" data-lab="0" data-topics="group-cocycles"><a href="A0064.html">
+    <span class="number">A0064</span><span>Две поправки к парам продуктивных функций<small>Архив: 2026-10-02_superego-cocycle-computations</small>
+    <small>Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package group-cocycles</span></li><li data-id="A0065" data-lab="0" data-topics="group-cocycles"><a href="A0065.html">
+    <span class="number">A0065</span><span>Когда перестановка множителей добавляет суперэго<small>Суперэго, 2-коцикл, процесс/результат и двойственность систем Рейнина–Минаева</small>
+    <small>Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report group-cocycles</span></li><li data-id="A0066" data-lab="0" data-topics="group-cocycles"><a href="A0066.html">
+    <span class="number">A0066</span><span>Как отличить поворот тактов от отражения<small>Суперэго, 2-коцикл, процесс/результат и двойственность систем Рейнина–Минаева</small>
+    <small>Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report group-cocycles</span></li><li data-id="A0067" data-lab="0" data-topics="other-artifacts"><a href="A0067.html">
+    <span class="number">A0067</span><span>Четыре пары признаков в регулярном действии<small>PDF: 2026-10-27_harmonic_analysis_socionics</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document other-artifacts</span></li><li data-id="A0068" data-lab="0" data-topics="other-artifacts"><a href="A0068.html">
+    <span class="number">A0068</span><span>Почему четыре признака требуют произведений<small>Архив: 2026-10-27_harmonic_analysis_socionics</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0069" data-lab="1" data-topics="model-a-subgroups"><a href="A0069.html">
+    <span class="number">A0069</span><span>Какие перестановки восьми позиций сохраняют все шесть орбиталов<small>Орбиталы и ассоциативная схема действия 8T9 на функциях модели А</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>research_report model-a-subgroups</span></li><li data-id="A0070" data-lab="0" data-topics="model-a-subgroups"><a href="A0070.html">
+    <span class="number">A0070</span><span>Как из шести орбиталов получить числа пересечений<small>Архив: 8T9_orbitals_association_scheme_computations</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0071" data-lab="0" data-topics="other-artifacts"><a href="A0071.html">
+    <span class="number">A0071</span><span>От зеркальной плоскости к орбитам вершин призмы<small>Два вложения E8 в группу операторов ИТО: призма и действия на модели А</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document other-artifacts</span></li><li data-id="A0072" data-lab="0" data-topics="formalization"><a href="A0072.html">
+    <span class="number">A0072</span><span>От двух знаков к направлению обхода квадрата<small>PDF: A Rigorous Algebraic Model of ARP Formula Multiplication and the Emergence of the Пц_Рз Cycle</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document formalization</span></li><li data-id="A0073" data-lab="0" data-topics="formalization"><a href="A0073.html">
+    <span class="number">A0073</span><span>Два ложных совпадения с демократией и свободная фаза цикла<small>Архив: arp4-proverka-i-ispravleniya</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0074" data-lab="0" data-topics="formalization"><a href="A0074.html">
+    <span class="number">A0074</span><span>Статика задаёт образ четвёрки, процесс — обход пар<small>Архив: arp_tables_with_captions</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0075" data-lab="0" data-topics="other-artifacts"><a href="A0075.html">
+    <span class="number">A0075</span><span>Как четыре полюса задают одну модель из 40 320 биекций<small>PDF: audit_reinin_2026-11-03</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document other-artifacts</span></li><li data-id="A0076" data-lab="0" data-topics="formalization"><a href="A0076.html">
+    <span class="number">A0076</span><span>Что именно меняется местами при смене полюса<small>Логическая формализация инвариантов АРП — черновик</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization</span></li><li data-id="A0077" data-lab="0" data-topics="other-artifacts"><a href="A0077.html">
+    <span class="number">A0077</span><span>Как прямая и плоскость делят 35 тетрахотомий<small>Cullinane’s Finite-Geometry Program and Its Relevance to Algebraic Socionics</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0078" data-lab="0" data-topics="other-artifacts"><a href="A0078.html">
+    <span class="number">A0078</span><span>Как проверить соответствие между двумя наборами из 35 объектов<small>PDF: Cullinane’s Finite-Geometry Program and Its Relevance to Algebraic Socionics</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document other-artifacts</span></li><li data-id="A0079" data-lab="0" data-topics="other-artifacts"><a href="A0079.html">
+    <span class="number">A0079</span><span>Семь пар множителей для процесса и результата<small>Формальная алгебра АРП: замыкание (E_{16}), семь разложений Пц/Рз и циклический инвариант (Дм/Арtimes Наль)</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0080" data-lab="0" data-topics="formalization"><a href="A0080.html">
+    <span class="number">A0080</span><span>Как один знак различает два типа с общей позицией аспекта<small>Архив: function-signs-formal-analysis</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0081" data-lab="0" data-topics="other-artifacts"><a href="A0081.html">
+    <span class="number">A0081</span><span>Где достаточно значений признака, а где нужна полная схема<small>HTML: instrument_matrix</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document other-artifacts</span></li><li data-id="A0082" data-lab="0" data-topics="other-artifacts"><a href="A0082.html">
+    <span class="number">A0082</span><span>Как найти обе половины диаграммы по manifest.csv<small>Таблица: manifest</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document other-artifacts</span></li><li data-id="A0084" data-lab="0" data-topics="other-artifacts"><a href="A0084.html">
+    <span class="number">A0084</span><span>Дополнительные такты: один старт, разные направления<small>Архив: pc-rz-additional-tacts</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0085" data-lab="0" data-topics="other-artifacts"><a href="A0085.html">
+    <span class="number">A0085</span><span>Сдвиг цикла и смена направления — разные операции<small>Проверка формул АРП четвёртого поколения</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0086" data-lab="0" data-topics="other-artifacts"><a href="A0086.html">
+    <span class="number">A0086</span><span>Какие классы нельзя выделить даже всеми включениями<small>Архив: reinin_audit_reproducible</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0087" data-lab="0" data-topics="formalization"><a href="A0087.html">
+    <span class="number">A0087</span><span>Какие пары различают полюса при равных частотах<small>Архив: socio_class_invariants_verification</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0088" data-lab="0" data-topics="other-artifacts"><a href="A0088.html">
+    <span class="number">A0088</span><span>Какие четыре аспекта проходят частичный тест<small>Архив: socion-affine-checks</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0089" data-lab="0" data-topics="other-artifacts"><a href="A0089.html">
+    <span class="number">A0089</span><span>Откуда в произведении появляется суперэго<small>Аффинная реконструкция модели А и происхождение 2-коцикла суперэго</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0090" data-lab="0" data-topics="group-cocycles"><a href="A0090.html">
+    <span class="number">A0090</span><span>Семь классов сложения на группе отношений<small>Признаки Рейнина и перестановки модели А</small>
+    <small>Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report group-cocycles</span></li><li data-id="A0091" data-lab="0" data-topics="group-cocycles"><a href="A0091.html">
+    <span class="number">A0091</span><span>Как 42 сложения кодируются 846 720 биекциями<small>Архив: socion-braces</small>
+    <small>Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package group-cocycles</span></li><li data-id="A0092" data-lab="0" data-topics="other-artifacts"><a href="A0092.html">
+    <span class="number">A0092</span><span>От сложения типов к сдвигам восьми позиций<small>Архив: socion-research</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0093" data-lab="1" data-topics="tencer-minaev"><a href="A0093.html">
+    <span class="number">A0093</span><span>Как действуют операторы 8T9 на восьми узлах тора<small>Торическое пространство функций: реконструкция диаграмм Andrew Joynton/Lao, связь Reinin/Minaiev и 8T9</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>research_report tencer-minaev</span></li><li data-id="A0094" data-lab="0" data-topics="tencer-minaev"><a href="A0094.html">
+    <span class="number">A0094</span><span>Аспекты как характеры функциональной решётки<small>Торическое пространство функций: реконструкция диаграмм Andrew Joynton/Lao, связь Reinin/Minaiev и 8T9</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report tencer-minaev</span></li><li data-id="A0095" data-lab="0" data-topics="tencer-minaev"><a href="A0095.html">
+    <span class="number">A0095</span><span>Как восстановить 16 рёбер из восьми граней<small>Архив: torus_minaiev_reinin_extended_reproducibility</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package tencer-minaev</span></li><li data-id="A0096" data-lab="0" data-topics="tencer-minaev"><a href="A0096.html">
+    <span class="number">A0096</span><span>Приём заказа: от координат к столбцам перестановки<small>Архив: torus_minaiev_reinin_reproducibility</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package tencer-minaev</span></li><li data-id="A0097" data-lab="0" data-topics="other-artifacts"><a href="A0097.html">
+    <span class="number">A0097</span><span>Две подгруппы одного типа, но разные орбиты<small>Кратия, нальность и группа трансляций модели А</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0098" data-lab="0" data-topics="other-artifacts"><a href="A0098.html">
+    <span class="number">A0098</span><span>Тридцать способов сложить восемь позиций<small>Архив: translations</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0099" data-lab="0" data-topics="other-artifacts"><a href="A0099.html">
+    <span class="number">A0099</span><span>Когда две стрелки задают один полюс признака<small>PDF: transporter_categories_model_A</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document other-artifacts</span></li><li data-id="A0100" data-lab="0" data-topics="tetrad-classification"><a href="A0100.html">
+    <span class="number">A0100</span><span>Аудит 120 пар: где достаточно включений<small>Архив: 2026-09-06-octochotomies-audit</small>
+    <small>Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package tetrad-classification</span></li><li data-id="A0101" data-lab="0" data-topics="tetrad-classification"><a href="A0101.html">
+    <span class="number">A0101</span><span>Квазитождество читается по функциям 1 и 8<small>PDF: 2026-09-06-octochotomies</small>
+    <small>Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document tetrad-classification</span></li><li data-id="A0102" data-lab="0" data-topics="tetrad-classification"><a href="A0102.html">
+    <span class="number">A0102</span><span>Двенадцать прямых с двухпозиционным ядром<small>Полный перебор 35 тетрахотомий: происхождение новых 2→4-инвариантов</small>
+    <small>Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report tetrad-classification</span></li><li data-id="A0103" data-lab="0" data-topics="tetrad-classification"><a href="A0103.html">
+    <span class="number">A0103</span><span>Один номер, разные тетрады: зеркальные формулы №12<small>PDF: 2026-09-06_35-tetrahotoimij_GN_TM_proverka</small>
+    <small>Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document tetrad-classification</span></li><li data-id="A0104" data-lab="0" data-topics="formalization"><a href="A0104.html">
+    <span class="number">A0104</span><span>Нальность: когда включение следует из точной пары<small>PDF: 2026-09-06_korrekciya-nalnost_minimalnye-invarianty</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document formalization</span></li><li data-id="A0105" data-lab="0" data-topics="other-artifacts"><a href="A0105.html">
+    <span class="number">A0105</span><span>384 включения для шестнадцати нальных тетрад<small>PDF: 2026-09-06_nalnost_polnyj-perechen-novyh-formul</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document other-artifacts</span></li><li data-id="A0106" data-lab="0" data-topics="tencer-minaev"><a href="A0106.html">
+    <span class="number">A0106</span><span>Две стороны инцидентности в модели А<small>Формализация инвариантов признаков Рейнина и Тенсера–Минаева в модели А</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report tencer-minaev</span></li><li data-id="A0107" data-lab="0" data-topics="group-cocycles"><a href="A0107.html">
+    <span class="number">A0107</span><span>Как читать индексы отношения в PDF от 8 сентября<small>PDF: 2026-09-08_model-a_2-cocycle</small>
+    <small>Группы, 2-коциклы и перестановки модели А</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document group-cocycles</span></li><li data-id="A0108" data-lab="0" data-topics="other-artifacts"><a href="A0108.html">
+    <span class="number">A0108</span><span>От коэффициентов модели к восьми новым кодам<small>Архив: 2026-09-08_model-a_systems_interpretation_computations</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0109" data-lab="0" data-topics="formalization"><a href="A0109.html">
+    <span class="number">A0109</span><span>Когда один и тот же полюс требует квадратичной формулы<small>Совместные инварианты модели А: минимальные формулы и квадратичное расширение кодов</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization</span></li><li data-id="A0110" data-lab="0" data-topics="formalization"><a href="A0110.html">
+    <span class="number">A0110</span><span>Как проверить кратчайшую XOR-сумму по сертификату<small>Архив: 2026-09-09_joint-invariants_minimal-formulas_computations</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0111" data-lab="0" data-topics="weaving-theory"><a href="A0111.html">
+    <span class="number">A0111</span><span>С какой стороны действует оператор заказа<small>Архив: 2026-09-14-teoriya-spleteniya-computations</small>
+    <small>Теория сплетения</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package weaving-theory</span></li><li data-id="A0112" data-lab="0" data-topics="other-artifacts"><a href="A0112.html">
+    <span class="number">A0112</span><span>От заливок документа к восстановленной паре № 24 и № 9<small>Архив: 2026-09-15-dual-tetrachotomies-computations</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0113" data-lab="0" data-topics="other-artifacts"><a href="A0113.html">
+    <span class="number">A0113</span><span>Как вертность и нальность дают фактор Клейна<small>Темпераментная факторизация таблицы интертипных отношений</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0114" data-lab="0" data-topics="other-artifacts"><a href="A0114.html">
+    <span class="number">A0114</span><span>Два направления заказа в блоке EP → EJ<small>Архив: 2026-09-18_temperament_blocks_research_bundle</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0115" data-lab="0" data-topics="other-artifacts"><a href="A0115.html">
+    <span class="number">A0115</span><span>Какая прямая Фано даёт цикл заказа<small>Архив: 2026-09-19_visual_group_theory_socionics_bundle</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0116" data-lab="0" data-topics="other-artifacts"><a href="A0116.html">
+    <span class="number">A0116</span><span>Почему из пятнадцати признаков выделяется плоскость Фано<small>Визуальная теория групп для структуры соционики</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0117" data-lab="0" data-topics="other-artifacts"><a href="A0117.html">
+    <span class="number">A0117</span><span>От таблицы моделей к перестановкам функций<small>Архив: 2026-09-24-d8xc2-actions</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0118" data-lab="0" data-topics="model-a-subgroups"><a href="A0118.html">
+    <span class="number">A0118</span><span>Как проверить каталог подгрупп по перестановкам<small>Архив: 2026-09-24-subgroup-actions</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0119" data-lab="0" data-topics="other-artifacts"><a href="A0119.html">
+    <span class="number">A0119</span><span>Что теряется при замыкании отношений тетрады<small>Классификация тетрахотомий и связь инвариантов с подгруппами</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0120" data-lab="0" data-topics="other-artifacts"><a href="A0120.html">
+    <span class="number">A0120</span><span>Как две локальные группы №12 порождают нальность<small>Архив: 2026-09-28-classification-status</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0121" data-lab="0" data-topics="model-a-subgroups"><a href="A0121.html">
+    <span class="number">A0121</span><span>Почему на типах 33 системы, а на функциях шесть<small>Системы импримитивности группы отношений на 16 типах</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report model-a-subgroups</span></li><li data-id="A0122" data-lab="0" data-topics="periodical-reviews"><a href="A0122.html">
+    <span class="number">A0122</span><span>23 октября 2026: почему из двух списков по 15 получается 23<small>Математическая соционика: начальный обзор публикаций</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report periodical-reviews</span></li><li data-id="A0123" data-lab="0" data-topics="periodical-reviews"><a href="A0123.html">
+    <span class="number">A0123</span><span>23 октября 2026: таблица знаков и три фактора порядка восемь<small>Архив: 2026-10-23_mathematical-socionics-verification</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package periodical-reviews</span></li><li data-id="A0124" data-lab="0" data-topics="periodical-reviews"><a href="A0124.html">
+    <span class="number">A0124</span><span>30 октября 2026: от одной подгруппы к 217 разбиениям<small>Математическая соционика: обзор публикаций и проверок</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report periodical-reviews</span></li><li data-id="A0125" data-lab="0" data-topics="periodical-reviews"><a href="A0125.html">
+    <span class="number">A0125</span><span>30 октября 2026: как прочитать маски блоков и базисов<small>Архив: 2026-10-30_mathematical-socionics-verification</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package periodical-reviews</span></li><li data-id="A0126" data-lab="0" data-topics="ai-content-literature"><a href="A0126.html">
+    <span class="number">A0126</span><span>От числа идей к самостоятельному решению<small>ИИ для маркетингового и образовательного контента</small>
+    <small>ИИ в обучении и создании контента</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report ai-content-literature</span></li><li data-id="A0127" data-lab="0" data-topics="ai-psychology-literature"><a href="A0127.html">
+    <span class="number">A0127</span><span>Насколько классификация на форуме зависит от словаря MBTI?<small>Нейросети, MBTI и соционика</small>
+    <small>ИИ и психологические исследования</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report ai-psychology-literature</span></li><li data-id="A0128" data-lab="0" data-topics="ai-psychology-literature"><a href="A0128.html">
+    <span class="number">A0128</span><span>Centaur: предсказание ответа и проверка механизма<small>Нейросети в психологических исследованиях</small>
+    <small>ИИ и психологические исследования</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report ai-psychology-literature</span></li><li data-id="A0129" data-lab="0" data-topics="fractal-psychology"><a href="A0129.html">
+    <span class="number">A0129</span><span>Что меняется при перестановке эпизодов<small>Фрактальная психология и нелинейная динамика</small>
+    <small>Фрактальная психология и нелинейная динамика</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report fractal-psychology</span></li><li data-id="A0130" data-lab="0" data-topics="jung-literature"><a href="A0130.html">
+    <span class="number">A0130</span><span>Что именно называют кодом архетипа<small>Юнгианские и постъюнгианские теории архетипов</small>
+    <small>Юнгианство и постъюнгианство</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report jung-literature</span></li><li data-id="A0131" data-lab="0" data-topics="periodical-reviews"><a href="A0131.html">
+    <span class="number">A0131</span><span>6 ноября 2026: когда в блоке таблицы ИТО восемь операторов<small>Математическая соционика: обзор публикаций и проверок</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report periodical-reviews</span></li><li data-id="A0132" data-lab="0" data-topics="periodical-reviews"><a href="A0132.html">
+    <span class="number">A0132</span><span>6 ноября 2026: две согласованные трактовки таблицы Гута<small>Архив: 2026-11-06_mathematical-socionics-verification</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package periodical-reviews</span></li><li data-id="A0133" data-lab="0" data-topics="permutation-literature"><a href="A0133.html">
+    <span class="number">A0133</span><span>Когда пары определяют весь кортеж<small>Группы перестановок и инварианты</small>
+    <small>Обзоры исследований групп перестановок</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report permutation-literature</span></li><li data-id="A0134" data-lab="0" data-topics="philosophy-literature"><a href="A0134.html">
+    <span class="number">A0134</span><span>Что именно меняет объявление p<small>Философия науки, эпистемология и формальная философия</small>
+    <small>Философия науки и эпистемология</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report philosophy-literature</span></li><li data-id="A0135" data-lab="0" data-topics="semantics-literature"><a href="A0135.html">
+    <span class="number">A0135</span><span>Насос отключился: кто видел показание?<small>Формальная семантика, семиотика и соционика</small>
+    <small>Семантика и семиотика</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report semantics-literature</span></li><li data-id="A0136" data-lab="0" data-topics="ai-content-literature"><a href="A0136.html">
+    <span class="number">A0136</span><span>Почему три расстояния не различают четыре орбиты<small>ИИ для контента и обучения — 20 ноября 2026</small>
+    <small>ИИ в обучении и создании контента</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report ai-content-literature</span></li><li data-id="A0137" data-lab="0" data-topics="ai-psychology-literature"><a href="A0137.html">
+    <span class="number">A0137</span><span>Самоописание агента и предсказание баллов человека<small>Нейросети, MBTI и соционика — 20 ноября 2026</small>
+    <small>ИИ и психологические исследования</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report ai-psychology-literature</span></li><li data-id="A0138" data-lab="0" data-topics="ai-psychology-literature"><a href="A0138.html">
+    <span class="number">A0138</span><span>Что проверяют на новых людях, а что — на новых исследованиях<small>Нейросети в психологии — 20 ноября 2026</small>
+    <small>ИИ и психологические исследования</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report ai-psychology-literature</span></li><li data-id="A0139" data-lab="0" data-topics="fractal-psychology"><a href="A0139.html">
+    <span class="number">A0139</span><span>Как оценивали ошибки обнаружения перехода<small>Фрактальная психология и динамика — 20 ноября 2026</small>
+    <small>Фрактальная психология и нелинейная динамика</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report fractal-psychology</span></li><li data-id="A0140" data-lab="0" data-topics="jung-literature"><a href="A0140.html">
+    <span class="number">A0140</span><span>Мотив ребёнка: что меняется в серии снов<small>Юнгианские теории архетипов — 20 ноября 2026</small>
+    <small>Юнгианство и постъюнгианство</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report jung-literature</span></li><li data-id="A0141" data-lab="0" data-topics="periodical-reviews"><a href="A0141.html">
+    <span class="number">A0141</span><span>20 ноября 2026: исправление числа систем на 16 точках<small>Математическая соционика: центральные сечения и исправление подсчёта систем</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report periodical-reviews</span></li><li data-id="A0142" data-lab="0" data-topics="periodical-reviews"><a href="A0142.html">
+    <span class="number">A0142</span><span>20 ноября 2026: 105 зависимых троек среди 945 ортогональных<small>Архив: 2026-11-20_mathematical-socionics-verification</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package periodical-reviews</span></li><li data-id="A0143" data-lab="0" data-topics="permutation-literature"><a href="A0143.html">
+    <span class="number">A0143</span><span>8T9: парных цветов хватает, решётка недистрибутивна<small>Конечные транзитивные группы перестановок и инварианты — 20 ноября 2026</small>
+    <small>Обзоры исследований групп перестановок</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report permutation-literature</span></li><li data-id="A0144" data-lab="0" data-topics="philosophy-literature"><a href="A0144.html">
+    <span class="number">A0144</span><span>Что знает агент, услышав сообщение инженера<small>Философия науки и эпистемология — 20 ноября 2026</small>
+    <small>Философия науки и эпистемология</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report philosophy-literature</span></li><li data-id="A0145" data-lab="0" data-topics="semantics-literature"><a href="A0145.html">
+    <span class="number">A0145</span><span>Передать утверждение и отвергнуть его содержание<small>Семантика, семиотика и соционика — 20 ноября 2026</small>
+    <small>Семантика и семиотика</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report semantics-literature</span></li><li data-id="A0146" data-lab="0" data-topics="fractal-psychology"><a href="A0146.html">
+    <span class="number">A0146</span><span>Четыре диады: как согласуются показатели повторяемости<small>Фрактальная психология и динамика — 27 ноября 2026</small>
+    <small>Фрактальная психология и нелинейная динамика</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report fractal-psychology</span></li><li data-id="A0147" data-lab="0" data-topics="jung-literature"><a href="A0147.html">
+    <span class="number">A0147</span><span>Как отличить смену темы от смены отношения<small>Юнгианские теории архетипов — 27 ноября 2026</small>
+    <small>Юнгианство и постъюнгианство</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report jung-literature</span></li><li data-id="A0148" data-lab="0" data-topics="periodical-reviews"><a href="A0148.html">
+    <span class="number">A0148</span><span>27 ноября 2026: какое условие делает сетку типов единственной<small>Математическая соционика: координаты, порядок типов и каноническая форма операторов</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report periodical-reviews</span></li><li data-id="A0149" data-lab="0" data-topics="periodical-reviews"><a href="A0149.html">
+    <span class="number">A0149</span><span>27 ноября 2026: все 15 подгрупп в кодах операторов<small>Архив: 2026-11-27_mathematical-socionics-verification</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package periodical-reviews</span></li><li data-id="A0150" data-lab="0" data-topics="ai-content-literature"><a href="A0150.html">
+    <span class="number">A0150</span><span>Самостоятельный ответ до подсказки: что измерили в опыте<small>ИИ для контента и обучения — 4 декабря 2026</small>
+    <small>ИИ в обучении и создании контента</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report ai-content-literature</span></li><li data-id="A0151" data-lab="0" data-topics="ai-psychology-literature"><a href="A0151.html">
+    <span class="number">A0151</span><span>Заданный профиль помогает генератору и подсказывает ответ классификатору<small>Нейросети, MBTI и соционика — 4 декабря 2026</small>
+    <small>ИИ и психологические исследования</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report ai-psychology-literature</span></li><li data-id="A0152" data-lab="0" data-topics="ai-psychology-literature"><a href="A0152.html">
+    <span class="number">A0152</span><span>Речь интервьюера тоже предсказывает диагностическую метку<small>Нейросети в психологии — 4 декабря 2026</small>
+    <small>ИИ и психологические исследования</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report ai-psychology-literature</span></li><li data-id="A0153" data-lab="0" data-topics="fractal-psychology"><a href="A0153.html">
+    <span class="number">A0153</span><span>Повторы реплик и координация собеседников<small>Фрактальная психология и динамика — 4 декабря 2026</small>
+    <small>Фрактальная психология и нелинейная динамика</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report fractal-psychology</span></li><li data-id="A0154" data-lab="0" data-topics="jung-literature"><a href="A0154.html">
+    <span class="number">A0154</span><span>Сохранится ли смысл при замене персонажей<small>Юнгианские теории архетипов — 4 декабря 2026</small>
+    <small>Юнгианство и постъюнгианство</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report jung-literature</span></li><li data-id="A0155" data-lab="0" data-topics="periodical-reviews"><a href="A0155.html">
+    <span class="number">A0155</span><span>Вершина призмы соответствует грани бипирамиды<small>Математическая соционика: кристаллографическая реализация и стабилизаторы подмножеств</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report periodical-reviews</span></li><li data-id="A0156" data-lab="0" data-topics="periodical-reviews"><a href="A0156.html">
+    <span class="number">A0156</span><span>В каких тройках образующих встречается суперэго<small>Архив: 2026-12-04_mathematical-socionics-verification</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package periodical-reviews</span></li><li data-id="A0157" data-lab="0" data-topics="permutation-literature"><a href="A0157.html">
+    <span class="number">A0157</span><span>Три разбиения различают шесть орбиталей 8T9<small>Конечные транзитивные группы перестановок и инварианты — 4 декабря 2026</small>
+    <small>Обзоры исследований групп перестановок</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report permutation-literature</span></li><li data-id="A0158" data-lab="0" data-topics="philosophy-literature"><a href="A0158.html">
+    <span class="number">A0158</span><span>Почему биективность оставляет 40 320 таблиц<small>Философия науки и эпистемология — 4 декабря 2026</small>
+    <small>Философия науки и эпистемология</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report philosophy-literature</span></li><li data-id="A0159" data-lab="0" data-topics="semantics-literature"><a href="A0159.html">
+    <span class="number">A0159</span><span>Кто кого консультирует и что означает «вижу»<small>Семантика, семиотика и соционика — 4 декабря 2026</small>
+    <small>Семантика и семиотика</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report semantics-literature</span></li><li data-id="A0160" data-lab="0" data-topics="ai-content-literature"><a href="A0160.html">
+    <span class="number">A0160</span><span>Как показать пересказ, не превратив его в доказательство<small>ИИ для контента и обучения — 11 декабря 2026</small>
+    <small>ИИ в обучении и создании контента</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report ai-content-literature</span></li><li data-id="A0161" data-lab="0" data-topics="ai-psychology-literature"><a href="A0161.html">
+    <span class="number">A0161</span><span>BehaviorBench: самоотчёт агента расходится с его решениями<small>Нейросети, MBTI и соционика — 11 декабря 2026</small>
+    <small>ИИ и психологические исследования</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report ai-psychology-literature</span></li><li data-id="A0162" data-lab="0" data-topics="ai-psychology-literature"><a href="A0162.html">
+    <span class="number">A0162</span><span>Оценка ПТСР по рассказу: с чем согласуется модель<small>Нейросети в психологии — 11 декабря 2026</small>
+    <small>ИИ и психологические исследования</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report ai-psychology-literature</span></li><li data-id="A0163" data-lab="0" data-topics="fractal-psychology"><a href="A0163.html">
+    <span class="number">A0163</span><span>Порядок реплик не измеряет длительность пауз<small>Фрактальная психология и динамика — 11 декабря 2026</small>
+    <small>Фрактальная психология и нелинейная динамика</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report fractal-psychology</span></li><li data-id="A0164" data-lab="0" data-topics="jung-literature"><a href="A0164.html">
+    <span class="number">A0164</span><span>Что можно проверить по описанию 38 терапий<small>Юнгианские теории архетипов — 11 декабря 2026</small>
+    <small>Юнгианство и постъюнгианство</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report jung-literature</span></li><li data-id="A0165" data-lab="0" data-topics="periodical-reviews"><a href="A0165.html">
+    <span class="number">A0165</span><span>Один оператор, две разные перестановки: модели А и V<small>Математическая соционика: модель V, маркированные действия и блочные системы</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report periodical-reviews</span></li><li data-id="A0166" data-lab="0" data-topics="periodical-reviews"><a href="A0166.html">
+    <span class="number">A0166</span><span>Семь подгрупп индекса два: какие действуют регулярно?<small>Архив: 2026-12-11_mathematical-socionics-verification</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package periodical-reviews</span></li><li data-id="A0167" data-lab="0" data-topics="permutation-literature"><a href="A0167.html">
+    <span class="number">A0167</span><span>Какое действие восстанавливает стабилизатор точки<small>Конечные транзитивные группы перестановок и инварианты — 11 декабря 2026</small>
+    <small>Обзоры исследований групп перестановок</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report permutation-literature</span></li><li data-id="A0168" data-lab="0" data-topics="philosophy-literature"><a href="A0168.html">
+    <span class="number">A0168</span><span>Как помнить незнание после объявления<small>Философия науки и эпистемология — 11 декабря 2026</small>
+    <small>Философия науки и эпистемология</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report philosophy-literature</span></li><li data-id="A0169" data-lab="0" data-topics="semantics-literature"><a href="A0169.html">
+    <span class="number">A0169</span><span>Чьё утверждение остаётся в резюме?<small>Семантика, семиотика и соционика — 11 декабря 2026</small>
+    <small>Семантика и семиотика</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report semantics-literature</span></li><li data-id="A0170" data-lab="0" data-topics="other-artifacts"><a href="A0170.html">
+    <span class="number">A0170</span><span>Три способа выделить четвёрку моделей А<small>4 свежак</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 3</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0171" data-lab="0" data-topics="formalization"><a href="A0171.html">
+    <span class="number">A0171</span><span>Что проверяет архив разложений АРП<small>Архив: arp-orders-calculations</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0172" data-lab="0" data-topics="formalization"><a href="A0172.html">
+    <span class="number">A0172</span><span>Почему квестимность имеет четвёртый порядок<small>Порядки АРП относительно базиса Юнга</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization</span></li><li data-id="A0173" data-lab="0" data-topics="formalization"><a href="A0173.html">
+    <span class="number">A0173</span><span>Какие равенства требуется сохранить у пары аспектов<small>Логическое построение формул АРП</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization</span></li><li data-id="A0174" data-lab="0" data-topics="other-artifacts"><a href="A0174.html">
+    <span class="number">A0174</span><span>Что сравнивают при классификации связей АРП с моделью А<small>Общая единообразная формализация соционики</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0175" data-lab="0" data-topics="other-artifacts"><a href="A0175.html">
+    <span class="number">A0175</span><span>Как из двух размещений получить оператор перехода<small>Общая единообразная формализация соционики</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0176" data-lab="0" data-topics="other-artifacts"><a href="A0176.html">
+    <span class="number">A0176</span><span>Три разбиения функций и действие на каждой паре блоков<small>Множество операторов ИТО как группа подстановок</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0177" data-lab="0" data-topics="other-artifacts"><a href="A0177.html">
+    <span class="number">A0177</span><span>Пять прямых покрывают признаки, семь таких покрытий — все прямые<small>Архив: cullinane_diamond_socionics_computations</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0178" data-lab="1" data-topics="other-artifacts"><a href="A0178.html">
+    <span class="number">A0178</span><span>Как прямая из трёх признаков делит 16 типов на четыре класса<small>Каллинейн, Diamond Theorem и конечная геометрия соционических разбиений</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0179" data-lab="0" data-topics="model-a-subgroups"><a href="A0179.html">
+    <span class="number">A0179</span><span>Стабилизатор пары и ядро действия: два случая<small>Архив: degree16-block-systems-computations</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0180" data-lab="0" data-topics="tencer-minaev"><a href="A0180.html">
+    <span class="number">A0180</span><span>Две группы C₂³: одна орбита против двух<small>PDF: group-actions-minaev</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document tencer-minaev</span></li><li data-id="A0181" data-lab="0" data-topics="model-a-subgroups"><a href="A0181.html">
+    <span class="number">A0181</span><span>Когда четыре функции перестают быть блоком<small>PDF: imprimitivity-03</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0182" data-lab="0" data-topics="model-a-subgroups"><a href="A0182.html">
+    <span class="number">A0182</span><span>Как смена пар меняет класс приёма заказа<small>Архив: imprimitivity-03</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0183" data-lab="0" data-topics="model-a-subgroups"><a href="A0183.html">
+    <span class="number">A0183</span><span>Почему в пробной схеме заказа пересечение равно 28<small>Архив: imprimitivity-diagram-sources</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0184" data-lab="0" data-topics="formalization"><a href="A0184.html">
+    <span class="number">A0184</span><span>Что сохранилось от вычислительного каталога<small>Архив: invariants-audit-vosstanovlenie</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0185" data-lab="0" data-topics="formalization"><a href="A0185.html">
+    <span class="number">A0185</span><span>Где прерывается архив invariants-audit<small>Архив: invariants-audit</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0186" data-lab="0" data-topics="periodical-reviews"><a href="A0186.html">
+    <span class="number">A0186</span><span>Две истории учёта: из очереди и сразу в обзор<small>Реестр публикаций по математической соционике</small>
+    <small>Обзоры литературы по математической соционике</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report periodical-reviews</span></li><li data-id="A0187" data-lab="0" data-topics="tencer-minaev"><a href="A0187.html">
+    <span class="number">A0187</span><span>Проверка двух E₈ по таблицам комплекта<small>Архив: minaev_E8_algebra_package</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package tencer-minaev</span></li><li data-id="A0188" data-lab="0" data-topics="tencer-minaev"><a href="A0188.html">
+    <span class="number">A0188</span><span>Почему число 15 встречается в двух разных задачах<small>PDF: minaiev-s616</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document tencer-minaev</span></li><li data-id="A0189" data-lab="0" data-topics="other-artifacts"><a href="A0189.html">
+    <span class="number">A0189</span><span>Октохотомии: что сохраняется при переходе между двумя моделями<small>Октохотомии</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 3</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0190" data-lab="0" data-topics="formalization"><a href="A0190.html">
+    <span class="number">A0190</span><span>Почему квадрат ЭИЭ нарушает замкнутость полюса интуиции<small>Инварианты признаков Рейнина: проверка и дополнения</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization</span></li><li data-id="A0191" data-lab="0" data-topics="other-artifacts"><a href="A0191.html">
+    <span class="number">A0191</span><span>Почему отрицание полюса даёт четыре лишние биекции<small>Архив: socionics-axiomatic-reconstruction-computations</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0192" data-lab="0" data-topics="other-artifacts"><a href="A0192.html">
+    <span class="number">A0192</span><span>Как четыре признака однозначно задают восемь позиций<small>Аксиоматическое восстановление соционической структуры</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0193" data-lab="0" data-topics="other-artifacts"><a href="A0193.html">
+    <span class="number">A0193</span><span>Какие разбиения переживают все левые сдвиги<small>Архив: socionics-model-theory-computations</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package other-artifacts</span></li><li data-id="A0194" data-lab="0" data-topics="other-artifacts"><a href="A0194.html">
+    <span class="number">A0194</span><span>Что меняется при добавлении логического «или»<small>Формализация соционики с точки зрения теории моделей</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0195" data-lab="0" data-topics="tencer-minaev"><a href="A0195.html">
+    <span class="number">A0195</span><span>Два направления включения в формулах Тенсера—Минаева и Рейнина<small>Tencer Minaev and Reinin dichotomies formulae</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report tencer-minaev</span></li><li data-id="A0196" data-lab="1" data-topics="tencer-minaev"><a href="A0196.html">
+    <span class="number">A0196</span><span>Почему родство фиксирует позицию, но меняет модель<small>Два вложения $E_8$ в группу операторов ИТО: призма, перестановки и действия на модели А</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>research_report tencer-minaev</span></li><li data-id="A0197" data-lab="0" data-topics="tencer-minaev"><a href="A0197.html">
+    <span class="number">A0197</span><span>Как ориентация основания отделяет процесс от результата<small>PDF: Действия_E8_ответ_Минаеву</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document tencer-minaev</span></li><li data-id="A0198" data-lab="0" data-topics="tencer-minaev"><a href="A0198.html">
+    <span class="number">A0198</span><span>Когда для класса ТМ нужны два включения<small>Архив: 2026-09-07-tencer-minaev-audit</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_package tencer-minaev</span></li><li data-id="A0199" data-lab="0" data-topics="tencer-minaev"><a href="A0199.html">
+    <span class="number">A0199</span><span>Две поправки для 2-явности: номера функций и имя полюса<small>PDF: 2026-09-07-tencer-minaev-invariants</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document tencer-minaev</span></li><li data-id="A0200" data-lab="0" data-topics="weaving-theory"><a href="A0200.html">
+    <span class="number">A0200</span><span>Почему четыре обмена слоями не задают зацепление<small>Теория сплетения в соционике</small>
+    <small>Теория сплетения</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report weaving-theory</span></li><li data-id="A0201" data-lab="0" data-topics="model-a-subgroups"><a href="A0201.html">
+    <span class="number">A0201</span><span>Когда замкнута тетрада, но её группы недостаточно для разбиения<small>Действия подгрупп социона на восьми функциях</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report model-a-subgroups</span></li><li data-id="A0202" data-lab="0" data-topics="formalization"><a href="A0202.html">
+    <span class="number">A0202</span><span>Почему произведение выделяет восемь типов, а пересечение — четыре<small>Инварианты АРП в модели А: исследовательские и дидактические задачи</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_report formalization</span></li><li data-id="A0203" data-lab="0" data-topics="other-artifacts"><a href="A0203.html">
+    <span class="number">A0203</span><span>Как дуальность связывает две орбиты вертности<small>PDF: 2026-09-25-orbit-kernels</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document other-artifacts</span></li><li data-id="A0204" data-lab="0" data-topics="tetrad-classification"><a href="A0204.html">
+    <span class="number">A0204</span><span>От четырёх типов к одной орбите разбиений<small>PDF: 2026-09-28-tetrad-classification</small>
+    <small>Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 3</small></a>
+    <span hidden>research_document tetrad-classification</span></li><li data-id="A0205" data-lab="0" data-topics="formalization"><a href="A0205.html">
+    <span class="number">A0205</span><span>Поворот четырёх блоков сохраняет процесс при нечётной перестановке<small>PDF: 2026-09-29-dichotomy-formalization</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document formalization</span></li><li data-id="A0206" data-lab="0" data-topics="model-a-subgroups"><a href="A0206.html">
+    <span class="number">A0206</span><span>Два направления заказа на одном четырёхцикле<small>PDF: 2026-09-29-fraktal-H16-i-gruppa-8T9</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0207" data-lab="0" data-topics="model-a-subgroups"><a href="A0207.html">
+    <span class="number">A0207</span><span>Как прочесть демократизм по двум исходным позициям<small>PDF: 2026-09-29_8T9-chetnost-funkciy-i-most-E16</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0208" data-lab="0" data-topics="other-artifacts"><a href="A0208.html">
+    <span class="number">A0208</span><span>Тетрада №2: ровно одно попадание<small>Каталог дихотомических и тетрахотомических инвариантов</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0209" data-lab="0" data-topics="formalization"><a href="A0209.html">
+    <span class="number">A0209</span><span>Интуиция не задаёт начало цикла<small>Логическая формализация инвариантов АРП — черновик</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report formalization</span></li><li data-id="A0210" data-lab="0" data-topics="other-artifacts"><a href="A0210.html">
+    <span class="number">A0210</span><span>Как замыкается цепочка по кольцу заказа<small>ОСНОВНЫЕ ЧАСТИ ЛЕКЦИИ</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0211" data-lab="0" data-topics="other-artifacts"><a href="A0211.html">
+    <span class="number">A0211</span><span>Почему левое и правое умножение по-разному меняют признаки<small>Cullinane / Diamond Theorem ↔ socionics: reproducible computations</small>
+    <small>Материалы и приложения без уточнённой связи</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report other-artifacts</span></li><li data-id="A0212" data-lab="0" data-topics="tencer-minaev"><a href="A0212.html">
+    <span class="number">A0212</span><span>Как перенести прямую № 9 в систему Тенсера—Минаева<small>Соответствие 35 тетрахотомий Рейнина и Тенсера—Минаева</small>
+    <small>Признаки Тенсера—Минаева</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report tencer-minaev</span></li><li data-id="A0213" data-lab="0" data-topics="tetrad-classification"><a href="A0213.html">
+    <span class="number">A0213</span><span>№ 31: почему в третьей тетраде стоит ЛСИ<small>Инварианты восьми тетрахотомий с +/− и ?/!</small>
+    <small>Тетрахотомии и классификация тетрад</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report tetrad-classification</span></li><li data-id="A0214" data-lab="0" data-topics="model-a-subgroups"><a href="A0214.html">
+    <span class="number">A0214</span><span>Почему соседние вершины справа разного цвета<small>Файл: prism_orbits</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0215" data-lab="0" data-topics="model-a-subgroups"><a href="A0215.html">
+    <span class="number">A0215</span><span>Диагональное отражение фиксирует половину вершин<small>Схема: prism_orbits</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0216" data-lab="0" data-topics="model-a-subgroups"><a href="A0216.html">
+    <span class="number">A0216</span><span>Куда переходит ИЭЭ при смене дихотомии<small>Файл: socionics_group_actions</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 1</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0217" data-lab="0" data-topics="model-a-subgroups"><a href="A0217.html">
+    <span class="number">A0217</span><span>Что скрывает общая рамка вокруг четырёх позиций<small>Схема: socionics_group_actions</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0218" data-lab="0" data-topics="model-a-subgroups"><a href="A0218.html">
+    <span class="number">A0218</span><span>Где генератор вычисляет цвет, а где получает готовые списки<small>Программа: make_figures</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0219" data-lab="0" data-topics="model-a-subgroups"><a href="A0219.html">
+    <span class="number">A0219</span><span>Как найти основание для подписи «4 + 4»<small>Два действия группы ИТО</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report model-a-subgroups</span></li><li data-id="A0220" data-lab="0" data-topics="model-a-subgroups"><a href="A0220.html">
+    <span class="number">A0220</span><span>Как получить строку ИТО из двух моделей А<small>source_tables</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report model-a-subgroups</span></li><li data-id="A0221" data-lab="0" data-topics="model-a-subgroups"><a href="A0221.html">
+    <span class="number">A0221</span><span>Две четвёрки с разными ядрами<small>Данные: verification_result</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0222" data-lab="0" data-topics="model-a-subgroups"><a href="A0222.html">
+    <span class="number">A0222</span><span>Как сверить порядок аргументов в таблице ИТО<small>Программа: verify_orbits</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document model-a-subgroups</span></li><li data-id="A0223" data-lab="1" data-topics="model-a-subgroups"><a href="A0223.html">
+    <span class="number">A0223</span><span>Когда дихотомия типов даёт два блока позиций<small>Два действия группы интертипных отношений: орбиты типов и функций модели А</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 3<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>research_report model-a-subgroups</span></li><li data-id="A0224" data-lab="0" data-topics="model-a-subgroups"><a href="A0224.html">
+    <span class="number">A0224</span><span>Что в архиве подтверждает раскраску орбит<small>Архив: Действия_группы_ИТО_статья_схемы_проверка</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 3</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0225" data-lab="0" data-topics="model-a-subgroups"><a href="A0225.html">
+    <span class="number">A0225</span><span>От симметрий призмы к двум действиям группы ИТО<small>Два действия группы интертипных отношений: орбиты типов и функций модели А</small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_report model-a-subgroups</span></li><li data-id="A0226" data-lab="0" data-topics="formalization"><a href="A0226.html">
+    <span class="number">A0226</span><span>Два направления обхода четырёх пар позиций<small>PDF: Формальная алгебра АРП_ замыкание _(E_{16}_), семь разложений Пц_Рз и циклический инвариант _(Дм_Ар_</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2</small></a>
+    <span hidden>research_document formalization</span></li><li data-id="A0227" data-lab="1" data-topics="formalization"><a href="A0227.html">
+    <span class="number">A0227</span><span>Как четыре полюса определяют все восемь позиций<small>Построение модели А по базису Юнга: пакет конечной проверки</small>
+    <small>Формализация конечных моделей</small></span><small>Рисунки: 2<span class="lab-note">Интерактив</span></small></a>
+    <span hidden>computation_package formalization</span></li><li data-id="A0228" data-lab="0" data-topics="model-a-subgroups"><a href="A0228.html">
+    <span class="number">A0228</span><span>W0020. Эквивалентность подмножеств регулярного множества типов при фиксированном действии на функциях Модели А<small></small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0229" data-lab="0" data-topics="group-cocycles"><a href="A0229.html">
+    <span class="number">A0229</span><span>W0025. Регулярное действие группы отношений в базисах Уолша. Зависимость от выбора сечения<small></small>
+    <small>Группы, 2-коциклы и перестановки модели А</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package group-cocycles</span></li><li data-id="A0230" data-lab="0" data-topics="formalization"><a href="A0230.html">
+    <span class="number">A0230</span><span>W0023. Определимость переходов и полюсов в трёхсортной таблице Модели А<small></small>
+    <small>Формализация конечных моделей</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0231" data-lab="0" data-topics="formalization"><a href="A0231.html">
+    <span class="number">A0231</span><span>W0022. Самоподобие конечных знаковых таблиц и совместимость двух проекций социона<small></small>
+    <small>Формализация конечных моделей</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package formalization</span></li><li data-id="A0232" data-lab="0" data-topics="model-a-subgroups"><a href="A0232.html">
+    <span class="number">A0232</span><span>W0019. В каком смысле типы изоморфны интертипным отношениям?<small></small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0233" data-lab="0" data-topics="model-a-subgroups"><a href="A0233.html">
+    <span class="number">A0233</span><span>W0024. Совместимость признаков Аспектона и подгрупповых усреднений<small></small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0234" data-lab="0" data-topics="trait-systems"><a href="A0234.html">
+    <span class="number">A0234</span><span>W0021. Что обозначают знаки функций Модели А и когда совпадают их расстановки<small></small>
+    <small>Системы признаков и вафельные разбиения</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package trait-systems</span></li><li data-id="A0235" data-lab="0" data-topics="semantics-literature"><a href="A0235.html">
+    <span class="number">A0235</span><span>W0026. Психонимические ядра восьми информационных аспектов<small></small>
+    <small>Семантика и семиотика</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package semantics-literature</span></li><li data-id="A0236" data-lab="0" data-topics="research-planning"><a href="A0236.html">
+    <span class="number">A0236</span><span>W0029. Признаки Рейнина в представлениях авторских текстов<small></small>
+    <small>Планы и постановки исследований</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package research-planning</span></li><li data-id="A0237" data-lab="0" data-topics="research-planning"><a href="A0237.html">
+    <span class="number">A0237</span><span>W0010. Как проверять соционические интерпретации фактов<small></small>
+    <small>Планы и постановки исследований</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package research-planning</span></li><li data-id="A0238" data-lab="0" data-topics="weaving-theory"><a href="A0238.html">
+    <span class="number">A0238</span><span>Сплетение в Модели А. От четырёх тактов к кольцу заказа<small></small>
+    <small>Теория сплетения</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package weaving-theory</span></li><li data-id="A0239" data-lab="0" data-topics="semantics-literature"><a href="A0239.html">
+    <span class="number">A0239</span><span>W0009. Композиционная семантика аспектов и функций Модели А<small></small>
+    <small>Семантика и семиотика</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package semantics-literature</span></li><li data-id="A0240" data-lab="0" data-topics="model-a-subgroups"><a href="A0240.html">
+    <span class="number">A0240</span><span>W0018. Продолжение локального ориентационного характера<small></small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0241" data-lab="0" data-topics="trait-systems"><a href="A0241.html">
+    <span class="number">A0241</span><span>Четыре признака четвёртого поколения по локальным условиям Модели А<small></small>
+    <small>Системы признаков и вафельные разбиения</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package trait-systems</span></li><li data-id="A0242" data-lab="0" data-topics="model-a-subgroups"><a href="A0242.html">
+    <span class="number">A0242</span><span>W0023. От разбиений к категории орбит 8T9<small></small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0243" data-lab="0" data-topics="model-a-subgroups"><a href="A0243.html">
+    <span class="number">A0243</span><span>Что именно различают классификации 35 подгрупп ИТО<small></small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0244" data-lab="0" data-topics="model-a-subgroups"><a href="A0244.html">
+    <span class="number">A0244</span><span>W0024 · Алгебра подгрупповых усреднений 8T9<small></small>
+    <small>Модель А, перестановки и подгруппы</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package model-a-subgroups</span></li><li data-id="A0245" data-lab="0" data-topics="trait-systems"><a href="A0245.html">
+    <span class="number">A0245</span><span>W0022. Подгруппы ИТО и полные наборы знаков АРП<small></small>
+    <small>Системы признаков и вафельные разбиения</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package trait-systems</span></li><li data-id="A0246" data-lab="0" data-topics="semantics-literature"><a href="A0246.html">
+    <span class="number">A0246</span><span>R0012 · Названия направленных интертипных отношений<small></small>
+    <small>Семантика и семиотика</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package semantics-literature</span></li><li data-id="A0247" data-lab="0" data-topics="semantics-literature"><a href="A0247.html">
+    <span class="number">A0247</span><span>R0013. Варианты терминологии соционики<small></small>
+    <small>Семантика и семиотика</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package semantics-literature</span></li><li data-id="A0248" data-lab="0" data-topics="semantics-literature"><a href="A0248.html">
+    <span class="number">A0248</span><span>R0014 · Восемь информационных аспектов<small></small>
+    <small>Семантика и семиотика</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package semantics-literature</span></li><li data-id="A0249" data-lab="0" data-topics="semantics-literature"><a href="A0249.html">
+    <span class="number">A0249</span><span>R0015 · Функции Модели А и психические функции<small></small>
+    <small>Семантика и семиотика</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package semantics-literature</span></li><li data-id="A0250" data-lab="0" data-topics="semantics-literature"><a href="A0250.html">
+    <span class="number">A0250</span><span>R0016 · Описания 16 типов информационного метаболизма<small></small>
+    <small>Семантика и семиотика</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package semantics-literature</span></li><li data-id="A0251" data-lab="0" data-topics="semantics-literature"><a href="A0251.html">
+    <span class="number">A0251</span><span>R0017 · Указатель описаний интертипных отношений<small></small>
+    <small>Семантика и семиотика</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package semantics-literature</span></li><li data-id="A0252" data-lab="0" data-topics="trait-systems"><a href="A0252.html">
+    <span class="number">A0252</span><span>R0018 · Признаки в соционике<small></small>
+    <small>Системы признаков и вафельные разбиения</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package trait-systems</span></li><li data-id="A0253" data-lab="0" data-topics="source-audits"><a href="A0253.html">
+    <span class="number">A0253</span><span>W0057. Библиотека соционических и психологических источников<small></small>
+    <small>Аудиты исходных формул и данных</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package source-audits</span></li><li data-id="A0254" data-lab="0" data-topics="source-audits"><a href="A0254.html">
+    <span class="number">A0254</span><span>W0058. Сопоставление русской и английской редакций «Фрактальной соционики»<small></small>
+    <small>Аудиты исходных формул и данных</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package source-audits</span></li><li data-id="A0255" data-lab="0" data-topics="research-planning"><a href="A0255.html">
+    <span class="number">A0255</span><span>R0007. Как отличить распознавание аспекта высказывания от узнавания слова<small></small>
+    <small>Планы и постановки исследований</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_report research-planning</span></li><li data-id="A0256" data-lab="0" data-topics="group-cocycles"><a href="A0256.html">
+    <span class="number">A0256</span><span>R0009. Когда смена исходного ТИМа меняет таблицу 2-коцикла<small></small>
+    <small>Группы, 2-коциклы и перестановки модели А</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package group-cocycles</span></li><li data-id="A0257" data-lab="0" data-topics="semantics-literature"><a href="A0257.html">
+    <span class="number">A0257</span><span>R0011 · Как читать названия функций Модели А<small></small>
+    <small>Семантика и семиотика</small></span><small>Без иллюстраций</small></a>
+    <span hidden>research_package semantics-literature</span></li></ul></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Показано: ${found} из ${rows.length}` : 'Ничего не найдено';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script></body></html>

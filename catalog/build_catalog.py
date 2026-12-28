@@ -15,6 +15,11 @@ import stat
 import sys
 import zipfile
 
+if __package__:
+    from . import preview_build
+else:
+    import preview_build
+
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "catalog"
 REGISTRY_PATH = CATALOG / "registry.json"
@@ -293,7 +298,7 @@ def validate_catalog_links():
         raise SystemExit("Broken catalogue links:\n" + "\n".join(failures))
 
 
-def render_card(record: dict, manifest: dict, expected_records=()) -> str:
+def render_card(record: dict, manifest: dict, expected_records=(), preview='') -> str:
     artifact_dir = CATALOG / "artifacts" / record["id"]
     paths = [item["path"] for item in record.get("source_files", [])]
     paths.extend(item["path"] for item in record.get("trees", []))
@@ -332,7 +337,10 @@ def render_card(record: dict, manifest: dict, expected_records=()) -> str:
             lines.append(f"    basis: {json.dumps(rel_item.get('basis', ''), ensure_ascii=False)}")
     else:
         lines.append("related_artifacts: []")
-    lines.extend(["---", "", f"# {record['title']}", "", "## Описание", "", record["summary"], "", "## Заявленные результаты", ""])
+    lines.extend(["---", "", f"# {record['title']}", ""])
+    if preview:
+        lines.extend([preview, ""])
+    lines.extend(["## Описание", "", record["summary"], "", "## Заявленные результаты", ""])
     for item in record.get("reported_results", []):
         lines.append(f"- {item['text']} **Основание:** {item['basis']}.")
     if not record.get("reported_results"):
@@ -430,6 +438,11 @@ def main() -> int:
                 raise SystemExit(f"Unknown candidate artifact {candidate_id} in {item['id']}")
         expected_by_owner[item["owner_artifact_id"]].append(item)
 
+    entries = preview_build.prepare(CATALOG, records)
+    topic_labels = {t['id']: t['label'] for t in registry['topics']}
+    for entry in entries:
+        entry['labels'] = [topic_labels.get(t, t) for t in entry['topics']]
+    preview_by_id = {e['id']: preview_build.markdown(e) for e in entries}
     all_paths = []
     for root_name in registry["scope_roots"]:
         base = validate_repo_path(root_name)
@@ -473,7 +486,8 @@ def main() -> int:
         }
         manifests[record["id"]] = manifest
         artifact_dir = CATALOG / "artifacts" / record["id"]
-        write_text(artifact_dir / "card.md", render_card(record, manifest, expected_by_owner.get(record["id"], [])))
+        write_text(artifact_dir / "card.md", render_card(
+            record, manifest, expected_by_owner.get(record["id"], []), preview_by_id[record['id']]))
         write_text(artifact_dir / "manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
         write_text(artifact_dir / "verification.md", render_verification(record, manifest))
 
@@ -602,6 +616,7 @@ def main() -> int:
 
     readme = [
         "# Каталог исследовательских артефактов", "",
+        "[Иллюстрированный каталог для локального чтения](reader/index.html) · [Реестр иллюстраций и проверок](previews/REGISTER.md)", "",
         f"Состояние: **{registry.get('stage', 'in_progress')}**. Это рабочий слой для навигации по самостоятельным отчётам, планам, программным пакетам и результатам исследований.", "",
         "## Охват", "",
         *[f"- `{x}/`" for x in registry["scope_roots"]],
@@ -638,6 +653,7 @@ def main() -> int:
         "Пересборка реестра и карточек: `python catalog/build_catalog.py`. Скрипт читает исходники и ZIP, но не распаковывает архивы и не запускает содержащийся в них код.", "",
     ]
     write_text(CATALOG / "README.md", "\n".join(readme))
+    preview_build.publish_local(CATALOG, entries)
     validate_catalog_links()
 
     pending = [x["path"] for x in inventory if x["catalog_status"] == "pending_review"]

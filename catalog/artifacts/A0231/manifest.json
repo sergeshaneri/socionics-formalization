@@ -1,0 +1,148 @@
+{
+  "artifact_id": "A0231",
+  "artifact_title": "W0022. Самоподобие конечных знаковых таблиц и совместимость двух проекций социона",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0022/W0022.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 29998,
+      "sha256": "93aa7be20952d6d6aa2011d0d3544fca70ea624d769467ceee38f4dbcd15ed11"
+    },
+    {
+      "path": "agent-researches/future-research/W0022/W0022.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 16579,
+      "sha256": "5b4e95d34c6072014f977f1e452c84a9ed86b5919211e80107df0803b80340eb"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0022/W0022.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 12,
+      "uncompressed_bytes": 43232,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2995,
+          "compressed_bytes": 1299,
+          "sha256": "0d1e79cbd537d903b5a6670ed2493e7be4ae4ef7707ee088af1d8e3c59d051d6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0022.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 29998,
+          "compressed_bytes": 9750,
+          "sha256": "93aa7be20952d6d6aa2011d0d3544fca70ea624d769467ceee38f4dbcd15ed11",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0022/W0022.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "run.py",
+          "role": "program_source",
+          "size_bytes": 2553,
+          "compressed_bytes": 1171,
+          "sha256": "2241a2f380e453d9fc1a62fcd9be73b2068f54a3df6a23435924aea168177e94",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "subsets.py",
+          "role": "program_source",
+          "size_bytes": 1023,
+          "compressed_bytes": 574,
+          "sha256": "b81b96523d869ce1b435cfb7288e3d2832572c75e4ff980b76ea826cbd5ed780",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1944,
+          "compressed_bytes": 882,
+          "sha256": "2e9d1e33a5048a82bbf2f7ac4e73834e59abe668e1a27f3176fc312493e3b68f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "images.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 373,
+          "compressed_bytes": 184,
+          "sha256": "8371d69422555a1cc3a93c4c2d00e0f220683db4c946033d42fef36a166a84b7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1058,
+          "compressed_bytes": 292,
+          "sha256": "d951111214fe33afc2e8259a1079570a34c921f6a5c9b27f705f948a82b28ab5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "orbits.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1602,
+          "compressed_bytes": 347,
+          "sha256": "6824d611e3b1396f373e5fea332274beb4504fa51fa19b56a930daaf7c992b96",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 458,
+          "compressed_bytes": 173,
+          "sha256": "b51ee3607451960633a81c67236488009d303edecc9214da8a8cec4092b7ccdb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "subsets.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 202,
+          "compressed_bytes": 128,
+          "sha256": "70df0816f68c620898b1cae2edee7b8f45b89d72f0b8cc0db19c39c468c7c2c7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "summary.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 188,
+          "compressed_bytes": 109,
+          "sha256": "68198ad7ba2c9ac29aacdcf9a505edab94bede90fd37d1099b27bc59060e3901",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 838,
+          "compressed_bytes": 514,
+          "sha256": "eba2a601de8f3a07c747bd9ec3a4a675904c3ea89db51fd00b72067d45c0b366",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

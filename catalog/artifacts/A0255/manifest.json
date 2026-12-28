@@ -1,0 +1,24 @@
+{
+  "artifact_id": "A0255",
+  "artifact_title": "R0007. Как отличить распознавание аспекта высказывания от узнавания слова",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0007/R0007.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 27827,
+      "sha256": "c08f01f9af4ab06467d0daa2697942ffda78554e07d51377948da678d3935262"
+    },
+    {
+      "path": "agent-researches/future-research/R0007/demo.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 2329,
+      "sha256": "c69faf8980167859bffd8355d4342e44d94d534dc15f1fb4b842f9425fce18f3"
+    }
+  ],
+  "archives": []
+}

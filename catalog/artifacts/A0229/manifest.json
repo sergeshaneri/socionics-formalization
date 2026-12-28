@@ -1,0 +1,130 @@
+{
+  "artifact_id": "A0229",
+  "artifact_title": "W0025. Регулярное действие группы отношений в базисах Уолша. Зависимость от выбора сечения",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0025/W0025.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 23227,
+      "sha256": "6aaa765763faa06ada027aae3f06f7aa422b39ca5358f5db8e9f9d695d170bb7"
+    },
+    {
+      "path": "agent-researches/future-research/W0025/W0025.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 20672,
+      "sha256": "e5b1b66fc9927642225344cbb48b1f3eff85637f66cadca459e0afa2e866f131"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0025/W0025.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 10,
+      "uncompressed_bytes": 217262,
+      "members": [
+        {
+          "path": "W0025/check8.py",
+          "role": "program_source",
+          "size_bytes": 719,
+          "compressed_bytes": 442,
+          "sha256": "1614a9b0c0065dc36d5f357494afbd0a8f66551ffbce6e6b19a55c7182dd8381",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0025/extract.py",
+          "role": "program_source",
+          "size_bytes": 712,
+          "compressed_bytes": 454,
+          "sha256": "a1e088e2328695a4e25495f6874995161eeb0366af521219b3ca4e80c6536e57",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0025/study.py",
+          "role": "program_source",
+          "size_bytes": 3108,
+          "compressed_bytes": 1455,
+          "sha256": "e9d3933a4ec6e99efc4cb996640ed44602fecb55ad56172e63284543ad082ff0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0025/test_study.py",
+          "role": "program_source",
+          "size_bytes": 3848,
+          "compressed_bytes": 1483,
+          "sha256": "6bfe5b2013f435a2e21bc08dd8950248cb04a4c785fb30e3e468804766032002",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0025/README.md",
+          "role": "package_readme",
+          "size_bytes": 2764,
+          "compressed_bytes": 1326,
+          "sha256": "e322d4aac5226fb76bbeaca8fbf2486d8f5687b9ccb2f2bfc1b69154a895bd40",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0025/W0025.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 23227,
+          "compressed_bytes": 7824,
+          "sha256": "6aaa765763faa06ada027aae3f06f7aa422b39ca5358f5db8e9f9d695d170bb7",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0025/W0025.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0025/input.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 6136,
+          "compressed_bytes": 968,
+          "sha256": "01a06ec615b71984ec75bdd2dbb0aeebc456c9222a5c0d133a156a4969b7e82a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0025/results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 176037,
+          "compressed_bytes": 4633,
+          "sha256": "0dd8cb2bc5915d3aae30e98a60bf64c69110d3249e0573a6affb0602ed5b006f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0025/requirements.txt",
+          "role": "package_member",
+          "size_bytes": 13,
+          "compressed_bytes": 13,
+          "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0025/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 698,
+          "compressed_bytes": 442,
+          "sha256": "965fdedd0789fecc9701d26716d3743fb4b2b15d48d0a0c85bbaa3febeefc716",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

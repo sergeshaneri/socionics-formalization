@@ -1,0 +1,166 @@
+{
+  "artifact_id": "A0232",
+  "artifact_title": "W0019. В каком смысле типы изоморфны интертипным отношениям?",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0019/W0019.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 25910,
+      "sha256": "5d644b08634058dec159cbef6b51ab8018de575ea5bd873b61c1a28bc6b2cc59"
+    },
+    {
+      "path": "agent-researches/future-research/W0019/W0019.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 42986,
+      "sha256": "67d6e0d95b0d4d18c01c852ee3e8a69ad290dfd2bc8f158918409911bdd71c9b"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0019/W0019.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 14,
+      "uncompressed_bytes": 222662,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 3351,
+          "compressed_bytes": 1555,
+          "sha256": "7a8eb6021c4386bfdcbda3a83a33b0f707a9c8e080bf2de5ab5ac0e8451a11f3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 986,
+          "compressed_bytes": 614,
+          "sha256": "f0d3eef98c154720e6e2b21c499ce1942c44b019a7c243c3c6222eee17311d40",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0019.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 25910,
+          "compressed_bytes": 8809,
+          "sha256": "5d644b08634058dec159cbef6b51ab8018de575ea5bd873b61c1a28bc6b2cc59",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0019/W0019.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "anchors.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 34610,
+          "compressed_bytes": 5475,
+          "sha256": "19ec757f439c6d80ca3a7653b77928b64f8c5e4e7d026a35f42f8817745201bb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "check.g",
+          "role": "package_member",
+          "size_bytes": 538,
+          "compressed_bytes": 326,
+          "sha256": "f596e4c7f766138fa348ded1a0f50bbd7fa0694cf9eb79c68d2d45794d610e14",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data.g",
+          "role": "package_member",
+          "size_bytes": 1767,
+          "compressed_bytes": 318,
+          "sha256": "bba4533b51167a25108f32dbfcef42433436baae05baa7220cadc1c190eba163",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "extract.py",
+          "role": "program_source",
+          "size_bytes": 1152,
+          "compressed_bytes": 661,
+          "sha256": "e2017d3b0bc4116e3311f6273eccc9916a289169c389ff47555a8210250f5f72",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "gap.log",
+          "role": "package_member",
+          "size_bytes": 39,
+          "compressed_bytes": 34,
+          "sha256": "0dc36e03a8a9d99345b324c6cf3fe7a936c46fdf0ca1386daf35cf5e88f9fb86",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3425,
+          "compressed_bytes": 594,
+          "sha256": "4c1e5aceba50502ba9a759720b12f42b880be1adaa86ef36de4635ea278c8a5b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 13603,
+          "compressed_bytes": 1739,
+          "sha256": "e23dfc4374b7eec19dbb432d75988f569c7be3b484132a6e0bc156aa26fcc2dd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "python.log",
+          "role": "package_member",
+          "size_bytes": 823,
+          "compressed_bytes": 307,
+          "sha256": "3b817a327714b686a7ff69b643e8a4d85af051e522069acc185f4866209eda3c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 129830,
+          "compressed_bytes": 18383,
+          "sha256": "53ff4ca1edd539d21eb32beb1ae47a5f07fef6cbe8f81229c458001d7ab967e4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1392,
+          "compressed_bytes": 649,
+          "sha256": "e91307d9a25391cee6e2687827c43ea15cc0644924a9940259fa31cc58e2dd08",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 5236,
+          "compressed_bytes": 2186,
+          "sha256": "bebda93a00b8cb7fab73c8db9691cfc50861216266d894eac67fdbd94cc569f6",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "artifact_id": "A0250",
+  "artifact_title": "R0016 · Описания 16 типов информационного метаболизма",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0016-merge/crosswalk.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 9911,
+      "sha256": "6192fc1fe4ed40b530845fab3a0cdf25396a1e7048c360e31037e6a9fcab4310"
+    },
+    {
+      "path": "agent-researches/future-research/R0016-merge/merge-report.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 2074,
+      "sha256": "cd1cf621fca4b87a6bbe0aa6302daf1e554746b8bff32487ef97e4adb17655cc"
+    },
+    {
+      "path": "agent-researches/future-research/R0016-merge/merge-results.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 3060,
+      "sha256": "d35f39aa43c9cfa6c61edbc070bc2cbd82f30f9eb17fc2827476bdf977439b86"
+    },
+    {
+      "path": "agent-researches/future-research/R0016-merge/merge-stats.json",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 611,
+      "sha256": "1cefa1fde43dd1e8606be01f5cbb071f921b2e02b512dfc1a1fa5a6b1f466c42"
+    },
+    {
+      "path": "agent-researches/future-research/R0016/R0016.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 89380,
+      "sha256": "7c8928d431b9cc354a2caed73fe80c6ece3e30b0b97914e5bdcefe99eb1b3ff6"
+    },
+    {
+      "path": "agent-researches/future-research/R0016/R0016_EN.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 28445,
+      "sha256": "2367bb4bed90dd4775981984600936d1d86cd1b8648c1d6c737fcdeb485d334e"
+    },
+    {
+      "path": "agent-researches/future-research/R0016/R0016_RU.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 38868,
+      "sha256": "b947c42489f157330daf3e0d91b21e789678eda1afadcb9c0483982209ea21f5"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/R0016-merge/merge-results.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 3,
+      "uncompressed_bytes": 12605,
+      "members": [
+        {
+          "path": "merge-report.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 2083,
+          "compressed_bytes": 984,
+          "sha256": "373183bccb03d2db933bdc67141430167656f22eedc5df180afa72a47b6d9813",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "merge-stats.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 611,
+          "compressed_bytes": 370,
+          "sha256": "1cefa1fde43dd1e8606be01f5cbb071f921b2e02b512dfc1a1fa5a6b1f466c42",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0016-merge/merge-stats.json"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "crosswalk.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 9911,
+          "compressed_bytes": 1368,
+          "sha256": "6192fc1fe4ed40b530845fab3a0cdf25396a1e7048c360e31037e6a9fcab4310",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0016-merge/crosswalk.csv"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    },
+    {
+      "path": "agent-researches/future-research/R0016/R0016.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 15,
+      "uncompressed_bytes": 683825,
+      "members": [
+        {
+          "path": "R0016_EN.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 28445,
+          "compressed_bytes": 7688,
+          "sha256": "2367bb4bed90dd4775981984600936d1d86cd1b8648c1d6c737fcdeb485d334e",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0016/R0016_EN.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0016_RU.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 38868,
+          "compressed_bytes": 9180,
+          "sha256": "b947c42489f157330daf3e0d91b21e789678eda1afadcb9c0483982209ea21f5",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0016/R0016_RU.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2710,
+          "compressed_bytes": 1379,
+          "sha256": "9b17529991634e9ed04ad05fccf8476555b2f51663b88bc9cc6beab4d43a3bf7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1082,
+          "compressed_bytes": 661,
+          "sha256": "921416b7b44d6ce2d47887c18a1a9c92f0d1f5148514c8fd9464f63b9ba9863d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "bibliography.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 14042,
+          "compressed_bytes": 4536,
+          "sha256": "02fe5d60e3ff86907ce3b702da3020d82429b69bbd6015933fb8df410ce057f1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "build.py",
+          "role": "program_source",
+          "size_bytes": 9600,
+          "compressed_bytes": 4574,
+          "sha256": "60e9cda8e3f2bbdae1d6e1adeb11e64afbce817a373984234f8d0cb15f9922d6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "compare.txt",
+          "role": "package_member",
+          "size_bytes": 4652,
+          "compressed_bytes": 1919,
+          "sha256": "cdb854f79d183176ae9ee0277e48655a24de0877327e597f6f7e0e3efe6a282b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "evidence.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 42906,
+          "compressed_bytes": 9526,
+          "sha256": "6a62f043f4e339ebb78a44c5330f2f82f564205ce00b8e2ca8096c1783016fd7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "extract.py",
+          "role": "program_source",
+          "size_bytes": 2329,
+          "compressed_bytes": 1236,
+          "sha256": "b55cdca11bb98288f1abca12c1945b97ad8b1110c31b6c9fb4cd4f09de84163f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "index.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 216571,
+          "compressed_bytes": 17396,
+          "sha256": "c521a4474374b6b1c0a646c63cf41500d103ab658fe18d3672063b3a9bf362bb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "index.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 292465,
+          "compressed_bytes": 19497,
+          "sha256": "ee493bd61d96c2fc32a854b604f1e28e88c6150e6e256c90323705ff2406853f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "notes.txt",
+          "role": "package_member",
+          "size_bytes": 13377,
+          "compressed_bytes": 5367,
+          "sha256": "6e96b23473264f1d160ec40ffa298f4ffc45e9499ea86529e591a491538ae61b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "series.txt",
+          "role": "package_member",
+          "size_bytes": 8463,
+          "compressed_bytes": 3656,
+          "sha256": "4aee89578f0986ed9f5c0a4f73932678294c6ea80d8f64a4dd00a08864a7139e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "urls.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 7848,
+          "compressed_bytes": 1008,
+          "sha256": "c40db221a0a362b5a04a73c6bc75e763a428418f299900abd08a2de64d6367e8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 467,
+          "compressed_bytes": 287,
+          "sha256": "93ef28b2e3afeab21a69147f2a63fa194db6235720adb2c84894286a2769bfd1",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

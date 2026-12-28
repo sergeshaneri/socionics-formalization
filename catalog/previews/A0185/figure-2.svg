@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="242" viewBox="0 0 800 242" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912"/><stop offset="1" stop-color="#191426"/></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)"/>
+<text x="28" y="45" fill="#C7A7FF">Что проверяем</text>
+<text x="412" y="45" fill="#C7A7FF">Свидетельство</text>
+<path d="M16 62H784" stroke="#34294E"/>
+<text x="28" y="91" fill="#F0EEF5">Составы классов</text>
+<text x="412" y="91" fill="#F0EEF5">Текст и начало JSON: 170 классов</text>
+<path d="M16 108H784" stroke="#34294E"/>
+<text x="28" y="137" fill="#F0EEF5">Позиции ЧИ и БЛ</text>
+<text x="412" y="137" fill="#F0EEF5">statistics.json: 16 кодов типов</text>
+<path d="M16 154H784" stroke="#34294E"/>
+<text x="28" y="196" fill="#F0EEF5">Все альтернативы</text>
+<text x="412" y="183" fill="#F0EEF5">catalogue.json: поток</text>
+<text x="412" y="209" fill="#F0EEF5">не завершён</text>
+<rect x="16" y="16" width="768" height="210" fill="none" stroke="#34294E"/>
+</svg>

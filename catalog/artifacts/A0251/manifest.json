@@ -1,0 +1,284 @@
+{
+  "artifact_id": "A0251",
+  "artifact_title": "R0017 · Указатель описаний интертипных отношений",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0017/R0017.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 389440,
+      "sha256": "4fa2f1fec7d3c4d25e12d3a6f7c5d26b42f362f68675051c0ff0c4b176d3699d"
+    },
+    {
+      "path": "agent-researches/future-research/R0017/R0017_EN.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 471644,
+      "sha256": "9eca0c7e70aa2627fb725ea2284c0bc9bffc827b5ddeb53bcb130c404a40f981"
+    },
+    {
+      "path": "agent-researches/future-research/R0017/R0017_RU.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 558011,
+      "sha256": "18609a967095e1611525fe1b61b906067d4d61a8195d516369928f0972974cdf"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/R0017/R0017.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 26,
+      "uncompressed_bytes": 4125864,
+      "members": [
+        {
+          "path": "R0017/EN.txt",
+          "role": "package_member",
+          "size_bytes": 6187,
+          "compressed_bytes": 2837,
+          "sha256": "3635b23986c8bbc33ce7273422d41858b81a4a3565540fbeb8fc78f0a6192bc9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/R0017_EN.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 471644,
+          "compressed_bytes": 40667,
+          "sha256": "9eca0c7e70aa2627fb725ea2284c0bc9bffc827b5ddeb53bcb130c404a40f981",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0017/R0017_EN.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/R0017_RU.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 558011,
+          "compressed_bytes": 43387,
+          "sha256": "18609a967095e1611525fe1b61b906067d4d61a8195d516369928f0972974cdf",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0017/R0017_RU.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/README.md",
+          "role": "package_readme",
+          "size_bytes": 3183,
+          "compressed_bytes": 1738,
+          "sha256": "72094d4d9838a82f3738625ab9a2729e2aeb4426ac56e32ef4bb94df877c8fd0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/RU.txt",
+          "role": "package_member",
+          "size_bytes": 9994,
+          "compressed_bytes": 3798,
+          "sha256": "63d36ca6c58510dd72944c72a66a5ff33e1a6b342c1139ce2737ed8e2b2447ce",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/base.py",
+          "role": "program_source",
+          "size_bytes": 2077,
+          "compressed_bytes": 1192,
+          "sha256": "a57ce539d1b9c0f8faaeb03230e0aa957b92da6ad3e90bdcd65374bcb9790fd1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/bibliography.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 145473,
+          "compressed_bytes": 31824,
+          "sha256": "15268b86e2e5f11f6cfed0b2067e37525bf06b7597ede105edf700645d13ca36",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/bibliography.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 204773,
+          "compressed_bytes": 33254,
+          "sha256": "ae1ddec0887a442853503e5bfc8d135fd87bf01709a6377c48e084cbb8bb7efb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/bibliography.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 115739,
+          "compressed_bytes": 11460,
+          "sha256": "0a370cd6845ff8833b7fe9b7934192c86d164def335b1296c5145a97c73ebdda",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/build.py",
+          "role": "program_source",
+          "size_bytes": 21337,
+          "compressed_bytes": 9151,
+          "sha256": "7b0ba28d7a710a69a6cbc1b512571c3b525da4d536f407047cc54a6c736858bc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/coverage.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 5569,
+          "compressed_bytes": 1984,
+          "sha256": "2caff3ac692572936bf458a0cb0b7dd8d9ee6adc8cb854783918cbe033b626bb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/coverage.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 17900,
+          "compressed_bytes": 2462,
+          "sha256": "7e906eca72fc9ca02dce61454c9c10a0ebf3b1604ddaecef1f3cc79505caf13d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/directions.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 38417,
+          "compressed_bytes": 5720,
+          "sha256": "a477beaa9b1a18dc70bfa0fd98e72c5613a216cd09aadb6b696ed583ab7a309f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/directions.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 90043,
+          "compressed_bytes": 6917,
+          "sha256": "e8f79c6983ddf5e2465945652ce62125e12c47af9b0c843ac0790fd6f9784d9b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/index.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 778481,
+          "compressed_bytes": 56267,
+          "sha256": "b64600bf4695809623760978368b190c983b21f2e932de2bd79400472b395690",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/index.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1262077,
+          "compressed_bytes": 68401,
+          "sha256": "1acf78015a69a45e4809cb5e43a4ca09a7f5ac984e3c7862fed93cd0b965240e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/pack.py",
+          "role": "program_source",
+          "size_bytes": 1007,
+          "compressed_bytes": 548,
+          "sha256": "1e12953511ba42c00da98b64741458fb878f243067e06723fd5daf610e815dc5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/posts.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 76082,
+          "compressed_bytes": 7761,
+          "sha256": "21e02586cf6b63fe10e2d8dfdc6a1d19dabded166f570432dc2e948b1a552d42",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/recount.py",
+          "role": "program_source",
+          "size_bytes": 604,
+          "compressed_bytes": 414,
+          "sha256": "d14d14015ba85e0d7981c8d5e459e84d068ba595b9612e8403d409f8a5957846",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/sources.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 202468,
+          "compressed_bytes": 42689,
+          "sha256": "7b6a6fca24bb19ac4018a9f1647d7d03d280a538d5122fecb640ca0ccf259cac",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/structure.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3696,
+          "compressed_bytes": 1765,
+          "sha256": "5127c8efc7561fe418af8ad981a9fd72831ab8c6c7484ad132ea152db064efb8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/structure.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 7378,
+          "compressed_bytes": 2107,
+          "sha256": "95e1e00dc01e981506790b8d5bf34ec3ea8d94ce832bf10726ac76ba58971fa7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/terms.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 99637,
+          "compressed_bytes": 7892,
+          "sha256": "13301c8d345c99d4a693006dad558de5ef6898bbc73d6e16cdb6b1ae3fe20276",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/tests.txt",
+          "role": "package_member",
+          "size_bytes": 179,
+          "compressed_bytes": 143,
+          "sha256": "d92a761dc408cb0a767c4870af17936a61ce12fcf25bb60a876df1e6625f03a6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/verify.py",
+          "role": "program_source",
+          "size_bytes": 1960,
+          "compressed_bytes": 1054,
+          "sha256": "32385aff6a029df1cd4dee1dbfc42a65e3fceafd01f1a2b56e4c26348fb9aa7b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0017/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1948,
+          "compressed_bytes": 1132,
+          "sha256": "afc290dfd1bbf630cae2a98b4e1b02bbfe4915cf9c4591ee6944f6da55914722",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

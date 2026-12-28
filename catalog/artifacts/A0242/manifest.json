@@ -1,0 +1,187 @@
+{
+  "artifact_id": "A0242",
+  "artifact_title": "W0023. От разбиений к категории орбит 8T9",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0023b/W0023(1).md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 17628,
+      "sha256": "76763a0c56654bd92ab30737337306323669b2678c81ff0ae66ecf992d4d26fe"
+    },
+    {
+      "path": "agent-researches/future-research/W0023b/W0023(1).zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 69151,
+      "sha256": "a4d34becff12f816767ce5b79a6a0628fd1621fd50ab55c67ff618438541c138"
+    },
+    {
+      "path": "agent-researches/future-research/W0023b/W0023.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 76,
+      "sha256": "2d69420b0fe2bd23979dd7cb9937a8d03dc41ed7ba66585fd2599f013b2b3728"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0023b/W0023(1).zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 16,
+      "uncompressed_bytes": 243105,
+      "members": [
+        {
+          "path": "W0023/hom.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2655,
+          "compressed_bytes": 366,
+          "sha256": "05876b5824212be89521d5b9ee9aec85d313a678ffce30b80b629fe9ed41307e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/permutations.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 389,
+          "compressed_bytes": 150,
+          "sha256": "77671b86073f0670dec48b37738f1a30511a84a8ed93c7a820aa3c7904426ebe",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/compute.py",
+          "role": "program_source",
+          "size_bytes": 7205,
+          "compressed_bytes": 2911,
+          "sha256": "8e6bd518076cbd19cea9c14ed868b067262b350d1dd8bf3ce9b786b2dd58bd46",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 14038,
+          "compressed_bytes": 3034,
+          "sha256": "2314dba25968ba2cfb2f82126c67d32e35edd3f0569ea3cc25c78d28fa8719c0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/composition.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 123646,
+          "compressed_bytes": 37013,
+          "sha256": "ab053479f3885d338cf9ef880b85ddf89b83206224ea41f9cbda0ddf8f1eb844",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/cayley.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2024,
+          "compressed_bytes": 262,
+          "sha256": "018cccf709e6eab5ce0e81b2a2ef31f4f747926f0c17b52c4049a9370dd1fc35",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/objects.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 5483,
+          "compressed_bytes": 887,
+          "sha256": "481c9094221b071337de342df949a77321897f3283afe1a60b132388fe45fac3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/W0023.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 17628,
+          "compressed_bytes": 6146,
+          "sha256": "76763a0c56654bd92ab30737337306323669b2678c81ff0ae66ecf992d4d26fe",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0023b/W0023(1).md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/README.md",
+          "role": "package_readme",
+          "size_bytes": 3089,
+          "compressed_bytes": 1373,
+          "sha256": "a6a66724e5944ed7f9d41ea12e1b0905cb5b50e772ab70e35430e9c1b7ad7846",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/arrows.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 26277,
+          "compressed_bytes": 5462,
+          "sha256": "96ea414980abbb6cb6604d75db9c859acada194f248169abf9b9fa4b8672769f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1082,
+          "compressed_bytes": 668,
+          "sha256": "a3ebb9c5a11e54231de0c6f9cb316f32f1123b5539b6737b2554a4c894269fdd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/factor.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 30855,
+          "compressed_bytes": 6185,
+          "sha256": "5c92fe5d1e289e7b8a8b8938344008cc856d78495f67966128d52c2990e57cc7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/models.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/verify.sh",
+          "role": "package_member",
+          "size_bytes": 309,
+          "compressed_bytes": 249,
+          "sha256": "1780352a86a5bd2eed59a09591c5f31d46aa4cf1097153b6052cb73b56930c3b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023/summary.txt",
+          "role": "package_member",
+          "size_bytes": 1175,
+          "compressed_bytes": 561,
+          "sha256": "abfdf7a87f23362f79c00f6130b738d422a78632524537b39d6e5242d6ac9466",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

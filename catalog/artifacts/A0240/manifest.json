@@ -1,0 +1,94 @@
+{
+  "artifact_id": "A0240",
+  "artifact_title": "W0018. Продолжение локального ориентационного характера",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0018/W0018-chi.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 3036,
+      "sha256": "3a81dacdaa6623526b9bf359d94529849fcd2aebc7ea53edf31713b0b3bd489a"
+    },
+    {
+      "path": "agent-researches/future-research/W0018/W0018-chi.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 4208,
+      "sha256": "344f303884f78e40400e62ec9f1aeba94c2b487b746253949737fe191728597c"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0018/W0018-chi.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 6,
+      "uncompressed_bytes": 9350,
+      "members": [
+        {
+          "path": "check.py",
+          "role": "program_source",
+          "size_bytes": 1176,
+          "compressed_bytes": 570,
+          "sha256": "e7b34e85151a5e99f420d657565cc45c0c563f965312c4b948dec71da90f15d7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test_check.py",
+          "role": "program_source",
+          "size_bytes": 843,
+          "compressed_bytes": 363,
+          "sha256": "a9159c03106bc34370aa1119c203b21ad13b58910ee8f97b1555c75547eda18b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 742,
+          "compressed_bytes": 471,
+          "sha256": "6c53050625455f0c8bc2bb189c9e0fac4eb0732bc3a2cc2cf5a5b7cfae29883d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0018-chi.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 3036,
+          "compressed_bytes": 1381,
+          "sha256": "3a81dacdaa6623526b9bf359d94529849fcd2aebc7ea53edf31713b0b3bd489a",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0018/W0018-chi.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3165,
+          "compressed_bytes": 559,
+          "sha256": "c0dff279de0dc6e4da73368efda72a899192cd13a89ec264449959b753cf228b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 388,
+          "compressed_bytes": 260,
+          "sha256": "497d59c45009dbc85bbb18b8e89dfb0c11da1af584a1b6940c460fdc351609de",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

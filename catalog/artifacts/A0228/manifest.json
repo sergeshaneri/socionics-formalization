@@ -1,0 +1,157 @@
+{
+  "artifact_id": "A0228",
+  "artifact_title": "W0020. Эквивалентность подмножеств регулярного множества типов при фиксированном действии на функциях Модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0020/W0020.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 23740,
+      "sha256": "fdd6b1de1d51700a09f2386621009ded2339561f0c8e264a730a4ac7590d550c"
+    },
+    {
+      "path": "agent-researches/future-research/W0020/W0020.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 909502,
+      "sha256": "f0886ddacbe41707e696435cad274482dca2fcc0ca002464a53aa88f859edd64"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0020/W0020.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 13,
+      "uncompressed_bytes": 3608725,
+      "members": [
+        {
+          "path": "W0020/README.md",
+          "role": "package_readme",
+          "size_bytes": 2715,
+          "compressed_bytes": 1179,
+          "sha256": "afbf5c324c16cb0b356d66a375657e6b16639a145948d37f1957e3f42dfd3b08",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 968,
+          "compressed_bytes": 577,
+          "sha256": "4fc8b7abbfbf15d00fbee0fe00f7c475f4588a97882429c07786b32da8bdb939",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/W0020.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 23740,
+          "compressed_bytes": 7782,
+          "sha256": "fdd6b1de1d51700a09f2386621009ded2339561f0c8e264a730a4ac7590d550c",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0020/W0020.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/compute.py",
+          "role": "program_source",
+          "size_bytes": 4824,
+          "compressed_bytes": 1939,
+          "sha256": "9bfe622918efe7b3d573bce1b818ceda88a2f2c7be812582d96835c4c33d6078",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/input.txt",
+          "role": "package_member",
+          "size_bytes": 560,
+          "compressed_bytes": 170,
+          "sha256": "81437ea6e4a68225d5034ecb69c07732967af25d0cae69c7a043e1d6b197c53d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/profiles.py",
+          "role": "program_source",
+          "size_bytes": 814,
+          "compressed_bytes": 386,
+          "sha256": "4f14e6ece18ccf6a17d563d744a020430329682baef0a95b892d4064169b2e70",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/results/counts.csv",
+          "role": "saved_result",
+          "size_bytes": 2423,
+          "compressed_bytes": 783,
+          "sha256": "f1fab9765c775e85893734a8a14ec4860240034e21fd11bff857e4efc9891d5d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/results/cross.csv",
+          "role": "saved_result",
+          "size_bytes": 3242,
+          "compressed_bytes": 1180,
+          "sha256": "a52114fc1e7b5edd00c3be3f91854b1a64e75b86f5c9b7417641829ed78c9877",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/results/cycles.csv",
+          "role": "saved_result",
+          "size_bytes": 2006,
+          "compressed_bytes": 428,
+          "sha256": "ceb376fd471d6b98f93243075770dd5ca481427810822690abd42653f97e718c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/results/groups.csv",
+          "role": "saved_result",
+          "size_bytes": 2558,
+          "compressed_bytes": 881,
+          "sha256": "935569ff20f0035177c5b7fcad03a68df8ffc721240a8af07708e16394a79d34",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/results/profiles.csv",
+          "role": "saved_result",
+          "size_bytes": 7471,
+          "compressed_bytes": 2859,
+          "sha256": "fa4ce5f136426f05776b418d180016086031ec62593e91660d2fd2953160abc0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/results/subsets.csv",
+          "role": "saved_result",
+          "size_bytes": 3555969,
+          "compressed_bytes": 889131,
+          "sha256": "a5fccf7902da72dd44f423fca465af9687a29aee4ace682af5768b7ddc4ad1f1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0020/test.py",
+          "role": "program_source",
+          "size_bytes": 1435,
+          "compressed_bytes": 693,
+          "sha256": "3757e046cc2da4fbe90a148261f61f9cf66a0db7e4abac0dfb0a978a96804070",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

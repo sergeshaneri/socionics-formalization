@@ -305,8 +305,7 @@
           "sha256": "5ab9ffda5bb417b42eab4e41128ae918ae5400041c7a66751131e0181b975ebf",
           "same_bytes_as": [
             "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/05-oktohotomii.md",
-            "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md",
-            "sources/primary/oktohotomii.md"
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md"
           ],
           "safe_path": true
         },

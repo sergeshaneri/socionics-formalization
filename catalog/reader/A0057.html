@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как стабилизатор отличает четыре действия 8T9 · Obsidian Violet</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+</style></head>
+<body><header><a href="index.html">Формальная соционика</a>
+<a href="../previews/REGISTER.md">Реестр · MD</a></header>
+<main><article>
+    <nav aria-label="Исследования"><a rel="prev" href="A0056.html">← A0056</a><a href="index.html">Каталог</a><a rel="next" href="A0058.html">A0058 →</a></nav>
+    <div class="jumps"><span class="number">A0057</span> · <a href="#materials">Материалы</a><span class="lab-jump"> · <a href="#lab">Интерактив</a></span></div>
+    <h1>Как стабилизатор отличает четыре действия 8T9</h1><p>Позицию 1 в модели А сохраняют тождество и родственные отношения. Именно второе имя отличает эту реализацию от трёх других. Сравниваем действия группы G порядка 16 с точностью до перенумерации восьми точек, не меняя имён отношений.</p>
+    <figure>
+    <h2><span class="number">Рис. 1</span> Какие позиции сохраняют родственные отношения</h2>
+    <a class="expand" href="../previews/A0057/figure-1.svg"><img src="../previews/A0057/figure-1.svg" alt="Неподвижны 1, 3, 5, 7; обмены 2 ↔ 4 и 6 ↔ 8.">
+    <span>Открыть в полном размере</span></a>
+    <figcaption>Читайте слева направо. Голубые стрелки возвращают нечётные позиции на себя, лавандовые меняют местами две пары чётных. Первая стрелка помещает родственные отношения в стабилизатор 1; по формуле орбиты и стабилизатора в нём всего два элемента.<small>Источник: 2026-10-01_8T9-four-corefree-actions.md, § 7.1, строки 357–389</small></figcaption>
+    </figure><section id="lab"></section><figure>
+    <h2><span class="number">Рис. 2</span> Смена базовой точки внутри одного действия</h2>
+    <a class="expand" href="../previews/A0057/figure-2.svg"><img src="../previews/A0057/figure-2.svg" alt="Восемь нецентральных инволюций образуют четыре пары сопряжённых элементов.">
+    <span>Открыть в полном размере</span></a>
+    <figcaption>Каждая строка даёт два возможных нетождественных стабилизирующих элемента при выборе разных точек. Выделенная строка относится к исходной модели: у 1 это родственные, у 2 — деловые. Переход между строками одной заменой базовой точки невозможен.<small>Источник: 2026-10-01_8T9-four-corefree-actions.md, §§ 1–3, список классов в строках 38–41</small></figcaption>
+    </figure><h2>Метод</h2><p>Действие сопоставляет каждому отношению перестановку точек: единица ничего не меняет, а xy действует сначала как y, затем как x. Действие транзитивно, если из любой точки достижима любая другая. Стабилизатор H — все элементы, оставляющие базовую точку на месте. Здесь их 16/8 = 2. Одну точку представляют все элементы класса gH, а x переводит gH в xgH. Поэтому стабилизатор этой точки равен gHg⁻¹. Ядро действия состоит из элементов, фиксирующих сразу все точки, то есть лежащих во всех этих стабилизаторах. Действие точно, если в ядре только единица.</p><h2>Результат</h2><p>Если второй элемент H коммутирует со всей группой, все стабилизаторы совпадают с H и действие неточно. Иначе два разных стабилизатора порядка два пересекаются только по единице. При смене базовой точки получаются в точности сопряжённые стабилизаторы. Отсюда четыре класса точных транзитивных действий. Без имён отношений их образы совмещаются перенумерацией точек: это один перестановочный тип 8T9.</p><h2>Границы вывода</h2><p>Сопряжённость образов не сохраняет соответствие между названием отношения и его неподвижными позициями. Сама абстрактная группа не выбирает первую строку.</p><details class="audit"><summary>Источники и объём проверки</summary><p>Прочитаны §§ 1–16 Markdown. В A0058 сверены README, таблица перестановок и сводка действий; вложенный отчёт совпадает побайтно.</p><p>По input/intertype_permutations.csv из A0058 проверены восемь стрелок и оба элемента стабилизатора 1. Сопряжением внутри 16 перестановок получены три одноэлементных класса инволюций и все четыре пары рисунка 2. Идентификация в GAP не повторялась.</p></details>
+    <footer id="materials"><h2>Материалы</h2>Четыре core-free стабилизатора и четыре маркированных действия 8T9 степени 8
+    <a href="../artifacts/A0057/card.md">Исходная карточка · MD</a><a href="../../agent-researches/2026-10-01_8T9-four-corefree-actions.md">2026-10-01_8T9-four-corefree-actions.md</a><a href="../../agent-researches/2026-10-01_8T9-four-corefree-actions.zip" download>Скачать: Архив · A0058</a></footer>
+    <nav aria-label="Продолжить чтение"><a rel="prev" href="A0056.html">← A0056</a><a href="index.html">Каталог</a><a rel="next" href="A0058.html">A0058 →</a></nav></article>
+    <dialog aria-label="Просмотр рисунка">
+    <div class="tools"><button aria-label="Уменьшить">−</button><button>100%</button>
+    <button aria-label="Увеличить">+</button><button>По ширине</button>
+    <button autofocus>Закрыть</button></div>
+    <div class="canvas" tabindex="0"></div></dialog></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Показано: ${found} из ${rows.length}` : 'Ничего не найдено';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script><script>;(() => {
+  'use strict';
+  const lab = document.getElementById('lab');
+  if (!lab || lab.childElementCount) return;
+  // z^b r^k s^e encoded as 8b + k + 4e.
+  function mul(a,b) {
+    return ((a^b)&12) | ((a + (a&4 ? -b : b)) & 3);
+  }
+  const word = a => ((a&8?'z':'') + ['', 'r', 'r²', 'r³'][a&3] + (a&4?'s':'')) || '1';
+  const reps = [0,9,2,11,8,1,10,3];
+  const ops = [4,5,12,13,1,8];
+  const names = ['Родственные','Активация','Полудуальность','Зеркальные','Передача заказа','Дуальность'];
+  const buttons = (items,key,label) => items.map((a,i)=>`<button type="button" data-${key}="${i}">${label(a,i)}</button>`).join('');
+  lab.innerHTML = `<style>
+  #lab{background:linear-gradient(145deg,#201931,#141020);border:1px solid #45365e;border-radius:14px;padding:clamp(12px,2vw,24px);margin:2rem auto;font:350 18px/1.45 'Segoe UI',sans-serif;color:#f0eef5;display:grid;gap:12px;container-type:inline-size}
+  #lab .line{display:grid;gap:7px;grid-template-columns:repeat(4,1fr)}
+  #lab .pick{grid-template-columns:repeat(6,1fr)}
+  #lab .map{grid-template-columns:repeat(8,1fr)}
+  #lab button{font:inherit;color:inherit;border:1px solid #544369;background:#171222;border-radius:10px;padding:6px 2px;min-height:44px;cursor:pointer}
+  #lab button[aria-pressed=true]{background:#382952;border-color:#c7a7ff}
+  #lab button[aria-pressed=true]::before{content:'✓ ';color:#c7a7ff}
+  #lab button:hover,#lab button:focus-visible{outline:2px solid #82dfec;outline-offset:1px}
+  #lab .fixed,#lab .math{color:#82dfec}
+  #lab .note{color:#c4bed4}
+  #lab .proof{padding-top:10px;border-top:1px solid #544369}
+  #lab .title{font-size:22px;color:#c7a7ff}
+  @container(max-width:760px){#lab .line{grid-template-columns:repeat(2,1fr)}#lab .pick{grid-template-columns:repeat(3,1fr)}#lab .map{grid-template-columns:repeat(4,1fr)}}
+  @container(max-width:440px){#lab .map button[aria-pressed=true]::before{content:none}#lab .map button[aria-pressed=true]{box-shadow:inset 0 -3px #c7a7ff}}
+  </style>
+  <div class="title">Как меняются восемь классов G/H</div>
+  <div>Стабилизатор H = {1, h} базовой точки. Выберите h:</div>
+  <div class="line">${buttons(ops.slice(0,4),'h',(a,i)=>word(a)+'<br>'+names[i])}</div>
+  <div>Умножение слева: gH → (xg)H. Выберите x:</div>
+  <div class="line pick">${buttons(ops,'a',(a,i)=>`<span title="${names[i]}">${word(a)}</span>`)}</div>
+  <div class="status" aria-live="polite"></div>
+  <div class="line map">${buttons(reps,'x',()=> '')}</div>
+  <div class="math" aria-live="polite"></div>
+  <div class="note">Выберите стрелку, чтобы увидеть оба произведения. Номера совпадают с позициями модели А при h = s. В остальных случаях это номера классов.</div>
+  <div class="proof">При H = ⟨s⟩ элемент s фиксирует 1, 3, 5, 7. При H = ⟨rs⟩ он меняет местами четыре пары. Перенумерация сохраняет число неподвижных точек, поэтому при фиксированном имени s эти действия неэквивалентны.</div>
+  <div class="note">G = D₄ × C₂. Для вычисления используем sr = r⁻¹s, r⁴ = s² = z² = 1; z центральный. A0057, §§ 2–4, 7.1; таблица ИТО.</div>`;
+  let h=0,a=0,k=0;
+  const get = s=>lab.querySelector(s);
+  function draw(){
+    const x=ops[a], t=ops[h];
+    const pairs=reps.map(g=>[g,mul(g,t)]);
+    const images=pairs.map(pair=>pair.map(v=>mul(x,v)));
+    const dest=images.map(([v])=>pairs.findIndex(p=>p.includes(v)));
+    lab.querySelectorAll('button').forEach(b=>{
+      const d=b.dataset;
+      b.setAttribute('aria-pressed',String(+d.h===h || +d.a===a || +d.x===k));
+      if(d.x!==undefined){
+        const i=+d.x,j=dest[i];
+        b.dataset.to=j+1;
+        b.classList.toggle('fixed',i===j);
+        b.textContent=`${i+1}${i===j?' ↺':' → '+(j+1)}`;
+        b.setAttribute('aria-label',`Класс ${i+1} переходит в ${j+1}`);
+      }
+    });
+    get('.status').textContent=`${word(x)} · ${names[a]}. Неподвижных классов (↺): ${dest.filter((j,i)=>i===j).length} из 8.`;
+    const pair=p=>`{${p.map(word).join(', ')}}`;
+    get('.math').textContent=`${k+1} → ${dest[k]+1} :  ${word(x)} · ${pair(pairs[k])} = ${pair(images[k])}`;
+  }
+  lab.addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    const d=b.dataset;
+    if(d.h!==undefined)h=+d.h;
+    if(d.a!==undefined)a=+d.a;
+    if(d.x!==undefined)k=+d.x;
+    draw();
+  });
+  draw();
+})();
+</script></body></html>

@@ -1,0 +1,121 @@
+{
+  "artifact_id": "A0237",
+  "artifact_title": "W0010. Как проверять соционические интерпретации фактов",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0010/W0010.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 40597,
+      "sha256": "1dc29b7c95c15a1a948fb4c02efe44c2d2f1af732707c16649c2ffe55db0ad6a"
+    },
+    {
+      "path": "agent-researches/future-research/W0010/W0010.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 44321,
+      "sha256": "ffd8e3d763857f476f288e2c943a831a6a82dca6ba3ad026a50b79dd97610a1c"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0010/W0010.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 9,
+      "uncompressed_bytes": 195335,
+      "members": [
+        {
+          "path": "W0010/README.md",
+          "role": "package_readme",
+          "size_bytes": 1969,
+          "compressed_bytes": 913,
+          "sha256": "bf7644ebb462cd38e99123a0404cfe44e74507d22f22afa0e49197ba3765f568",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0010/W0010.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 40597,
+          "compressed_bytes": 12699,
+          "sha256": "1dc29b7c95c15a1a948fb4c02efe44c2d2f1af732707c16649c2ffe55db0ad6a",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0010/W0010.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0010/enumerate_tables.py",
+          "role": "program_source",
+          "size_bytes": 2070,
+          "compressed_bytes": 910,
+          "sha256": "f74b20441ae5c704deb4735a4335f80d7c910fd34d1b5b8f275167176de4c809",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0010/test_results.py",
+          "role": "program_source",
+          "size_bytes": 2342,
+          "compressed_bytes": 939,
+          "sha256": "267012de8e73e229738f228dbd0a8675df031c8ffcefd797155dcd171b3b6686",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0010/counts.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 142,
+          "compressed_bytes": 101,
+          "sha256": "4052e6bd3512915fa124f928093a312f2e7f085d55b98c138f87b27a7dd0cf89",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0010/input.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 30,
+          "compressed_bytes": 30,
+          "sha256": "4880217a87a2a3420e2dceace8a54edc21049ca303dd18b108191eda6f6c8e0a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0010/reversals.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 401,
+          "compressed_bytes": 185,
+          "sha256": "277134966b89e6cc76ff480169395addbe7d7e978adfba99944ac00f9f7bd5bb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0010/tables.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 147153,
+          "compressed_bytes": 26647,
+          "sha256": "57cfed6ee2308c6417a08644b2a6cbe032e593e45c11602b4688324ae2e662f5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0010/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 631,
+          "compressed_bytes": 405,
+          "sha256": "ced90db3f585dc15a4a895f4717c648911f57f720719b419f55519f683b38df6",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

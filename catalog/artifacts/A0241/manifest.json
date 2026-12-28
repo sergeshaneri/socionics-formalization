@@ -1,0 +1,181 @@
+{
+  "artifact_id": "A0241",
+  "artifact_title": "Четыре признака четвёртого поколения по локальным условиям Модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0018b/Fourth-generation.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 20059,
+      "sha256": "42d689367da56336e70f1e1aff0940267b85035bf451cfe2398be3e1b20ac4bd"
+    },
+    {
+      "path": "agent-researches/future-research/W0018b/Fourth-generation.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 44785,
+      "sha256": "ffd76dac1b2e0d34ef79f0758d0686b0d864ef27b85508653a2722781c83b6b4"
+    },
+    {
+      "path": "agent-researches/future-research/W0018b/Fourth-generation.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 88,
+      "sha256": "6ae3bcaacb1dd277a8fbaa8cc055af9e7c95e9f53ec8091c4881c7da97147c6b"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0018b/Fourth-generation.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 15,
+      "uncompressed_bytes": 378553,
+      "members": [
+        {
+          "path": "input/markdown таблицы.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/spisok-formul-arp.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 8904,
+          "compressed_bytes": 1434,
+          "sha256": "26e005a9fa33e238554581b054cd32c34ce8f718b07aea1c3e98d06f75876efd",
+          "same_bytes_as": [
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/spisok-formul-arp.md",
+            "sources/primary/spisok-formul-arp.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "atoms.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3931,
+          "compressed_bytes": 594,
+          "sha256": "2ee6f42858920c3b768818dae68fb7989ee9fb8e5b4f341394b5cc1a0fa79392",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cycles.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 18169,
+          "compressed_bytes": 2114,
+          "sha256": "8de18ee6760d257a74e266bc7ce64040d5c7d140d4cbf9eae631eebfda38f817",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 296,
+          "compressed_bytes": 105,
+          "sha256": "5b69db89b5d6d216cda76d559a27425a43c0ff9bc28ca6ababca798579aaa84d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "joint_minima.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 117297,
+          "compressed_bytes": 9964,
+          "sha256": "67b1f6d1c10939df513149aa6df628eb63caf4fea1f2221d847552d299424b68",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "minima.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 190717,
+          "compressed_bytes": 16151,
+          "sha256": "30af60c50a29ac5189f279438f1d8046d1d0c1d55d860aec95f0f01877973a78",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "models.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 733,
+          "compressed_bytes": 250,
+          "sha256": "dced3ab16f94efd362ef05e1f53f6705c11a7a9cf864720d1cf5e7b8e331d6e8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 914,
+          "compressed_bytes": 211,
+          "sha256": "adda04811a94d78efeb907f994ab63c5b4fb63323b147fc9915c9b8953dbd2c3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "summary.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 168,
+          "compressed_bytes": 93,
+          "sha256": "b94f4e8a4bd59329e448961ea7b4a486deac1940b02778489efafbc50893e5ad",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "Fourth-generation.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 20059,
+          "compressed_bytes": 6694,
+          "sha256": "42d689367da56336e70f1e1aff0940267b85035bf451cfe2398be3e1b20ac4bd",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0018b/Fourth-generation.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "run.py",
+          "role": "program_source",
+          "size_bytes": 8822,
+          "compressed_bytes": 3455,
+          "sha256": "6a455ceda69d3e2077e71b5d2a3cd440b9ebd60690e2770a67e54f5547bf2b88",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "verify.sh",
+          "role": "package_member",
+          "size_bytes": 245,
+          "compressed_bytes": 195,
+          "sha256": "2fe98ef2d2e2c9d9149e01527ad018f2f798f2a53ed7fc032c609373a5d092a3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1048,
+          "compressed_bytes": 663,
+          "sha256": "8e462c1e5117a53c061e975c0f728a3090492f9c4bdece8f4ec5aed227524e28",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

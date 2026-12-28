@@ -1,0 +1,94 @@
+{
+  "artifact_id": "A0239",
+  "artifact_title": "W0009. Композиционная семантика аспектов и функций Модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0009/W0009.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 7742,
+      "sha256": "beee1e2c97e6460f1a180fb611cf5bf4b58fc8f1f1a39d4ba0ff8f0ce88b414f"
+    },
+    {
+      "path": "agent-researches/future-research/W0009/W0009.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 5135,
+      "sha256": "e8a766efa4cef86e17bf68b0e7de0fe8429be7b6e1e6a98b5254a82bfb9fdd39"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0009/W0009.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 6,
+      "uncompressed_bytes": 10500,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 819,
+          "compressed_bytes": 475,
+          "sha256": "1dbb6efca30c021bb3b7150d1774c25ecb9d21cdfa8fc9c17c1d35fe6997e4c6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0009.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7742,
+          "compressed_bytes": 3037,
+          "sha256": "beee1e2c97e6460f1a180fb611cf5bf4b58fc8f1f1a39d4ba0ff8f0ce88b414f",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0009/W0009.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "example.py",
+          "role": "program_source",
+          "size_bytes": 639,
+          "compressed_bytes": 347,
+          "sha256": "006d745525efbfff1068a00f236920142858d83e098ba6765ca75ac9c4612169",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test_example.py",
+          "role": "program_source",
+          "size_bytes": 858,
+          "compressed_bytes": 368,
+          "sha256": "93ea52178013d938b50f1286fa0508ced0a8d97af718cb912380aa8ff9f14f8a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results.txt",
+          "role": "package_member",
+          "size_bytes": 54,
+          "compressed_bytes": 46,
+          "sha256": "62fecf64ff28d49974e52b20c5b00e571301187b75d3e89581ce9f102e8d94de",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 388,
+          "compressed_bytes": 258,
+          "sha256": "1189589b987257ad0dad88642ef31427d31e1cb54fe71136f3413a52285bfbb5",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

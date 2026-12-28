@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912"/><stop offset="1" stop-color="#191426"/></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)"/>
+<text x="28" y="45" fill="#C7A7FF">Порядок</text>
+<text x="220" y="45" fill="#C7A7FF">Вход</text>
+<text x="412" y="45" fill="#C7A7FF">После первой</text>
+<text x="604" y="45" fill="#C7A7FF">Выход</text>
+<rect x="16" y="62" width="768" height="46" fill="#162531"/>
+<path d="M16 62H784" stroke="#34294E"/>
+<text x="28" y="91" fill="#82DFEC">R₀, затем S</text>
+<text x="220" y="91" fill="#82DFEC">000</text>
+<text x="412" y="91" fill="#82DFEC">010</text>
+<text x="604" y="91" fill="#82DFEC">011</text>
+<path d="M16 108H784" stroke="#34294E"/>
+<text x="28" y="137" fill="#F0EEF5">S, затем R₀</text>
+<text x="220" y="137" fill="#F0EEF5">000</text>
+<text x="412" y="137" fill="#F0EEF5">000</text>
+<text x="604" y="137" fill="#F0EEF5">010</text>
+<rect x="16" y="16" width="768" height="138" fill="none" stroke="#34294E"/>
+</svg>

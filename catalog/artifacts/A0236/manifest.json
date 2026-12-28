@@ -1,0 +1,147 @@
+{
+  "artifact_id": "A0236",
+  "artifact_title": "W0029. Признаки Рейнина в представлениях авторских текстов",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0029/W0029.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 37994,
+      "sha256": "9881a7eb7bc9a84b824b52e7db0837855c299717c1e0e6e2dd1fbaa7852d6f01"
+    },
+    {
+      "path": "agent-researches/future-research/W0029/W0029.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 151,
+      "sha256": "0006fbbdc35a7b64908d7f3771330927f9bacbf9152dc7047fa47e0d3907e66f"
+    },
+    {
+      "path": "agent-researches/future-research/W0029/W0029.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 648908,
+      "sha256": "e95441217ced1a2130fac2c401b0d000ac1522941321794e2fb352bfdbad036f"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0029/W0029.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 13,
+      "uncompressed_bytes": 3147694,
+      "members": [
+        {
+          "path": "W0029/README.md",
+          "role": "package_readme",
+          "size_bytes": 2154,
+          "compressed_bytes": 1050,
+          "sha256": "94d75a2790e5966c40a462bb0af248c95fce01faad12913a1096de3cce4de73e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 808,
+          "compressed_bytes": 491,
+          "sha256": "bef8f25e51a792bd84300ad33a39fa7bf803b0641b7ff9be262268d1dcf015d4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/W0029.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 37994,
+          "compressed_bytes": 12446,
+          "sha256": "9881a7eb7bc9a84b824b52e7db0837855c299717c1e0e6e2dd1fbaa7852d6f01",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0029/W0029.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/axes.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 724,
+          "compressed_bytes": 341,
+          "sha256": "eacd55eb34a38b37236bab07cf45c55ffcd21e5feb49c0a7a6804e9d842e5fc4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/enumerate_types.py",
+          "role": "program_source",
+          "size_bytes": 1906,
+          "compressed_bytes": 718,
+          "sha256": "fa049c47c7a77c24fac63ab8976a8c260a258d24d833e66786f23d2a031c0ca6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/results/counts.csv",
+          "role": "saved_result",
+          "size_bytes": 354,
+          "compressed_bytes": 170,
+          "sha256": "a0e3eec9acf48241b07054a18c6708edc85bc2894760b9aed1a21f6dfce2e418",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/results/folds.csv",
+          "role": "saved_result",
+          "size_bytes": 1936,
+          "compressed_bytes": 330,
+          "sha256": "7912d071d3cbd4ab3b318e8812f37392e4b3ca49a415cd5c68265fb994a08086",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/results/labels.csv",
+          "role": "saved_result",
+          "size_bytes": 882,
+          "compressed_bytes": 243,
+          "sha256": "42556b4b152248926fceb21c6f7670eb349cc8b477fb9649a223f96b53960da7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/results/splits.csv",
+          "role": "saved_result",
+          "size_bytes": 3097998,
+          "compressed_bytes": 630406,
+          "sha256": "3fbc09cd56d8016478456d6ff3342662019aca88b9908f00677bac65899aa6c5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/sources.txt",
+          "role": "package_member",
+          "size_bytes": 634,
+          "compressed_bytes": 359,
+          "sha256": "a9370a80da0de0971a7ac1bbf8397ec681f8fb48b93d02bd53a6faa69626c8b1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0029/test_types.py",
+          "role": "program_source",
+          "size_bytes": 2304,
+          "compressed_bytes": 876,
+          "sha256": "17ff097c22c69b0b925297100f4b9a73c10a66d74646bfca695e40a63289c680",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

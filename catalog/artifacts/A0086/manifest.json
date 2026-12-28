@@ -2512,8 +2512,7 @@
           "sha256": "5ab9ffda5bb417b42eab4e41128ae918ae5400041c7a66751131e0181b975ebf",
           "same_bytes_as": [
             "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/05-oktohotomii.md",
-            "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md",
-            "sources/primary/oktohotomii.md"
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/oktohotomii.md"
           ],
           "safe_path": true
         },
@@ -2622,9 +2621,7 @@
           "size_bytes": 180199,
           "compressed_bytes": 42344,
           "sha256": "64ac625e8d4d4003a022a21e0d78b1f2feb70d2352fcff71c6d0f44a8f628517",
-          "same_bytes_as": [
-            "sources/primary/4-svezhak.md"
-          ],
+          "same_bytes_as": [],
           "safe_path": true
         },
         {

@@ -1,0 +1,176 @@
+{
+  "artifact_id": "A0234",
+  "artifact_title": "W0021. Что обозначают знаки функций Модели А и когда совпадают их расстановки",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0021/W0021.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 32192,
+      "sha256": "a2872554db9b0ea0533c29f9a633fa316f2a30492df7e00995500abea28d76dc"
+    },
+    {
+      "path": "agent-researches/future-research/W0021/W0021.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 151,
+      "sha256": "39a1ef31d5585da45668acf7e18557e69e855d805e3ac81733a53f6e3ebd0177"
+    },
+    {
+      "path": "agent-researches/future-research/W0021/W0021.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 21151,
+      "sha256": "e088d35a8d4eee807e83d5960655e5393736e131554ec6fe7eb37ee256d1fe80"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0021/W0021.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 14,
+      "uncompressed_bytes": 59167,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 1934,
+          "compressed_bytes": 970,
+          "sha256": "3c221b06e4992a913158b0363d69625bcaf5db90cdf050d78a939320d01a5c8d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0021.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 32192,
+          "compressed_bytes": 10493,
+          "sha256": "a2872554db9b0ea0533c29f9a633fa316f2a30492df7e00995500abea28d76dc",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0021/W0021.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "cells.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3102,
+          "compressed_bytes": 700,
+          "sha256": "7716806d1e8e7854d5bd43c0872f3a0903c2f9e5f43e8dbe2f4d9e4e18d5ebc5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "classification.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 520,
+          "compressed_bytes": 153,
+          "sha256": "80b56d92c3b10e9ee2542a0bbd5f05dc7fd6a3bb56f73bb5f63477a25bbfbcc3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cycles.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2966,
+          "compressed_bytes": 474,
+          "sha256": "c23527c4137c76a4c1efe453abd7ad194ee8b5d868b3d42b8519770c43ec6fd4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "extensions.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3624,
+          "compressed_bytes": 579,
+          "sha256": "168d4f552914582a03d0e563f49156dfafac3e1caee6b98d3245dd11359b41b5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "features.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 236,
+          "compressed_bytes": 101,
+          "sha256": "293e5a7b38d1b3b5abf3af5b68f61f35ec2d24f5a461ad1ac92209015173b274",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "operators.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1073,
+          "compressed_bytes": 541,
+          "sha256": "f59a134cd20f0dbb2868e5abe26361b7633aa1e7a0654190a9bff69c338f8192",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/tables/operator_dictionary.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 275,
+          "compressed_bytes": 118,
+          "sha256": "5ab70b1f7ff3b09bf5ca87a3b4e0322168e778db40a6af2efd6f2e29fc282182",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "relations.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3469,
+          "compressed_bytes": 709,
+          "sha256": "23015fad5d6631778b023b2a05675d2f73e1b55c46ae4bfcff66dac9afe7781f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "inputs.py",
+          "role": "program_source",
+          "size_bytes": 1857,
+          "compressed_bytes": 564,
+          "sha256": "562147c63aaeb7aff9378f834963e2c30d75cd01d9ea9bf6ca7017056085e62b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "run.py",
+          "role": "program_source",
+          "size_bytes": 5067,
+          "compressed_bytes": 2244,
+          "sha256": "5b1eb4d7a4faead7bdbc07db4b7f1ebb5c3c95aec942d1479be256b5196f3b9d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1844,
+          "compressed_bytes": 786,
+          "sha256": "c168a08d45b270bbfd2e560a491b47b0c8907493ce2a94798af5ed5a93b885c4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1008,
+          "compressed_bytes": 611,
+          "sha256": "05f520eb466ea476d4318c811930e353e7c1a3376d412be940457803d30978b5",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

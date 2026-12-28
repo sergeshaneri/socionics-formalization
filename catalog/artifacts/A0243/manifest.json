@@ -1,0 +1,197 @@
+{
+  "artifact_id": "A0243",
+  "artifact_title": "Что именно различают классификации 35 подгрупп ИТО",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0020b/W0020-refinement.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 21316,
+      "sha256": "8b3f1894c6090d27541b4a1a2eb0da306567ccf292d6f167a0228d612a08b8f5"
+    },
+    {
+      "path": "agent-researches/future-research/W0020b/W0020-refinement.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 25984,
+      "sha256": "0bcdac4800a545c7d4fdd1119aa86213c47187b7f9cead4cb69b983ac47473e6"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0020b/W0020-refinement.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 17,
+      "uncompressed_bytes": 94478,
+      "members": [
+        {
+          "path": "study/README.md",
+          "role": "package_readme",
+          "size_bytes": 3350,
+          "compressed_bytes": 1638,
+          "sha256": "87f015d72bb9c4c3f4f59c87a975648c59e4be655e68915f8b0a8fbebf18fb54",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1362,
+          "compressed_bytes": 791,
+          "sha256": "e94594ab4b0d81773962235d0dfbd357f8dfe01567584de1a89e2329d8ae863b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/W0020-refinement.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 21316,
+          "compressed_bytes": 7338,
+          "sha256": "8b3f1894c6090d27541b4a1a2eb0da306567ccf292d6f167a0228d612a08b8f5",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0020b/W0020-refinement.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "study/input/catalog.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 4264,
+          "compressed_bytes": 1162,
+          "sha256": "e6ebbaa030f2e5f4155716ac9eabedadec915d80a42cb209fd80579ba775cc8d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/input/tables.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/automorphisms.csv",
+          "role": "saved_result",
+          "size_bytes": 5905,
+          "compressed_bytes": 972,
+          "sha256": "5c7404b3333957d26a539f73bded0a80358b7ff21c2a8de6bc1de46accce8bba",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/blocks.csv",
+          "role": "saved_result",
+          "size_bytes": 5015,
+          "compressed_bytes": 999,
+          "sha256": "9c62683fd5b6c164b253df7b26938d9e2becfa2150dab6dd023428d86e793f9d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/classes.csv",
+          "role": "saved_result",
+          "size_bytes": 3541,
+          "compressed_bytes": 1051,
+          "sha256": "cfd69adf1bfb68732217822a431c4857c7640db2f18a1c96c4cb3f8f7e0670ea",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/collisions.csv",
+          "role": "saved_result",
+          "size_bytes": 156,
+          "compressed_bytes": 85,
+          "sha256": "5da014971fb1a5f0558e1b85805db78219c775025036ff0963d5e3c7df1fae04",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/minima.csv",
+          "role": "saved_result",
+          "size_bytes": 15743,
+          "compressed_bytes": 1247,
+          "sha256": "8517cabde2e3eeb93aa32003be407ded8f8c8f354dd98764594410971cfeead8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/minimal_block_labels.csv",
+          "role": "saved_result",
+          "size_bytes": 13448,
+          "compressed_bytes": 1805,
+          "sha256": "4e024d64686f8c257bc4e3297f0963c2834219eed14cee1b9e94c53509e3173b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/points.csv",
+          "role": "saved_result",
+          "size_bytes": 1169,
+          "compressed_bytes": 467,
+          "sha256": "5693bf771e13825bd229c895bd999b8fa95623082cc1733e59579112fbee3635",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/refinements.csv",
+          "role": "saved_result",
+          "size_bytes": 485,
+          "compressed_bytes": 210,
+          "sha256": "511db0fa750a7def49bed94ca1bb2346e12d2babe59f1c0ea093cea64ca5ca6d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/variants.csv",
+          "role": "saved_result",
+          "size_bytes": 447,
+          "compressed_bytes": 155,
+          "sha256": "4a46ab20bfc0e8208b4eb3fbb5a58d5a5cad3fc0bcd64f137ecf5721cc80ab15",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/results/witnesses.csv",
+          "role": "saved_result",
+          "size_bytes": 722,
+          "compressed_bytes": 295,
+          "sha256": "549e4633763327fcb0780941c47059146a86e6fba1b01ab42b81bdffefc68ae4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/run.py",
+          "role": "program_source",
+          "size_bytes": 8654,
+          "compressed_bytes": 3462,
+          "sha256": "34ef7bda6005cef2a2651deefc76c5385963449805771dfb44ceeca66dd1612d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "study/verify.py",
+          "role": "program_source",
+          "size_bytes": 1651,
+          "compressed_bytes": 875,
+          "sha256": "5214ac2a3b8587ce1e2321f1918785b9b2117ed748893372e0e0b73af9714612",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

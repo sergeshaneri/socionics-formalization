@@ -1,0 +1,16 @@
+ILE +I -P +F -E +L -S +R -T
+SEI -S +R -T +L -E +I -P +F
+ESE +E -F +P -I +S -L +T -R
+LII -L +T -R +S -I +E -F +P
+EIE -E +I -P +F -T +L -S +R
+LSI +L -S +R -T +F -E +I -P
+SLE -F +P -I +E -L +T -R +S
+IEI +T -R +S -L +E -F +P -I
+SEE +F -E +I -P +R -T +L -S
+ILI -T +L -S +R -P +F -E +I
+LIE +P -I +E -F +T -R +S -L
+ESI -R +S -L +T -F +P -I +E
+LSE -P +F -E +I -S +R -T +L
+EII +R -T +L -S +I -P +F -E
+IEE -I +E -F +P -R +S -L +T
+SLI +S -L +T -R +P -I +E -F

@@ -1,0 +1,166 @@
+{
+  "artifact_id": "A0230",
+  "artifact_title": "W0023. Определимость переходов и полюсов в трёхсортной таблице Модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0023/W0023.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 19693,
+      "sha256": "d55af0763a8078105a5d32fdc66cf3b36281a286c854c02f8a84e70a3e550f65"
+    },
+    {
+      "path": "agent-researches/future-research/W0023/W0023.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 209978,
+      "sha256": "444f6ce108940f3a78d43fddef464424ab764d3ffc691ab2ef8874927e061473"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0023/W0023.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 14,
+      "uncompressed_bytes": 3698672,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2380,
+          "compressed_bytes": 1137,
+          "sha256": "fdfdabee9715c910ffb844e00eeff410b1408d58734d8f587f58a9b3cae2b5a4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "W0023.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 19693,
+          "compressed_bytes": 6634,
+          "sha256": "d55af0763a8078105a5d32fdc66cf3b36281a286c854c02f8a84e70a3e550f65",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0023/W0023.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "run.py",
+          "role": "program_source",
+          "size_bytes": 4045,
+          "compressed_bytes": 1660,
+          "sha256": "fda79967c8cf6413cf7d06664222f09e373d8d66b4b76c19b12e598d1638c5cd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1615,
+          "compressed_bytes": 821,
+          "sha256": "0e6696522ee7e8baba7a1c3ca0c0c18701123c7279da744c0e407b4cce923584",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "automorphisms.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 79874,
+          "compressed_bytes": 10958,
+          "sha256": "42a4787dc7e170989d2fb4d0ea9ec344bf936d929c95fa8bb7ed1f8656677a37",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "cases.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 7204,
+          "compressed_bytes": 776,
+          "sha256": "e548fb1a7e493e625e9c989e409145aeeb5ad660c74110c4b4908f6204b65bbe",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3601,
+          "compressed_bytes": 874,
+          "sha256": "6f835521298983bd75ba1c5466f405ec5a95fadfdd739405fa73049db0661149",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "marked.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1575809,
+          "compressed_bytes": 77456,
+          "sha256": "b6e7c8ce0802f061cbb660a3e526e2bfeae9d51c232f4a8d9725481ba1c9df6d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "mixed.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1967162,
+          "compressed_bytes": 104646,
+          "sha256": "f6a3ae157091e7c5aa86d373f604db0eca1d91806a22065e618850b6c87d6cc6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "splits.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 15815,
+          "compressed_bytes": 1382,
+          "sha256": "c4e61a5d1e18bd6becbeb25f2e2ef7245448d1716f5151b3da70896f3950a0dc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "stabilizers.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 19346,
+          "compressed_bytes": 1236,
+          "sha256": "7e53c9ef037d104330ac705fd0f11fc9f70f4b3fa4a58c0bd67f08a849999081",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "summary.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 667,
+          "compressed_bytes": 201,
+          "sha256": "22d5a370fb5189610ef634dc676abb416229631f4644dc92f5bf7f3c292130ed",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "witnesses.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 449,
+          "compressed_bytes": 193,
+          "sha256": "3952df4e36ffa108efa531fedabfdb62d90821509a8965cb38d07ca69ed517c6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1012,
+          "compressed_bytes": 616,
+          "sha256": "04394c04c522206327a78aa76bb65a10f66d115bcc82c4f0f64ee7a1e743ce3f",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

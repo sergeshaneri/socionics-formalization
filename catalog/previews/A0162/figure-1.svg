@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="392" viewBox="0 0 800 392" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912"/><stop offset="1" stop-color="#191426"/></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)"/>
+<text x="28" y="45" fill="#C7A7FF">Вопрос</text>
+<text x="284" y="45" fill="#C7A7FF">Что проверять</text>
+<text x="540" y="45" fill="#C7A7FF">Что известно</text>
+<rect x="16" y="62" width="768" height="98" fill="#162531"/>
+<path d="M16 62H784" stroke="#34294E"/>
+<text x="28" y="117" fill="#82DFEC">Каков балл?</text>
+<text x="284" y="117" fill="#82DFEC">Согласие с PCL</text>
+<text x="540" y="91" fill="#82DFEC">Преимущество</text>
+<text x="540" y="117" fill="#82DFEC">ансамбля</text>
+<text x="540" y="143" fill="#82DFEC">по аннотации</text>
+<path d="M16 160H784" stroke="#34294E"/>
+<text x="28" y="202" fill="#F0EEF5">Что даёт сигнал?</text>
+<text x="284" y="189" fill="#F0EEF5">Лексику симптомов,</text>
+<text x="284" y="215" fill="#F0EEF5">длину и вопросы</text>
+<text x="540" y="189" fill="#F0EEF5">Нужен отдельный</text>
+<text x="540" y="215" fill="#F0EEF5">контроль</text>
+<path d="M16 232H784" stroke="#34294E"/>
+<text x="28" y="274" fill="#F0EEF5">Есть ли перенос?</text>
+<text x="284" y="261" fill="#F0EEF5">Другую площадку,</text>
+<text x="284" y="287" fill="#F0EEF5">язык и популяцию</text>
+<text x="540" y="261" fill="#F0EEF5">В обзоре</text>
+<text x="540" y="287" fill="#F0EEF5">не подтверждён</text>
+<path d="M16 304H784" stroke="#34294E"/>
+<text x="28" y="333" fill="#F0EEF5">Помогает ли</text>
+<text x="28" y="359" fill="#F0EEF5">применение?</text>
+<text x="284" y="333" fill="#F0EEF5">Исходы при разных</text>
+<text x="284" y="359" fill="#F0EEF5">способах помощи</text>
+<text x="540" y="333" fill="#F0EEF5">Прогноза расходов</text>
+<text x="540" y="359" fill="#F0EEF5">недостаточно</text>
+<rect x="16" y="16" width="768" height="360" fill="none" stroke="#34294E"/>
+</svg>

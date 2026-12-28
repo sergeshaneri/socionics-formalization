@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="243" viewBox="0 0 800 243"><defs><linearGradient id="bg" x2="100%" y2="90%"><stop stop-color="#191426"/><stop offset="1" stop-color="#0B0912"/></linearGradient></defs><rect width="800" height="243" fill="url(#bg)"/><g font-family="Segoe UI, sans-serif" font-size="19"><text x="28" y="32" fill="#C7A7FF" text-anchor="start">Viol и соавторы · известная смена параметра</text>
+<rect x="30" y="45" width="220" height="60" rx="10" fill="#191426" stroke="#34294E"/><text x="140" y="67" fill="#F0EEF5" text-anchor="middle">60 запусков</text>
+<text x="140" y="96" fill="#F0EEF5" text-anchor="middle">300 рядов</text>
+<rect x="290" y="45" width="220" height="60" rx="10" fill="#191426" stroke="#34294E"/><text x="400" y="67" fill="#F0EEF5" text-anchor="middle">PTDA и анализ</text>
+<text x="400" y="96" fill="#F0EEF5" text-anchor="middle">точек изменения</text>
+<path d="M254 75h31l-7 -6m7 6l-7 6" fill="none" stroke="#82DFEC" stroke-width="2"/><rect x="550" y="45" width="220" height="60" rx="10" fill="#191426" stroke="#34294E"/><text x="660" y="67" fill="#F0EEF5" text-anchor="middle">PTDA: каждый вид</text>
+<text x="660" y="96" fill="#F0EEF5" text-anchor="middle">ошибок &lt; 5%</text>
+<path d="M514 75h31l-7 -6m7 6l-7 6" fill="none" stroke="#82DFEC" stroke-width="2"/><text x="28" y="149" fill="#C7A7FF" text-anchor="start">Seizer и соавторы · вечерние самоотчёты</text>
+<rect x="30" y="162" width="220" height="60" rx="10" fill="#191426" stroke="#34294E"/><text x="140" y="184" fill="#F0EEF5" text-anchor="middle">283 пациента</text>
+<text x="140" y="213" fill="#F0EEF5" text-anchor="middle">4 группы</text>
+<rect x="290" y="162" width="220" height="60" rx="10" fill="#191426" stroke="#34294E"/><text x="400" y="184" fill="#F0EEF5" text-anchor="middle">8 характеристик</text>
+<text x="400" y="213" fill="#F0EEF5" text-anchor="middle">рядов</text>
+<path d="M254 192h31l-7 -6m7 6l-7 6" fill="none" stroke="#82DFEC" stroke-width="2"/><rect x="550" y="162" width="220" height="60" rx="10" fill="#191426" stroke="#34294E"/><text x="660" y="184" fill="#F0EEF5" text-anchor="middle">Значимых различий</text>
+<text x="660" y="213" fill="#F0EEF5" text-anchor="middle">не найдено</text>
+<path d="M514 192h31l-7 -6m7 6l-7 6" fill="none" stroke="#82DFEC" stroke-width="2"/></g></svg>

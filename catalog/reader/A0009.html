@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Какой бит теряется при переходе к факторгруппе · Obsidian Violet</title><style>* { box-sizing:border-box }
+:root { color-scheme:dark; --rule:#34294e; --accent:#c7a7ff; --soft:#c4bed4; background:#0b0912; color:#f0eef5 }
+body { margin:0 auto 5rem; width:min(92%, 60rem); font:1rem/1.55 "Segoe UI", sans-serif; overflow-wrap:anywhere }
+a, button { color:var(--accent); text-underline-offset:.24em }
+a:hover, button:hover { color:#82dfec }
+:focus-visible { outline:2px solid #82dfec; outline-offset:2px }
+header, nav, #filters:not([hidden]) { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+header { padding:.75rem 0; border-bottom:1px solid var(--rule) }
+header a, nav a { padding:.65rem 0; text-decoration:none }
+header a:first-child { font:1.25rem Georgia, serif }
+h1,h2 { font:normal clamp(1.85rem, 4vw, 2.75rem)/1.18 Georgia, serif; text-wrap:balance; margin:.8em 0 .55em }
+#filters select,input[type=search],button { font:inherit; border:1px solid #594975; border-radius:8px; background:#191426; padding:.5rem .75rem; min-height:44px; min-width:44px }
+input[type=search] { flex:1; min-width:12rem }
+#filters select { width:min(100%,20rem); text-overflow:ellipsis }
+#filters label { display:flex; align-items:center; min-height:44px; gap:.5rem; cursor:pointer }
+#labs-only { accent-color:var(--accent); width:1.1rem; height:1.1rem; margin:0 }
+.lab-note { display:block; color:#82dfec }
+.jumps { font-size:1rem; margin-bottom:.75rem; color:var(--soft) }
+.audit { margin-top:1.5rem; font-size:1rem; color:var(--soft) }
+.audit summary { color:var(--accent); cursor:pointer; padding:.5rem 0 }
+.audit p { margin:.75rem 0 }
+#lab,#materials { scroll-margin-block:1rem }
+.lab-jump { display:none }
+body:has(#lab:not(:empty)) .lab-jump { display:inline }
+input::placeholder { color:var(--soft) }
+button { cursor:pointer }
+ul { padding:0; list-style:none }
+li { border-top:1px solid var(--rule) }
+li a { display:grid; grid-template-columns:5rem 1fr auto; gap:1rem; padding:1.25rem 0; text-decoration:none; color:inherit; font-size:1.18rem }
+li a:hover { background:#13101e }
+small,[role=status] { display:block; color:var(--soft); font: .94rem/1.55 "Segoe UI",sans-serif }
+small:not(:empty) { margin-top:.25rem }
+.number { color:var(--accent); font: 1rem/1.8 Consolas,monospace }
+article { max-width:820px; margin:auto; font-size:1.125rem; line-height:1.7 }
+nav,footer a,.tools { font:1rem/1.5 "Segoe UI",sans-serif }
+nav { margin:.25rem 0 .75rem }
+article h1 { margin:.15em 0 .5em }
+h2 { font-size:1.6rem; margin:1.4em 0 .4em }
+article p { margin:0; max-width:70ch }
+figure,footer { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1.25rem 0 }
+figure h2 { margin:0 0 .75rem; font:normal 1.25rem/1.4 "Segoe UI",sans-serif }
+figure .number { margin-right:.6rem }
+.expand { display:block; cursor:zoom-in; font-size:1rem; text-align:right; line-height:44px }
+.expand img { display:block; width:100%; height:auto }
+figcaption { font-size:1.06rem; color:var(--soft) }
+footer h2 { margin-top:0 }
+footer a { display:block; padding:.65rem 0 }
+dialog:not([open]) { display:none }
+dialog[open] { display:flex; flex-direction:column; width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:0; background:#0b0912 }
+body:has(dialog[open]) { overflow:hidden }
+.tools { display:flex; gap:4px; padding:8px; flex-wrap:wrap; justify-content:center; overflow:auto; max-height:45% }
+.tools button { padding:4px 7px }
+.canvas { overflow:auto; flex:1; overscroll-behavior:contain }
+.canvas img { display:block; margin:auto; max-width:none }
+@media(max-width:40rem) {
+  li a { grid-template-columns:1fr auto; gap:.25rem }
+  li a span:nth-child(2) { grid-area:2/1/3/-1 }
+  #filters:not([hidden]) { gap:.5rem }
+  #filters select,input[type=search] { width:100%; flex-basis:100% }
+}
+</style></head>
+<body><header><a href="index.html">Формальная соционика</a>
+<a href="../previews/REGISTER.md">Реестр · MD</a></header>
+<main><article>
+    <nav aria-label="Исследования"><a rel="prev" href="A0008.html">← A0008</a><a href="index.html">Каталог</a><a rel="next" href="A0010.html">A0010 →</a></nav>
+    <div class="jumps"><span class="number">A0009</span> · <a href="#materials">Материалы</a><span class="lab-jump"> · <a href="#lab">Интерактив</a></span></div>
+    <h1>Какой бит теряется при переходе к факторгруппе</h1><p>В нормированных кодах (e,n,l,q) работа от 8 сентября выделяет w = 0110. Единицы означают интроверсию, сенсорику, этику и рациональность. Побитовое сложение по модулю два с w меняет сразу два бита, но сохраняет d = n + l и рациональность q. После отождествления x и x + w остаются восемь троек (e,d,q).</p>
+    <figure>
+    <h2><span class="number">Рис. 1</span> Значения β на восьми классах</h2>
+    <a class="expand" href="../previews/A0009/figure-1.svg"><img src="../previews/A0009/figure-1.svg" alt="Из 64 клеток 16 содержат единицу; в паре 001 и 010 значение зависит от порядка.">
+    <span>Открыть в полном размере</span></a>
+    <figcaption>Строка — левый множитель, столбец — правый; порядок битов e,d,q. Циан означает, что произведение представителей отличается от представителя суммы на w, серый — совпадение. Для строки 001 и столбца 010 получаем 1, при транспонировании — 0. Смена представителей добавила бы симметричную функцию и не устранила бы разницу.<small>Источник: 2026-09-08_model-a_2-cocycle.md, §§5–6, строки 56–105.</small></figcaption>
+    </figure><section id="lab"></section><figure>
+    <h2><span class="number">Рис. 2</span> Куда действует P для метки ЭИЭ</h2>
+    <a class="expand" href="../previews/A0009/figure-2.svg"><img src="../previews/A0009/figure-2.svg" alt="Из ЭИЭ в ИЛЭ ЧЭ перемещается с первой функции на шестую, ЧИ — с восьмой на первую.">
+    <span>Открыть в полном размере</span></a>
+    <figcaption>Циан отмечает ЧЭ, лаванда — остальные семь аспектов. Произведение P для ЛИЭ после P для СЛЭ имеет код 0001 + 0100 + 0110 = 0011. Полученный оператор ЭИЭ направлен к ИЛЭ: это передача заказа, обратная приёму.<small>Источник: 2026-09-08_model-a_2-cocycle.md, §§4–5 и 10, строки 33–65, 182–204; markdown таблицы.md, строки 6–24, 72–89.</small></figcaption>
+    </figure><h2>Метод</h2><p>Здесь Mₓ читает аспект по позиции, поэтому Pₓ = M₀⁻¹ ∘ Mₓ ведёт из x в ИЛЭ. В произведении Pₓ ∘ Pᵧ первым действует Pᵧ. Выбирая в каждом классе представителя с n = 0, получаем для потерянного бита n добавку β(x,y) = q(x)d(y). Билинейность даёт тождество коцикла: при любой расстановке скобок поправка равна сумме вкладов трёх упорядоченных пар.</p><h2>Результат</h2><p>Несимметричность β доказывает нетривиальность центрального расширения. Его ядро состоит из 0 и w, а весь центр содержит четыре элемента. Две инволюции с произведением порядка четыре дают диэдральную группу порядка восемь, независимая центральная инволюция дополняет её до D₈ × C₂.</p><h2>Границы вывода</h2><p>База расширения — фактор по направлению w. Если добавить независимый бит ко всем четырём исходным, получилось бы 32 элемента. Для отношения Rₓᵧ используется Pₓ⁻¹ ∘ Pᵧ, то есть перенос из y в x. Здесь к Δ = x + y добавляется q(x)d(Δ)w, а не q(x)d(y)w. Например, для x = y = ЭИЭ произведение даёт w, переход к себе — 0.</p><details class="audit"><summary>Источники и объём проверки</summary><p>Прочитан весь Markdown, включая §§1–11 и код приложения без запуска. Таблица §10 сверена с первичными моделями и PDF A0107. Лист Andrew отдельно не проверялся.</p><p>Пересчитаны 256 пар и 4096 троек кодов. Для матрицы проверены 512 троек фактора; для схемы — восемь образов и обратное направление по строкам ИТО.</p></details>
+    <footer id="materials"><h2>Материалы</h2>Поправка к разности кодов: 2-коцикл и группа моделей А
+    <a href="../artifacts/A0009/card.md">Исходная карточка · MD</a><a href="../../agent-researches/2026-09-08_model-a_2-cocycle.md">2026-09-08_model-a_2-cocycle.md</a></footer>
+    <nav aria-label="Продолжить чтение"><a rel="prev" href="A0008.html">← A0008</a><a href="index.html">Каталог</a><a rel="next" href="A0010.html">A0010 →</a></nav></article>
+    <dialog aria-label="Просмотр рисунка">
+    <div class="tools"><button aria-label="Уменьшить">−</button><button>100%</button>
+    <button aria-label="Увеличить">+</button><button>По ширине</button>
+    <button autofocus>Закрыть</button></div>
+    <div class="canvas" tabindex="0"></div></dialog></main><script>const filters = document.querySelector('#filters');
+if (filters) {
+  const input = filters.querySelector('input[type=search]');
+  const topic = filters.querySelector('#topic');
+  const labs = filters.querySelector('#labs-only');
+  const normalize = s => s.toLowerCase().replaceAll('ё', 'е');
+  const rows = Array.from(document.querySelectorAll('[data-id]'),
+    row => [row, normalize(row.textContent)]);
+  function search() {
+    const terms = normalize(input.value.trim()).split(/\s+/);
+    let found = 0;
+    for (const [row, text] of rows) {
+      row.hidden = (labs.checked && row.dataset.lab !== '1') ||
+        (topic.value !== '' && !row.dataset.topics.split(' ').includes(topic.value)) ||
+        !terms.every(term => text.includes(term));
+      if (!row.hidden) found++;
+    }
+    document.querySelector('[role=status]').textContent = found ?
+      `Показано: ${found} из ${rows.length}` : 'Ничего не найдено';
+  }
+  filters.hidden = false;
+  filters.querySelector('button').onclick = () => {
+    input.value = '';
+    labs.checked = false;
+    topic.value = '';
+    search();
+    input.focus();
+  };
+  input.oninput = search;
+  topic.onchange = labs.onchange = search;
+  window.addEventListener('pageshow', search);
+}
+
+const viewer = document.querySelector('dialog');
+if (viewer?.showModal) {
+  const canvas = viewer.querySelector('.canvas');
+  const [less, actual, more, fit, close] = viewer.querySelectorAll('button');
+  let image;
+  function resize(width) {
+    const x = (canvas.scrollLeft + canvas.clientWidth / 2) / canvas.scrollWidth;
+    const y = (canvas.scrollTop + canvas.clientHeight / 2) / canvas.scrollHeight;
+    image.style.width = width;
+    canvas.scrollLeft = x * canvas.scrollWidth - canvas.clientWidth / 2;
+    canvas.scrollTop = y * canvas.scrollHeight - canvas.clientHeight / 2;
+  }
+  less.onclick = () => resize(Math.max(160, image.width / 1.4) + 'px');
+  more.onclick = () => resize(Math.min(4800, image.width * 1.4) + 'px');
+  actual.onclick = () => resize('auto');
+  fit.onclick = () => resize('100%');
+  close.onclick = () => viewer.close();
+  for (const link of document.querySelectorAll('.expand')) {
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      image = link.querySelector('img').cloneNode();
+      canvas.replaceChildren(image);
+      viewer.showModal();
+      canvas.scrollTo(0, 0);
+      event.preventDefault();
+    };
+  }
+}
+
+</script><script>(() => {
+  const lab = document.getElementById('lab');
+  if (!lab) return;
+  // A0009 §10: P sends a position in this model to its position in ИЛЭ.
+  const types = [
+    ['ИЛЭ', 0b0000, '12345678'],
+    ['СЭИ', 0b1110, '56781234'],
+    ['ЭСЭ', 0b0111, '65872143'],
+    ['ЛИИ', 0b1001, '21436587'],
+    ['ЭИЭ', 0b0011, '67852341'],
+    ['ЛСИ', 0b1101, '23416785'],
+    ['СЛЭ', 0b0100, '32147658'],
+    ['ИЭИ', 0b1010, '76583214'],
+    ['ЛИЭ', 0b0001, '87654321'],
+    ['ЭСИ', 0b1111, '43218765'],
+    ['СЭЭ', 0b0110, '34127856'],
+    ['ИЛИ', 0b1000, '78563412'],
+    ['ИЭЭ', 0b0010, '14325876'],
+    ['СЛИ', 0b1100, '58761432'],
+    ['ЛСЭ', 0b0101, '85674123'],
+    ['ЭИИ', 0b1011, '41238567']
+  ];
+  const bits = a => a.toString(2).padStart(4, '0');
+  const d = a => ((a >> 2) ^ (a >> 1)) & 1;
+  const options = types.map(([name,a]) => `<option value="${a}">${name} · ${bits(a)}</option>`).join('');
+  lab.innerHTML = `<style>
+  #lab{padding:clamp(12px,2vw,22px);background:linear-gradient(135deg,#211a32,#14101f);border:1px solid #34294e;border-radius:14px;font:400 18px/1.45 "Segoe UI",sans-serif;color:#f0eef5}
+  #lab h2{margin:0 0 12px;font:400 22px/1.3 "Segoe UI",sans-serif}
+  #lab .pick,#lab .work{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+  #lab label{flex:1 1 138px;color:#c4bed4}
+  #lab select{display:block;width:100%;font:inherit;background:#100d1b;color:#f0eef5;border:1px solid #594975;border-radius:7px;min-height:44px;padding:4px}
+  #lab button{flex:1 1 160px;color:#c7a7ff}
+  #lab button:hover{background:#34294e}
+  #lab .work{align-items:center;margin:16px 0;gap:18px}
+  #lab .work>div{flex:1 1 280px;min-width:0}
+  #lab .row{display:grid;grid-template-columns:5.2em repeat(4,1fr);gap:3px;margin:3px 0;align-items:center}
+  #lab .map{grid-template-columns:3em repeat(8,1fr)}
+  #lab .row span{text-align:center;background:#100d1b;border-radius:5px;padding:3px 0;font-variant-numeric:tabular-nums}
+  #lab .row .flip{background:#23404e;color:#82dfec}
+  #lab .head span{background:none;color:#c4bed4}
+  #lab .result{color:#82dfec}
+  #lab .note,#lab details{color:#c4bed4;font-size:17px;margin-top:10px}
+  #lab summary{cursor:pointer;color:#c7a7ff;padding:8px 0}
+  </style><h2>Как меняется переход при обмене типов</h2>
+  <div class="pick"><label>Из типа y<select>${options}</select></label><label>В тип x<select>${options}</select></label><button type="button">Поменять местами</button></div>
+  <div class="note">Код (e, n, l, q) отмечает единицами интроверсию, сенсорику, этику и рациональность. ИЛЭ = 0000. Складываем биты по модулю 2.</div>
+  <div aria-live="polite"></div>
+  <details><summary>Откуда берётся поправка</summary>
+  Mₓ ставит позиции в соответствие аспект. Pₓ = M₀⁻¹ ∘ Mₓ переносит позицию в ИЛЭ. В произведении Pₓ ∘ Pᵧ сначала действует Pᵧ. К сумме кодов добавляется β(x,y)w, где w = 0110, а β(x,y) = q(x)d(y) — 2-коцикл на тройках (e,d,q) со значениями в F₂. Здесь d = n + l, у аристократов d = 1.
+  <p>В переходе Rₓᵧ = Pₓ⁻¹ ∘ Pᵧ левый оператор обратный. Его код x + q(x)d(x)w. Поэтому коэффициент при w равен q(x)d(x) + q(x)d(y) = q(x)d(Δ).</p>
+  <p>Только 16 моделей А. Источники: A0009, §§3–7, 10; «markdown таблицы.md», строки 4–24, 26–43.</p></details>`;
+  const [from,to] = lab.querySelectorAll('select');
+  const out = lab.querySelector('[aria-live]');
+  const row = (label,values,style='',mask='') => `<div class="row ${style}">${label}${[...values].map((v,i) => `<span class="${mask[i]==='1'?'flip':''}">${v}</span>`).join('')}</div>`;
+  function render() {
+    const [X,x,px] = types[to.selectedIndex], [Y,y,py] = types[from.selectedIndex];
+    const delta = x ^ y, q = x & 1, k = q * d(delta), mask = bits(k * 6);
+    const r = delta ^ (k * 6);
+    const [label,,predicted] = types.find(([,a]) => a === r);
+    const direct = [...py].map(p => px.indexOf(p)+1).join('');
+    const matches = [...direct].filter((p,i) => p === predicted[i]).length;
+    out.innerHTML = `<div class="work"><div>
+      ${row('Код','enlq','head')}${row('x',bits(x))}${row('y',bits(y))}
+      ${row('Δ = x + y',bits(delta))}${row('+ '+k+'w',mask,'',mask)}${row('rₓᵧ',bits(r),'result',mask)}
+      </div><div>q(x) · d(Δ) = ${q} · (${bits(delta)[1]} + ${bits(delta)[2]}) = ${k}
+      <p class="result">${Y} → ${X}: ${bits(delta)} + ${mask} = ${bits(r)}</p>
+      ${k?'Поправка меняет биты n и l.':'Код перехода совпадает с разностью.'} Метка оператора — ${label}.</div></div>
+      ${row('Вход','12345678','map head')}${row('Pᵧ',py,'map')}${row('Rₓᵧ',direct,'map result')}${row('Pᵣ',predicted,'map result')}
+      <div class="note">Читаем столбец сверху вниз: позиция в ${Y}, затем в ИЛЭ, затем в ${X} для того же аспекта. Последняя строка — перестановка по коду rₓᵧ. Совпадений с Rₓᵧ: ${matches} из 8.</div>`;
+  }
+  from.value = '4'; to.value = '1';
+  from.onchange = to.onchange = render;
+  lab.querySelector('button').onclick = () => {
+    [from.value,to.value] = [to.value,from.value];
+    render();
+  };
+  render();
+})();
+</script></body></html>

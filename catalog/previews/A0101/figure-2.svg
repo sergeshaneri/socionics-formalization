@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="446" viewBox="0 0 800 446" font-family="Segoe UI, sans-serif" font-size="18">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0B0912"/><stop offset="1" stop-color="#191426"/></linearGradient></defs>
+<rect width="800" height="100%" fill="url(#bg)"/>
+<text x="28" y="45" fill="#C7A7FF">Пара</text>
+<text x="284" y="45" fill="#C7A7FF">κ</text>
+<text x="540" y="45" fill="#C7A7FF">Позиции 1 → 8</text>
+<path d="M16 62H784" stroke="#34294E"/>
+<text x="28" y="91" fill="#F0EEF5">ИЛЭ — ЛИЭ</text>
+<text x="284" y="91" fill="#F0EEF5">ЧИ, ЧЛ</text>
+<text x="540" y="91" fill="#F0EEF5">ЧИ → ЧЛ</text>
+<path d="M16 108H784" stroke="#34294E"/>
+<text x="28" y="137" fill="#F0EEF5">СЭИ — ЭСИ</text>
+<text x="284" y="137" fill="#F0EEF5">БС, БЭ</text>
+<text x="540" y="137" fill="#F0EEF5">БС → БЭ</text>
+<path d="M16 154H784" stroke="#34294E"/>
+<text x="28" y="183" fill="#F0EEF5">ЭСЭ — СЭЭ</text>
+<text x="284" y="183" fill="#F0EEF5">ЧЭ, ЧС</text>
+<text x="540" y="183" fill="#F0EEF5">ЧЭ → ЧС</text>
+<path d="M16 200H784" stroke="#34294E"/>
+<text x="28" y="229" fill="#F0EEF5">ЛИИ — ИЛИ</text>
+<text x="284" y="229" fill="#F0EEF5">БЛ, БИ</text>
+<text x="540" y="229" fill="#F0EEF5">БЛ → БИ</text>
+<path d="M16 246H784" stroke="#34294E"/>
+<text x="28" y="275" fill="#F0EEF5">ЭИЭ — ИЭЭ</text>
+<text x="284" y="275" fill="#F0EEF5">ЧИ, ЧЭ</text>
+<text x="540" y="275" fill="#F0EEF5">ЧЭ → ЧИ</text>
+<path d="M16 292H784" stroke="#34294E"/>
+<text x="28" y="321" fill="#F0EEF5">ЛСИ — СЛИ</text>
+<text x="284" y="321" fill="#F0EEF5">БС, БЛ</text>
+<text x="540" y="321" fill="#F0EEF5">БЛ → БС</text>
+<path d="M16 338H784" stroke="#34294E"/>
+<text x="28" y="367" fill="#F0EEF5">СЛЭ — ЛСЭ</text>
+<text x="284" y="367" fill="#F0EEF5">ЧЛ, ЧС</text>
+<text x="540" y="367" fill="#F0EEF5">ЧС → ЧЛ</text>
+<path d="M16 384H784" stroke="#34294E"/>
+<text x="28" y="413" fill="#F0EEF5">ИЭИ — ЭИИ</text>
+<text x="284" y="413" fill="#F0EEF5">БЭ, БИ</text>
+<text x="540" y="413" fill="#F0EEF5">БИ → БЭ</text>
+<rect x="16" y="16" width="768" height="414" fill="none" stroke="#34294E"/>
+</svg>

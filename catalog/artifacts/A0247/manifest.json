@@ -1,0 +1,157 @@
+{
+  "artifact_id": "A0247",
+  "artifact_title": "R0013. Варианты терминологии соционики",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0013/R0013-en.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 10420,
+      "sha256": "cc87916a15a9e038cf80e9fbae7bb36c2f5fd506b272e4963a4c874c820a0e7d"
+    },
+    {
+      "path": "agent-researches/future-research/R0013/R0013-ru.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 15083,
+      "sha256": "5b86ee52538b7154446df066d2e103e9765d32df928ba30a2019771ecdffe81d"
+    },
+    {
+      "path": "agent-researches/future-research/R0013/R0013.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 50383,
+      "sha256": "50afa078a8f8bcbc78be9643348f4c2787ddaff41b7ebad7e8f13142f5fa4253"
+    },
+    {
+      "path": "agent-researches/future-research/R0013/R0013.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 76,
+      "sha256": "1904e172dc1fa9a3d57ffc1778a8fdab9bc570c7bdfbb769756c357a5947fbe1"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/R0013/R0013.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 11,
+      "uncompressed_bytes": 438721,
+      "members": [
+        {
+          "path": "R0013/R0013-en.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 10420,
+          "compressed_bytes": 4687,
+          "sha256": "cc87916a15a9e038cf80e9fbae7bb36c2f5fd506b272e4963a4c874c820a0e7d",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0013/R0013-en.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/R0013-ru.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 15083,
+          "compressed_bytes": 5592,
+          "sha256": "5b86ee52538b7154446df066d2e103e9765d32df928ba30a2019771ecdffe81d",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0013/R0013-ru.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/bibliography.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 6278,
+          "compressed_bytes": 2276,
+          "sha256": "ba143aff38a8c2ba535c9a545178fdf69e6d5aec47cb66ada6cf22428590ba79",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/build.py",
+          "role": "program_source",
+          "size_bytes": 4284,
+          "compressed_bytes": 2194,
+          "sha256": "937a9aca60f877fd719e488a984699f1d2bfa49f5d8fd95d587cacdbea4921ae",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/en.txt",
+          "role": "package_member",
+          "size_bytes": 5804,
+          "compressed_bytes": 2758,
+          "sha256": "51c7bc6efadefd3c99efff54b6d139cd64fdb897f1652518b427d4d728d2c304",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/evidence.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 101829,
+          "compressed_bytes": 11618,
+          "sha256": "2b6fb18631f0dbc18ecb2be910395fae39385f2c4b6c5bb699419c6b2523d4f9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/members.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 737,
+          "compressed_bytes": 176,
+          "sha256": "38d2e36749e4cc494a1f32974ea35b2c789ffbed3b10114debc08624e7647c5a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/ru.txt",
+          "role": "package_member",
+          "size_bytes": 10467,
+          "compressed_bytes": 3836,
+          "sha256": "8ac6c1f834de57cc6ff959c120788b8b84959868ef79fef6b058e85872c2bc5a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/terms.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 281374,
+          "compressed_bytes": 14778,
+          "sha256": "68722b2c27ceeed3d2aee17c421184d2c707ed7676dcc8ccf2c45990ff6f0ec1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/test.py",
+          "role": "program_source",
+          "size_bytes": 1678,
+          "compressed_bytes": 795,
+          "sha256": "5f129078e1dc397211261c7f6b7e92d219893f326b8929d52d814e2bd752b5c6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "R0013/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 767,
+          "compressed_bytes": 469,
+          "sha256": "05aab2e5ad96b61ea9f786b49b6891774e17347032db4338b888feb2ce359be3",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}
