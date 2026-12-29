@@ -1,0 +1,25 @@
+figure,style,closed_or_double,vertices_P
+3,solid,double,0 10
+3,solid,double,1 11
+3,solid,double,2 8
+3,solid,double,3 9
+3,dash,double,4 14
+3,dash,double,5 15
+3,dash,double,6 12
+3,dash,double,7 13
+4,solid,double,0 9
+4,solid,double,1 8
+4,solid,double,2 11
+4,solid,double,3 10
+4,dash,double,4 13
+4,dash,double,5 12
+4,dash,double,6 15
+4,dash,double,7 14
+5,solid-black,closed,0 5 10 15
+5,solid-grey,closed,1 4 11 14
+5,dash-black,closed,3 12 9 6
+5,dash-grey,closed,2 13 8 7
+6,outer,closed,0 4 10 14
+6,second,closed,1 5 11 15
+6,third,closed,2 12 9 6
+6,inner,closed,3 13 8 7

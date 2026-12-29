@@ -1,0 +1,190 @@
+{
+  "artifact_id": "A0259",
+  "artifact_title": "R0004 · Преобразование Келли у Чурюмова",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0004/R0004.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 15573,
+      "sha256": "80cb34e645fc8b95f4204658041a769a49afe4f7cc4f767c4e3c57d5dea7c077"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/R0004.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 9753,
+      "sha256": "370c45688d62f14daa67df311c03119b85ae44f691a1881a117734aab585fd51"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/R0004.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 77,
+      "sha256": "f9070e476b6359374f98c7118b0f94058d2e11a4e96a10824603f9fd7e5c9200"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/SHA256SUMS",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 540,
+      "sha256": "ae69a846e8e8cf0ece8522a0a45995cf95f59c2790f60777cb8425156e3b8087"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/data/t1.txt",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 368,
+      "sha256": "4ff29692fd8f0dd6f104f930682f2ca8a40ffe935b4e3ed44c54eeb576756954"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/data/t2.txt",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 368,
+      "sha256": "30d69af15a8b6d2cbc4012679d22be7415a13202e0e661d8962417a05a0b5bdb"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/data/t3.txt",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 448,
+      "sha256": "757dd5218dc39aa7f3e8f06647e3cb6eff236f6e1e264b062ce00cf567460473"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/data/t4.txt",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 384,
+      "sha256": "527cdc8f8f4674ddcf21ac6e2c901ed00cc64dae4d9f2fee1961c8eb2299d14b"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/extract.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 897,
+      "sha256": "579d65fc196d84fb57a5fdb5d5ae1f83e9b3ea39b53155c88b7ee66c9dfb11e7"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/verify.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 2231,
+      "sha256": "a450709e1ca710b6deece87fd7a9e24f593716d69a91b0b18904c7c6e6be98c7"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/R0004/R0004.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 10,
+      "uncompressed_bytes": 20809,
+      "members": [
+        {
+          "path": "R0004/R0004.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 15573,
+          "compressed_bytes": 5965,
+          "sha256": "80cb34e645fc8b95f4204658041a769a49afe4f7cc4f767c4e3c57d5dea7c077",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0004/R0004.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0004/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 540,
+          "compressed_bytes": 326,
+          "sha256": "ae69a846e8e8cf0ece8522a0a45995cf95f59c2790f60777cb8425156e3b8087",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0004/SHA256SUMS"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0004/data/t1.txt",
+          "role": "package_member",
+          "size_bytes": 368,
+          "compressed_bytes": 131,
+          "sha256": "4ff29692fd8f0dd6f104f930682f2ca8a40ffe935b4e3ed44c54eeb576756954",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0004/data/t1.txt"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0004/data/t2.txt",
+          "role": "package_member",
+          "size_bytes": 368,
+          "compressed_bytes": 117,
+          "sha256": "30d69af15a8b6d2cbc4012679d22be7415a13202e0e661d8962417a05a0b5bdb",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0004/data/t2.txt"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0004/data/t3.txt",
+          "role": "package_member",
+          "size_bytes": 448,
+          "compressed_bytes": 164,
+          "sha256": "757dd5218dc39aa7f3e8f06647e3cb6eff236f6e1e264b062ce00cf567460473",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0004/data/t3.txt"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0004/data/t4.txt",
+          "role": "package_member",
+          "size_bytes": 384,
+          "compressed_bytes": 118,
+          "sha256": "527cdc8f8f4674ddcf21ac6e2c901ed00cc64dae4d9f2fee1961c8eb2299d14b",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0004/data/t4.txt"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0004/extract.py",
+          "role": "program_source",
+          "size_bytes": 897,
+          "compressed_bytes": 591,
+          "sha256": "579d65fc196d84fb57a5fdb5d5ae1f83e9b3ea39b53155c88b7ee66c9dfb11e7",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0004/extract.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0004/verify.py",
+          "role": "program_source",
+          "size_bytes": 2231,
+          "compressed_bytes": 1047,
+          "sha256": "a450709e1ca710b6deece87fd7a9e24f593716d69a91b0b18904c7c6e6be98c7",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0004/verify.py"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

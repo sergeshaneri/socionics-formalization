@@ -1,0 +1,17 @@
+A,ИЛЭ,СЭИ,ЭСЭ,ЛИИ,ЭИЭ,ЛСИ,СЛЭ,ИЭИ,ЛИЭ,ЭСИ,СЭЭ,ИЛИ,ИЭЭ,СЛИ,ЛСЭ,ЭИИ
+ИЛЭ,ID,DU,AC,MI,B+,S+,BU,IL,QI,CF,SE,EX,KI,SD,B-,S-
+СЭИ,DU,ID,MI,AC,S+,B+,IL,BU,CF,QI,EX,SE,SD,KI,S-,B-
+ЭСЭ,AC,MI,ID,DU,KI,SD,B-,S-,SE,EX,QI,CF,B+,S+,BU,IL
+ЛИИ,MI,AC,DU,ID,SD,KI,S-,B-,EX,SE,CF,QI,S+,B+,IL,BU
+ЭИЭ,B-,S-,KI,SD,ID,DU,AC,MI,BU,IL,B+,S+,QI,CF,SE,EX
+ЛСИ,S-,B-,SD,KI,DU,ID,MI,AC,IL,BU,S+,B+,CF,QI,EX,SE
+СЛЭ,BU,IL,B+,S+,AC,MI,ID,DU,B-,S-,KI,SD,SE,EX,QI,CF
+ИЭИ,IL,BU,S+,B+,MI,AC,DU,ID,S-,B-,SD,KI,EX,SE,CF,QI
+ЛИЭ,QI,CF,SE,EX,BU,IL,B+,S+,ID,DU,AC,MI,B-,S-,KI,SD
+ЭСИ,CF,QI,EX,SE,IL,BU,S+,B+,DU,ID,MI,AC,S-,B-,SD,KI
+СЭЭ,SE,EX,QI,CF,B-,S-,KI,SD,AC,MI,ID,DU,BU,IL,B+,S+
+ИЛИ,EX,SE,CF,QI,S-,B-,SD,KI,MI,AC,DU,ID,IL,BU,S+,B+
+ИЭЭ,KI,SD,B-,S-,QI,CF,SE,EX,B+,S+,BU,IL,ID,DU,AC,MI
+СЛИ,SD,KI,S-,B-,CF,QI,EX,SE,S+,B+,IL,BU,DU,ID,MI,AC
+ЛСЭ,B+,S+,BU,IL,SE,EX,QI,CF,KI,SD,B-,S-,AC,MI,ID,DU
+ЭИИ,S+,B+,IL,BU,EX,SE,CF,QI,SD,KI,S-,B-,MI,AC,DU,ID

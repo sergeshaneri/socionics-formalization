@@ -1,0 +1,202 @@
+﻿object,kind,formula,members,ru,en
+O01.1,pair,G3 I2 I4 R2 R4 U1 U3,ILE SEI,,Meaning
+O01.2,pair,G3 I2 I4 R2 R4 U1 U3,ESE LII,,Sign
+O01.3,pair,G3 I2 I4 R2 R4 U1 U3,EIE LSI,,Significance
+O01.4,pair,G3 I2 I4 R2 R4 U1 U3,IEI SLE,,Import
+O01.5,pair,G3 I2 I4 R2 R4 U1 U3,ESI LIE,,Priority
+O01.6,pair,G3 I2 I4 R2 R4 U1 U3,ILI SEE,,Purpose
+O01.7,pair,G3 I2 I4 R2 R4 U1 U3,IEE SLI,,Potential
+O01.8,pair,G3 I2 I4 R2 R4 U1 U3,EII LSE,,Value
+O02.1,pair,G4 I2 I3 R2 R3 U1 U4,ESE ILE,,Illustrative Implication | Illustration
+O02.2,pair,G4 I2 I3 R2 R3 U1 U4,LII SEI,,Descriptive Explication | Description
+O02.3,pair,G4 I2 I3 R2 R3 U1 U4,EIE SLE,,Demonstrative Exemplification | Demonstration
+O02.4,pair,G4 I2 I3 R2 R3 U1 U4,IEI LSI,,Prescriptive Instruction | Prescription
+O02.5,pair,G4 I2 I3 R2 R3 U1 U4,LIE SEE,,Indicative Explication | Indication
+O02.6,pair,G4 I2 I3 R2 R3 U1 U4,ESI ILI,,Critical Implication | Regard
+O02.7,pair,G4 I2 I3 R2 R3 U1 U4,IEE LSE,,Practical Instruction | Practice
+O02.8,pair,G4 I2 I3 R2 R3 U1 U4,EII SLI,,Assimilative Exemplification | Assimilation
+O03.1,pair,G2 I1 I2 R1 R2 U1 U2,ILE LII,,Interpretation
+O03.2,pair,G2 I1 I2 R1 R2 U1 U2,ESE SEI,,Aesthesis
+O03.3,pair,G2 I1 I2 R1 R2 U1 U2,EIE IEI,,Aspiration
+O03.4,pair,G2 I1 I2 R1 R2 U1 U2,LSI SLE,,Performance
+O03.5,pair,G2 I1 I2 R1 R2 U1 U2,ILI LIE,,Strategy
+O03.6,pair,G2 I1 I2 R1 R2 U1 U2,ESI SEE,,Volition
+O03.7,pair,G2 I1 I2 R1 R2 U1 U2,EII IEE,,Ethos
+O03.8,pair,G2 I1 I2 R1 R2 U1 U2,LSE SLI,,Utility
+O04.1,pair,G4 I1 I4 R2 R3 U2 U3,EIE ILE,,Wit
+O04.2,pair,G4 I1 I4 R2 R3 U2 U3,LSI SEI,,Composure
+O04.3,pair,G4 I1 I4 R2 R3 U2 U3,ESE SLE,,Presence
+O04.4,pair,G4 I1 I4 R2 R3 U2 U3,IEI LII,,Erudition
+O04.5,pair,G4 I1 I4 R2 R3 U2 U3,IEE LIE,,Ingenuity
+O04.6,pair,G4 I1 I4 R2 R3 U2 U3,ESI SLI,,Resilience
+O04.7,pair,G4 I1 I4 R2 R3 U2 U3,LSE SEE,,Efficacy
+O04.8,pair,G4 I1 I4 R2 R3 U2 U3,EII ILI,,Sagacity
+O05.1,pair,G2 I3 I4 R1 R2 U3 U4,ILE LSI,,Presupposition
+O05.2,pair,G2 I3 I4 R1 R2 U3 U4,EIE SEI,,Desire
+O05.3,pair,G2 I3 I4 R1 R2 U3 U4,ESE IEI,,Morale
+O05.4,pair,G2 I3 I4 R1 R2 U3 U4,LII SLE,,Requirement
+O05.5,pair,G2 I3 I4 R1 R2 U3 U4,LIE SLI,,Appraisal
+O05.6,pair,G2 I3 I4 R1 R2 U3 U4,ESI IEE,,Expectation
+O05.7,pair,G2 I3 I4 R1 R2 U3 U4,EII SEE,,Conviction
+O05.8,pair,G2 I3 I4 R1 R2 U3 U4,ILI LSE,,Task
+O06.1,pair,G2 G3 G4 R1 R2 R3 R4,ILE SLE,,Operation
+O06.2,pair,G2 G3 G4 R1 R2 R3 R4,IEI SEI,,Impression
+O06.3,pair,G2 G3 G4 R1 R2 R3 R4,EIE ESE,,Emotion
+O06.4,pair,G2 G3 G4 R1 R2 R3 R4,LII LSI,,Structure
+O06.5,pair,G2 G3 G4 R1 R2 R3 R4,LIE LSE,,Application
+O06.6,pair,G2 G3 G4 R1 R2 R3 R4,EII ESI,,Character
+O06.7,pair,G2 G3 G4 R1 R2 R3 R4,IEE SEE,,Motivation
+O06.8,pair,G2 G3 G4 R1 R2 R3 R4,ILI SLI,,Examination
+O07.1,pair,G3 I1 I3 R2 R4 U2 U4,IEI ILE,,Semiosis
+O07.2,pair,G3 I1 I3 R2 R4 U2 U4,SEI SLE,,Proprioception
+O07.3,pair,G3 I1 I3 R2 R4 U2 U4,ESE LSI,,Presentation
+O07.4,pair,G3 I1 I3 R2 R4 U2 U4,EIE LII,,Elocution
+O07.5,pair,G3 I1 I3 R2 R4 U2 U4,EII LIE,,Prudence
+O07.6,pair,G3 I1 I3 R2 R4 U2 U4,ESI LSE,,Customization
+O07.7,pair,G3 I1 I3 R2 R4 U2 U4,SEE SLI,,Kinesthesis
+O07.8,pair,G3 I1 I3 R2 R4 U2 U4,IEE ILI,,Prognosis
+O08.1,pair,G4 I1 I4 R1 R4 U1 U4,ILE LIE,,Innovation
+O08.2,pair,G4 I1 I4 R1 R4 U1 U4,ESI SEI,,Harmonization
+O08.3,pair,G4 I1 I4 R1 R4 U1 U4,ESE SEE,,Animation
+O08.4,pair,G4 I1 I4 R1 R4 U1 U4,ILI LII,,Comprehension
+O08.5,pair,G4 I1 I4 R1 R4 U1 U4,EIE IEE,,Incitation
+O08.6,pair,G4 I1 I4 R1 R4 U1 U4,LSI SLI,,Observance
+O08.7,pair,G4 I1 I4 R1 R4 U1 U4,LSE SLE,,Implementation
+O08.8,pair,G4 I1 I4 R1 R4 U1 U4,EII IEI,,Narration
+O09.1,pair,G2 I3 I4 R3 R4 U1 U2,ESI ILE,,Ramification
+O09.2,pair,G2 I3 I4 R3 R4 U1 U2,LIE SEI,,Exposition
+O09.3,pair,G2 I3 I4 R3 R4 U1 U2,ESE ILI,,Gist
+O09.4,pair,G2 I3 I4 R3 R4 U1 U2,LII SEE,,Extrapolation
+O09.5,pair,G2 I3 I4 R3 R4 U1 U2,EIE SLI,,Characterization
+O09.6,pair,G2 I3 I4 R3 R4 U1 U2,IEE LSI,,Iteration
+O09.7,pair,G2 I3 I4 R3 R4 U1 U2,EII SLE,,Typification
+O09.8,pair,G2 I3 I4 R3 R4 U1 U2,IEI LSE,,Permutation
+O10.1,pair,G2 G3 G4 U1 U2 U3 U4,ILE SEE,,Generation
+O10.2,pair,G2 G3 G4 U1 U2 U3 U4,ILI SEI,,Distillation
+O10.3,pair,G2 G3 G4 U1 U2 U3 U4,ESE LIE,,Discrimination
+O10.4,pair,G2 G3 G4 U1 U2 U3 U4,ESI LII,,Collation
+O10.5,pair,G2 G3 G4 U1 U2 U3 U4,EIE LSE,,Elaboration
+O10.6,pair,G2 G3 G4 U1 U2 U3 U4,EII LSI,,Consolidation
+O10.7,pair,G2 G3 G4 U1 U2 U3 U4,IEE SLE,,Intervention
+O10.8,pair,G2 G3 G4 U1 U2 U3 U4,IEI SLI,,Accession
+O11.1,pair,G3 I1 I3 R1 R3 U1 U3,ILE ILI,,Conception
+O11.2,pair,G3 I1 I3 R1 R3 U1 U3,SEE SEI,,Innervation
+O11.3,pair,G3 I1 I3 R1 R3 U1 U3,ESE ESI,,Demeanor
+O11.4,pair,G3 I1 I3 R1 R3 U1 U3,LIE LII,,Thought
+O11.5,pair,G3 I1 I3 R1 R3 U1 U3,EIE EII,,Essence
+O11.6,pair,G3 I1 I3 R1 R3 U1 U3,LSE LSI,,Configuration
+O11.7,pair,G3 I1 I3 R1 R3 U1 U3,SLE SLI,,Modulation
+O11.8,pair,G3 I1 I3 R1 R3 U1 U3,IEE IEI,,Spiration
+O12.1,pair,G2 G3 G4 I1 I2 I3 I4,IEE ILE,,Imagination
+O12.2,pair,G2 G3 G4 I1 I2 I3 I4,SEI SLI,,Sensation
+O12.3,pair,G2 G3 G4 I1 I2 I3 I4,ESE LSE,,Interaction
+O12.4,pair,G2 G3 G4 I1 I2 I3 I4,EII LII,,Disposition
+O12.5,pair,G2 G3 G4 I1 I2 I3 I4,EIE LIE,,Discretion
+O12.6,pair,G2 G3 G4 I1 I2 I3 I4,ESI LSI,,Constitution
+O12.7,pair,G2 G3 G4 I1 I2 I3 I4,SEE SLE,,Drive
+O12.8,pair,G2 G3 G4 I1 I2 I3 I4,IEI ILI,,Insight
+O13.1,pair,G3 I2 I4 R1 R3 U2 U4,ILE SLI,,Association
+O13.2,pair,G3 I2 I4 R1 R3 U2 U4,IEE SEI,,Elicitation
+O13.3,pair,G3 I2 I4 R1 R3 U2 U4,EII ESE,,Esteem
+O13.4,pair,G3 I2 I4 R1 R3 U2 U4,LII LSE,,Schematization
+O13.5,pair,G3 I2 I4 R1 R3 U2 U4,EIE ESI,,Preference
+O13.6,pair,G3 I2 I4 R1 R3 U2 U4,LIE LSI,,Formulation
+O13.7,pair,G3 I2 I4 R1 R3 U2 U4,ILI SLE,,Instantiation
+O13.8,pair,G3 I2 I4 R1 R3 U2 U4,IEI SEE,,Ambition
+O14.1,pair,G4 I2 I3 R1 R4 U2 U3,ILE LSE,,Competence
+O14.2,pair,G4 I2 I3 R1 R4 U2 U3,EII SEI,,Sensibility
+O14.3,pair,G4 I2 I3 R1 R4 U2 U3,ESE IEE,,Vivacity
+O14.4,pair,G4 I2 I3 R1 R4 U2 U3,LII SLI,,Acuity
+O14.5,pair,G4 I2 I3 R1 R4 U2 U3,EIE SEE,,Ardor
+O14.6,pair,G4 I2 I3 R1 R4 U2 U3,ILI LSI,,Propensity
+O14.7,pair,G4 I2 I3 R1 R4 U2 U3,LIE SLE,,Enterprise
+O14.8,pair,G4 I2 I3 R1 R4 U2 U3,ESI IEI,,Predilection
+O15.1,pair,G2 I1 I2 R3 R4 U3 U4,EII ILE,,Notion
+O15.2,pair,G2 I1 I2 R3 R4 U3 U4,LSE SEI,,Amenity
+O15.3,pair,G2 I1 I2 R3 R4 U3 U4,ESE SLI,,Ease
+O15.4,pair,G2 I1 I2 R3 R4 U3 U4,IEE LII,,Validity
+O15.5,pair,G2 I1 I2 R3 R4 U3 U4,EIE ILI,,Cogency
+O15.6,pair,G2 I1 I2 R3 R4 U3 U4,LSI SEE,,Determination
+O15.7,pair,G2 I1 I2 R3 R4 U3 U4,ESI SLE,,Expedience
+O15.8,pair,G2 I1 I2 R3 R4 U3 U4,IEI LIE,,Feasibility
+T04,tetrachotomy,G4 R2 R3,EIE ESE ILE SLE | EII ESI ILI SLI | IEE LIE LSE SEE | IEI LII LSI SEI,,Emphasis | Action Influence Balance
+T04.1,tetrad,G4 R2 R3,EIE ESE ILE SLE,,Evocative Connotation | Engaging (4p-Fe)
+T04.2,tetrad,G4 R2 R3,IEI LII LSI SEI,,Qualifying Denotation | Rigid (4p-Ti)
+T04.3,tetrad,G4 R2 R3,IEE LIE LSE SEE,,Specifying Denotation | Contacting (4p-Te)
+T04.4,tetrad,G4 R2 R3,EII ESI ILI SLI,,Evaluative Connotation | Confidential (4p-Fi)
+T08.1,tetrad,I4 R4 U1,ESI ILE LIE SEI,,Retentive Transduction | Retention | Retention (Evaluatory Delta)
+T08.2,tetrad,I4 R4 U1,ESE ILI LII SEE,,Lucid Transduction | Lucidity | Lucidity (Evaluatory Beta)
+T08.3,tetrad,I4 R4 U1,EIE IEE LSI SLI,,Comporting Conduct | Comportment | Comportment (Evaluatory Alpha)
+T08.4,tetrad,I4 R4 U1,EII IEI LSE SLE,,Attaining Conduct | Attainment | Attainment (Evaluatory Gamma)
+T09,tetrachotomy,I4 R1 U4,EIE ESI IEE SEI | EII ESE IEI SEE | ILE LIE LSI SLI | ILI LII LSE SLE,,Exigence | Behaviour Shades
+T09.1,tetrad,I4 R1 U4,ILE LIE LSI SLI,,Acting
+T09.2,tetrad,I4 R1 U4,EIE ESI IEE SEI,,
+T09.3,tetrad,I4 R1 U4,EII ESE IEI SEE,,Endearing
+T09.4,tetrad,I4 R1 U4,ILI LII LSE SLE,,Opposing
+T10,tetrachotomy,I4 R2 U3,EIE ILE LSI SEI | EII ILI LSE SEE | ESE IEI LII SLE | ESI IEE LIE SLI,,Repository
+T10.1,tetrad,I4 R2 U3,EIE ILE LSI SEI,,
+T10.2,tetrad,I4 R2 U3,ESE IEI LII SLE,,
+T10.3,tetrad,I4 R2 U3,ESI IEE LIE SLI,,
+T10.4,tetrad,I4 R2 U3,EII ILI LSE SEE,,
+T11,tetrachotomy,I4 R3 U2,EIE ESI ILE SLI | EII ESE ILI SLE | IEE LIE LSI SEI | IEI LII LSE SEE,,Conciliation
+T11.1,tetrad,I4 R3 U2,EIE ESI ILE SLI,,
+T11.2,tetrad,I4 R3 U2,IEE LIE LSI SEI,,
+T11.3,tetrad,I4 R3 U2,EII ESE ILI SLE,,
+T11.4,tetrad,I4 R3 U2,IEI LII LSE SEE,,
+T13,tetrachotomy,G2 I3 I4,EIE LIE SEI SLI | EII LII SEE SLE | ESE IEI ILI LSE | ESI IEE ILE LSI,,Juncture
+T13.1,tetrad,G2 I3 I4,ESI IEE ILE LSI,,Premise
+T13.2,tetrad,G2 I3 I4,EIE LIE SEI SLI,,Assessment
+T13.3,tetrad,G2 I3 I4,ESE IEI ILI LSE,,Endeavor
+T13.4,tetrad,G2 I3 I4,EII LII SEE SLE,,Inclination
+T15,tetrachotomy,I1 R4 U4,EIE IEE ILI LII | EII IEI ILE LIE | ESE LSI SEE SLI | ESI LSE SEI SLE,,Fixation | Resource Attitude Shades
+T15.1,tetrad,I1 R4 U4,EII IEI ILE LIE,,Anticipatory
+T15.2,tetrad,I1 R4 U4,ESI LSE SEI SLE,,
+T15.3,tetrad,I1 R4 U4,ESE LSI SEE SLI,,Acquisitive
+T15.4,tetrad,I1 R4 U4,EIE IEE ILI LII,,Cautionary
+T17,tetrachotomy,I1 R3 U3,EIE EII ILE ILI | ESE ESI SLE SLI | IEE IEI LIE LII | LSE LSI SEE SEI,,Consignment | Project Groups
+T17.1,tetrad,I1 R3 U3,EIE EII ILE ILI,,Ideation Process
+T17.2,tetrad,I1 R3 U3,LSE LSI SEE SEI,,Concrete Process
+T17.3,tetrad,I1 R3 U3,ESE ESI SLE SLI,,Concrete Result
+T17.4,tetrad,I1 R3 U3,IEE IEI LIE LII,,General Result
+T19.1,tetrad,G3 I1 I3,IEE IEI ILE ILI,новаторы,
+T21.1,tetrad,I3 R3 U1,ESE ESI ILE ILI,,Implicative Transduction | Implication (Inert NF)
+T21.2,tetrad,I3 R3 U1,LIE LII SEE SEI,,Explicative Transduction | Explication (Inert ST)
+T21.3,tetrad,I3 R3 U1,EIE EII SLE SLI,,Exemplative Conduct | Exemplification (Inert SF)
+T21.4,tetrad,I3 R3 U1,IEE IEI LSE LSI,,Instructive Conduct | Instruction (Inert NT)
+T24,tetrachotomy,I3 R2 U4,EIE LII SEI SLE | EII LIE SEE SLI | ESE IEI ILE LSI | ESI IEE ILI LSE,,Insistence | Aspiration
+T24.1,tetrad,I3 R2 U4,ESE IEI ILE LSI,,Decorations
+T24.2,tetrad,I3 R2 U4,EIE LII SEI SLE,,Ideals
+T24.3,tetrad,I3 R2 U4,EII LIE SEE SLI,,Templates
+T24.4,tetrad,I3 R2 U4,ESI IEE ILI LSE,,
+T25,tetrachotomy,I2 R3 U4,EIE ESI ILI SLE | EII ESE ILE SLI | IEE LII LSE SEI | IEI LIE LSI SEE,,Accentuation | Contentment Balance
+T25.1,tetrad,I2 R3 U4,EII ESE ILE SLI,,Benevolent
+T25.2,tetrad,I2 R3 U4,IEE LII LSE SEI,,Ideals
+T25.3,tetrad,I2 R3 U4,EIE ESI ILI SLE,,
+T25.4,tetrad,I2 R3 U4,IEI LIE LSI SEE,,Templates
+T27.1,tetrad,G3 U2 U4,IEI ILE SEE SLI,,Iridescent Hopes (Q-creative)
+T27.2,tetrad,G3 U2 U4,IEE ILI SEI SLE,,
+T27.3,tetrad,G3 U2 U4,EII ESE LIE LSI,,Realistic Plans (D-base)
+T27.4,tetrad,G3 U2 U4,EIE ESI LII LSE,,Avoiding Failures (Q-base)
+T28.1,tetrad,G3 R2 R4,IEI ILE SEI SLE,,Self-Actualisation
+T28.2,tetrad,G3 R2 R4,EIE ESE LII LSI,,Spreading Principles
+T28.3,tetrad,G3 R2 R4,EII ESI LIE LSE,,Social Responsibility
+T28.4,tetrad,G3 R2 R4,IEE ILI SEE SLI,,Social Success
+T29,tetrachotomy,G2 R3 R4,EIE ESE ILI SLI | EII ESI ILE SLE | IEE LII LSI SEE | IEI LIE LSE SEI,,Aspect
+T29.1,tetrad,G2 R3 R4,EII ESI ILE SLE,,Ensconcement
+T29.2,tetrad,G2 R3 R4,IEI LIE LSE SEI,,Accommodation
+T29.3,tetrad,G2 R3 R4,EIE ESE ILI SLI,,Interest
+T29.4,tetrad,G2 R3 R4,IEE LII LSI SEE,,Standpoint
+T30,tetrachotomy,I2 R4 U3,EIE ILI LSI SEE | EII ILE LSE SEI | ESE IEE LII SLI | ESI IEI LIE SLE,,Depository | Social Progress Group
+T30.2,tetrad,I2 R4 U3,ESE IEE LII SLI,,Result Periphery
+T30.3,tetrad,I2 R4 U3,EIE ILI LSI SEE,,Process Centre
+T30.4,tetrad,I2 R4 U3,ESI IEI LIE SLE,,Result Centre
+T31,tetrachotomy,I3 R4 U2,EIE LII SEE SLI | EII LIE SEI SLE | ESE IEE ILI LSI | ESI IEI ILE LSE,,Effectuation
+T31.1,tetrad,I3 R4 U2,ESI IEI ILE LSE,,
+T31.2,tetrad,I3 R4 U2,EII LIE SEI SLE,,
+T31.3,tetrad,I3 R4 U2,ESE IEE ILI LSI,,
+T31.4,tetrad,I3 R4 U2,EIE LII SEE SLI,,
+T34,tetrachotomy,I3 R1 U3,EIE EII SEE SEI | ESE ESI IEE IEI | ILE ILI LSE LSI | LIE LII SLE SLI,,Dispatchment | Implementation Groups
+T34.1,tetrad,I3 R1 U3,ILE ILI LSE LSI,,Trans fem to mas
+T34.2,tetrad,I3 R1 U3,EIE EII SEE SEI,,Most feminine
+T34.3,tetrad,I3 R1 U3,ESE ESI IEE IEI,,Trans mas to fem
+T34.4,tetrad,I3 R1 U3,LIE LII SLE SLI,,Most masculine

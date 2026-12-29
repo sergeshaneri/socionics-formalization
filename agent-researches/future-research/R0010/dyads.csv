@@ -1,0 +1,16 @@
+﻿id,section,ru,pairs
+O01,"(D3) ""Duality"" Dyads:",1. ## дуальность,EIE LSI | EII LSE | ESE LII | ESI LIE | IEE SLI | IEI SLE | ILE SEI | ILI SEE
+O02,"(D4) ""Covalent"" Dyads:",2. ## активация,EIE SLE | EII SLI | ESE ILE | ESI ILI | IEE LSE | IEI LSI | LIE SEE | LII SEI
+O03,"(A2) ""Tandem"" Dyads:",3. ### зеркало,EIE IEI | EII IEE | ESE SEI | ESI SEE | ILE LII | ILI LIE | LSE SLI | LSI SLE
+O04,"(C4) ""Galvanic"" Dyads:",4. ## иррац Заказчик рац Подзаказный,EIE ILE | EII ILI | ESE SLE | ESI SLI | IEE LIE | IEI LII | LSE SEE | LSI SEI
+O05,"(B2) ""Collaborative"" Dyads:",5. ## иррац Ревизор рац Подревизный,EIE SEI | EII SEE | ESE IEI | ESI IEE | ILE LSI | ILI LSE | LIE SLI | LII SLE
+O06,"(B1) ""Correspondent"" Dyads:",6. ## жуков,EIE ESE | EII ESI | IEE SEE | IEI SEI | ILE SLE | ILI SLI | LIE LSE | LII LSI
+O07,"(C3) ""Catalytic"" Dyads:",7. ## есенин,EIE LII | EII LIE | ESE LSI | ESI LSE | IEE ILI | IEI ILE | SEE SLI | SEI SLE
+O08,"(A4) ""Homologous"" Dyads:",8. ##  квазитождество,EIE IEE | EII IEI | ESE SEE | ESI SEI | ILE LIE | ILI LII | LSE SLE | LSI SLI
+O09,"(D2) ""Countervalent"" Dyads:",9. ## конфликт,EIE SLI | EII SLE | ESE ILI | ESI ILE | IEE LSI | IEI LSE | LIE SEI | LII SEE
+O10,"(D1) ""Diametric"" Dyads:",10. ## суперэго,EIE LSE | EII LSI | ESE LIE | ESI LII | IEE SLE | IEI SLI | ILE SEE | ILI SEI
+O11,"(A3) ""Inverse"" Dyads:",11. ## погашение,EIE EII | ESE ESI | IEE IEI | ILE ILI | LIE LII | LSE LSI | SEE SEI | SLE SLI
+O12,"(C1) ""Subsistent"" Dyads:",12. ## Деловые / родственные II,EIE LIE | EII LII | ESE LSE | ESI LSI | IEE ILE | IEI ILI | SEE SLE | SEI SLI
+O13,"(B3) ""Compensatory"" Dyads:",13. ## Миражные / полудуальные II,EIE ESI | EII ESE | IEE SEI | IEI SEE | ILE SLI | ILI SLE | LIE LSI | LII LSE
+O14,"(B4) ""Augmenting"" Dyads:",14. ## ир подзаказ ра заказ,EIE SEE | EII SEI | ESE IEE | ESI IEI | ILE LSE | ILI LSI | LIE SLE | LII SLI
+O15,"(C2) ""Rectifying"" Dyads:",15. ## ир подконтроль ра контроль,EIE ILI | EII ILE | ESE SLI | ESI SLE | IEE LII | IEI LIE | LSE SEI | LSI SEE

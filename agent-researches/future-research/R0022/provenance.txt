@@ -1,0 +1,15 @@
+R0022 | 2026-12-29 UTC
+https://shaneri.ru/socionics-formalization/catalog/reader/A0251.html
+https://shaneri.ru/socionics-formalization/agent-researches/future-research/R0017/R0017.zip
+https://github.com/sergeshaneri/socionics-formalization/tree/aa3b1e5139e3f093b29f3a2403103d4df0868f0d/agent-researches/future-research/R0017
+Git blob 5c2bbff607037043131d1d14092e05d112de34ed
+4fa2f1fec7d3c4d25e12d3a6f7c5d26b42f362f68675051c0ff0c4b176d3699d  old.zip
+4fa2f1fec7d3c4d25e12d3a6f7c5d26b42f362f68675051c0ff0c4b176d3699d  live.zip
+2caff3ac692572936bf458a0cb0b7dd8d9ee6adc8cb854783918cbe033b626bb  old/R0017/coverage.csv
+a477beaa9b1a18dc70bfa0fd98e72c5613a216cd09aadb6b696ed583ab7a309f  old/R0017/directions.csv
+b64600bf4695809623760978368b190c983b21f2e932de2bd79400472b395690  old/R0017/index.csv
+Baseline filters: 136 coverage rows -> en == 0. Match pair and code in directions.csv and require pair == A + "-" + B. Compare URLs against index.csv after removing new fragments and trimming trailing slash.
+Discovery: English type acronyms + relation names, Socionics Insight sitemap and comparison pages, crosstype direct pair URLs, Socion Archive chapter and first-person discussion. No assertion of exhaustive coverage.
+HTML digests refer to retrieved bytes and may change. P01 was examined through a web reader without a raw-byte hash.
+checks.csv: for each crosstype h3 Where it clicks / Where it grinds take next ul, join BeautifulSoup stripped_strings by one space, replace regex \b[EI][NS][TF][jp]\b with TYPE, SHA-256 over UTF-8. Character counts before replacement.
+Offline verification covers internal consistency and file hashes only. No source text redistributed.

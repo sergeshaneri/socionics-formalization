@@ -1,0 +1,247 @@
+{
+  "artifact_id": "A0268",
+  "artifact_title": "R0020 · Ориентационные инварианты АРП и Тенсера—Минаева",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0020/R0020.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 25729,
+      "sha256": "0be60e6d82ba2c7d990530102c1cb931d61965cae9ea5132337e93c8cd2c3fe6"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/R0020.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 20437,
+      "sha256": "637044e2599551902cd063bafe8e164d3dc5b144a1ec62063b79a93825ddefef"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/R0020.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 77,
+      "sha256": "c6598d7400193476da58f680bbab04ea78eaf2074ce879572ab567ef4207f8df"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/SHA256SUMS",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 793,
+      "sha256": "4344ec5471a0f24b6eda51a9967c921a89ecfb6dd22e46aa1c84604dc1e9aafd"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/calculate.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 6507,
+      "sha256": "f0ad29320755f31b1bff91ae586af9efc05cccd7d4adf73158a95857051e6d6d"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/input/generations-list.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 509,
+      "sha256": "c3ef47574846cc2b9331d1e9a8aa507a592e7feee04703b4dbcae868e7d291a5"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/input/markdown таблицы.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/input/spisok-formul-arp.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 8904,
+      "sha256": "26e005a9fa33e238554581b054cd32c34ce8f718b07aea1c3e98d06f75876efd"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 6469,
+      "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/results/data.json",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 20477,
+      "sha256": "2110a58e7af2952582845bac99c55baf2136a3b306885fdc0190ec2f4162d906"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/test.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 1288,
+      "sha256": "da2cff2de28993659e71586a16ab3a61361271e325d99c6aa2dcbe2482b587cc"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/verify.sh",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 199,
+      "sha256": "aab87eefe073666f13d1d505e42cf7daf25608d11a753362c6234801f5336dc1"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/R0020/R0020.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 13,
+      "uncompressed_bytes": 78125,
+      "members": [
+        {
+          "path": "R0020/R0020.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 25729,
+          "compressed_bytes": 8693,
+          "sha256": "0be60e6d82ba2c7d990530102c1cb931d61965cae9ea5132337e93c8cd2c3fe6",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/R0020.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0020/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 793,
+          "compressed_bytes": 521,
+          "sha256": "4344ec5471a0f24b6eda51a9967c921a89ecfb6dd22e46aa1c84604dc1e9aafd",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/SHA256SUMS"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0020/calculate.py",
+          "role": "program_source",
+          "size_bytes": 6507,
+          "compressed_bytes": 2632,
+          "sha256": "f0ad29320755f31b1bff91ae586af9efc05cccd7d4adf73158a95857051e6d6d",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/calculate.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0020/input/generations-list.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 509,
+          "compressed_bytes": 305,
+          "sha256": "c3ef47574846cc2b9331d1e9a8aa507a592e7feee04703b4dbcae868e7d291a5",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/01-generations-list.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/01-generations-list.md.clean.txt",
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/generations-list.md",
+            "agent-researches/future-research/R0020/input/generations-list.md",
+            "sources/primary/generations-list.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0020/input/markdown таблицы.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/input/markdown таблицы.md",
+            "agent-researches/future-research/R0026/input/models.md",
+            "agent-researches/future-research/W0019b/primary.md",
+            "agent-researches/future-research/W0020c/input/tables.md",
+            "agent-researches/future-research/W0023c/models.md",
+            "agent-researches/future-research/W0033/data/source_tables.md",
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0020/input/spisok-formul-arp.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 8904,
+          "compressed_bytes": 1434,
+          "sha256": "26e005a9fa33e238554581b054cd32c34ce8f718b07aea1c3e98d06f75876efd",
+          "same_bytes_as": [
+            "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/spisok-formul-arp.md",
+            "agent-researches/future-research/R0020/input/spisok-formul-arp.md",
+            "sources/primary/spisok-formul-arp.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 6469,
+          "compressed_bytes": 1316,
+          "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+            "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "agent-researches/future-research/W0023c/tm.md",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0020/results/data.json",
+          "role": "saved_result",
+          "size_bytes": 20477,
+          "compressed_bytes": 1532,
+          "sha256": "2110a58e7af2952582845bac99c55baf2136a3b306885fdc0190ec2f4162d906",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/results/data.json"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0020/test.py",
+          "role": "program_source",
+          "size_bytes": 1288,
+          "compressed_bytes": 664,
+          "sha256": "da2cff2de28993659e71586a16ab3a61361271e325d99c6aa2dcbe2482b587cc",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/test.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "R0020/verify.sh",
+          "role": "package_member",
+          "size_bytes": 199,
+          "compressed_bytes": 158,
+          "sha256": "aab87eefe073666f13d1d505e42cf7daf25608d11a753362c6234801f5336dc1",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/verify.sh"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

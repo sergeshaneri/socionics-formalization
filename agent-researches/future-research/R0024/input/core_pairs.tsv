@@ -1,0 +1,73 @@
+layer1	aspect1	layer2	aspect2	mode	n1	n2	common	terms
+K1	БС	Kearly	БИ	key	8	12	0	
+K1	БС	Kearly	БИ	head	8	12	0	
+K1	БС	Kextra	БС	key	8	92	0	
+K1	БС	Kextra	БС	head	8	92	0	
+K1	БС	Klate	БИ	key	8	13	0	
+K1	БС	Klate	БИ	head	8	13	0	
+K1	БС	Klsp	БЛ	key	8	8	0	
+K1	БС	Klsp	БЛ	head	8	8	0	
+K1	БС	Klsp	БС	key	8	7	2	здоровье | комфорт
+K1	БС	Klsp	БС	head	8	7	4	здоровье | комфорт | потребность | удовольствие
+K1	БС	Kmicro	БС	key	8	81	3	здоровье | комфорт | удовольствие
+K1	БС	Kmicro	БС	head	8	81	5	здоровье | комфорт | потребность | самочувствие | удовольствие
+K1	БС	Kmicro	БЭ	key	8	31	0	
+K1	БС	Kmicro	БЭ	head	8	31	0	
+K1	БС	Kmicro	ЧЭ	key	8	42	0	
+K1	БС	Kmicro	ЧЭ	head	8	42	0	
+Kearly	БИ	Kextra	БС	key	12	92	0	
+Kearly	БИ	Kextra	БС	head	12	92	0	
+Kearly	БИ	Klate	БИ	key	12	13	11	время | интуиция | подсознание | поток | предчувствие | прогноз | ритм | смысл (интуитивный) | состояние (внутреннее) | судьба | цикл
+Kearly	БИ	Klate	БИ	head	12	13	11	время | интуиция | подсознание | поток | предчувствие | прогноз | ритм | смысл | состояние | судьба | цикл
+Kearly	БИ	Klsp	БЛ	key	12	8	0	
+Kearly	БИ	Klsp	БЛ	head	12	8	0	
+Kearly	БИ	Klsp	БС	key	12	7	0	
+Kearly	БИ	Klsp	БС	head	12	7	0	
+Kearly	БИ	Kmicro	БС	key	12	81	0	
+Kearly	БИ	Kmicro	БС	head	12	81	0	
+Kearly	БИ	Kmicro	БЭ	key	12	31	0	
+Kearly	БИ	Kmicro	БЭ	head	12	31	0	
+Kearly	БИ	Kmicro	ЧЭ	key	12	42	0	
+Kearly	БИ	Kmicro	ЧЭ	head	12	42	0	
+Kextra	БС	Klate	БИ	key	92	13	0	
+Kextra	БС	Klate	БИ	head	92	13	1	образ
+Kextra	БС	Klsp	БЛ	key	92	8	0	
+Kextra	БС	Klsp	БЛ	head	92	8	0	
+Kextra	БС	Klsp	БС	key	92	7	0	
+Kextra	БС	Klsp	БС	head	92	7	0	
+Kextra	БС	Kmicro	БС	key	92	81	14	адаптор (теневое) | гиперчувствительность (теневое) | зажим / мышечный зажим | осознанность телесная | отклик (телесный) | пульс | пульсация (внутренняя ритмичная) | раскрепощённость (телесная) | распирание | сердцебиение | соматизация (+бл/бэ, теневое) | соматическое осознание | стянутость | ясночувствование
+Kextra	БС	Kmicro	БС	head	92	81	18	автоматизм | адаптор | гиперчувствительность | дыхание | зажим / мышечный зажим | мышечный панцирь | ноющий / тянущий / колющий | осознанность телесная | отклик | пульс | пульсация | раскрепощённость | распирание | сердцебиение | соматизация | соматическое осознание | стянутость | ясночувствование
+Kextra	БС	Kmicro	БЭ	key	92	31	0	
+Kextra	БС	Kmicro	БЭ	head	92	31	0	
+Kextra	БС	Kmicro	ЧЭ	key	92	42	0	
+Kextra	БС	Kmicro	ЧЭ	head	92	42	0	
+Klate	БИ	Klsp	БЛ	key	13	8	0	
+Klate	БИ	Klsp	БЛ	head	13	8	0	
+Klate	БИ	Klsp	БС	key	13	7	0	
+Klate	БИ	Klsp	БС	head	13	7	0	
+Klate	БИ	Kmicro	БС	key	13	81	0	
+Klate	БИ	Kmicro	БС	head	13	81	0	
+Klate	БИ	Kmicro	БЭ	key	13	31	0	
+Klate	БИ	Kmicro	БЭ	head	13	31	0	
+Klate	БИ	Kmicro	ЧЭ	key	13	42	0	
+Klate	БИ	Kmicro	ЧЭ	head	13	42	0	
+Klsp	БЛ	Klsp	БС	key	8	7	0	
+Klsp	БЛ	Klsp	БС	head	8	7	0	
+Klsp	БЛ	Kmicro	БС	key	8	81	0	
+Klsp	БЛ	Kmicro	БС	head	8	81	0	
+Klsp	БЛ	Kmicro	БЭ	key	8	31	0	
+Klsp	БЛ	Kmicro	БЭ	head	8	31	0	
+Klsp	БЛ	Kmicro	ЧЭ	key	8	42	0	
+Klsp	БЛ	Kmicro	ЧЭ	head	8	42	0	
+Klsp	БС	Kmicro	БС	key	7	81	3	здоровье | комфорт | ощущение (телесное)
+Klsp	БС	Kmicro	БС	head	7	81	5	здоровье | комфорт | ощущение | потребность | удовольствие
+Klsp	БС	Kmicro	БЭ	key	7	31	0	
+Klsp	БС	Kmicro	БЭ	head	7	31	0	
+Klsp	БС	Kmicro	ЧЭ	key	7	42	0	
+Klsp	БС	Kmicro	ЧЭ	head	7	42	0	
+Kmicro	БС	Kmicro	БЭ	key	81	31	0	
+Kmicro	БС	Kmicro	БЭ	head	81	31	0	
+Kmicro	БС	Kmicro	ЧЭ	key	81	42	0	
+Kmicro	БС	Kmicro	ЧЭ	head	81	42	0	
+Kmicro	БЭ	Kmicro	ЧЭ	key	31	42	0	
+Kmicro	БЭ	Kmicro	ЧЭ	head	31	42	0	

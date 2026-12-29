@@ -53,7 +53,9 @@
           "size_bytes": 1060,
           "compressed_bytes": 371,
           "sha256": "47fb7b8274fb0a3a4537b2165e06c469e6cded0fb2b675c218d54724ab579c09",
-          "same_bytes_as": [],
+          "same_bytes_as": [
+            "agent-researches/future-research/W0024c/group.csv"
+          ],
           "safe_path": true
         },
         {
@@ -155,6 +157,12 @@
           "compressed_bytes": 1314,
           "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
           "same_bytes_as": [
+            "agent-researches/future-research/R0020/input/markdown таблицы.md",
+            "agent-researches/future-research/R0026/input/models.md",
+            "agent-researches/future-research/W0019b/primary.md",
+            "agent-researches/future-research/W0020c/input/tables.md",
+            "agent-researches/future-research/W0023c/models.md",
+            "agent-researches/future-research/W0033/data/source_tables.md",
             "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
             "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
             "sources/primary/markdown таблицы.md"

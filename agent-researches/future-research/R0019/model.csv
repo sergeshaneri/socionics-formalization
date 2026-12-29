@@ -1,0 +1,17 @@
+type,model,Pr,P
+ILE,Ne Ti Se Fi Si Fe Ni Te,1,1
+SEI,Si Fe Ni Te Ne Ti Se Fi,1,-1
+ESE,Fe Si Te Ni Ti Ne Fi Se,-1,1
+LII,Ti Ne Fi Se Fe Si Te Ni,-1,-1
+EIE,Fe Ni Te Si Ti Se Fi Ne,1,-1
+LSI,Ti Se Fi Ne Fe Ni Te Si,1,1
+SLE,Se Ti Ne Fi Ni Fe Si Te,-1,-1
+IEI,Ni Fe Si Te Se Ti Ne Fi,-1,1
+LIE,Te Ni Fe Si Fi Se Ti Ne,-1,1
+ESI,Fi Se Ti Ne Te Ni Fe Si,-1,-1
+SEE,Se Fi Ne Ti Ni Te Si Fe,1,1
+ILI,Ni Te Si Fe Se Fi Ne Ti,1,-1
+IEE,Ne Fi Se Ti Si Te Ni Fe,-1,-1
+SLI,Si Te Ni Fe Ne Fi Se Ti,-1,1
+LSE,Te Si Fe Ni Fi Ne Ti Se,1,-1
+EII,Fi Ne Ti Se Te Si Fe Ni,1,1

@@ -1,0 +1,19 @@
+Ветка|Запросы или точка входа|Принцип проверки и ограничения
+Исходная модель|fractalsocionics.ru/information-elements/ → 2026, polysemy, bs-basic, semantika-arpov-2014, раздел signs|Чтение HTML. Не устанавливалось авторство каждой строки
+АРП|признаки Рейнина исследование семантика эксперимент соционика статистика|Журнальная карточка и методический текст. Независимая слепая валидация не установлена
+Проекции|Суров Груздева семантические векторы модель личности метод анализ текстов|После ошибки прямой ссылки СПбГУ найдены карточка журнала и финальный PDF с DOI. Использованы издательские выходные данные
+Лексикография|русский семантический словарь Шведова site:ruslang.ru / Апресян системная лексикография синонимы|Карточки книг ИРЯ РАН
+Поля|русский язык лексико семантические группы языковая семантика Шмелев Филин / Теория семантических полей Васильев 1971|Журнал и PDF выпуска по библиографии
+Сети|RuWordNet thesaurus Loukachevitch / Russian semantic relatedness RUSSE / Russian word sense induction RUSSE 2018|ACL и arXiv, сопоставление с экспериментом по PDF
+Контекст|contextual similarity same word graded judgments usages / Russian word sense disambiguation RuSemShift|Карточки и PDF ACL. В первичном дизайне не предполагается автоматическое разрешение смысла
+Лексические отношения|lexical memorization hypernymy Levy / lexical semantic relations antonyms synonyms distributional contexts|ACL, проверка разреза словаря и примеров смешения
+Роли|Russian FrameBank Russian frames / VerbNet semantic representations / Russian linguistic resource Russian National Corpus semantic annotation|ACL, описания проектов, привязка к русским ресурсам
+Прагматика|Russian RST treebank / ISO 24617-2 dialogue acts / temporal relations TimeML / evidentiality epistemic modality / private states Wiebe|Описания схем и эксперимент об источнике информации
+Разметка|human label variation Plank / disagreement in argumentation annotation|ACL, расхождения как разные задачи измерения
+Типология|semantic maps Haspelmath / NSM semantic primes Goddard / Concepticon / CLICS 4 Tjuka|Zenodo, DataCite, PDF и ACL. Файлы CLICS4 не извлекались
+Контакт|10.3389/fpsyg.2026.1898351|Полный HTML, проверка зависимостей и границ эффектов
+Нормы|русский ассоциативный словарь ЕВРАС / RuWordPerception / ENRuN valence Russian ratings / Russian sentiment lexicon|Институты и карточки исследований. Не сверены версии всех таблиц
+Эксперимент|semantic priming project Hutchison / category verification typicality / small world of words|PubMed, Europe PMC, Crossref
+Модели|frequency bias cosine similarity embeddings / semantic axes SemAxis / COGS / контрольные работы по DOI и идентификаторам ACL|Прямые карточки и контрольные задания
+Метрики|Прямой поиск по DOI и руководствам silhouette, clusterboot, adonis, betadisper, ARI, p.adjust, CKA, RSA, permutation inference, equivalence tests|Часть старых статей доступна только в метаданных, реализации отдельно
+Личность|automatic personality assessment through social media language / LIWC Koutsoumpis meta-analysis / personality benchmark measurement quality|Europe PMC, издательский PDF через веб-индекс, ACL. Перенос ограничен дизайном

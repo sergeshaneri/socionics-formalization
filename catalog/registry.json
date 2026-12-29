@@ -11545,6 +11545,1939 @@
         "Материал ожидает проверки автором; заявленные результаты не считаются независимо доказанными каталогизацией.",
         "Визуализации пока не готовы."
       ]
+    },
+    {
+      "id": "A0258",
+      "title": "R0010 · Названия разбиений социона и их классов",
+      "kind": "research_package",
+      "documented_date": "2026-12-28",
+      "research_task_id": "R0010",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0010/build.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/dyads.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/evidence.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/evidence_ru.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/exceptions.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/extra.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/extract.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/gaps.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/local.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/mironov.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/notation.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/objects.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/package.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/R0010.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/R0010.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/REPORT.en.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/REPORT.ru.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/SHA256SUMS.txt",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/sources.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/tables.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/terms.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/triads.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/verification.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/verify.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0010/X.csv",
+          "role": "supplementary_data"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "1032 употребления терминов, 43 источника, 355 объектов, 65 разбиений; 154 объекта с обозначениями на обоих языках. Для тетрахотомий найдено 22/35 RU и 35/35 EN, для тетрад 73/140 RU и 122/140 EN, для пар 0/120 RU и 120/120 EN. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "1032 употребления терминов, 43 источника, 355 объектов, 65 разбиений; 154 объекта с обозначениями на обоих языках. Для тетрахотомий найдено 22/35 RU и 35/35 EN, для тетрад 73/140 RU и 122/140 EN, для пар 0/120 RU и 120/120 EN. Визуализации не подготовлены.",
+          "basis": "REPORT.ru.md и REPORT.en.md; результаты исследовательской задачи, содержательная проверка автором ожидается"
+        },
+        {
+          "text": "Установлен сайт Ивана Романова (Danidin); сопоставлены 35 формул Миронова и 120 английских меток IM Dyads.",
+          "basis": "Отчёт и таблицы источников/соответствий"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0010/REPORT.ru.md",
+        "agent-researches/future-research/R0010/REPORT.en.md",
+        "agent-researches/future-research/R0010/R0010.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "tetrad-classification",
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "R0010, 2026-12-28, GPT Astra Medium, standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "Независимо сверены SHA-256, CRC и 22 члена ZIP побайтово с локальными файлами; подтверждены 1032 записи терминов и 43 источника. Повторный запуск кода агентом описан в verification.txt, каталогизатором не повторялся."
+      ],
+      "limitations": [
+        "Полнота всего интернета не установлена; русские собственные имена 120 пар не подтверждены в собранном корпусе.",
+        "35 собственных наименований Миронова не подтверждены.",
+        "Визуализации пока не готовы."
+      ]
+    },
+    {
+      "id": "A0259",
+      "title": "R0004 · Преобразование Келли у Чурюмова",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0004",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0004/data/t1.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0004/data/t2.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0004/data/t3.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0004/data/t4.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0004/extract.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0004/R0004.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0004/R0004.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0004/R0004.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0004/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0004/verify.py",
+          "role": "program_source"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Таблица 4 Чурюмова совпадает с матрицей Сильвестра H16 и таблицей характеров C2^4 во всех 256 клетках. Таблицы 1–3: 236/240, 232/240, 240/240 напечатанных знаков. Выведено правило XOR для столбцов. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Таблица 4 Чурюмова совпадает с матрицей Сильвестра H16 и таблицей характеров C2^4 во всех 256 клетках. Таблицы 1–3: 236/240, 232/240, 240/240 напечатанных знаков. Выведено правило XOR для столбцов.",
+          "basis": "R0004.md; reported computational result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0004/R0004.md",
+        "agent-researches/future-research/R0004/R0004.zip"
+      ],
+      "topics": [
+        "formalization",
+        "source-audits",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "R0004, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "SHA-256, CRC, extracted bytes and separately transferred report verified. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Историческое происхождение термина «преобразование Келли» документально не установлено; причины печатных расхождений неизвестны.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0260",
+      "title": "W0016c · Реляционная сложность совместного действия на функциях и аспектах",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "W0016c",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0016c/compute.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0016c/input.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0016c/result.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0016c/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0016c/test.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0016c/W0016.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0016c/W0016.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/W0016c/W0016.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Для полной группы совместного действия и 60 стабилизаторов дихотомий Рейнина и Тенсера—Минаева вычислена минимальная арность 4. Для восьми столбцов каждой системы достаточно добавить смешанные четвёрки двух функций и двух аспектов к парным данным. Визуализации не подготовлены.",
+      "reported_results": [
+        {
+          "text": "Для полной группы совместного действия и 60 стабилизаторов дихотомий Рейнина и Тенсера—Минаева вычислена минимальная арность 4. Для восьми столбцов каждой системы достаточно добавить смешанные четвёрки двух функций и двух аспектов к парным данным.",
+          "basis": "W0016.md; reported computational result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0016c/W0016.md",
+        "agent-researches/future-research/W0016c/W0016.zip"
+      ],
+      "topics": [
+        "model-a-subgroups",
+        "trait-systems",
+        "tencer-minaev",
+        "formalization"
+      ],
+      "relations": [],
+      "origin_note": "W0016c, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "SHA-256, CRC, extracted bytes and separately transferred report verified. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Результат относится к конкретному языку реляционных структур и заданным группам действий; мировой приоритет не установлен, психологическая интерпретация не проводится.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0261",
+      "title": "W0033 · Квадрат Чурюмова и реконструкция ИТО",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "W0033",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0033/audit.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/839.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/C01.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/coverage.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/directions.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/fig1.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/fig2.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/geometry.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/models.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/p.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/pairs.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/signs.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/source_tables.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/sources.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/strokes.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/structure.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/data/wiki.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/extract.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/out/A0220.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/out/edges.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/out/masks.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/out/matrix.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/out/pairs.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/out/symmetry.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/pack.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/test.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/W0033.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/W0033.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0033/W0033.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Найдены две первичные статьи Чурюмова 2001 года: геометрические конфигурации и периодическая система ТИМ. Все 256 пар согласованы с A0246, A0251 и Wikisocion; исходные узоры и четыре стрелки креста заказа имеют расхождения. Простое сравнение тетрад — 192/256; предложенная поправка — 256/256.",
+      "reported_results": [
+        {
+          "text": "Найдены две первичные статьи Чурюмова 2001 года: геометрические конфигурации и периодическая система ТИМ. Все 256 пар согласованы с A0246, A0251 и Wikisocion; исходные узоры и четыре стрелки креста заказа имеют расхождения. Простое сравнение тетрад — 192/256; предложенная поправка — 256/256.",
+          "basis": "W0033.md; reported computational result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0033/W0033.md",
+        "agent-researches/future-research/W0033/W0033.zip"
+      ],
+      "topics": [
+        "formalization",
+        "source-audits",
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "W0033, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "SHA-256, CRC, extracted bytes and separately transferred report verified. Child reported five tests and byte-identical rebuild; not independently rerun."
+      ],
+      "limitations": [
+        "Единый авторский рисунок всех 256 направлений не найден. Главы 7 и 12 книги через Google Drive недоступны; реконструкция отделена от оригинала.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0262",
+      "title": "W0024c · Главные углы и коммутаторы проекторов 8T9",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "W0024c",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0024c/classes.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/group.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/input.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/map.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/mixed.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/primary.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/regular.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/study.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/systems.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/test.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/W0024c.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/W0024c.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/W0024c.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0024c/X.csv",
+          "role": "supplementary_data"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Единственный строго промежуточный главный угол образов подгрупповых усреднений равен 45°. Ему соответствует собственное значение 1/2 у PQP и ±i/2 у коммутатора. 1655 записей; классификация сокращённых таблиц пересечений по трём формам.",
+      "reported_results": [
+        {
+          "text": "Единственный строго промежуточный главный угол образов подгрупповых усреднений равен 45°. Ему соответствует собственное значение 1/2 у PQP и ±i/2 у коммутатора. 1655 записей; классификация сокращённых таблиц пересечений по трём формам.",
+          "basis": "W0024c.md; reported computational result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0024c/W0024c.md",
+        "agent-researches/future-research/W0024c/W0024c.zip"
+      ],
+      "topics": [
+        "formalization",
+        "model-a-subgroups",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "W0024c, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, inner SHA-256 manifest, extracted bytes and separately transferred report verified. ZIP SHA-256 calculated locally. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Результат относится к заданным представлениям 8T9 и выбранным проекторам. Психологическая интерпретация не проверена.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0263",
+      "title": "W0020c · Решётка подгрупп 8T9 и её автоморфизмы",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "W0020c",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0020c/input/catalog.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/input/classes.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/input/objects.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/input/pairs.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/input/pass.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/input/pass.dot",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/input/points.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/input/subgroup_lattice_cover_edges.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/input/subgroups_35.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/input/tables.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/results/actions.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/results/bases.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/results/covers.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/results/crosswalk.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/results/flips.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/results/intervals.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/results/vertices.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/run.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/test.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/W0020-lattice.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/W0020-lattice.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0020c/W0020-lattice.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Естественное отображение Aut(G) → Aut(L(G)) для G=D8×C2 является изоморфизмом; все 64 автоморфизма решётки индуцируются единственными автоморфизмами группы. 209 включений, 88 покрытий, 8 типов интервалов, 54 орбиты вложенных пар, 544 минимальные тройки отмеченных подгрупп.",
+      "reported_results": [
+        {
+          "text": "Естественное отображение Aut(G) → Aut(L(G)) для G=D8×C2 является изоморфизмом; все 64 автоморфизма решётки индуцируются единственными автоморфизмами группы. 209 включений, 88 покрытий, 8 типов интервалов, 54 орбиты вложенных пар, 544 минимальные тройки отмеченных подгрупп.",
+          "basis": "W0020-lattice.md; reported computational result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0020c/W0020-lattice.md",
+        "agent-researches/future-research/W0020c/W0020-lattice.zip"
+      ],
+      "topics": [
+        "formalization",
+        "model-a-subgroups",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "W0020c, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, external and inner SHA-256 manifests, extracted bytes and separately transferred report verified. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Результат относится к заданной группе порядка 16 и её решётке. Содержательная интерпретация АРП требует авторской сверки.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0264",
+      "title": "W0023c · Нервы уточнения и совместимости систем разбиений",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "W0023c",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0023c/audit.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/compatibility.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/compute.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/expected.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/models.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/nerve.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/test.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/tm.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/W0023-nerve.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/W0023-nerve.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0023c/W0023-nerve.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Для объединения систем Рейнина и Тенсера—Минаева числа Бетти над F2 при переходе от нерва уточнения к нерву совместимости меняются с (1,0,128) на (1,0,10,330), характеристики Эйлера 129 и −319; ядро перехода H2 имеет размерность 118. По отдельности системы изоморфны.",
+      "reported_results": [
+        {
+          "text": "Для объединения систем Рейнина и Тенсера—Минаева числа Бетти над F2 при переходе от нерва уточнения к нерву совместимости меняются с (1,0,128) на (1,0,10,330), характеристики Эйлера 129 и −319; ядро перехода H2 имеет размерность 118. По отдельности системы изоморфны.",
+          "basis": "W0023-nerve.md; reported computational result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0023c/W0023-nerve.md",
+        "agent-researches/future-research/W0023c/W0023-nerve.zip"
+      ],
+      "topics": [
+        "formalization",
+        "trait-systems",
+        "tencer-minaev"
+      ],
+      "relations": [],
+      "origin_note": "W0023c, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, external and inner SHA-256 manifests, extracted bytes and separately transferred report verified. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Свойство выбранных таблиц и правила совместимости. Архивы прежних исследований сплошным поиском не проверялись. Психологическая интерпретация не предполагается.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0265",
+      "title": "W0025c · Спектральное соответствие Рейнина и Тенсера—Минаева",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "W0025c",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0025c/input/tables.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/input/tm.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/angles.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/audit.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/C.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/C_shift0.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/C_shift10.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/C_shift12.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/C_shift14.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/C_shift2.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/C_shift4.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/C_shift6.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/C_shift8.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/group.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/indices.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/M.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/moves.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/R.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/results/shifts.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/verify.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/W0025c.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/W0025c.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0025c/W0025c.zip",
+          "role": "archive"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "При сопоставлении через обращение переход между знаковыми базисами имеет вид I8⊕B⊕B, B — отражение с коэффициентами ±1/2. Две левые плоскости имеют главные углы 45°,45°, левая и правая — 0°,90°. Классифицированы восемь согласований; выбор A0048 отличается от A0065 сдвигом индексов XOR 4.",
+      "reported_results": [
+        {
+          "text": "При сопоставлении через обращение переход между знаковыми базисами имеет вид I8⊕B⊕B, B — отражение с коэффициентами ±1/2. Две левые плоскости имеют главные углы 45°,45°, левая и правая — 0°,90°. Классифицированы восемь согласований; выбор A0048 отличается от A0065 сдвигом индексов XOR 4.",
+          "basis": "W0025c.md; reported computational result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0025c/W0025c.md",
+        "agent-researches/future-research/W0025c/W0025c.zip"
+      ],
+      "topics": [
+        "formalization",
+        "trait-systems",
+        "tencer-minaev"
+      ],
+      "relations": [],
+      "origin_note": "W0025c, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, external and inner SHA-256, extracted bytes and separately transferred report verified. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Результат зависит от зафиксированных меток ТИМов и соглашений о действиях; альтернативные согласования разграничены.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0266",
+      "title": "W0019b · Восстановление Модели А по неполной и искажённой записи",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "W0019b",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/W0019b/analyze.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/lists.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/masks.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/pairs.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/primary.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/subgroups.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/test_code.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/W0019-code.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/W0019-code.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/W0019b/W0019-code.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Из 120 неупорядоченных пар моделей 16 имеют расстояние Хэмминга 4, 104 — 8. Каждая из 16 пар функций разной чётности определяет модель. Гарантия восстановления при t заменах и s стираниях — 2t+s<4, для пары с известным направленным ИТО — 2t+s<8.",
+      "reported_results": [
+        {
+          "text": "Из 120 неупорядоченных пар моделей 16 имеют расстояние Хэмминга 4, 104 — 8. Каждая из 16 пар функций разной чётности определяет модель. Гарантия восстановления при t заменах и s стираниях — 2t+s<4, для пары с известным направленным ИТО — 2t+s<8.",
+          "basis": "W0019-code.md; reported computational result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/W0019b/W0019-code.md",
+        "agent-researches/future-research/W0019b/W0019-code.zip"
+      ],
+      "topics": [
+        "formalization",
+        "model-a-subgroups",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "W0019b, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, external and inner SHA-256, extracted bytes and separately transferred report verified. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Расстояние между табличными соответствиями не измеряет психологическое сходство. Авторский изоморфизм не переопределён.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0267",
+      "title": "R0019 · Сравнение пяти схем знаков функций по первоисточникам",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0019",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0019/audit.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/cells.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/compare.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/diff.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/examples.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/extract.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/model.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/panels3.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/panels4.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/R0019.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/R0019.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/R0019.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/README.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/rows.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/school.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0019/test.py",
+          "role": "program_source"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "После сопоставления по аспектам опубликованная таблица Модели G совпадает со схемой L Шанэри в 128/128 ячейках. Пять схем можно различить по трём ячейкам, а при неизвестной общей инверсии знаков — по четырём.",
+      "reported_results": [
+        {
+          "text": "После сопоставления по аспектам опубликованная таблица Модели G совпадает со схемой L Шанэри в 128/128 ячейках. Пять схем можно различить по трём ячейкам, а при неизвестной общей инверсии знаков — по четырём.",
+          "basis": "R0019.md; reported result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0019/R0019.md",
+        "agent-researches/future-research/R0019/R0019.zip"
+      ],
+      "topics": [
+        "formalization",
+        "source-audits",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "R0019, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, inner SHA-256 manifest, extracted bytes and separately transferred report verified; ZIP SHA-256 calculated and recorded. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Историческая атрибуция к датированной редакции Модели А не установлена. Выбор знаков для теории поколений остаётся за автором.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0268",
+      "title": "R0020 · Ориентационные инварианты АРП и Тенсера—Минаева",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0020",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0020/calculate.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/input/generations-list.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/input/markdown таблицы.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/input/spisok-formul-arp.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/R0020.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/R0020.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/R0020.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/results/data.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/test.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0020/verify.sh",
+          "role": "supplementary_data"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Все четыре полюсные функции совпадают поточечно при восьми согласованиях A0265. Четыре согласования сохраняют основное разбиение, четыре переводят в дополнительные такты A0054. Относительный знак ориентации сохраняется во всех случаях.",
+      "reported_results": [
+        {
+          "text": "Все четыре полюсные функции совпадают поточечно при восьми согласованиях A0265. Четыре согласования сохраняют основное разбиение, четыре переводят в дополнительные такты A0054. Относительный знак ориентации сохраняется во всех случаях.",
+          "basis": "R0020.md; reported result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0020/R0020.md",
+        "agent-researches/future-research/R0020/R0020.zip"
+      ],
+      "topics": [
+        "formalization",
+        "trait-systems",
+        "tencer-minaev"
+      ],
+      "relations": [],
+      "origin_note": "R0020, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, inner SHA-256 manifest, extracted bytes and separately transferred report verified; ZIP SHA-256 calculated and recorded. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Однозначный перенос отдельной стрелки без выбора реализации не определён; самостоятельная авторская формула четвёртого поколения ТМ не установлена.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0269",
+      "title": "R0021 · Дополнение названий малых групп социона",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0021",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0021/check.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0021/checks.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0021/delta.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0021/R0021.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0021/R0021.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0021/R0021_EN.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0021/R0021_RU.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0021/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0021/sources.csv",
+          "role": "supplementary_data"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Из 218 исходных пробелов 24 получили свидетельства разной силы. Русские названия тетрахотомий: 25/35; тетрад: 80/140 явных имён. Английские названия тетрад с учётом редакционных свидетельств: 132/140. Русские собственные имена пар 0/120. 25 источников.",
+      "reported_results": [
+        {
+          "text": "Из 218 исходных пробелов 24 получили свидетельства разной силы. Русские названия тетрахотомий: 25/35; тетрад: 80/140 явных имён. Английские названия тетрад с учётом редакционных свидетельств: 132/140. Русские собственные имена пар 0/120. 25 источников.",
+          "basis": "R0021_RU.md; reported result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0021/R0021_RU.md",
+        "agent-researches/future-research/R0021/R0021_EN.md",
+        "agent-researches/future-research/R0021/R0021.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "tetrad-classification",
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "R0021, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, inner SHA-256 manifest, extracted bytes and separately transferred report verified; ZIP SHA-256 calculated and recorded. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "A0258 не опубликован; сверка по переданному перечню пробелов. Английские метки имеют разную степень атрибуции; четыре характеристики тетрад T34 отделены от собственных имён.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0270",
+      "title": "R0022 · Англоязычные описания 55 недостающих пар ТИМов",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0022",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0022/baseline_en0.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/checks.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/provenance.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/R0022.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/R0022.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/R0022_coverage.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/R0022_EN.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/R0022_gaps.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/R0022_RU.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/R0022_sources.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0022/verify.py",
+          "role": "program_source"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Все 55 ранее непокрытых пар получили хотя бы по одному содержательному английскому редакционному описанию crosstype. Для 22 есть также авторские разборы Spencer Stern; для 33 сохраняется пробел в персонально атрибутированных развёрнутых источниках. 93 ссылки, 19 направленных отношений сверены.",
+      "reported_results": [
+        {
+          "text": "Все 55 ранее непокрытых пар получили хотя бы по одному содержательному английскому редакционному описанию crosstype. Для 22 есть также авторские разборы Spencer Stern; для 33 сохраняется пробел в персонально атрибутированных развёрнутых источниках. 93 ссылки, 19 направленных отношений сверены.",
+          "basis": "R0022_RU.md; reported result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0022/R0022_RU.md",
+        "agent-researches/future-research/R0022/R0022_EN.md",
+        "agent-researches/future-research/R0022/R0022.zip"
+      ],
+      "topics": [
+        "semantics-literature",
+        "source-audits"
+      ],
+      "relations": [],
+      "origin_note": "R0022, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, inner SHA-256 manifest, extracted bytes and separately transferred report verified; ZIP SHA-256 calculated and recorded. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "У crosstype подтверждено корпоративное авторство, но персональное авторство и степень автоматизации неизвестны; прежние 81 пары повторно не проверялись.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0271",
+      "title": "R0023 · Сверка 49 числовых ошибок английской вики",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0023",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0023/blocks.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/bundle.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/check.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/evidence.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/extract.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/models.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/positions.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/R0023-hypotheses.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/R0023.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/R0023.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/R0023.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/README.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/report.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/results.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/sources.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0023/tests.txt",
+          "role": "supplementary_data"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Все 49 числовых записей в 48 строках пяти публикаций подтверждены как ошибки: в указанном блоке long vertical последняя пара 46 должна быть 47, последовательность 16253847. Сверены 16 моделей, 256 направленных пар, 14 диад, 27 тетрад. Таблица точечных исправлений готова.",
+      "reported_results": [
+        {
+          "text": "Все 49 числовых записей в 48 строках пяти публикаций подтверждены как ошибки: в указанном блоке long vertical последняя пара 46 должна быть 47, последовательность 16253847. Сверены 16 моделей, 256 направленных пар, 14 диад, 27 тетрад. Таблица точечных исправлений готова.",
+          "basis": "R0023.md; reported result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0023/R0023.md",
+        "agent-researches/future-research/R0023/R0023-hypotheses.md",
+        "agent-researches/future-research/R0023/R0023.zip"
+      ],
+      "topics": [
+        "source-audits",
+        "formalization",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "R0023, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, inner SHA-256 manifest, extracted bytes and separately transferred report verified; ZIP SHA-256 calculated and recorded. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Глобальная замена 46 недопустима: в других блоках пара корректна. Сайт не изменён; гипотезы вынесены отдельно.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0272",
+      "title": "R0024 · Психонимические ядра и общепсихологическая терминология",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0024",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0024/boundaries.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/build.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/checks.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/definitions.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/details.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/input/core_pairs.tsv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/input/crosswalk.tsv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/input/published_core.tsv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/input/registry.tsv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/input/sources.tsv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/inputs.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/map.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/proposals.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/proposals.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/R0024.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/R0024.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/R0024.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/R0024.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/reference_dates.tsv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/references.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/test.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0024/unresolved.csv",
+          "role": "supplementary_data"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Сопоставлены 438 кандидатов W0026 и 489 опубликованных записей. 91 кандидат имеет близкое терминологическое соответствие, 339 косвенное соответствие с оговорками, 8 требуют уточнения. Подготовлены восемь предложений с источниками, реестр 927 записей.",
+      "reported_results": [
+        {
+          "text": "Сопоставлены 438 кандидатов W0026 и 489 опубликованных записей. 91 кандидат имеет близкое терминологическое соответствие, 339 косвенное соответствие с оговорками, 8 требуют уточнения. Подготовлены восемь предложений с источниками, реестр 927 записей.",
+          "basis": "R0024.md; reported result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0024/R0024.md",
+        "agent-researches/future-research/R0024/R0024.zip"
+      ],
+      "topics": [
+        "semantics-literature",
+        "source-audits"
+      ],
+      "relations": [],
+      "origin_note": "R0024, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, inner SHA-256 manifest, extracted bytes and separately transferred report verified; ZIP SHA-256 calculated and recorded. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Сходство терминов не означает научной валидности аспектной классификации. Научные статьи изучались по доступным аннотациям, эксперименты не проводились; определения аспектов не изменены.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0273",
+      "title": "R0025 · Симметрии вложенных разбиений знаковых матриц",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0025",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0025/input/references.sha256.txt",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/input/source.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/R0025.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/R0025.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/R0025.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/results/flags.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/results/group.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/results/matrix.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/results/pairs.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/run.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0025/verify.py",
+          "role": "program_source"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Из 315 полных флагов строк 27 задают общие разбиения двух систем. 6528 совместимых пар флагов в 102 орбитах группы порядка 64. Два непересекающихся класса по 1728 пар (общие разбиения и точное повторение прежних знаков) переходят друг в друга при обращении порядка адаптированного базиса. Проверены 99225 пар.",
+      "reported_results": [
+        {
+          "text": "Из 315 полных флагов строк 27 задают общие разбиения двух систем. 6528 совместимых пар флагов в 102 орбитах группы порядка 64. Два непересекающихся класса по 1728 пар (общие разбиения и точное повторение прежних знаков) переходят друг в друга при обращении порядка адаптированного базиса. Проверены 99225 пар.",
+          "basis": "R0025.md; reported result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0025/R0025.md",
+        "agent-researches/future-research/R0025/R0025.zip"
+      ],
+      "topics": [
+        "formalization",
+        "trait-systems",
+        "tencer-minaev"
+      ],
+      "relations": [],
+      "origin_note": "R0025, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, inner SHA-256 manifest, extracted bytes and separately transferred report verified; ZIP SHA-256 calculated and recorded. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Результат о знаках зависит от фиксированного сопоставления строк между половинами. Он не исключает других сопоставлений и не определяет теорию поколений или психологическую семантику.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0274",
+      "title": "R0026 · Устойчивость топологических инвариантов двух систем признаков",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0026",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0026/input/models.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/input/tables.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/input/tm.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/R0026.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/R0026.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/R0026.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/results/actions.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/results/bridge.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/results/homology.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/results/permutations.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/run.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0026/test.py",
+          "role": "program_source"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Все восемь нормированных согласований A0265 сохраняют пару комплексов A0264 и гомологические инварианты. Получены ровно два класса сопряжённости индуцированных действий над F2. Для H2 ранг 1+j* равен 0 или 2; на H3 — 138 или 144. При снятии ориентации полюсов 16 перестановок индуцируют четыре действия на объединении.",
+      "reported_results": [
+        {
+          "text": "Все восемь нормированных согласований A0265 сохраняют пару комплексов A0264 и гомологические инварианты. Получены ровно два класса сопряжённости индуцированных действий над F2. Для H2 ранг 1+j* равен 0 или 2; на H3 — 138 или 144. При снятии ориентации полюсов 16 перестановок индуцируют четыре действия на объединении.",
+          "basis": "R0026.md; reported result pending author review"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0026/R0026.md",
+        "agent-researches/future-research/R0026/R0026.zip"
+      ],
+      "topics": [
+        "formalization",
+        "trait-systems",
+        "tencer-minaev"
+      ],
+      "relations": [],
+      "origin_note": "R0026, 2026-12-29, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, inner SHA-256 manifest, extracted bytes and separately transferred report verified; ZIP SHA-256 calculated and recorded. Child reported replay and tests passed; not independently rerun."
+      ],
+      "limitations": [
+        "Результат зависит от явно заданной пары нервов, нумерации и нормировки. Ни одно нормированное согласование не сохраняет выделенное семейство G; психологическая интерпретация не вводится.",
+        "Визуализации не готовы."
+      ]
+    },
+    {
+      "id": "A0275",
+      "title": "R0027 · Лингвистические методы проверки семантики восьми аспектов и АРП (итерация I)",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0027",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0027/build.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/checks.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/Fields-RU-01.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/Fields-RU-01.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/Fields-RU-01.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/matrix.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/methods.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/methods.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/poles.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/poles.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/poles.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/protocol.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/README.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/report.in.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/search.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/search.txt",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/sources.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0027/sources.json",
+          "role": "supplementary_data"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Систематизированная карта лингвистических и вычислительных методов: 104 библиографические записи, 35 проверяемых гипотез, 15 пар полюсов АРП. Раздельные протоколы связности восьми аспектов и структуры семи дихотомий; 35 сбалансированных разбиений и 30 семиконтрастных систем при заданной эквивалентности. Предлагаются независимая проверка на RuWordNet, сравнение контекстов одной леммы, контроль лексических семейств, частей речи, частоты и происхождения списков. Два плана экспериментов, без запуска на авторских данных.",
+      "reported_results": [
+        {
+          "text": "Систематизированная карта лингвистических и вычислительных методов: 104 библиографические записи, 35 проверяемых гипотез, 15 пар полюсов АРП. Раздельные протоколы связности восьми аспектов и структуры семи дихотомий; 35 сбалансированных разбиений и 30 семиконтрастных систем при заданной эквивалентности. Предлагаются независимая проверка на RuWordNet, сравнение контекстов одной леммы, контроль лексических семейств, частей речи, частоты и происхождения списков. Два плана экспериментов, без запуска на авторских данных.",
+          "basis": "Fields-RU-01.md §§1–18; review and proposed protocols; not empirical validation"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0027/Fields-RU-01.md",
+        "agent-researches/future-research/R0027/Fields-RU-01.zip"
+      ],
+      "topics": [
+        "semantics-literature",
+        "research-planning",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "R0027, 2026-12-29, GPT-6.3 Astra High Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, all 16 inner SHA-256 checks and separately transferred report verified; ZIP SHA-256 recorded. Reported synthetic enumeration not independently rerun."
+      ],
+      "limitations": [
+        "Обзор систематизированный, но не исчерпывающий; для части источников проверены аннотация или метаданные.",
+        "Проектные протоколы не являются эмпирическим подтверждением соционических конструктов.",
+        "Визуализации не готовы. Требуется авторская вычитка терминологии."
+      ]
     }
   ]
 }

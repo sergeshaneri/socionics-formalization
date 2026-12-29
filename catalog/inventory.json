@@ -12,13 +12,13 @@
   ],
   "scope_note": "Repository-relative inventory; primary author sources are recorded separately. .git, local handoff files, and unrelated active working areas are outside scope.",
   "totals": {
-    "physical_files": 616,
-    "cataloged_source_files": 586,
+    "physical_files": 908,
+    "cataloged_source_files": 878,
     "source_records": 28,
     "excluded_files": 1,
     "administrative_files": 1,
     "pending_files": 0,
-    "artifacts_with_cards": 256,
+    "artifacts_with_cards": 274,
     "expected_artifact_records": 7,
     "expected_packages_found": 2,
     "promised_packages_absent": 0,
@@ -328,6 +328,7 @@
         "A0004"
       ],
       "identical_copy_paths": [
+        "agent-researches/future-research/W0023c/audit.md",
         "agent-researches/tencer-minaev-audit/2026-09-07-tencer-minaev-invariants.md"
       ],
       "record_type": "artifact_file",
@@ -388,6 +389,7 @@
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/01-generations-list.md.clean.txt",
         "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/generations-list.md",
+        "agent-researches/future-research/R0020/input/generations-list.md",
         "sources/primary/generations-list.md"
       ],
       "record_type": "artifact_file",
@@ -499,6 +501,8 @@
       ],
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+        "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/future-research/W0023c/tm.md",
         "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
         "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
       ],
@@ -580,6 +584,7 @@
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/01-generations-list.md",
         "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/generations-list.md",
+        "agent-researches/future-research/R0020/input/generations-list.md",
         "sources/primary/generations-list.md"
       ],
       "record_type": "artifact_file",
@@ -680,6 +685,8 @@
       ],
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/future-research/W0023c/tm.md",
         "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
         "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
       ],
@@ -1275,6 +1282,7 @@
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/01-generations-list.md",
         "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/01-generations-list.md.clean.txt",
+        "agent-researches/future-research/R0020/input/generations-list.md",
         "sources/primary/generations-list.md"
       ],
       "record_type": "artifact_file",
@@ -1302,6 +1310,7 @@
         "A0017"
       ],
       "identical_copy_paths": [
+        "agent-researches/future-research/R0020/input/spisok-formul-arp.md",
         "sources/primary/spisok-formul-arp.md"
       ],
       "record_type": "artifact_file",
@@ -3708,6 +3717,116 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "agent-researches/future-research/R0004/R0004.md",
+      "size_bytes": 15573,
+      "sha256": "80cb34e645fc8b95f4204658041a769a49afe4f7cc4f767c4e3c57d5dea7c077",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/R0004.zip",
+      "size_bytes": 9753,
+      "sha256": "370c45688d62f14daa67df311c03119b85ae44f691a1881a117734aab585fd51",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/R0004.zip.sha256",
+      "size_bytes": 77,
+      "sha256": "f9070e476b6359374f98c7118b0f94058d2e11a4e96a10824603f9fd7e5c9200",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/SHA256SUMS",
+      "size_bytes": 540,
+      "sha256": "ae69a846e8e8cf0ece8522a0a45995cf95f59c2790f60777cb8425156e3b8087",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/data/t1.txt",
+      "size_bytes": 368,
+      "sha256": "4ff29692fd8f0dd6f104f930682f2ca8a40ffe935b4e3ed44c54eeb576756954",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/data/t2.txt",
+      "size_bytes": 368,
+      "sha256": "30d69af15a8b6d2cbc4012679d22be7415a13202e0e661d8962417a05a0b5bdb",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/data/t3.txt",
+      "size_bytes": 448,
+      "sha256": "757dd5218dc39aa7f3e8f06647e3cb6eff236f6e1e264b062ce00cf567460473",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/data/t4.txt",
+      "size_bytes": 384,
+      "sha256": "527cdc8f8f4674ddcf21ac6e2c901ed00cc64dae4d9f2fee1961c8eb2299d14b",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/extract.py",
+      "size_bytes": 897,
+      "sha256": "579d65fc196d84fb57a5fdb5d5ae1f83e9b3ea39b53155c88b7ee66c9dfb11e7",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0004/verify.py",
+      "size_bytes": 2231,
+      "sha256": "a450709e1ca710b6deece87fd7a9e24f593716d69a91b0b18904c7c6e6be98c7",
+      "artifact_ids": [
+        "A0259"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "agent-researches/future-research/R0007/R0007.md",
       "size_bytes": 27827,
       "sha256": "c08f01f9af4ab06467d0daa2697942ffda78554e07d51377948da678d3935262",
@@ -3823,6 +3942,281 @@
       "sha256": "63d11d74ea53800066f0cf88830f112c79f37a5732edb127670d96d09c0967ea",
       "artifact_ids": [
         "A0256"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/R0010.zip",
+      "size_bytes": 87188,
+      "sha256": "ded86dadb658c6e04593bd65ed0f9494c2851ecd55b9e6d2b2e935e7b6c7ede8",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/R0010.zip.sha256",
+      "size_bytes": 76,
+      "sha256": "80e3dbed4efab790afa9e200160dd38272679e4f1e2a82a0f4e9d45ede74c4b8",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/REPORT.en.md",
+      "size_bytes": 7184,
+      "sha256": "bd128fcbdba73f88a3cc67fa8b7dbdc02dc2df6c83f7a38ce6deea43c0452dcd",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/REPORT.ru.md",
+      "size_bytes": 11325,
+      "sha256": "29fd922ed1f0cd42a895bb777db67d7fe53d36990247b7b14fe30f0e6efba29a",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/SHA256SUMS.txt",
+      "size_bytes": 1629,
+      "sha256": "bf45569c7c9232b8c5b41e4d4ad0319d81f01da7ad80081028bb9c9996879a54",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/X.csv",
+      "size_bytes": 1979,
+      "sha256": "0440b2b54fc21abbdae936c3eb26343cd754c2967e4f01ad838d174798ff8fed",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/build.py",
+      "size_bytes": 13759,
+      "sha256": "3f6dee6fbc73e87884a67ff3358ae5322dce39bb19e080af4ff36cd5ad65b1e1",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/dyads.csv",
+      "size_bytes": 2250,
+      "sha256": "849c62045f3b809ad06e587acccab8f60f1f1659d0f065922af860c3a270699c",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/evidence.json",
+      "size_bytes": 13945,
+      "sha256": "b4ac26e1a730b527b3a421e247826c0d802bda66b6210828d410c9c3392ea883",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/evidence_ru.json",
+      "size_bytes": 13092,
+      "sha256": "0e4e9f751f4b887125b43a54869e920588c70142af0d3e9831e9f823d7835fea",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/exceptions.csv",
+      "size_bytes": 3034,
+      "sha256": "97900a16d2cfd920c3d2ba6b319b9727405e366ace9d261d8f5fab60f3f1b12e",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/extra.json",
+      "size_bytes": 10291,
+      "sha256": "7869cbaf76c9867a3c359b71d2fbfcddc5e6a9ad12f655e385459e2c46a59230",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/extract.py",
+      "size_bytes": 1312,
+      "sha256": "ad21f68cd0568089e28b9542bdb8731f8a11512e87327c282341cb81cc56fc2a",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/gaps.csv",
+      "size_bytes": 12056,
+      "sha256": "aa60a066f532ca166f5525f0f12d451e8569cb84994d4688a9e2bf7f7e032414",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/local.json",
+      "size_bytes": 58180,
+      "sha256": "955ae830b9c8f28656761a52cbb2861d7705d999e7cf8bd9c5bc47f59240d15d",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/mironov.csv",
+      "size_bytes": 1326,
+      "sha256": "485f5130b5aa4c216e5cec2b1744b96ce197fd993dadbc28501c99e0ea96b873",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/notation.csv",
+      "size_bytes": 272,
+      "sha256": "81681c9d9210bfe9d364ed7b1b9f08afe11927334f501ae83806f1581760e4e8",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/objects.csv",
+      "size_bytes": 37055,
+      "sha256": "a1bb3954f85b90d92e90933b03a84add10ead34cc8bf0720800feb66a7266974",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/package.py",
+      "size_bytes": 1238,
+      "sha256": "61a9709d0f3f58c682cf6dcd3e151dadec7d16aba7ee4ffee68fe17ce057fda2",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/sources.csv",
+      "size_bytes": 8479,
+      "sha256": "4ef650b7289865c15a4a1a95144f2dc84300a1e6d2e458d9a5d060c8e1591d75",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/tables.json",
+      "size_bytes": 10026,
+      "sha256": "1c31950b5e742844ed635345cf7869a2bdabd6bdc9827b9c9012195b26538e73",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/terms.csv",
+      "size_bytes": 301942,
+      "sha256": "2962e9b00070b433e297b1d8bb88e17c73f67b94688b2be98b6cec320a00e718",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/triads.json",
+      "size_bytes": 612,
+      "sha256": "b6e6e23a3e39a7b73d2514760dbc3980568211fd3e223d04e49d4ff3608f83b2",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/verification.txt",
+      "size_bytes": 726,
+      "sha256": "49c879840b8f52e18330deee45bdf9a4d094d79fcc78cf78c6e891131301a783",
+      "artifact_ids": [
+        "A0258"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0010/verify.py",
+      "size_bytes": 2754,
+      "sha256": "432789b73bc9fda71a910051eb914175616186c9f879063490999a71f2dec5d9",
+      "artifact_ids": [
+        "A0258"
       ],
       "identical_copy_paths": [],
       "record_type": "artifact_file",
@@ -4313,6 +4707,1518 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "agent-researches/future-research/R0019/R0019.md",
+      "size_bytes": 28062,
+      "sha256": "f69f3c69f0dc1b07aad464c0b33ddd3ceee551495e960b305e8c8679b316f30e",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/R0019.zip",
+      "size_bytes": 19021,
+      "sha256": "8fa1d656cbee813dea0a72c6d81e040473fdd2cc8d88ecb62f9192057cdf0458",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/R0019.zip.sha256",
+      "size_bytes": 77,
+      "sha256": "15d79275fcb89796db8d0c62cf991f768446e7b38456901f5c54d8ad0dd1c84c",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/README.md",
+      "size_bytes": 4628,
+      "sha256": "ae2ec90a6cd94f8292f5df6aeef96593188f59352fb5771f5c58ff4e87d8d95a",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/SHA256SUMS",
+      "size_bytes": 1069,
+      "sha256": "ba8c47a9a6473bb5aa4bbeafe7583f151e047ab02b75b41d183db64b1426a381",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/audit.csv",
+      "size_bytes": 1569,
+      "sha256": "41b76afb7aaf023ba5ebafd81b199d423330d1ee193abac12c00d65f991ca5f7",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/cells.csv",
+      "size_bytes": 3809,
+      "sha256": "2d3fd01d4d5e9900ad31ca55f56944cd6b1a2efefc250ce478eb1fd7d5bd1664",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/compare.py",
+      "size_bytes": 3094,
+      "sha256": "5c9f2f188bbdd8973bba9399bea351ba68c1fa01dca86252441e83b94b0d47ba",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/diff.csv",
+      "size_bytes": 440,
+      "sha256": "3892e7e5433a0a0a178379efb7da031f5ef1e0c827dbdc0f55e7db982b21290b",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/examples.csv",
+      "size_bytes": 245,
+      "sha256": "bb638fdc95564f35f42ce5a2138fcc1609505aa7efb0b95101fbeda40e921912",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/extract.py",
+      "size_bytes": 1674,
+      "sha256": "c135c55bf949757c1f5473c8b0e0899e174864a367dbbba25e5451ce2d46e429",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/model.csv",
+      "size_bytes": 561,
+      "sha256": "ca9085e7674a963fbeb9bac1e6b428c9320a7cc8fde815b6a15349f4e3a284a0",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/panels3.csv",
+      "size_bytes": 939,
+      "sha256": "3ca73535ccdbc75d36486f19a90ba3b98e797bfb867514badb9dd980ed297ef0",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/panels4.csv",
+      "size_bytes": 2367,
+      "sha256": "e39a239a1013f4c072fb845f824cff9ab1e689546d6efb544d3639362458313a",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/rows.csv",
+      "size_bytes": 1162,
+      "sha256": "79b29daccb4f952c9291a6b9005d1ac1dc80d5707a2fdb6087b878ce9aad1385",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/school.csv",
+      "size_bytes": 1359,
+      "sha256": "47d6ad82ee63491cc01fb45584455823354c2047d8eb62a414ce66fc0e4eb512",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0019/test.py",
+      "size_bytes": 1466,
+      "sha256": "eeb3782a7f9342dbf82ede9a9b7df358a3b8480e78f3952798e824390e9fd04a",
+      "artifact_ids": [
+        "A0267"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/R0020.md",
+      "size_bytes": 25729,
+      "sha256": "0be60e6d82ba2c7d990530102c1cb931d61965cae9ea5132337e93c8cd2c3fe6",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/R0020.zip",
+      "size_bytes": 20437,
+      "sha256": "637044e2599551902cd063bafe8e164d3dc5b144a1ec62063b79a93825ddefef",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/R0020.zip.sha256",
+      "size_bytes": 77,
+      "sha256": "c6598d7400193476da58f680bbab04ea78eaf2074ce879572ab567ef4207f8df",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/SHA256SUMS",
+      "size_bytes": 793,
+      "sha256": "4344ec5471a0f24b6eda51a9967c921a89ecfb6dd22e46aa1c84604dc1e9aafd",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/calculate.py",
+      "size_bytes": 6507,
+      "sha256": "f0ad29320755f31b1bff91ae586af9efc05cccd7d4adf73158a95857051e6d6d",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/input/generations-list.md",
+      "size_bytes": 509,
+      "sha256": "c3ef47574846cc2b9331d1e9a8aa507a592e7feee04703b4dbcae868e7d291a5",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/01-generations-list.md",
+        "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/01-generations-list.md.clean.txt",
+        "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/generations-list.md",
+        "sources/primary/generations-list.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/input/markdown таблицы.md",
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/R0026/input/models.md",
+        "agent-researches/future-research/W0019b/primary.md",
+        "agent-researches/future-research/W0020c/input/tables.md",
+        "agent-researches/future-research/W0023c/models.md",
+        "agent-researches/future-research/W0033/data/source_tables.md",
+        "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+        "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+        "sources/primary/markdown таблицы.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/input/spisok-formul-arp.md",
+      "size_bytes": 8904,
+      "sha256": "26e005a9fa33e238554581b054cd32c34ce8f718b07aea1c3e98d06f75876efd",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/spisok-formul-arp.md",
+        "sources/primary/spisok-formul-arp.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+      "size_bytes": 6469,
+      "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+        "agent-researches/future-research/W0023c/tm.md",
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/results/data.json",
+      "size_bytes": 20477,
+      "sha256": "2110a58e7af2952582845bac99c55baf2136a3b306885fdc0190ec2f4162d906",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/test.py",
+      "size_bytes": 1288,
+      "sha256": "da2cff2de28993659e71586a16ab3a61361271e325d99c6aa2dcbe2482b587cc",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0020/verify.sh",
+      "size_bytes": 199,
+      "sha256": "aab87eefe073666f13d1d505e42cf7daf25608d11a753362c6234801f5336dc1",
+      "artifact_ids": [
+        "A0268"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0021/R0021.zip",
+      "size_bytes": 14444,
+      "sha256": "4897809c58cc4b300871b913ca3803a49ef5f8f48a3dfdb0490a545d4fa0f3d2",
+      "artifact_ids": [
+        "A0269"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0021/R0021.zip.sha256",
+      "size_bytes": 77,
+      "sha256": "b0254f4f27aa305b6a4d7f12b13b253593cd404248474a2d87145ab9ac33dc36",
+      "artifact_ids": [
+        "A0269"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0021/R0021_EN.md",
+      "size_bytes": 5709,
+      "sha256": "fe1f7991f60b4bb4a1e9f1efaaf8772bdd2b9e74cc6f7f4dc9d1d4149154322a",
+      "artifact_ids": [
+        "A0269"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0021/R0021_RU.md",
+      "size_bytes": 7866,
+      "sha256": "15ec1d681d979064102fd2789c9e8d33145523738e73074500fb6c4afda15fcf",
+      "artifact_ids": [
+        "A0269"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0021/SHA256SUMS",
+      "size_bytes": 462,
+      "sha256": "66d6fed67e0d6758b3aa4878f895ecb02fa5e3d8b1e45cd41b9957528f8dd19a",
+      "artifact_ids": [
+        "A0269"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0021/check.py",
+      "size_bytes": 1491,
+      "sha256": "d777b0a615ea05756c6cef2af25a481b6213222255b528e3cbe13c1a0872ed54",
+      "artifact_ids": [
+        "A0269"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0021/checks.txt",
+      "size_bytes": 129,
+      "sha256": "7ef1ec6d8a570009451a974e34586f4e22a7016efc8da8da167dbb7933c7485a",
+      "artifact_ids": [
+        "A0269"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0021/delta.csv",
+      "size_bytes": 16025,
+      "sha256": "d0c0e4de51e776ee03802e35d0c65378934a249b89ff8dc463b6d39e72bcc4e2",
+      "artifact_ids": [
+        "A0269"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0021/sources.csv",
+      "size_bytes": 6004,
+      "sha256": "3fd321746f633b560d5a463194aa82f416c9d58f1b5ef9ed4dbd1a10ba4e6e83",
+      "artifact_ids": [
+        "A0269"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/R0022.zip",
+      "size_bytes": 51098,
+      "sha256": "1eb1b18e1eea70e1d30cc169fd67d1e484e6043b006f610ba2f94a0d3cbf9f8d",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/R0022.zip.sha256",
+      "size_bytes": 77,
+      "sha256": "a9052257a35522b83f8ce68f82fd8c32e55bfd46767f1f49d4606f28ec849ce0",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/R0022_EN.md",
+      "size_bytes": 18397,
+      "sha256": "44c3a41deff1eb5db8c2849347c1bbbe47d4bbf52780ba73ec4b12cd339c401f",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/R0022_RU.md",
+      "size_bytes": 27423,
+      "sha256": "ba46105e2133812cd096403e446e59fa7f3d176f78f9d42e75f7b3c2aeedc922",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/R0022_coverage.csv",
+      "size_bytes": 23781,
+      "sha256": "9490bcbfe363d6bc8356e45bc35e0f077aa1bd9d9c30c71ed93c0167fdabd80b",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/R0022_gaps.csv",
+      "size_bytes": 13776,
+      "sha256": "ff27c2edabee3c8e1bf40b2259d9a8f2354a296271edc4f49cac9c166e45f638",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/R0022_sources.csv",
+      "size_bytes": 46483,
+      "sha256": "a66c225274d93e7a40fcaffd0481f9180ba6a8b535bdda2c349bf8753eb8f0a1",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/SHA256SUMS",
+      "size_bytes": 723,
+      "sha256": "6c1f56c86839b04a908431d4f4239d7d946c2d27ca3c519856cd29385224b8dc",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/baseline_en0.csv",
+      "size_bytes": 1620,
+      "sha256": "93c02fc6505eefd104d586e696a6eac5b7c89a02ac07b4772689855e1b181f95",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/checks.csv",
+      "size_bytes": 10060,
+      "sha256": "eeb97431a53bdd5c2a27a90ea0523e4a218ecbd2eb2f21022ce97ce43f746b67",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/provenance.txt",
+      "size_bytes": 1667,
+      "sha256": "eb5ac5d81fba844a719c54430360fa490036d6060ca2ef0fe924b4659cd30bc6",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0022/verify.py",
+      "size_bytes": 1669,
+      "sha256": "f594f56dd8a74346b729a45b1157f88d6a337b4c251cb387a16cb6ebfb714070",
+      "artifact_ids": [
+        "A0270"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/R0023-hypotheses.md",
+      "size_bytes": 4621,
+      "sha256": "c8a30b1400cb4f22009b4edce1f0b15e3eb9bcc748982f7388e16ed569c1038c",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/R0023.md",
+      "size_bytes": 33450,
+      "sha256": "3c2dca8c45b802e9649e29881b60b73f363979967290ec8ee7f713bce8ca3930",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/R0023.zip",
+      "size_bytes": 36851,
+      "sha256": "4aee10c531974dcc9139513806115058ec0e9abd690a6d2a1c57964b0085b545",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/R0023.zip.sha256",
+      "size_bytes": 77,
+      "sha256": "cfd43fa92b7d6152ab067cefb1631a85c44a3aa23bd648f8292e5907f8e1f49b",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/README.md",
+      "size_bytes": 3258,
+      "sha256": "33b38d7026546192e126a6d6cdb6b1c5cdb28363f7348f800f0ab85eaf751390",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/SHA256SUMS",
+      "size_bytes": 1088,
+      "sha256": "4ccc52cc696ab3fe4c6c90e2f6e5a73dbc8755006087c108a30c3207ccdb5f64",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/blocks.csv",
+      "size_bytes": 3881,
+      "sha256": "72879850e96885e6e6c5e1a8d215ced837afdb17ce51d42231d1acbf8af80c85",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/bundle.py",
+      "size_bytes": 455,
+      "sha256": "7654bc53b7a46a9a3cf18c4d5bdee2c1b6ac7101085725240d9fce4614b379e1",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/check.py",
+      "size_bytes": 5962,
+      "sha256": "bc6e59067b908fd1a31f9ddae8bc06fc83f22e3bc0561bf5a2f3ccde8ae0f58a",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/evidence.json",
+      "size_bytes": 120946,
+      "sha256": "2e24c5f885eb8ce075276ba53e8e7d3f570b07dcfffb47a626244654af942bc4",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/extract.py",
+      "size_bytes": 3170,
+      "sha256": "1062fea8232dc9fac267f050073aa171791a84897809232f2340b13dc7dcc629",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/models.csv",
+      "size_bytes": 881,
+      "sha256": "cb863ca8d2102fe6835bbfc0330ef2da678256985022e0c13534d942ad52f105",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/positions.csv",
+      "size_bytes": 2484,
+      "sha256": "44a2eabd99832852695d89b9508c022b3190ce0fae838caf891b5557d20a2209",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/report.py",
+      "size_bytes": 13918,
+      "sha256": "6bba3a76fb5faa4d65f34508ddfb64760d42a33337b2ecd89d45c4ff46e673ee",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/results.csv",
+      "size_bytes": 16673,
+      "sha256": "a1d70d2d2a4129565773ecf7dc16e874f8557794c78ee9d97ece67d738acb7c4",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/sources.json",
+      "size_bytes": 9123,
+      "sha256": "569bf5eb04976b545d83aa155d934e1fc7f21f144612ec22933237ac9b281316",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0023/tests.txt",
+      "size_bytes": 112,
+      "sha256": "0031ff1e9d9b0a34541e28a08308756acccc298af42e0b9455f43b28c303a3e4",
+      "artifact_ids": [
+        "A0271"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/R0024.csv",
+      "size_bytes": 503070,
+      "sha256": "e4ff371fbf16fd1583ebeed6e3cfec5f68faa623794337edb22d2f3f9c581a92",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/R0024.md",
+      "size_bytes": 24376,
+      "sha256": "92d437ad77eed9100751fc4de9f3df56e7c5b2efa3e3d53c248fac02a6e4a762",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/R0024.sha256",
+      "size_bytes": 76,
+      "sha256": "3ce28487a688629dff5d8072022cd6e290600170219c78eb49cd29461fcabc5f",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/R0024.zip",
+      "size_bytes": 210821,
+      "sha256": "0b016ff0d7dc1dac863a901fc71d619c6b592d2973bdd23eccebbb1e5172e865",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/SHA256SUMS",
+      "size_bytes": 1613,
+      "sha256": "41a0a0597801e1bccda607d1a5f454a89f97cef5e6e63c1dd31d792b18ad01c5",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/boundaries.csv",
+      "size_bytes": 113448,
+      "sha256": "800756319662df26dff3e6fc2562e186bab13bea992ee49a5b682f9b1aeba84d",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/build.py",
+      "size_bytes": 9077,
+      "sha256": "887456edeb52cb44be9fd143987afe4bcbc7da3c3986c48ec0ccd17b32561fd1",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/checks.txt",
+      "size_bytes": 654,
+      "sha256": "fc94815a3332bf7f5670642c2c66278d1c6e511f0238aee3d09360308bf3c940",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/definitions.csv",
+      "size_bytes": 202672,
+      "sha256": "bdf5461115abf6b351125e19f45ed285243e7023161c4c572c33099d11a8d85f",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/details.txt",
+      "size_bytes": 14922,
+      "sha256": "5821bb6a508531d63865a29b361d67f5720afc6fc06ad7cc6dbba416f7a66256",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/input/core_pairs.tsv",
+      "size_bytes": 4537,
+      "sha256": "fa72167797aea1465e4ee903f9b3d3173572f99d7768119fb3ed5d829d318e39",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/input/crosswalk.tsv",
+      "size_bytes": 28025,
+      "sha256": "f3aeb0b8a96551b4cdd93166b639bd44206671a6d102354c94c0d2dac53da22d",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/input/published_core.tsv",
+      "size_bytes": 66834,
+      "sha256": "813afb7a46c1edd62c060e8cad1bc721994fc7a413530e82b17a845298fa5204",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/input/registry.tsv",
+      "size_bytes": 689252,
+      "sha256": "7dbf64f8955f7378c3d1034d8f0b0365ebea78e4f0ab91cb2789960fbc46356d",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/input/sources.tsv",
+      "size_bytes": 3305,
+      "sha256": "6755b6edd8fa628d4c550cabe6b6035b77f2a3995b7bd2f492fa1e4c70b75133",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/inputs.sha256",
+      "size_bytes": 433,
+      "sha256": "8a90b6dee3a56f10e473ba3f7cea3248f0fb7a8ccd6d957fb66e1a65d86eeade",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/map.txt",
+      "size_bytes": 20534,
+      "sha256": "1e0e2326e0f8b1546b523322678cad65568ea01faa24245915ad858834fdd4c1",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/proposals.csv",
+      "size_bytes": 4546,
+      "sha256": "11e40de6eb9dd31df4ad5315410c1855d542597e90e78e5aec2530ac808a2b98",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/proposals.txt",
+      "size_bytes": 4019,
+      "sha256": "882e1d65353cac92f7daf76e8ec426db32a54c79b7207306e1d9b7a451611c3a",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/reference_dates.tsv",
+      "size_bytes": 2782,
+      "sha256": "b4728b3fe43c7a004430eeee078b196a0fe2213116aab38ec8b9a1f0c6d9a4a6",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/references.csv",
+      "size_bytes": 27522,
+      "sha256": "2d25f082ee9035afa56273d497567dfea5215ec0637612372acffff523b919e7",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/test.py",
+      "size_bytes": 1996,
+      "sha256": "4c48d092d2686daf5e9e8b33aa029ab7d0765796d0d8732b2d7ebad697cb01ee",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0024/unresolved.csv",
+      "size_bytes": 69993,
+      "sha256": "d88c26ec915d4d629c6947fdc55bf10b0d039d7284df233799c420a28ee1e3d0",
+      "artifact_ids": [
+        "A0272"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/R0025.md",
+      "size_bytes": 23114,
+      "sha256": "b6551df601f7e740db7e5c6f6392ab2cfc899fb284424d7984100469c50d2dc5",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/R0025.zip",
+      "size_bytes": 175186,
+      "sha256": "a9094cba8a9173b80c392725228a65f1b1689038280bb302a2675644671cb061",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/R0025.zip.sha256",
+      "size_bytes": 77,
+      "sha256": "b59622da5ae8ecce8e78e1486c8f593ad8deb76716703865cc5152bff7ac37ca",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/SHA256SUMS",
+      "size_bytes": 737,
+      "sha256": "74f1324fd133af0ee203117be1e691d4d363a7d3774f2adfe4ece1f6ccc3a2a9",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/input/references.sha256.txt",
+      "size_bytes": 537,
+      "sha256": "0b7af59577fb1022b73303e613c7b8fcfd85555025a4733cde0858a09e4e4855",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/input/source.md",
+      "size_bytes": 4532,
+      "sha256": "216b43d2a5c8d9bdda889c2e0e7fb6a06ca61e5a9ab32f5cd1c2f5a180136ae1",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/W0016c/input.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/results/flags.csv",
+      "size_bytes": 13245,
+      "sha256": "8e5d68acac6dcccebb5bcc533404271bfd6303c1b1041e07174e29d60631f87d",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/results/group.csv",
+      "size_bytes": 2183,
+      "sha256": "87c29f6475e25436d634890c2ba21fd4b9dc922544db75ddf87ced26764a2e08",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/results/matrix.csv",
+      "size_bytes": 901,
+      "sha256": "3cde35730d6951f671675955257c2f1f3905952db3f801b6ac11d4481d98f33a",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/results/pairs.csv",
+      "size_bytes": 881085,
+      "sha256": "c56ad45763875f5c209d394661c564a5bd5c947618112ddfd0f41cb056fd0894",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/run.py",
+      "size_bytes": 4902,
+      "sha256": "6705b75764db84e2d34a9ca728bddc425488b879f3e0cac35415e4f068499a6e",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/verify.py",
+      "size_bytes": 3370,
+      "sha256": "0e1aae0486654e318bd1746a7195cb905334770756ad1a292052426d17dc9d6b",
+      "artifact_ids": [
+        "A0273"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/R0026.md",
+      "size_bytes": 14725,
+      "sha256": "b934476924d0b9657077e48526fe8326d14182b6b64301a5f3458edb1baef3f8",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/R0026.zip",
+      "size_bytes": 13282,
+      "sha256": "7695039aaf0737728168ba2c712012d4cc96e4b6fce5678fec5041970f4b98af",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/R0026.zip.sha256",
+      "size_bytes": 77,
+      "sha256": "0469981e2d4feceff01c7abff4b2b9cd31807f6c6122f5a964bf8db4fb7e7300",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/SHA256SUMS",
+      "size_bytes": 816,
+      "sha256": "fe83157fc930ea39b613bcaa6e10549aed8528424418dd624e1ffce17aa3b21f",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/input/models.md",
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/R0020/input/markdown таблицы.md",
+        "agent-researches/future-research/W0019b/primary.md",
+        "agent-researches/future-research/W0020c/input/tables.md",
+        "agent-researches/future-research/W0023c/models.md",
+        "agent-researches/future-research/W0033/data/source_tables.md",
+        "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+        "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+        "sources/primary/markdown таблицы.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/input/tables.json",
+      "size_bytes": 6828,
+      "sha256": "1528f26dd675f36efa12a81b827c10cee6ffc0ec8435decf169115e736a99d3f",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/W0025c/input/tables.json"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/input/tm.txt",
+      "size_bytes": 302,
+      "sha256": "3025059e01979cacb1e6c214bbe4798cf60edda2d6876a8b50955b2d1172d040",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/W0025c/input/tm.txt"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/results/actions.csv",
+      "size_bytes": 257,
+      "sha256": "f279ea8fe3fb1ec70a219d1c34cd823835c360ea08bd510f9d0d2ec1e03a2202",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/results/bridge.csv",
+      "size_bytes": 206,
+      "sha256": "0b8f072c322812983d6b97c8861f6ed59a96ae1e4583c00d7d58b4577c268c52",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/results/homology.csv",
+      "size_bytes": 221,
+      "sha256": "6cfd8e928f2b073ef748b68d0728522320103f37ee97d90c71149460ba95571f",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/results/permutations.csv",
+      "size_bytes": 363,
+      "sha256": "ddb8d87c5e285d1efbf5dcc9f9ac6cf6d8cfdb45828de831df62c53eff495123",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/run.py",
+      "size_bytes": 5434,
+      "sha256": "f0370621ce90aa950fff01fa2d0c09064df3949a05888c2290b7e89b258a2e19",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/test.py",
+      "size_bytes": 1106,
+      "sha256": "93c1df22470f51c91a652573d247d0d544377af84500469ef9ee8c5355b1cd23",
+      "artifact_ids": [
+        "A0274"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/Fields-RU-01.md",
+      "size_bytes": 217190,
+      "sha256": "db29de9b03981244e3e560b0b2ae323640481f9cde45a962e466c7c22eb4a273",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/Fields-RU-01.zip",
+      "size_bytes": 167526,
+      "sha256": "7e031b4b9043327a0ce19d0628759b9c8a21b5db1a36d7b616fb179740950a65",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/Fields-RU-01.zip.sha256",
+      "size_bytes": 84,
+      "sha256": "0b75602d1df3f03ffed05d85df0a16ae920c009867fc59d16cb3de77bb1afb60",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/README.md",
+      "size_bytes": 4584,
+      "sha256": "52a729a30670f495f8133eef76851861f37fa57285dc11d239f93f8f17c3480e",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/SHA256SUMS",
+      "size_bytes": 1241,
+      "sha256": "7895f14fed33156fe0e32bdb6248e3ed4faf7a3e82261ac8ca53957562d56e43",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/build.py",
+      "size_bytes": 7305,
+      "sha256": "a040aff9e56aa4c4e59f7837f686265e3fe6131ed20f711c745a3d22bb4206b8",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/checks.txt",
+      "size_bytes": 210,
+      "sha256": "5d3578ba3bd4c018963f26d99ac9f5b1b1f15a309b3f16fe6139572cfdae716a",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/matrix.txt",
+      "size_bytes": 14470,
+      "sha256": "0804f0124bf1947da9ff8bb39b1bc0dcc3bf4287f86100762bd33f699366ade8",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/methods.csv",
+      "size_bytes": 14578,
+      "sha256": "cc14182e173e9b8789d32b070a57c2714c178ccd860229b703ba2dd4377ba440",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/methods.json",
+      "size_bytes": 25937,
+      "sha256": "13e4d93bbd48a5e5b8446580da9570ced385d85ee4accf8e4d0abcb512726479",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/poles.csv",
+      "size_bytes": 6650,
+      "sha256": "6e95bb3df84e55df8622fd149d9c9af16ca713ee1d58ecb7dbce8692cb917fa4",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/poles.json",
+      "size_bytes": 9577,
+      "sha256": "84d5c3189a803c66464b04a338c544a5137fba46ac5aa95529183763d99267cb",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/poles.txt",
+      "size_bytes": 6614,
+      "sha256": "eaa56c38089290e0bc44e5b364447159c68bd894f57a1cbdf471b2b1eaf99bd6",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/protocol.md",
+      "size_bytes": 4126,
+      "sha256": "7dddfae397c9908311edfd058a06cb622a3249b2d8cce4104136138c21af9ef5",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/report.in.md",
+      "size_bytes": 144554,
+      "sha256": "750d218a5adbc96a60f269112e185292fd112843d3e16c8543f0bd25489a1c60",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/search.csv",
+      "size_bytes": 4559,
+      "sha256": "15dc7b5b66d91199f7a3a91d472c27b28ea3d7351765708d85e0306b3bcded30",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/search.txt",
+      "size_bytes": 4537,
+      "sha256": "cf8bbb4182cd9f9e3b308e5f9414ba8455cb32d25cb79c68f7fb99ad9973ce67",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/sources.csv",
+      "size_bytes": 36812,
+      "sha256": "7aa662119cc8110cffbe98d1d6e3fbe9da838d4ff183617d06e4ab323dc5ca05",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/R0027/sources.json",
+      "size_bytes": 59259,
+      "sha256": "f0499bfb204a88ecf3a52bd71258d9e4b36eb65a433491e3727b2bf2b3682745",
+      "artifact_ids": [
+        "A0275"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "agent-researches/future-research/W0009/W0009.md",
       "size_bytes": 7742,
       "sha256": "beee1e2c97e6460f1a180fb611cf5bf4b58fc8f1f1a39d4ba0ff8f0ce88b414f",
@@ -4351,6 +6257,96 @@
       "sha256": "ffd8e3d763857f476f288e2c943a831a6a82dca6ba3ad026a50b79dd97610a1c",
       "artifact_ids": [
         "A0237"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/SHA256SUMS",
+      "size_bytes": 379,
+      "sha256": "01f92b90b190443de91da7c9430c05c6cb171ccc98fcff4013cab2e872b64fad",
+      "artifact_ids": [
+        "A0260"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/W0016.md",
+      "size_bytes": 15830,
+      "sha256": "0e755e3bed7ae62106dcb222dd8818bca04c19e1ddfd678c89ba0bd1cd6add43",
+      "artifact_ids": [
+        "A0260"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/W0016.zip",
+      "size_bytes": 13082,
+      "sha256": "5b6665b3863ca2242e218140e665b5c39403c6d27aa699e3828e07bc8580e536",
+      "artifact_ids": [
+        "A0260"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/W0016.zip.sha256",
+      "size_bytes": 76,
+      "sha256": "345dac8fc4994a5e4f6a6c33308eda4d6c7b0d840245e654c06bb68d84e4521c",
+      "artifact_ids": [
+        "A0260"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/compute.py",
+      "size_bytes": 3761,
+      "sha256": "6c4ede4455e51bab69c847d1abb6e629b6bf839864515aa92f04419c570478e2",
+      "artifact_ids": [
+        "A0260"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/input.md",
+      "size_bytes": 4532,
+      "sha256": "216b43d2a5c8d9bdda889c2e0e7fb6a06ca61e5a9ab32f5cd1c2f5a180136ae1",
+      "artifact_ids": [
+        "A0260"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/R0025/input/source.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/result.json",
+      "size_bytes": 77129,
+      "sha256": "625e575ddbfb791838b60ccd7450a4a2ed7715eadfb2f9ea7a468129f29e35d1",
+      "artifact_ids": [
+        "A0260"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/test.py",
+      "size_bytes": 2770,
+      "sha256": "f947259b2b1fee8119605de110d1b2a268e23f1cf7651b49d08939810e799e3f",
+      "artifact_ids": [
+        "A0260"
       ],
       "identical_copy_paths": [],
       "record_type": "artifact_file",
@@ -4456,6 +6452,136 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "agent-researches/future-research/W0019b/SHA256SUMS",
+      "size_bytes": 621,
+      "sha256": "70802b50fa272769e732720d808434658dcff850757aa3ceb25bceeb14c48fa6",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/W0019-code.md",
+      "size_bytes": 24503,
+      "sha256": "c0e62b8dccdbb2ed01924019b0376f1037601dc87b4243f68b2fc5041eeea132",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/W0019-code.zip",
+      "size_bytes": 21225,
+      "sha256": "9add8d4448ef8e8f6a47632a61ee32d0c25559d7191630cd1e6d45e4ba7b858e",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/W0019-code.zip.sha256",
+      "size_bytes": 82,
+      "sha256": "f27653ea66717036dd0f09282cc617e51dfbbe9dbf099940ccb1315ce9a2eb82",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/analyze.py",
+      "size_bytes": 3690,
+      "sha256": "ce4b83b93b7bc14fc9a92dbf7ce30765c5bc7fa8701b6ccccbfa8151c2f01cd6",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/lists.csv",
+      "size_bytes": 17601,
+      "sha256": "810a706ae5281c9a2b974e4749cc48b823d4694224690fb397e80e248b8ce733",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/masks.csv",
+      "size_bytes": 3588,
+      "sha256": "ec6b495651f6e5d9494c84fe046c59de62ee5c58ef6141f7664a2d75de2b30c1",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/pairs.csv",
+      "size_bytes": 10211,
+      "sha256": "b990fb214a8f0870eb498fe576ecef6897e4e35333c23fe48b694cef653a7ba1",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/primary.md",
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/R0020/input/markdown таблицы.md",
+        "agent-researches/future-research/R0026/input/models.md",
+        "agent-researches/future-research/W0020c/input/tables.md",
+        "agent-researches/future-research/W0023c/models.md",
+        "agent-researches/future-research/W0033/data/source_tables.md",
+        "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+        "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+        "sources/primary/markdown таблицы.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/subgroups.csv",
+      "size_bytes": 502,
+      "sha256": "0579c036a7db6f28ad912f47bd9f0dcb147c69a496785903c405a8d2c4a0d142",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0019b/test_code.py",
+      "size_bytes": 3240,
+      "sha256": "a1c8cac5805b1e5db70ae3a932012f52f35820b0d35d30ae0603947933559774",
+      "artifact_ids": [
+        "A0266"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "agent-researches/future-research/W0020/W0020.md",
       "size_bytes": 23740,
       "sha256": "fdd6b1de1d51700a09f2386621009ded2339561f0c8e264a730a4ac7590d550c",
@@ -4494,6 +6620,268 @@
       "sha256": "0bcdac4800a545c7d4fdd1119aa86213c47187b7f9cead4cb69b983ac47473e6",
       "artifact_ids": [
         "A0243"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/SHA256SUMS",
+      "size_bytes": 1686,
+      "sha256": "fe8f8653d0b332a5d5901334d954849ae132802773a6bec01a5cdb4e3b631332",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/W0020-lattice.md",
+      "size_bytes": 18541,
+      "sha256": "8a14c6ca152446d2eda4fb8c715cb5d5004f0873ece7b03f5bcb5652d2cd341c",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/W0020-lattice.sha256",
+      "size_bytes": 167,
+      "sha256": "b48e113c1e519d0d1233162644a432c99f32ce2f113a15b7efd0f7d7cd81b499",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/W0020-lattice.zip",
+      "size_bytes": 31565,
+      "sha256": "da9b3ecdcfee7f84959d17665e4e11876c1284eb0249688ca5b6689c360a6c92",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/catalog.md",
+      "size_bytes": 4264,
+      "sha256": "e6ebbaa030f2e5f4155716ac9eabedadec915d80a42cb209fd80579ba775cc8d",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/classes.csv",
+      "size_bytes": 3541,
+      "sha256": "cfd69adf1bfb68732217822a431c4857c7640db2f18a1c96c4cb3f8f7e0670ea",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/objects.csv",
+      "size_bytes": 5483,
+      "sha256": "481c9094221b071337de342df949a77321897f3283afe1a60b132388fe45fac3",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/pairs.csv",
+      "size_bytes": 14038,
+      "sha256": "2314dba25968ba2cfb2f82126c67d32e35edd3f0569ea3cc25c78d28fa8719c0",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/pass.csv",
+      "size_bytes": 4169,
+      "sha256": "3294f353ce51260f652187ad2fb91d09459aba92e263dc27e64d04defcbfbb82",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/pass.dot",
+      "size_bytes": 2569,
+      "sha256": "fdc4d045beb03a463b75c28fd61f6a722caef7036b3ae8e99f1c3de8a6ca2b86",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/points.csv",
+      "size_bytes": 1169,
+      "sha256": "5693bf771e13825bd229c895bd999b8fa95623082cc1733e59579112fbee3635",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/subgroup_lattice_cover_edges.csv",
+      "size_bytes": 808,
+      "sha256": "f9c35d6e3f551f0ec4ce16de5e384f31cbe037eb1e22bd6018d5a3a786187643",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/subgroups_35.csv",
+      "size_bytes": 4612,
+      "sha256": "38428ff9e370a9ce9821c6c58f983d15ead389b3119830f1f57c93d03a684400",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/input/tables.md",
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/R0020/input/markdown таблицы.md",
+        "agent-researches/future-research/R0026/input/models.md",
+        "agent-researches/future-research/W0019b/primary.md",
+        "agent-researches/future-research/W0023c/models.md",
+        "agent-researches/future-research/W0033/data/source_tables.md",
+        "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+        "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+        "sources/primary/markdown таблицы.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/results/actions.csv",
+      "size_bytes": 16865,
+      "sha256": "b69c6fa1c906dc7382871195fd864efc4f664d0603ac107e91c3b732d7c9a41e",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/results/bases.csv",
+      "size_bytes": 6543,
+      "sha256": "5d0c6a010822aed63863353e75765b6ab256f4ce5996a59fc7c31a7354868fd5",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/results/covers.csv",
+      "size_bytes": 716,
+      "sha256": "403105635f76c53e6a0e54d563f56021de41acdf123b96b70fb26bd4ffe4fa8d",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/results/crosswalk.csv",
+      "size_bytes": 495,
+      "sha256": "a2210240c7b21f187eee5daaa58ee0f2fb78767cb82c5e46919092e2149eed72",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/results/flips.csv",
+      "size_bytes": 2379,
+      "sha256": "3dd554bb1920d10d2f6b68885e49b41accf13178ac7497cdcd0c927ae6f5c04c",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/results/intervals.csv",
+      "size_bytes": 7560,
+      "sha256": "31edd5c992dc5fa2decc9ecb123f523de5603dfd86a55dd5e50b59a2a7b8978f",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/results/vertices.csv",
+      "size_bytes": 1132,
+      "sha256": "cacf3245f9447944d1221cab2040b4ad14e36d9a141cc44e51c5d339a6d4aaec",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/run.py",
+      "size_bytes": 6604,
+      "sha256": "2a1ff8c1526b79efff6441a64312dfcdeae9757d4e447a197e04f78952ed36ed",
+      "artifact_ids": [
+        "A0263"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0020c/test.py",
+      "size_bytes": 2592,
+      "sha256": "a016f418300128660808b5813fc44c138706ca98f1db0e90c36271a0a8abc33a",
+      "artifact_ids": [
+        "A0263"
       ],
       "identical_copy_paths": [],
       "record_type": "artifact_file",
@@ -4632,6 +7020,156 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "agent-researches/future-research/W0023c/SHA256SUMS",
+      "size_bytes": 693,
+      "sha256": "31fa9d48d83a0f698dddbfcc322e99028e4e32809716eade1a4e717c0065980c",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/W0023-nerve.md",
+      "size_bytes": 16484,
+      "sha256": "d64b20cd17a014d5494817f3a87b0878c3ec7bbb6625418ea34c2159bfc7fa1d",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/W0023-nerve.sha256",
+      "size_bytes": 163,
+      "sha256": "87713577b7552fec8138d5f0883979abb942cd02ad8269a47e13a0d6dffbe1ab",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/W0023-nerve.zip",
+      "size_bytes": 34087,
+      "sha256": "03f5ffddd15e69350eabaa8d34774aa94c515e12a2c244fe1b13d18c71ed3999",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/audit.md",
+      "size_bytes": 121571,
+      "sha256": "3c0b26984aef197ab78ced20c9ffcdcc07ae0834e56f758fa67897b646ac649e",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-09-07-tencer-minaev-invariants.md",
+        "agent-researches/tencer-minaev-audit/2026-09-07-tencer-minaev-invariants.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/compatibility.txt",
+      "size_bytes": 1202,
+      "sha256": "6bf8c85e57ff105086cb1c3a25053a500f88ae2cbfca9d7441c29613f28e5e64",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/compute.py",
+      "size_bytes": 3136,
+      "sha256": "e38b1a4e3c5a297b2776618b6381610d3f20dd81a428c03be8d7e8b1142e1202",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/expected.txt",
+      "size_bytes": 1045,
+      "sha256": "3f4880aed993581286cd41344d7ee409fe864b3ceb3a24c9ee5d04043f47d407",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/models.md",
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/R0020/input/markdown таблицы.md",
+        "agent-researches/future-research/R0026/input/models.md",
+        "agent-researches/future-research/W0019b/primary.md",
+        "agent-researches/future-research/W0020c/input/tables.md",
+        "agent-researches/future-research/W0033/data/source_tables.md",
+        "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+        "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+        "sources/primary/markdown таблицы.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/nerve.py",
+      "size_bytes": 1279,
+      "sha256": "c03d1c1c27fe26e45bda268ab71b99b880e2af82fdaead7a840a8406e79965e4",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/test.py",
+      "size_bytes": 2580,
+      "sha256": "72176084436f7a920dac1c091b0965c6921867095cdfc86a993ed96fb4a23825",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/tm.md",
+      "size_bytes": 6469,
+      "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35",
+      "artifact_ids": [
+        "A0264"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+        "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "agent-researches/future-research/W0024/W0024.md",
       "size_bytes": 24042,
       "sha256": "54cb6c570bb787361b2b03c3f31726aa04b1c4ce3096ac2bcb288e8844e38fe1",
@@ -4687,6 +7225,171 @@
       "catalog_status": "cataloged"
     },
     {
+      "path": "agent-researches/future-research/W0024c/SHA256SUMS",
+      "size_bytes": 911,
+      "sha256": "ea5e8fe19a65b521b936ea7b6de502faf55dfa29cb08719d8ad93042bd4ad7f6",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/W0024c.md",
+      "size_bytes": 22379,
+      "sha256": "c720bdc77cb41c35885d922183afa0d1254e3b00cbd2ef4481c38964d0cafeac",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/W0024c.zip",
+      "size_bytes": 28619,
+      "sha256": "9d3b761c8e7cca9eeb436b258f74fac993fe36a0a7d9b618bf62950f3f8eefb5",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/W0024c.zip.sha256",
+      "size_bytes": 78,
+      "sha256": "5b315b95627071df7ebc2a66339ab832e2c18a8f6a7e7cf9c08f34f720189240",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/X.csv",
+      "size_bytes": 33699,
+      "sha256": "5678d636e666585343fdba5a3401e28d7076fbf580bd39aaae5c0a1e59aed334",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/classes.csv",
+      "size_bytes": 2285,
+      "sha256": "2c9866afb5fca22cf9da0c1215d859508e27e59334c61aa5f63a89a6c3ba70e6",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/group.csv",
+      "size_bytes": 1060,
+      "sha256": "47fb7b8274fb0a3a4537b2165e06c469e6cded0fb2b675c218d54724ab579c09",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/input.json",
+      "size_bytes": 2568,
+      "sha256": "d440e4f9d9b43114e0c5242a5a111a27a4e7c8ea35c5c72ac663eeff6bbc7051",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/map.csv",
+      "size_bytes": 4264,
+      "sha256": "e36313d2a742e6de5452c7753e74de617bd695a43a8b9fe8ba3b452288cde0c6",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/mixed.csv",
+      "size_bytes": 28238,
+      "sha256": "c8c88daee6191bab937affb4c06b689e1f491e00a006c0d5e87b99b2c973aa0a",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/primary.md",
+      "size_bytes": 5237,
+      "sha256": "acdd8ac1971e584bd8341f3caef08ad1b506026fa9cf1df107a9bff2df8e0a3a",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/regular.csv",
+      "size_bytes": 59597,
+      "sha256": "f8e11781a43fb8b2e45777295f01df598ff7fa60d3d032cc85b1c5727524ac2f",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/study.py",
+      "size_bytes": 5566,
+      "sha256": "7718d3083448218d61aef193a8a8906a01c2a634403bbb49e37fff75eb3ee50f",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/systems.csv",
+      "size_bytes": 1137,
+      "sha256": "1ff37e01b8492ad43830c447eaee0978164db12771ba1b3287a89e9359355b45",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0024c/test.py",
+      "size_bytes": 2067,
+      "sha256": "04d84d4c7155c2b62c20de147e2be8d19442d328b2a8ab5062fcba5681e6a12b",
+      "artifact_ids": [
+        "A0262"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
       "path": "agent-researches/future-research/W0025/W0025.md",
       "size_bytes": 23227,
       "sha256": "6aaa765763faa06ada027aae3f06f7aa422b39ca5358f5db8e9f9d695d170bb7",
@@ -4703,6 +7406,278 @@
       "sha256": "e5b1b66fc9927642225344cbb48b1f3eff85637f66cadca459e0afa2e866f131",
       "artifact_ids": [
         "A0229"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/SHA256SUMS",
+      "size_bytes": 1762,
+      "sha256": "338171cf267393365621e5a66575a97a7a295f7e1da8a57ce1674b1f47cb7f8c",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/W0025c.md",
+      "size_bytes": 20316,
+      "sha256": "44779f597b545a875141b93eeb0bd17ee4a8a0bde2eee8ab2c3d89a9d83a5e48",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/W0025c.sha256",
+      "size_bytes": 153,
+      "sha256": "9af68871153487f7b5faa57e2e6ebec7d5915e104e57100184b16c0b93088b85",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/W0025c.zip",
+      "size_bytes": 20111,
+      "sha256": "956718a2032aa3bba62825e021bce139a5b82085e01f4e3d294a94d38c71c400",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/input/tables.json",
+      "size_bytes": 6828,
+      "sha256": "1528f26dd675f36efa12a81b827c10cee6ffc0ec8435decf169115e736a99d3f",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/R0026/input/tables.json"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/input/tm.txt",
+      "size_bytes": 302,
+      "sha256": "3025059e01979cacb1e6c214bbe4798cf60edda2d6876a8b50955b2d1172d040",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/R0026/input/tm.txt"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/C.csv",
+      "size_bytes": 662,
+      "sha256": "62bd8a09b8bf6aa1ca4554ee28a74579073a7e771999900b232dcc05159837fa",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/W0025c/results/C_shift0.csv"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/C_shift0.csv",
+      "size_bytes": 662,
+      "sha256": "62bd8a09b8bf6aa1ca4554ee28a74579073a7e771999900b232dcc05159837fa",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/W0025c/results/C.csv"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/C_shift10.csv",
+      "size_bytes": 662,
+      "sha256": "b12dc9380582e8e7fe7b045613fd0efc90b22f583d8668c171d1705cfa3dfa14",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/C_shift12.csv",
+      "size_bytes": 662,
+      "sha256": "b6f3eabad112281a3537900fec12a96635579ef1bd13e9f8a6c2b517ea558663",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/C_shift14.csv",
+      "size_bytes": 662,
+      "sha256": "3b97df79ffeb3f129c1fa257236b9353243bbcb5215ecfda8f8631e53cda6820",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/C_shift2.csv",
+      "size_bytes": 662,
+      "sha256": "c998a4debfaafe3c75c989fe01fc8ff437e21299a25f357475a11e6e75b80149",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/C_shift4.csv",
+      "size_bytes": 662,
+      "sha256": "60ceee09ec83e8efe5e8b0f8a92c1103d5cf758c31890a374350a18c1818ed48",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/C_shift6.csv",
+      "size_bytes": 662,
+      "sha256": "15fc04418c6b5bd50c29f307afe9f84306682fea9188094a45687822229ca9b9",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/C_shift8.csv",
+      "size_bytes": 662,
+      "sha256": "e6f56337d4cb727de046278599e4c8dabbd42268cb55e8736f26e42b92b241cd",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/M.csv",
+      "size_bytes": 710,
+      "sha256": "17adb16d2b8d5f7fa030a206ea6854ac86d8a4797c41e90d2055eca62eff3d43",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/R.csv",
+      "size_bytes": 710,
+      "sha256": "4b194a0de13671ea98bc1c79134377a29e5dc6c874aad846e48da640ea4bd750",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/angles.csv",
+      "size_bytes": 1793,
+      "sha256": "b30fde3f93393f1f09e3a0333b378bb5c255949029e1010467e708add30a8292",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/audit.csv",
+      "size_bytes": 213,
+      "sha256": "cc8347ea2f89a925e78058af41720c10da044d3b156c8ab26cd714e0d4598654",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/group.csv",
+      "size_bytes": 686,
+      "sha256": "1608a81a272fafae9f937d69becfec5e3dd554640369bd497dadc9207d02c010",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/indices.csv",
+      "size_bytes": 1708,
+      "sha256": "b1e3b0f79c67ec31d92959a71313ff08fb362da7b1ca0a53660bced9bfffa4c8",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/moves.csv",
+      "size_bytes": 13942,
+      "sha256": "392a39e28dbbba451bcc8e9cf930ec455be26613b68684b30e591ccdaca9f629",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/results/shifts.csv",
+      "size_bytes": 144,
+      "sha256": "6cf790de374c69aeba5d3b05fe93abdc75e68b76f9025be17bf1920ab7faa910",
+      "artifact_ids": [
+        "A0265"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0025c/verify.py",
+      "size_bytes": 5058,
+      "sha256": "c4debb8ad8d7e1bcd96a0254b3c52643ceb5ba0bab1857fda16b5baa60488328",
+      "artifact_ids": [
+        "A0265"
       ],
       "identical_copy_paths": [],
       "record_type": "artifact_file",
@@ -4758,6 +7733,345 @@
       "sha256": "e95441217ced1a2130fac2c401b0d000ac1522941321794e2fb352bfdbad036f",
       "artifact_ids": [
         "A0236"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/SHA256SUMS",
+      "size_bytes": 2171,
+      "sha256": "4f9dd922c5f60a552aa91585f24b15f8963b4aeb38849ec01a2e55db8a9079ba",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/W0033.md",
+      "size_bytes": 27241,
+      "sha256": "a6ea05755ee70a46d661b48974acad298f85bdbf55dac9f0160f49f18d0582b6",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/W0033.sha256",
+      "size_bytes": 151,
+      "sha256": "2999e9a9845858b9e92786eeffd40effaf6eb1039ed4ea14b28a581c4d09e40e",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/W0033.zip",
+      "size_bytes": 143024,
+      "sha256": "cfa6b840a4fb22a71d3e763fb778f8cb02d84bda0b618027985cc7e930284cea",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/audit.py",
+      "size_bytes": 3552,
+      "sha256": "54b56c4da6f2694adac9aaa9441f05b9b5063a631f56ca1dcd54beeab17d4747",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/839.csv",
+      "size_bytes": 485,
+      "sha256": "3f2f95512766b47870e7bce3cd0903b1aae3f513f5f2da84a3990485a5ceaf18",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/C01.csv",
+      "size_bytes": 526,
+      "sha256": "6bcd2ae69d3044a24f4ff313b036699458a7bc1e84f6154184e0740f7fa8897d",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/coverage.csv",
+      "size_bytes": 5569,
+      "sha256": "2caff3ac692572936bf458a0cb0b7dd8d9ee6adc8cb854783918cbe033b626bb",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/directions.csv",
+      "size_bytes": 38417,
+      "sha256": "a477beaa9b1a18dc70bfa0fd98e72c5613a216cd09aadb6b696ed583ab7a309f",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/fig1.csv",
+      "size_bytes": 1365,
+      "sha256": "15c747d85eb3d15a6852fc9469d0e2862db6edd1430df378434d64685a1b946d",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/fig2.csv",
+      "size_bytes": 1384,
+      "sha256": "31e6e8dfd3fb36f67fe8189040a23202b8b64f13b958cff5d4bbd399da8d6c10",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/geometry.csv",
+      "size_bytes": 1010,
+      "sha256": "d9e9fa6d70002cefbc0ceb1f470cae0775502918a713d54c6361b0c337ab631b",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/models.csv",
+      "size_bytes": 891,
+      "sha256": "caf7101e3385d80dacc9e497552a9d70bb669c115ba9ac2a8d0143a078ce0dc7",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/p.csv",
+      "size_bytes": 485,
+      "sha256": "73299a822108847d8b2681447aabf5756b8eccf706ca2cad474b9a6727d2ed37",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/pairs.csv",
+      "size_bytes": 16120,
+      "sha256": "82cd19a7198e4b0977f7837538e8b210cbc07f0cee4a28f66237f9132db2ca15",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/signs.csv",
+      "size_bytes": 983,
+      "sha256": "6405027b1f45c74760521fd28ae1eaeabe4825c9a580de0ccf4cee13341aff9b",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/source_tables.md",
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [
+        "agent-researches/future-research/R0020/input/markdown таблицы.md",
+        "agent-researches/future-research/R0026/input/models.md",
+        "agent-researches/future-research/W0019b/primary.md",
+        "agent-researches/future-research/W0020c/input/tables.md",
+        "agent-researches/future-research/W0023c/models.md",
+        "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+        "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+        "sources/primary/markdown таблицы.md"
+      ],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/sources.csv",
+      "size_bytes": 1620,
+      "sha256": "265eb182e460fbce28991558f6ca9dcabb245fbf7807f9c44799d7f7b8798b17",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/strokes.csv",
+      "size_bytes": 566,
+      "sha256": "a204037c868d2dffd7b2acf098b41b40ace7337c693bd6301965485f3b2b1366",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/structure.csv",
+      "size_bytes": 3696,
+      "sha256": "5127c8efc7561fe418af8ad981a9fd72831ab8c6c7484ad132ea152db064efb8",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/data/wiki.csv",
+      "size_bytes": 1409,
+      "sha256": "e04d56686e3ac6549cf9a8e99d4a662493ec33c077bc5afbe9e4305562f7f966",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/extract.py",
+      "size_bytes": 1809,
+      "sha256": "4445cd9bec5e703c71112c81b9fe243ef1124fdf0fd297bca9c333ea27bbe35f",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/out/A0220.csv",
+      "size_bytes": 570,
+      "sha256": "34b17e743ecc6301ae57eb1807a7c5051125f42efd9168ad994dc5eeddb19f33",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/out/edges.csv",
+      "size_bytes": 1687,
+      "sha256": "6863f79c2c45d999ed16ffef9dcb6d59a6ff46b7b37c0c5581233dab4deaf7b8",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/out/masks.csv",
+      "size_bytes": 533,
+      "sha256": "e66158325880c821a74c6101dfa2402f3b2b8c45a8d3b8015ac9ca1f0b39aca7",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/out/matrix.csv",
+      "size_bytes": 994,
+      "sha256": "d5f4275f52dbe98a3e90afe9b6ac09d40b363918012190ff7ab763fde014737e",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/out/pairs.csv",
+      "size_bytes": 14441,
+      "sha256": "b9c57444afa121b6f3bc903da6759021e022afa9ea34d189f4ff39dd7b18ab8e",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/out/symmetry.csv",
+      "size_bytes": 2119,
+      "sha256": "c271e9f455044c2fb193af8ed0aec698d399502e4511eefb56579d2f24e1e9c4",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/pack.py",
+      "size_bytes": 805,
+      "sha256": "592d3aca7a5ea9e916b0002639b614b70022d2f5613d193d73f857bd632c8ffa",
+      "artifact_ids": [
+        "A0261"
+      ],
+      "identical_copy_paths": [],
+      "record_type": "artifact_file",
+      "catalog_status": "cataloged"
+    },
+    {
+      "path": "agent-researches/future-research/W0033/test.py",
+      "size_bytes": 2096,
+      "sha256": "a0ebb1cb27d21d1b17c22fc22720ef7e9d6f67278d776dd0ff1a8681bb17418d",
+      "artifact_ids": [
+        "A0261"
       ],
       "identical_copy_paths": [],
       "record_type": "artifact_file",
@@ -4991,7 +8305,8 @@
         "A0006"
       ],
       "identical_copy_paths": [
-        "agent-researches/2026-09-07-tencer-minaev-invariants.md"
+        "agent-researches/2026-09-07-tencer-minaev-invariants.md",
+        "agent-researches/future-research/W0023c/audit.md"
       ],
       "record_type": "artifact_file",
       "catalog_status": "cataloged"
@@ -6368,6 +9683,8 @@
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
         "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+        "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/future-research/W0023c/tm.md",
         "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
       ],
       "record_type": "artifact_file",
@@ -6658,6 +9975,12 @@
         "A0220"
       ],
       "identical_copy_paths": [
+        "agent-researches/future-research/R0020/input/markdown таблицы.md",
+        "agent-researches/future-research/R0026/input/models.md",
+        "agent-researches/future-research/W0019b/primary.md",
+        "agent-researches/future-research/W0020c/input/tables.md",
+        "agent-researches/future-research/W0023c/models.md",
+        "agent-researches/future-research/W0033/data/source_tables.md",
         "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
         "sources/primary/markdown таблицы.md"
       ],
@@ -6856,6 +10179,12 @@
         "A0042"
       ],
       "identical_copy_paths": [
+        "agent-researches/future-research/R0020/input/markdown таблицы.md",
+        "agent-researches/future-research/R0026/input/models.md",
+        "agent-researches/future-research/W0019b/primary.md",
+        "agent-researches/future-research/W0020c/input/tables.md",
+        "agent-researches/future-research/W0023c/models.md",
+        "agent-researches/future-research/W0033/data/source_tables.md",
         "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
         "sources/primary/markdown таблицы.md"
       ],
@@ -6968,7 +10297,8 @@
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/01-generations-list.md",
         "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/01-generations-list.md.clean.txt",
-        "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/generations-list.md"
+        "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/generations-list.md",
+        "agent-researches/future-research/R0020/input/generations-list.md"
       ],
       "record_type": "source",
       "source_id": "SRC0008",
@@ -7028,6 +10358,12 @@
       "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
       "artifact_ids": [],
       "identical_copy_paths": [
+        "agent-researches/future-research/R0020/input/markdown таблицы.md",
+        "agent-researches/future-research/R0026/input/models.md",
+        "agent-researches/future-research/W0019b/primary.md",
+        "agent-researches/future-research/W0020c/input/tables.md",
+        "agent-researches/future-research/W0023c/models.md",
+        "agent-researches/future-research/W0033/data/source_tables.md",
         "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
         "formalization/equivariant-8T9/project_sources/09-markdown-1-.md"
       ],
@@ -7130,7 +10466,8 @@
       "sha256": "26e005a9fa33e238554581b054cd32c34ce8f718b07aea1c3e98d06f75876efd",
       "artifact_ids": [],
       "identical_copy_paths": [
-        "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/spisok-formul-arp.md"
+        "agent-researches/2026-09-09_fractal-generator-enumeration/inputs/spisok-formul-arp.md",
+        "agent-researches/future-research/R0020/input/spisok-formul-arp.md"
       ],
       "record_type": "source",
       "source_id": "SRC0022",
@@ -7145,6 +10482,8 @@
       "identical_copy_paths": [
         "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
         "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+        "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+        "agent-researches/future-research/W0023c/tm.md",
         "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md"
       ],
       "record_type": "source",

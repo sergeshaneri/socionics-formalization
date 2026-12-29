@@ -1,0 +1,17 @@
+type,ru,EN,RU
+ILE,ИЛЭ,+I:Ne -P:Te +F:Se -E:Fe +L:Ti -S:Si +R:Fi -T:Ni,+I -P +F -E +L -S +R -T
+SEI,СЭИ,-S:Si +R:Fi -T:Ni +L:Ti -E:Fe +I:Ne -P:Te +F:Se,-S +R -T +L -E +I -P +F
+ESE,ЭСЭ,+E:Fe -F:Se +P:Te -I:Ne +S:Si -L:Ti +T:Ni -R:Fi,+E -F +P -I +S -L +T -R
+LII,ЛИИ,-L:Ti +T:Ni -R:Fi +S:Si -I:Ne +E:Fe -F:Se +P:Te,-L +T -R +S -I +E -F +P
+EIE,ЭИЭ,-E:Fe +I:Ne -P:Te +F:Se -T:Ni +L:Ti -S:Si +R:Fi,-E +I -P +F -T +L -S +R
+LSI,ЛСИ,+L:Ti -S:Si +R:Fi -T:Ni +F:Se -E:Fe +I:Ne -P:Te,+L -S +R -T +F -E +I -P
+SLE,СЛЭ,-F:Se +P:Te -I:Ne +E:Fe -L:Ti +T:Ni -R:Fi +S:Si,-F +P -I +E -L +T -R +S
+IEI,ИЭИ,+T:Ni -R:Fi +S:Si -L:Ti +E:Fe -F:Se +P:Te -I:Ne,+T -R +S -L +E -F +P -I
+SEE,СЭЭ,+F:Se -E:Fe +I:Ne -P:Te +R:Fi -T:Ni +L:Ti -S:Si,+F -E +I -P +R -T +L -S
+ILI,ИЛИ,-T:Ni +L:Ti -S:Si +R:Fi -P:Te +F:Se -E:Fe +I:Ne,-T +L -S +R -P +F -E +I
+LIE,ЛИЭ,+P:Te -I:Ne +E:Fe -F:Se +T:Ni -R:Fi +S:Si -L:Ti,+P -I +E -F +T -R +S -L
+ESI,ЭСИ,-R:Fi +S:Si -L:Ti +T:Ni -F:Se +P:Te -I:Ne +E:Fe,-R +S -L +T -F +P -I +E
+LSE,ЛСЭ,-P:Te +F:Se -E:Fe +I:Ne -S:Si +R:Fi -T:Ni +L:Ti,-P +F -E +I -S +R -T +L
+EII,ЭИИ,+R:Fi -T:Ni +L:Ti -S:Si +I:Ne -P:Te +F:Se -E:Fe,+R -T +L -S +I -P +F -E
+IEE,ИЭЭ,-I:Ne +E:Fe -F:Se +P:Te -R:Fi +S:Si -L:Ti +T:Ni,-I +E -F +P -R +S -L +T
+SLI,СЛИ,+S:Si -L:Ti +T:Ni -R:Fi +P:Te -I:Ne +E:Fe -F:Se,+S -L +T -R +P -I +E -F

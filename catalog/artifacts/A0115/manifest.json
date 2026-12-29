@@ -174,7 +174,9 @@
           "size_bytes": 808,
           "compressed_bytes": 222,
           "sha256": "f9c35d6e3f551f0ec4ce16de5e384f31cbe037eb1e22bd6018d5a3a786187643",
-          "same_bytes_as": [],
+          "same_bytes_as": [
+            "agent-researches/future-research/W0020c/input/subgroup_lattice_cover_edges.csv"
+          ],
           "safe_path": true
         },
         {
@@ -183,7 +185,9 @@
           "size_bytes": 4612,
           "compressed_bytes": 671,
           "sha256": "38428ff9e370a9ce9821c6c58f983d15ead389b3119830f1f57c93d03a684400",
-          "same_bytes_as": [],
+          "same_bytes_as": [
+            "agent-researches/future-research/W0020c/input/subgroups_35.csv"
+          ],
           "safe_path": true
         },
         {

@@ -52,7 +52,9 @@
           "size_bytes": 526,
           "compressed_bytes": 230,
           "sha256": "6bcd2ae69d3044a24f4ff313b036699458a7bc1e84f6154184e0740f7fa8897d",
-          "same_bytes_as": [],
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/C01.csv"
+          ],
           "safe_path": true
         },
         {
@@ -146,7 +148,9 @@
           "size_bytes": 16120,
           "compressed_bytes": 2278,
           "sha256": "82cd19a7198e4b0977f7837538e8b210cbc07f0cee4a28f66237f9132db2ca15",
-          "same_bytes_as": [],
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/pairs.csv"
+          ],
           "safe_path": true
         },
         {

@@ -1,0 +1,229 @@
+{
+  "artifact_id": "A0273",
+  "artifact_title": "R0025 · Симметрии вложенных разбиений знаковых матриц",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0025/R0025.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 23114,
+      "sha256": "b6551df601f7e740db7e5c6f6392ab2cfc899fb284424d7984100469c50d2dc5"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/R0025.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 175186,
+      "sha256": "a9094cba8a9173b80c392725228a65f1b1689038280bb302a2675644671cb061"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/R0025.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 77,
+      "sha256": "b59622da5ae8ecce8e78e1486c8f593ad8deb76716703865cc5152bff7ac37ca"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/SHA256SUMS",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 737,
+      "sha256": "74f1324fd133af0ee203117be1e691d4d363a7d3774f2adfe4ece1f6ccc3a2a9"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/input/references.sha256.txt",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 537,
+      "sha256": "0b7af59577fb1022b73303e613c7b8fcfd85555025a4733cde0858a09e4e4855"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/input/source.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 4532,
+      "sha256": "216b43d2a5c8d9bdda889c2e0e7fb6a06ca61e5a9ab32f5cd1c2f5a180136ae1"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/results/flags.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 13245,
+      "sha256": "8e5d68acac6dcccebb5bcc533404271bfd6303c1b1041e07174e29d60631f87d"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/results/group.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 2183,
+      "sha256": "87c29f6475e25436d634890c2ba21fd4b9dc922544db75ddf87ced26764a2e08"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/results/matrix.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 901,
+      "sha256": "3cde35730d6951f671675955257c2f1f3905952db3f801b6ac11d4481d98f33a"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/results/pairs.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 881085,
+      "sha256": "c56ad45763875f5c209d394661c564a5bd5c947618112ddfd0f41cb056fd0894"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/run.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 4902,
+      "sha256": "6705b75764db84e2d34a9ca728bddc425488b879f3e0cac35415e4f068499a6e"
+    },
+    {
+      "path": "agent-researches/future-research/R0025/verify.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 3370,
+      "sha256": "0e1aae0486654e318bd1746a7195cb905334770756ad1a292052426d17dc9d6b"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/R0025/R0025.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 10,
+      "uncompressed_bytes": 934606,
+      "members": [
+        {
+          "path": "R0025.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 23114,
+          "compressed_bytes": 8078,
+          "sha256": "b6551df601f7e740db7e5c6f6392ab2cfc899fb284424d7984100469c50d2dc5",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/R0025.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "run.py",
+          "role": "program_source",
+          "size_bytes": 4902,
+          "compressed_bytes": 2108,
+          "sha256": "6705b75764db84e2d34a9ca728bddc425488b879f3e0cac35415e4f068499a6e",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/run.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "verify.py",
+          "role": "program_source",
+          "size_bytes": 3370,
+          "compressed_bytes": 1449,
+          "sha256": "0e1aae0486654e318bd1746a7195cb905334770756ad1a292052426d17dc9d6b",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/verify.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/references.sha256.txt",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 537,
+          "compressed_bytes": 324,
+          "sha256": "0b7af59577fb1022b73303e613c7b8fcfd85555025a4733cde0858a09e4e4855",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/input/references.sha256.txt"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/source.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 4532,
+          "compressed_bytes": 708,
+          "sha256": "216b43d2a5c8d9bdda889c2e0e7fb6a06ca61e5a9ab32f5cd1c2f5a180136ae1",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/input/source.md",
+            "agent-researches/future-research/W0016c/input.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results/flags.csv",
+          "role": "saved_result",
+          "size_bytes": 13245,
+          "compressed_bytes": 2140,
+          "sha256": "8e5d68acac6dcccebb5bcc533404271bfd6303c1b1041e07174e29d60631f87d",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/results/flags.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results/group.csv",
+          "role": "saved_result",
+          "size_bytes": 2183,
+          "compressed_bytes": 772,
+          "sha256": "87c29f6475e25436d634890c2ba21fd4b9dc922544db75ddf87ced26764a2e08",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/results/group.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results/matrix.csv",
+          "role": "saved_result",
+          "size_bytes": 901,
+          "compressed_bytes": 316,
+          "sha256": "3cde35730d6951f671675955257c2f1f3905952db3f801b6ac11d4481d98f33a",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/results/matrix.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results/pairs.csv",
+          "role": "saved_result",
+          "size_bytes": 881085,
+          "compressed_bytes": 157248,
+          "sha256": "c56ad45763875f5c209d394661c564a5bd5c947618112ddfd0f41cb056fd0894",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/results/pairs.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 737,
+          "compressed_bytes": 453,
+          "sha256": "74f1324fd133af0ee203117be1e691d4d363a7d3774f2adfe4ece1f6ccc3a2a9",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/SHA256SUMS"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+﻿code,ru,en,reverse,TIM_1999,abbr_1999,perspective_1999,table_2001,label_2001,printed_2001,computed,matches,topic_ru,topic_en
+ID,Тождество,Identity,ID,ИЛЭ,ТЖ,ID,3,ТЖ,12345678,12345678,True,Общие способы постановки задач и предел взаимной помощи,Common approaches to problems and limits of assistance
+DU,Дуальность,Duality,DU,СЭИ,ДУ,DU,4,ДУ,56781234,56781234,True,Распределение задач и взаимное восполнение ресурсов,Task allocation and complementary resources
+AC,Активация,Activation,AC,ЭСЭ,АК,AC,5,АК,65872143,65872143,True,Взаимное побуждение к действию и утомление,Mutual stimulation and fatigue
+MI,Зеркальные,Mirror,MI,ЛИИ,ЗЕ,MI,6,ЗЕ,21436587,21436587,True,Переход от замысла одного к уточнению другого,One partner refines the other’s proposal
+B+,Заказчик → подзаказный,Benefactor → beneficiary,B-,ЭИЭ,ЗК,B-,17,ЗК,85674123,85674123,True,Передача инициативы и восприятие исполнителя,Initiative and the perception of the recipient
+S+,Контролёр → подконтрольный,Supervisor → supervisee,S-,ЛСИ,КН,S-,18,КН,41238567,41238567,True,Оценка действий другого и давление требований,Appraisal of the other and pressure of demands
+BU,Деловые,Business,BU,СЛЭ,ДЕ,BU,9,ДЕ,32147658,32147658,True,Сходство методов при различии задач,Similar methods applied to different tasks
+IL,Миражные,Mirage,IL,ИЭИ,МИ,IL,10,МИ,76583214,76583214,True,Совместный отдых и трудности координации,Shared leisure and coordination difficulties
+SE,Суперэго,Super-ego,SE,СЭЭ,СЭ,SE,13,СЭ,34127856,34127856,True,Оценка чужих приоритетов и адаптация,Adjustment to different priorities
+EX,Погашение,Extinguishment,EX,ИЛИ,ПП,EX,14,ПП,78563412,78563412,True,Различия ракурса при совпадении тем,Different perspectives on shared subjects
+QI,Квазитождество,Quasi-identity,QI,ЛИЭ,КВ,QI,11,КВ,87654321,87654321,True,Сходство интересов и расхождение языка описания,Similar interests expressed in different terms
+CF,Конфликт,Conflict,CF,ЭСИ,КФ,CF,12,КФ,43127856,43218765,False,Воздействие привычных действий на чувствительные позиции,Routine actions affecting sensitive positions
+B-,Подзаказный → заказчик,Beneficiary → benefactor,B+,ЛСЭ,ПЗ,B+,7,ПЗ,67852341,67852341,True,Восприятие поручения и возможность обратной связи,Receiving a request and giving feedback
+S-,Подконтрольный → контролёр,Supervisee → supervisor,S+,ЭИИ,ПК,S+,8,ПК,23416785,23416785,True,Восприятие контроля и способы защиты,Experiencing oversight and defending oneself
+KI,Родственные,Kindred,KI,ИЭЭ,РД,KI,15,РД,14325876,14325876,True,Общая программа и различные способы её осуществления,Shared aims pursued by different methods
+SD,Полудуальность,Semi-duality,SD,СЛИ,ПД,SD,16,ПД,58761432,58761432,True,Частичное дополнение при расхождении методов,Partial complementarity and divergent methods

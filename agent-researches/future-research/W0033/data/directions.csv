@@ -1,0 +1,257 @@
+﻿pair,A,B,A_ru,B_ru,relation,reverse,ru,en,A_model,B_model,A_to_B,B_to_A,pair_sources
+ILE-ILE,ILE,ILE,ИЛЭ,ИЛЭ,ID,ID,Тождество,Identity,Ne Ti Se Fi Si Fe Ni Te,Ne Ti Se Fi Si Fe Ni Te,12345678,12345678,v004
+ILE-SEI,ILE,SEI,ИЛЭ,СЭИ,DU,DU,Дуальность,Duality,Ne Ti Se Fi Si Fe Ni Te,Si Fe Ni Te Ne Ti Se Fi,56781234,56781234,v000
+ILE-ESE,ILE,ESE,ИЛЭ,ЭСЭ,AC,AC,Активация,Activation,Ne Ti Se Fi Si Fe Ni Te,Fe Si Te Ni Ti Ne Fi Se,65872143,65872143,v002
+ILE-LII,ILE,LII,ИЛЭ,ЛИИ,MI,MI,Зеркальные,Mirror,Ne Ti Se Fi Si Fe Ni Te,Ti Ne Fi Se Fe Si Te Ni,21436587,21436587,v003
+ILE-EIE,ILE,EIE,ИЛЭ,ЭИЭ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Ne Ti Se Fi Si Fe Ni Te,Fe Ni Te Si Ti Se Fi Ne,85674123,67852341,v013
+ILE-LSI,ILE,LSI,ИЛЭ,ЛСИ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Ne Ti Se Fi Si Fe Ni Te,Ti Se Fi Ne Fe Ni Te Si,41238567,23416785,v015
+ILE-SLE,ILE,SLE,ИЛЭ,СЛЭ,BU,BU,Деловые,Business,Ne Ti Se Fi Si Fe Ni Te,Se Ti Ne Fi Ni Fe Si Te,32147658,32147658,v005
+ILE-IEI,ILE,IEI,ИЛЭ,ИЭИ,IL,IL,Миражные,Mirage,Ne Ti Se Fi Si Fe Ni Te,Ni Fe Si Te Se Ti Ne Fi,76583214,76583214,v006
+ILE-SEE,ILE,SEE,ИЛЭ,СЭЭ,SE,SE,Суперэго,Super-ego,Ne Ti Se Fi Si Fe Ni Te,Se Fi Ne Ti Ni Te Si Fe,34127856,34127856,v011
+ILE-ILI,ILE,ILI,ИЛЭ,ИЛИ,EX,EX,Погашение,Extinguishment,Ne Ti Se Fi Si Fe Ni Te,Ni Te Si Fe Se Fi Ne Ti,78563412,78563412,v010
+ILE-LIE,ILE,LIE,ИЛЭ,ЛИЭ,QI,QI,Квазитождество,Quasi-identity,Ne Ti Se Fi Si Fe Ni Te,Te Ni Fe Si Fi Se Ti Ne,87654321,87654321,v009
+ILE-ESI,ILE,ESI,ИЛЭ,ЭСИ,CF,CF,Конфликт,Conflict,Ne Ti Se Fi Si Fe Ni Te,Fi Se Ti Ne Te Ni Fe Si,43218765,43218765,v001 v124
+LSE-ILE,ILE,LSE,ИЛЭ,ЛСЭ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Ne Ti Se Fi Si Fe Ni Te,Te Si Fe Ni Fi Ne Ti Se,67852341,85674123,v012
+EII-ILE,ILE,EII,ИЛЭ,ЭИИ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Ne Ti Se Fi Si Fe Ni Te,Fi Ne Ti Se Te Si Fe Ni,23416785,41238567,v014
+ILE-IEE,ILE,IEE,ИЛЭ,ИЭЭ,KI,KI,Родственные,Kindred,Ne Ti Se Fi Si Fe Ni Te,Ne Fi Se Ti Si Te Ni Fe,14325876,14325876,v007
+ILE-SLI,ILE,SLI,ИЛЭ,СЛИ,SD,SD,Полудуальность,Semi-duality,Ne Ti Se Fi Si Fe Ni Te,Si Te Ni Fe Ne Fi Se Ti,58761432,58761432,v008
+ILE-SEI,SEI,ILE,СЭИ,ИЛЭ,DU,DU,Дуальность,Duality,Si Fe Ni Te Ne Ti Se Fi,Ne Ti Se Fi Si Fe Ni Te,56781234,56781234,v000
+SEI-SEI,SEI,SEI,СЭИ,СЭИ,ID,ID,Тождество,Identity,Si Fe Ni Te Ne Ti Se Fi,Si Fe Ni Te Ne Ti Se Fi,12345678,12345678,v019
+SEI-ESE,SEI,ESE,СЭИ,ЭСЭ,MI,MI,Зеркальные,Mirror,Si Fe Ni Te Ne Ti Se Fi,Fe Si Te Ni Ti Ne Fi Se,21436587,21436587,v018
+SEI-LII,SEI,LII,СЭИ,ЛИИ,AC,AC,Активация,Activation,Si Fe Ni Te Ne Ti Se Fi,Ti Ne Fi Se Fe Si Te Ni,65872143,65872143,v017
+SEI-EIE,SEI,EIE,СЭИ,ЭИЭ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Si Fe Ni Te Ne Ti Se Fi,Fe Ni Te Si Ti Se Fi Ne,41238567,23416785,v030
+SEI-LSI,SEI,LSI,СЭИ,ЛСИ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Si Fe Ni Te Ne Ti Se Fi,Ti Se Fi Ne Fe Ni Te Si,85674123,67852341,v028
+SEI-SLE,SEI,SLE,СЭИ,СЛЭ,IL,IL,Миражные,Mirage,Si Fe Ni Te Ne Ti Se Fi,Se Ti Ne Fi Ni Fe Si Te,76583214,76583214,v021
+SEI-IEI,SEI,IEI,СЭИ,ИЭИ,BU,BU,Деловые,Business,Si Fe Ni Te Ne Ti Se Fi,Ni Fe Si Te Se Ti Ne Fi,32147658,32147658,v020
+SEI-SEE,SEI,SEE,СЭИ,СЭЭ,EX,EX,Погашение,Extinguishment,Si Fe Ni Te Ne Ti Se Fi,Se Fi Ne Ti Ni Te Si Fe,78563412,78563412,v025
+SEI-ILI,SEI,ILI,СЭИ,ИЛИ,SE,SE,Суперэго,Super-ego,Si Fe Ni Te Ne Ti Se Fi,Ni Te Si Fe Se Fi Ne Ti,34127856,34127856,v026
+SEI-LIE,SEI,LIE,СЭИ,ЛИЭ,CF,CF,Конфликт,Conflict,Si Fe Ni Te Ne Ti Se Fi,Te Ni Fe Si Fi Se Ti Ne,43218765,43218765,v016
+SEI-ESI,SEI,ESI,СЭИ,ЭСИ,QI,QI,Квазитождество,Quasi-identity,Si Fe Ni Te Ne Ti Se Fi,Fi Se Ti Ne Te Ni Fe Si,87654321,87654321,v024
+LSE-SEI,SEI,LSE,СЭИ,ЛСЭ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Si Fe Ni Te Ne Ti Se Fi,Te Si Fe Ni Fi Ne Ti Se,23416785,41238567,v029
+EII-SEI,SEI,EII,СЭИ,ЭИИ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Si Fe Ni Te Ne Ti Se Fi,Fi Ne Ti Se Te Si Fe Ni,67852341,85674123,v027
+SEI-IEE,SEI,IEE,СЭИ,ИЭЭ,SD,SD,Полудуальность,Semi-duality,Si Fe Ni Te Ne Ti Se Fi,Ne Fi Se Ti Si Te Ni Fe,58761432,58761432,v023
+SEI-SLI,SEI,SLI,СЭИ,СЛИ,KI,KI,Родственные,Kindred,Si Fe Ni Te Ne Ti Se Fi,Si Te Ni Fe Ne Fi Se Ti,14325876,14325876,v022
+ILE-ESE,ESE,ILE,ЭСЭ,ИЛЭ,AC,AC,Активация,Activation,Fe Si Te Ni Ti Ne Fi Se,Ne Ti Se Fi Si Fe Ni Te,65872143,65872143,v002
+SEI-ESE,ESE,SEI,ЭСЭ,СЭИ,MI,MI,Зеркальные,Mirror,Fe Si Te Ni Ti Ne Fi Se,Si Fe Ni Te Ne Ti Se Fi,21436587,21436587,v018
+ESE-ESE,ESE,ESE,ЭСЭ,ЭСЭ,ID,ID,Тождество,Identity,Fe Si Te Ni Ti Ne Fi Se,Fe Si Te Ni Ti Ne Fi Se,12345678,12345678,v033
+ESE-LII,ESE,LII,ЭСЭ,ЛИИ,DU,DU,Дуальность,Duality,Fe Si Te Ni Ti Ne Fi Se,Ti Ne Fi Se Fe Si Te Ni,56781234,56781234,v031
+ESE-EIE,ESE,EIE,ЭСЭ,ЭИЭ,KI,KI,Родственные,Kindred,Fe Si Te Ni Ti Ne Fi Se,Fe Ni Te Si Ti Se Fi Ne,14325876,14325876,v036
+ESE-LSI,ESE,LSI,ЭСЭ,ЛСИ,SD,SD,Полудуальность,Semi-duality,Fe Si Te Ni Ti Ne Fi Se,Ti Se Fi Ne Fe Ni Te Si,58761432,58761432,v037
+SLE-ESE,ESE,SLE,ЭСЭ,СЛЭ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Fe Si Te Ni Ti Ne Fi Se,Se Ti Ne Fi Ni Fe Si Te,67852341,85674123,v041
+IEI-ESE,ESE,IEI,ЭСЭ,ИЭИ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Fe Si Te Ni Ti Ne Fi Se,Ni Fe Si Te Se Ti Ne Fi,23416785,41238567,v043
+ESE-SEE,ESE,SEE,ЭСЭ,СЭЭ,QI,QI,Квазитождество,Quasi-identity,Fe Si Te Ni Ti Ne Fi Se,Se Fi Ne Ti Ni Te Si Fe,87654321,87654321,v038
+ESE-ILI,ESE,ILI,ЭСЭ,ИЛИ,CF,CF,Конфликт,Conflict,Fe Si Te Ni Ti Ne Fi Se,Ni Te Si Fe Se Fi Ne Ti,43218765,43218765,v032
+ESE-LIE,ESE,LIE,ЭСЭ,ЛИЭ,SE,SE,Суперэго,Super-ego,Fe Si Te Ni Ti Ne Fi Se,Te Ni Fe Si Fi Se Ti Ne,34127856,34127856,v040
+ESE-ESI,ESE,ESI,ЭСЭ,ЭСИ,EX,EX,Погашение,Extinguishment,Fe Si Te Ni Ti Ne Fi Se,Fi Se Ti Ne Te Ni Fe Si,78563412,78563412,v039
+ESE-LSE,ESE,LSE,ЭСЭ,ЛСЭ,BU,BU,Деловые,Business,Fe Si Te Ni Ti Ne Fi Se,Te Si Fe Ni Fi Ne Ti Se,32147658,32147658,v034
+ESE-EII,ESE,EII,ЭСЭ,ЭИИ,IL,IL,Миражные,Mirage,Fe Si Te Ni Ti Ne Fi Se,Fi Ne Ti Se Te Si Fe Ni,76583214,76583214,v035
+ESE-IEE,ESE,IEE,ЭСЭ,ИЭЭ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Fe Si Te Ni Ti Ne Fi Se,Ne Fi Se Ti Si Te Ni Fe,85674123,67852341,v042
+ESE-SLI,ESE,SLI,ЭСЭ,СЛИ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Fe Si Te Ni Ti Ne Fi Se,Si Te Ni Fe Ne Fi Se Ti,41238567,23416785,v044
+ILE-LII,LII,ILE,ЛИИ,ИЛЭ,MI,MI,Зеркальные,Mirror,Ti Ne Fi Se Fe Si Te Ni,Ne Ti Se Fi Si Fe Ni Te,21436587,21436587,v003
+SEI-LII,LII,SEI,ЛИИ,СЭИ,AC,AC,Активация,Activation,Ti Ne Fi Se Fe Si Te Ni,Si Fe Ni Te Ne Ti Se Fi,65872143,65872143,v017
+ESE-LII,LII,ESE,ЛИИ,ЭСЭ,DU,DU,Дуальность,Duality,Ti Ne Fi Se Fe Si Te Ni,Fe Si Te Ni Ti Ne Fi Se,56781234,56781234,v031
+LII-LII,LII,LII,ЛИИ,ЛИИ,ID,ID,Тождество,Identity,Ti Ne Fi Se Fe Si Te Ni,Ti Ne Fi Se Fe Si Te Ni,12345678,12345678,v046
+LII-EIE,LII,EIE,ЛИИ,ЭИЭ,SD,SD,Полудуальность,Semi-duality,Ti Ne Fi Se Fe Si Te Ni,Fe Ni Te Si Ti Se Fi Ne,58761432,58761432,v050
+LII-LSI,LII,LSI,ЛИИ,ЛСИ,KI,KI,Родственные,Kindred,Ti Ne Fi Se Fe Si Te Ni,Ti Se Fi Ne Fe Ni Te Si,14325876,14325876,v049
+SLE-LII,LII,SLE,ЛИИ,СЛЭ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Ti Ne Fi Se Fe Si Te Ni,Se Ti Ne Fi Ni Fe Si Te,23416785,41238567,v056
+IEI-LII,LII,IEI,ЛИИ,ИЭИ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Ti Ne Fi Se Fe Si Te Ni,Ni Fe Si Te Se Ti Ne Fi,67852341,85674123,v054
+LII-SEE,LII,SEE,ЛИИ,СЭЭ,CF,CF,Конфликт,Conflict,Ti Ne Fi Se Fe Si Te Ni,Se Fi Ne Ti Ni Te Si Fe,43218765,43218765,v045
+LII-ILI,LII,ILI,ЛИИ,ИЛИ,QI,QI,Квазитождество,Quasi-identity,Ti Ne Fi Se Fe Si Te Ni,Ni Te Si Fe Se Fi Ne Ti,87654321,87654321,v051
+LII-LIE,LII,LIE,ЛИИ,ЛИЭ,EX,EX,Погашение,Extinguishment,Ti Ne Fi Se Fe Si Te Ni,Te Ni Fe Si Fi Se Ti Ne,78563412,78563412,v052
+LII-ESI,LII,ESI,ЛИИ,ЭСИ,SE,SE,Суперэго,Super-ego,Ti Ne Fi Se Fe Si Te Ni,Fi Se Ti Ne Te Ni Fe Si,34127856,34127856,v053
+LII-LSE,LII,LSE,ЛИИ,ЛСЭ,IL,IL,Миражные,Mirage,Ti Ne Fi Se Fe Si Te Ni,Te Si Fe Ni Fi Ne Ti Se,76583214,76583214,v048
+LII-EII,LII,EII,ЛИИ,ЭИИ,BU,BU,Деловые,Business,Ti Ne Fi Se Fe Si Te Ni,Fi Ne Ti Se Te Si Fe Ni,32147658,32147658,v047
+LII-IEE,LII,IEE,ЛИИ,ИЭЭ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Ti Ne Fi Se Fe Si Te Ni,Ne Fi Se Ti Si Te Ni Fe,41238567,23416785,v057
+LII-SLI,LII,SLI,ЛИИ,СЛИ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Ti Ne Fi Se Fe Si Te Ni,Si Te Ni Fe Ne Fi Se Ti,85674123,67852341,v055
+ILE-EIE,EIE,ILE,ЭИЭ,ИЛЭ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Fe Ni Te Si Ti Se Fi Ne,Ne Ti Se Fi Si Fe Ni Te,67852341,85674123,v013
+SEI-EIE,EIE,SEI,ЭИЭ,СЭИ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Fe Ni Te Si Ti Se Fi Ne,Si Fe Ni Te Ne Ti Se Fi,23416785,41238567,v030
+ESE-EIE,EIE,ESE,ЭИЭ,ЭСЭ,KI,KI,Родственные,Kindred,Fe Ni Te Si Ti Se Fi Ne,Fe Si Te Ni Ti Ne Fi Se,14325876,14325876,v036
+LII-EIE,EIE,LII,ЭИЭ,ЛИИ,SD,SD,Полудуальность,Semi-duality,Fe Ni Te Si Ti Se Fi Ne,Ti Ne Fi Se Fe Si Te Ni,58761432,58761432,v050
+EIE-EIE,EIE,EIE,ЭИЭ,ЭИЭ,ID,ID,Тождество,Identity,Fe Ni Te Si Ti Se Fi Ne,Fe Ni Te Si Ti Se Fi Ne,12345678,12345678,v074
+EIE-LSI,EIE,LSI,ЭИЭ,ЛСИ,DU,DU,Дуальность,Duality,Fe Ni Te Si Ti Se Fi Ne,Ti Se Fi Ne Fe Ni Te Si,56781234,56781234,v058
+EIE-SLE,EIE,SLE,ЭИЭ,СЛЭ,AC,AC,Активация,Activation,Fe Ni Te Si Ti Se Fi Ne,Se Ti Ne Fi Ni Fe Si Te,65872143,65872143,v072
+EIE-IEI,EIE,IEI,ЭИЭ,ИЭИ,MI,MI,Зеркальные,Mirror,Fe Ni Te Si Ti Se Fi Ne,Ni Fe Si Te Se Ti Ne Fi,21436587,21436587,v073
+EIE-SEE,EIE,SEE,ЭИЭ,СЭЭ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Fe Ni Te Si Ti Se Fi Ne,Se Fi Ne Ti Ni Te Si Fe,85674123,67852341,v080
+EIE-ILI,EIE,ILI,ЭИЭ,ИЛИ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Fe Ni Te Si Ti Se Fi Ne,Ni Te Si Fe Se Fi Ne Ti,41238567,23416785,v081
+EIE-LIE,EIE,LIE,ЭИЭ,ЛИЭ,BU,BU,Деловые,Business,Fe Ni Te Si Ti Se Fi Ne,Te Ni Fe Si Fi Se Ti Ne,32147658,32147658,v075
+EIE-ESI,EIE,ESI,ЭИЭ,ЭСИ,IL,IL,Миражные,Mirage,Fe Ni Te Si Ti Se Fi Ne,Fi Se Ti Ne Te Ni Fe Si,76583214,76583214,v076
+EIE-LSE,EIE,LSE,ЭИЭ,ЛСЭ,SE,SE,Суперэго,Super-ego,Fe Ni Te Si Ti Se Fi Ne,Te Si Fe Ni Fi Ne Ti Se,34127856,34127856,v079
+EIE-EII,EIE,EII,ЭИЭ,ЭИИ,EX,EX,Погашение,Extinguishment,Fe Ni Te Si Ti Se Fi Ne,Fi Ne Ti Se Te Si Fe Ni,78563412,78563412,v078
+EIE-IEE,EIE,IEE,ЭИЭ,ИЭЭ,QI,QI,Квазитождество,Quasi-identity,Fe Ni Te Si Ti Se Fi Ne,Ne Fi Se Ti Si Te Ni Fe,87654321,87654321,v077
+EIE-SLI,EIE,SLI,ЭИЭ,СЛИ,CF,CF,Конфликт,Conflict,Fe Ni Te Si Ti Se Fi Ne,Si Te Ni Fe Ne Fi Se Ti,43218765,43218765,v070 v071
+ILE-LSI,LSI,ILE,ЛСИ,ИЛЭ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Ti Se Fi Ne Fe Ni Te Si,Ne Ti Se Fi Si Fe Ni Te,23416785,41238567,v015
+SEI-LSI,LSI,SEI,ЛСИ,СЭИ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Ti Se Fi Ne Fe Ni Te Si,Si Fe Ni Te Ne Ti Se Fi,67852341,85674123,v028
+ESE-LSI,LSI,ESE,ЛСИ,ЭСЭ,SD,SD,Полудуальность,Semi-duality,Ti Se Fi Ne Fe Ni Te Si,Fe Si Te Ni Ti Ne Fi Se,58761432,58761432,v037
+LII-LSI,LSI,LII,ЛСИ,ЛИИ,KI,KI,Родственные,Kindred,Ti Se Fi Ne Fe Ni Te Si,Ti Ne Fi Se Fe Si Te Ni,14325876,14325876,v049
+EIE-LSI,LSI,EIE,ЛСИ,ЭИЭ,DU,DU,Дуальность,Duality,Ti Se Fi Ne Fe Ni Te Si,Fe Ni Te Si Ti Se Fi Ne,56781234,56781234,v058
+LSI-LSI,LSI,LSI,ЛСИ,ЛСИ,ID,ID,Тождество,Identity,Ti Se Fi Ne Fe Ni Te Si,Ti Se Fi Ne Fe Ni Te Si,12345678,12345678,v062
+LSI-SLE,LSI,SLE,ЛСИ,СЛЭ,MI,MI,Зеркальные,Mirror,Ti Se Fi Ne Fe Ni Te Si,Se Ti Ne Fi Ni Fe Si Te,21436587,21436587,v061
+LSI-IEI,LSI,IEI,ЛСИ,ИЭИ,AC,AC,Активация,Activation,Ti Se Fi Ne Fe Ni Te Si,Ni Fe Si Te Se Ti Ne Fi,65872143,65872143,v060
+LSI-SEE,LSI,SEE,ЛСИ,СЭЭ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Ti Se Fi Ne Fe Ni Te Si,Se Fi Ne Ti Ni Te Si Fe,41238567,23416785,v069
+LSI-ILI,LSI,ILI,ЛСИ,ИЛИ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Ti Se Fi Ne Fe Ni Te Si,Ni Te Si Fe Se Fi Ne Ti,85674123,67852341,v068
+LSI-LIE,LSI,LIE,ЛСИ,ЛИЭ,IL,IL,Миражные,Mirage,Ti Se Fi Ne Fe Ni Te Si,Te Ni Fe Si Fi Se Ti Ne,76583214,76583214,v064
+LSI-ESI,LSI,ESI,ЛСИ,ЭСИ,BU,BU,Деловые,Business,Ti Se Fi Ne Fe Ni Te Si,Fi Se Ti Ne Te Ni Fe Si,32147658,32147658,v063
+LSI-LSE,LSI,LSE,ЛСИ,ЛСЭ,EX,EX,Погашение,Extinguishment,Ti Se Fi Ne Fe Ni Te Si,Te Si Fe Ni Fi Ne Ti Se,78563412,78563412,v066
+LSI-EII,LSI,EII,ЛСИ,ЭИИ,SE,SE,Суперэго,Super-ego,Ti Se Fi Ne Fe Ni Te Si,Fi Ne Ti Se Te Si Fe Ni,34127856,34127856,v067
+LSI-IEE,LSI,IEE,ЛСИ,ИЭЭ,CF,CF,Конфликт,Conflict,Ti Se Fi Ne Fe Ni Te Si,Ne Fi Se Ti Si Te Ni Fe,43218765,43218765,v059
+LSI-SLI,LSI,SLI,ЛСИ,СЛИ,QI,QI,Квазитождество,Quasi-identity,Ti Se Fi Ne Fe Ni Te Si,Si Te Ni Fe Ne Fi Se Ti,87654321,87654321,v065
+ILE-SLE,SLE,ILE,СЛЭ,ИЛЭ,BU,BU,Деловые,Business,Se Ti Ne Fi Ni Fe Si Te,Ne Ti Se Fi Si Fe Ni Te,32147658,32147658,v005
+SEI-SLE,SLE,SEI,СЛЭ,СЭИ,IL,IL,Миражные,Mirage,Se Ti Ne Fi Ni Fe Si Te,Si Fe Ni Te Ne Ti Se Fi,76583214,76583214,v021
+SLE-ESE,SLE,ESE,СЛЭ,ЭСЭ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Se Ti Ne Fi Ni Fe Si Te,Fe Si Te Ni Ti Ne Fi Se,85674123,67852341,v041
+SLE-LII,SLE,LII,СЛЭ,ЛИИ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Se Ti Ne Fi Ni Fe Si Te,Ti Ne Fi Se Fe Si Te Ni,41238567,23416785,v056
+EIE-SLE,SLE,EIE,СЛЭ,ЭИЭ,AC,AC,Активация,Activation,Se Ti Ne Fi Ni Fe Si Te,Fe Ni Te Si Ti Se Fi Ne,65872143,65872143,v072
+LSI-SLE,SLE,LSI,СЛЭ,ЛСИ,MI,MI,Зеркальные,Mirror,Se Ti Ne Fi Ni Fe Si Te,Ti Se Fi Ne Fe Ni Te Si,21436587,21436587,v061
+SLE-SLE,SLE,SLE,СЛЭ,СЛЭ,ID,ID,Тождество,Identity,Se Ti Ne Fi Ni Fe Si Te,Se Ti Ne Fi Ni Fe Si Te,12345678,12345678,v085
+SLE-IEI,SLE,IEI,СЛЭ,ИЭИ,DU,DU,Дуальность,Duality,Se Ti Ne Fi Ni Fe Si Te,Ni Fe Si Te Se Ti Ne Fi,56781234,56781234,v082
+SLE-SEE,SLE,SEE,СЛЭ,СЭЭ,KI,KI,Родственные,Kindred,Se Ti Ne Fi Ni Fe Si Te,Se Fi Ne Ti Ni Te Si Fe,14325876,14325876,v086
+SLE-ILI,SLE,ILI,СЛЭ,ИЛИ,SD,SD,Полудуальность,Semi-duality,Se Ti Ne Fi Ni Fe Si Te,Ni Te Si Fe Se Fi Ne Ti,58761432,58761432,v087
+LIE-SLE,SLE,LIE,СЛЭ,ЛИЭ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Se Ti Ne Fi Ni Fe Si Te,Te Ni Fe Si Fi Se Ti Ne,67852341,85674123,v091
+ESI-SLE,SLE,ESI,СЛЭ,ЭСИ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Se Ti Ne Fi Ni Fe Si Te,Fi Se Ti Ne Te Ni Fe Si,23416785,41238567,v092
+SLE-LSE,SLE,LSE,СЛЭ,ЛСЭ,QI,QI,Квазитождество,Quasi-identity,Se Ti Ne Fi Ni Fe Si Te,Te Si Fe Ni Fi Ne Ti Se,87654321,87654321,v088
+SLE-EII,SLE,EII,СЛЭ,ЭИИ,CF,CF,Конфликт,Conflict,Se Ti Ne Fi Ni Fe Si Te,Fi Ne Ti Se Te Si Fe Ni,43218765,43218765,v083 v084
+SLE-IEE,SLE,IEE,СЛЭ,ИЭЭ,SE,SE,Суперэго,Super-ego,Se Ti Ne Fi Ni Fe Si Te,Ne Fi Se Ti Si Te Ni Fe,34127856,34127856,v090
+SLE-SLI,SLE,SLI,СЛЭ,СЛИ,EX,EX,Погашение,Extinguishment,Se Ti Ne Fi Ni Fe Si Te,Si Te Ni Fe Ne Fi Se Ti,78563412,78563412,v089
+ILE-IEI,IEI,ILE,ИЭИ,ИЛЭ,IL,IL,Миражные,Mirage,Ni Fe Si Te Se Ti Ne Fi,Ne Ti Se Fi Si Fe Ni Te,76583214,76583214,v006
+SEI-IEI,IEI,SEI,ИЭИ,СЭИ,BU,BU,Деловые,Business,Ni Fe Si Te Se Ti Ne Fi,Si Fe Ni Te Ne Ti Se Fi,32147658,32147658,v020
+IEI-ESE,IEI,ESE,ИЭИ,ЭСЭ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Ni Fe Si Te Se Ti Ne Fi,Fe Si Te Ni Ti Ne Fi Se,41238567,23416785,v043
+IEI-LII,IEI,LII,ИЭИ,ЛИИ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Ni Fe Si Te Se Ti Ne Fi,Ti Ne Fi Se Fe Si Te Ni,85674123,67852341,v054
+EIE-IEI,IEI,EIE,ИЭИ,ЭИЭ,MI,MI,Зеркальные,Mirror,Ni Fe Si Te Se Ti Ne Fi,Fe Ni Te Si Ti Se Fi Ne,21436587,21436587,v073
+LSI-IEI,IEI,LSI,ИЭИ,ЛСИ,AC,AC,Активация,Activation,Ni Fe Si Te Se Ti Ne Fi,Ti Se Fi Ne Fe Ni Te Si,65872143,65872143,v060
+SLE-IEI,IEI,SLE,ИЭИ,СЛЭ,DU,DU,Дуальность,Duality,Ni Fe Si Te Se Ti Ne Fi,Se Ti Ne Fi Ni Fe Si Te,56781234,56781234,v082
+IEI-IEI,IEI,IEI,ИЭИ,ИЭИ,ID,ID,Тождество,Identity,Ni Fe Si Te Se Ti Ne Fi,Ni Fe Si Te Se Ti Ne Fi,12345678,12345678,v095
+IEI-SEE,IEI,SEE,ИЭИ,СЭЭ,SD,SD,Полудуальность,Semi-duality,Ni Fe Si Te Se Ti Ne Fi,Se Fi Ne Ti Ni Te Si Fe,58761432,58761432,v097
+IEI-ILI,IEI,ILI,ИЭИ,ИЛИ,KI,KI,Родственные,Kindred,Ni Fe Si Te Se Ti Ne Fi,Ni Te Si Fe Se Fi Ne Ti,14325876,14325876,v096
+LIE-IEI,IEI,LIE,ИЭИ,ЛИЭ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Ni Fe Si Te Se Ti Ne Fi,Te Ni Fe Si Fi Se Ti Ne,23416785,41238567,v102
+ESI-IEI,IEI,ESI,ИЭИ,ЭСИ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Ni Fe Si Te Se Ti Ne Fi,Fi Se Ti Ne Te Ni Fe Si,67852341,85674123,v101
+IEI-LSE,IEI,LSE,ИЭИ,ЛСЭ,CF,CF,Конфликт,Conflict,Ni Fe Si Te Se Ti Ne Fi,Te Si Fe Ni Fi Ne Ti Se,43218765,43218765,v093 v094
+IEI-EII,IEI,EII,ИЭИ,ЭИИ,QI,QI,Квазитождество,Quasi-identity,Ni Fe Si Te Se Ti Ne Fi,Fi Ne Ti Se Te Si Fe Ni,87654321,87654321,v098
+IEI-IEE,IEI,IEE,ИЭИ,ИЭЭ,EX,EX,Погашение,Extinguishment,Ni Fe Si Te Se Ti Ne Fi,Ne Fi Se Ti Si Te Ni Fe,78563412,78563412,v099
+IEI-SLI,IEI,SLI,ИЭИ,СЛИ,SE,SE,Суперэго,Super-ego,Ni Fe Si Te Se Ti Ne Fi,Si Te Ni Fe Ne Fi Se Ti,34127856,34127856,v100
+ILE-SEE,SEE,ILE,СЭЭ,ИЛЭ,SE,SE,Суперэго,Super-ego,Se Fi Ne Ti Ni Te Si Fe,Ne Ti Se Fi Si Fe Ni Te,34127856,34127856,v011
+SEI-SEE,SEE,SEI,СЭЭ,СЭИ,EX,EX,Погашение,Extinguishment,Se Fi Ne Ti Ni Te Si Fe,Si Fe Ni Te Ne Ti Se Fi,78563412,78563412,v025
+ESE-SEE,SEE,ESE,СЭЭ,ЭСЭ,QI,QI,Квазитождество,Quasi-identity,Se Fi Ne Ti Ni Te Si Fe,Fe Si Te Ni Ti Ne Fi Se,87654321,87654321,v038
+LII-SEE,SEE,LII,СЭЭ,ЛИИ,CF,CF,Конфликт,Conflict,Se Fi Ne Ti Ni Te Si Fe,Ti Ne Fi Se Fe Si Te Ni,43218765,43218765,v045
+EIE-SEE,SEE,EIE,СЭЭ,ЭИЭ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Se Fi Ne Ti Ni Te Si Fe,Fe Ni Te Si Ti Se Fi Ne,67852341,85674123,v080
+LSI-SEE,SEE,LSI,СЭЭ,ЛСИ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Se Fi Ne Ti Ni Te Si Fe,Ti Se Fi Ne Fe Ni Te Si,23416785,41238567,v069
+SLE-SEE,SEE,SLE,СЭЭ,СЛЭ,KI,KI,Родственные,Kindred,Se Fi Ne Ti Ni Te Si Fe,Se Ti Ne Fi Ni Fe Si Te,14325876,14325876,v086
+IEI-SEE,SEE,IEI,СЭЭ,ИЭИ,SD,SD,Полудуальность,Semi-duality,Se Fi Ne Ti Ni Te Si Fe,Ni Fe Si Te Se Ti Ne Fi,58761432,58761432,v097
+SEE-SEE,SEE,SEE,СЭЭ,СЭЭ,ID,ID,Тождество,Identity,Se Fi Ne Ti Ni Te Si Fe,Se Fi Ne Ti Ni Te Si Fe,12345678,12345678,v106
+SEE-ILI,SEE,ILI,СЭЭ,ИЛИ,DU,DU,Дуальность,Duality,Se Fi Ne Ti Ni Te Si Fe,Ni Te Si Fe Se Fi Ne Ti,56781234,56781234,v103
+SEE-LIE,SEE,LIE,СЭЭ,ЛИЭ,AC,AC,Активация,Activation,Se Fi Ne Ti Ni Te Si Fe,Te Ni Fe Si Fi Se Ti Ne,65872143,65872143,v104
+SEE-ESI,SEE,ESI,СЭЭ,ЭСИ,MI,MI,Зеркальные,Mirror,Se Fi Ne Ti Ni Te Si Fe,Fi Se Ti Ne Te Ni Fe Si,21436587,21436587,v105
+SEE-LSE,SEE,LSE,СЭЭ,ЛСЭ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Se Fi Ne Ti Ni Te Si Fe,Te Si Fe Ni Fi Ne Ti Se,85674123,67852341,v109
+SEE-EII,SEE,EII,СЭЭ,ЭИИ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Se Fi Ne Ti Ni Te Si Fe,Fi Ne Ti Se Te Si Fe Ni,41238567,23416785,v110
+SEE-IEE,SEE,IEE,СЭЭ,ИЭЭ,BU,BU,Деловые,Business,Se Fi Ne Ti Ni Te Si Fe,Ne Fi Se Ti Si Te Ni Fe,32147658,32147658,v107
+SEE-SLI,SEE,SLI,СЭЭ,СЛИ,IL,IL,Миражные,Mirage,Se Fi Ne Ti Ni Te Si Fe,Si Te Ni Fe Ne Fi Se Ti,76583214,76583214,v108
+ILE-ILI,ILI,ILE,ИЛИ,ИЛЭ,EX,EX,Погашение,Extinguishment,Ni Te Si Fe Se Fi Ne Ti,Ne Ti Se Fi Si Fe Ni Te,78563412,78563412,v010
+SEI-ILI,ILI,SEI,ИЛИ,СЭИ,SE,SE,Суперэго,Super-ego,Ni Te Si Fe Se Fi Ne Ti,Si Fe Ni Te Ne Ti Se Fi,34127856,34127856,v026
+ESE-ILI,ILI,ESE,ИЛИ,ЭСЭ,CF,CF,Конфликт,Conflict,Ni Te Si Fe Se Fi Ne Ti,Fe Si Te Ni Ti Ne Fi Se,43218765,43218765,v032
+LII-ILI,ILI,LII,ИЛИ,ЛИИ,QI,QI,Квазитождество,Quasi-identity,Ni Te Si Fe Se Fi Ne Ti,Ti Ne Fi Se Fe Si Te Ni,87654321,87654321,v051
+EIE-ILI,ILI,EIE,ИЛИ,ЭИЭ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Ni Te Si Fe Se Fi Ne Ti,Fe Ni Te Si Ti Se Fi Ne,23416785,41238567,v081
+LSI-ILI,ILI,LSI,ИЛИ,ЛСИ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Ni Te Si Fe Se Fi Ne Ti,Ti Se Fi Ne Fe Ni Te Si,67852341,85674123,v068
+SLE-ILI,ILI,SLE,ИЛИ,СЛЭ,SD,SD,Полудуальность,Semi-duality,Ni Te Si Fe Se Fi Ne Ti,Se Ti Ne Fi Ni Fe Si Te,58761432,58761432,v087
+IEI-ILI,ILI,IEI,ИЛИ,ИЭИ,KI,KI,Родственные,Kindred,Ni Te Si Fe Se Fi Ne Ti,Ni Fe Si Te Se Ti Ne Fi,14325876,14325876,v096
+SEE-ILI,ILI,SEE,ИЛИ,СЭЭ,DU,DU,Дуальность,Duality,Ni Te Si Fe Se Fi Ne Ti,Se Fi Ne Ti Ni Te Si Fe,56781234,56781234,v103
+ILI-ILI,ILI,ILI,ИЛИ,ИЛИ,ID,ID,Тождество,Identity,Ni Te Si Fe Se Fi Ne Ti,Ni Te Si Fe Se Fi Ne Ti,12345678,12345678,v113
+ILI-LIE,ILI,LIE,ИЛИ,ЛИЭ,MI,MI,Зеркальные,Mirror,Ni Te Si Fe Se Fi Ne Ti,Te Ni Fe Si Fi Se Ti Ne,21436587,21436587,v112
+ILI-ESI,ILI,ESI,ИЛИ,ЭСИ,AC,AC,Активация,Activation,Ni Te Si Fe Se Fi Ne Ti,Fi Se Ti Ne Te Ni Fe Si,65872143,65872143,v111
+ILI-LSE,ILI,LSE,ИЛИ,ЛСЭ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Ni Te Si Fe Se Fi Ne Ti,Te Si Fe Ni Fi Ne Ti Se,41238567,23416785,v117
+ILI-EII,ILI,EII,ИЛИ,ЭИИ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Ni Te Si Fe Se Fi Ne Ti,Fi Ne Ti Se Te Si Fe Ni,85674123,67852341,v116
+ILI-IEE,ILI,IEE,ИЛИ,ИЭЭ,IL,IL,Миражные,Mirage,Ni Te Si Fe Se Fi Ne Ti,Ne Fi Se Ti Si Te Ni Fe,76583214,76583214,v115
+ILI-SLI,ILI,SLI,ИЛИ,СЛИ,BU,BU,Деловые,Business,Ni Te Si Fe Se Fi Ne Ti,Si Te Ni Fe Ne Fi Se Ti,32147658,32147658,v114
+ILE-LIE,LIE,ILE,ЛИЭ,ИЛЭ,QI,QI,Квазитождество,Quasi-identity,Te Ni Fe Si Fi Se Ti Ne,Ne Ti Se Fi Si Fe Ni Te,87654321,87654321,v009
+SEI-LIE,LIE,SEI,ЛИЭ,СЭИ,CF,CF,Конфликт,Conflict,Te Ni Fe Si Fi Se Ti Ne,Si Fe Ni Te Ne Ti Se Fi,43218765,43218765,v016
+ESE-LIE,LIE,ESE,ЛИЭ,ЭСЭ,SE,SE,Суперэго,Super-ego,Te Ni Fe Si Fi Se Ti Ne,Fe Si Te Ni Ti Ne Fi Se,34127856,34127856,v040
+LII-LIE,LIE,LII,ЛИЭ,ЛИИ,EX,EX,Погашение,Extinguishment,Te Ni Fe Si Fi Se Ti Ne,Ti Ne Fi Se Fe Si Te Ni,78563412,78563412,v052
+EIE-LIE,LIE,EIE,ЛИЭ,ЭИЭ,BU,BU,Деловые,Business,Te Ni Fe Si Fi Se Ti Ne,Fe Ni Te Si Ti Se Fi Ne,32147658,32147658,v075
+LSI-LIE,LIE,LSI,ЛИЭ,ЛСИ,IL,IL,Миражные,Mirage,Te Ni Fe Si Fi Se Ti Ne,Ti Se Fi Ne Fe Ni Te Si,76583214,76583214,v064
+LIE-SLE,LIE,SLE,ЛИЭ,СЛЭ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Te Ni Fe Si Fi Se Ti Ne,Se Ti Ne Fi Ni Fe Si Te,85674123,67852341,v091
+LIE-IEI,LIE,IEI,ЛИЭ,ИЭИ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Te Ni Fe Si Fi Se Ti Ne,Ni Fe Si Te Se Ti Ne Fi,41238567,23416785,v102
+SEE-LIE,LIE,SEE,ЛИЭ,СЭЭ,AC,AC,Активация,Activation,Te Ni Fe Si Fi Se Ti Ne,Se Fi Ne Ti Ni Te Si Fe,65872143,65872143,v104
+ILI-LIE,LIE,ILI,ЛИЭ,ИЛИ,MI,MI,Зеркальные,Mirror,Te Ni Fe Si Fi Se Ti Ne,Ni Te Si Fe Se Fi Ne Ti,21436587,21436587,v112
+LIE-LIE,LIE,LIE,ЛИЭ,ЛИЭ,ID,ID,Тождество,Identity,Te Ni Fe Si Fi Se Ti Ne,Te Ni Fe Si Fi Se Ti Ne,12345678,12345678,v119
+LIE-ESI,LIE,ESI,ЛИЭ,ЭСИ,DU,DU,Дуальность,Duality,Te Ni Fe Si Fi Se Ti Ne,Fi Se Ti Ne Te Ni Fe Si,56781234,56781234,v118
+LIE-LSE,LIE,LSE,ЛИЭ,ЛСЭ,KI,KI,Родственные,Kindred,Te Ni Fe Si Fi Se Ti Ne,Te Si Fe Ni Fi Ne Ti Se,14325876,14325876,v120
+LIE-EII,LIE,EII,ЛИЭ,ЭИИ,SD,SD,Полудуальность,Semi-duality,Te Ni Fe Si Fi Se Ti Ne,Fi Ne Ti Se Te Si Fe Ni,58761432,58761432,v121
+IEE-LIE,LIE,IEE,ЛИЭ,ИЭЭ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Te Ni Fe Si Fi Se Ti Ne,Ne Fi Se Ti Si Te Ni Fe,67852341,85674123,v122
+SLI-LIE,LIE,SLI,ЛИЭ,СЛИ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Te Ni Fe Si Fi Se Ti Ne,Si Te Ni Fe Ne Fi Se Ti,23416785,41238567,v123
+ILE-ESI,ESI,ILE,ЭСИ,ИЛЭ,CF,CF,Конфликт,Conflict,Fi Se Ti Ne Te Ni Fe Si,Ne Ti Se Fi Si Fe Ni Te,43218765,43218765,v001 v124
+SEI-ESI,ESI,SEI,ЭСИ,СЭИ,QI,QI,Квазитождество,Quasi-identity,Fi Se Ti Ne Te Ni Fe Si,Si Fe Ni Te Ne Ti Se Fi,87654321,87654321,v024
+ESE-ESI,ESI,ESE,ЭСИ,ЭСЭ,EX,EX,Погашение,Extinguishment,Fi Se Ti Ne Te Ni Fe Si,Fe Si Te Ni Ti Ne Fi Se,78563412,78563412,v039
+LII-ESI,ESI,LII,ЭСИ,ЛИИ,SE,SE,Суперэго,Super-ego,Fi Se Ti Ne Te Ni Fe Si,Ti Ne Fi Se Fe Si Te Ni,34127856,34127856,v053
+EIE-ESI,ESI,EIE,ЭСИ,ЭИЭ,IL,IL,Миражные,Mirage,Fi Se Ti Ne Te Ni Fe Si,Fe Ni Te Si Ti Se Fi Ne,76583214,76583214,v076
+LSI-ESI,ESI,LSI,ЭСИ,ЛСИ,BU,BU,Деловые,Business,Fi Se Ti Ne Te Ni Fe Si,Ti Se Fi Ne Fe Ni Te Si,32147658,32147658,v063
+ESI-SLE,ESI,SLE,ЭСИ,СЛЭ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Fi Se Ti Ne Te Ni Fe Si,Se Ti Ne Fi Ni Fe Si Te,41238567,23416785,v092
+ESI-IEI,ESI,IEI,ЭСИ,ИЭИ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Fi Se Ti Ne Te Ni Fe Si,Ni Fe Si Te Se Ti Ne Fi,85674123,67852341,v101
+SEE-ESI,ESI,SEE,ЭСИ,СЭЭ,MI,MI,Зеркальные,Mirror,Fi Se Ti Ne Te Ni Fe Si,Se Fi Ne Ti Ni Te Si Fe,21436587,21436587,v105
+ILI-ESI,ESI,ILI,ЭСИ,ИЛИ,AC,AC,Активация,Activation,Fi Se Ti Ne Te Ni Fe Si,Ni Te Si Fe Se Fi Ne Ti,65872143,65872143,v111
+LIE-ESI,ESI,LIE,ЭСИ,ЛИЭ,DU,DU,Дуальность,Duality,Fi Se Ti Ne Te Ni Fe Si,Te Ni Fe Si Fi Se Ti Ne,56781234,56781234,v118
+ESI-ESI,ESI,ESI,ЭСИ,ЭСИ,ID,ID,Тождество,Identity,Fi Se Ti Ne Te Ni Fe Si,Fi Se Ti Ne Te Ni Fe Si,12345678,12345678,v125
+ESI-LSE,ESI,LSE,ЭСИ,ЛСЭ,SD,SD,Полудуальность,Semi-duality,Fi Se Ti Ne Te Ni Fe Si,Te Si Fe Ni Fi Ne Ti Se,58761432,58761432,v127
+ESI-EII,ESI,EII,ЭСИ,ЭИИ,KI,KI,Родственные,Kindred,Fi Se Ti Ne Te Ni Fe Si,Fi Ne Ti Se Te Si Fe Ni,14325876,14325876,v126
+IEE-ESI,ESI,IEE,ЭСИ,ИЭЭ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Fi Se Ti Ne Te Ni Fe Si,Ne Fi Se Ti Si Te Ni Fe,23416785,41238567,v129
+SLI-ESI,ESI,SLI,ЭСИ,СЛИ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Fi Se Ti Ne Te Ni Fe Si,Si Te Ni Fe Ne Fi Se Ti,67852341,85674123,v128
+LSE-ILE,LSE,ILE,ЛСЭ,ИЛЭ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Te Si Fe Ni Fi Ne Ti Se,Ne Ti Se Fi Si Fe Ni Te,85674123,67852341,v012
+LSE-SEI,LSE,SEI,ЛСЭ,СЭИ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Te Si Fe Ni Fi Ne Ti Se,Si Fe Ni Te Ne Ti Se Fi,41238567,23416785,v029
+ESE-LSE,LSE,ESE,ЛСЭ,ЭСЭ,BU,BU,Деловые,Business,Te Si Fe Ni Fi Ne Ti Se,Fe Si Te Ni Ti Ne Fi Se,32147658,32147658,v034
+LII-LSE,LSE,LII,ЛСЭ,ЛИИ,IL,IL,Миражные,Mirage,Te Si Fe Ni Fi Ne Ti Se,Ti Ne Fi Se Fe Si Te Ni,76583214,76583214,v048
+EIE-LSE,LSE,EIE,ЛСЭ,ЭИЭ,SE,SE,Суперэго,Super-ego,Te Si Fe Ni Fi Ne Ti Se,Fe Ni Te Si Ti Se Fi Ne,34127856,34127856,v079
+LSI-LSE,LSE,LSI,ЛСЭ,ЛСИ,EX,EX,Погашение,Extinguishment,Te Si Fe Ni Fi Ne Ti Se,Ti Se Fi Ne Fe Ni Te Si,78563412,78563412,v066
+SLE-LSE,LSE,SLE,ЛСЭ,СЛЭ,QI,QI,Квазитождество,Quasi-identity,Te Si Fe Ni Fi Ne Ti Se,Se Ti Ne Fi Ni Fe Si Te,87654321,87654321,v088
+IEI-LSE,LSE,IEI,ЛСЭ,ИЭИ,CF,CF,Конфликт,Conflict,Te Si Fe Ni Fi Ne Ti Se,Ni Fe Si Te Se Ti Ne Fi,43218765,43218765,v093 v094
+SEE-LSE,LSE,SEE,ЛСЭ,СЭЭ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Te Si Fe Ni Fi Ne Ti Se,Se Fi Ne Ti Ni Te Si Fe,67852341,85674123,v109
+ILI-LSE,LSE,ILI,ЛСЭ,ИЛИ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Te Si Fe Ni Fi Ne Ti Se,Ni Te Si Fe Se Fi Ne Ti,23416785,41238567,v117
+LIE-LSE,LSE,LIE,ЛСЭ,ЛИЭ,KI,KI,Родственные,Kindred,Te Si Fe Ni Fi Ne Ti Se,Te Ni Fe Si Fi Se Ti Ne,14325876,14325876,v120
+ESI-LSE,LSE,ESI,ЛСЭ,ЭСИ,SD,SD,Полудуальность,Semi-duality,Te Si Fe Ni Fi Ne Ti Se,Fi Se Ti Ne Te Ni Fe Si,58761432,58761432,v127
+LSE-LSE,LSE,LSE,ЛСЭ,ЛСЭ,ID,ID,Тождество,Identity,Te Si Fe Ni Fi Ne Ti Se,Te Si Fe Ni Fi Ne Ti Se,12345678,12345678,v133
+LSE-EII,LSE,EII,ЛСЭ,ЭИИ,DU,DU,Дуальность,Duality,Te Si Fe Ni Fi Ne Ti Se,Fi Ne Ti Se Te Si Fe Ni,56781234,56781234,v130
+LSE-IEE,LSE,IEE,ЛСЭ,ИЭЭ,AC,AC,Активация,Activation,Te Si Fe Ni Fi Ne Ti Se,Ne Fi Se Ti Si Te Ni Fe,65872143,65872143,v131
+LSE-SLI,LSE,SLI,ЛСЭ,СЛИ,MI,MI,Зеркальные,Mirror,Te Si Fe Ni Fi Ne Ti Se,Si Te Ni Fe Ne Fi Se Ti,21436587,21436587,v132
+EII-ILE,EII,ILE,ЭИИ,ИЛЭ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Fi Ne Ti Se Te Si Fe Ni,Ne Ti Se Fi Si Fe Ni Te,41238567,23416785,v014
+EII-SEI,EII,SEI,ЭИИ,СЭИ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Fi Ne Ti Se Te Si Fe Ni,Si Fe Ni Te Ne Ti Se Fi,85674123,67852341,v027
+ESE-EII,EII,ESE,ЭИИ,ЭСЭ,IL,IL,Миражные,Mirage,Fi Ne Ti Se Te Si Fe Ni,Fe Si Te Ni Ti Ne Fi Se,76583214,76583214,v035
+LII-EII,EII,LII,ЭИИ,ЛИИ,BU,BU,Деловые,Business,Fi Ne Ti Se Te Si Fe Ni,Ti Ne Fi Se Fe Si Te Ni,32147658,32147658,v047
+EIE-EII,EII,EIE,ЭИИ,ЭИЭ,EX,EX,Погашение,Extinguishment,Fi Ne Ti Se Te Si Fe Ni,Fe Ni Te Si Ti Se Fi Ne,78563412,78563412,v078
+LSI-EII,EII,LSI,ЭИИ,ЛСИ,SE,SE,Суперэго,Super-ego,Fi Ne Ti Se Te Si Fe Ni,Ti Se Fi Ne Fe Ni Te Si,34127856,34127856,v067
+SLE-EII,EII,SLE,ЭИИ,СЛЭ,CF,CF,Конфликт,Conflict,Fi Ne Ti Se Te Si Fe Ni,Se Ti Ne Fi Ni Fe Si Te,43218765,43218765,v083 v084
+IEI-EII,EII,IEI,ЭИИ,ИЭИ,QI,QI,Квазитождество,Quasi-identity,Fi Ne Ti Se Te Si Fe Ni,Ni Fe Si Te Se Ti Ne Fi,87654321,87654321,v098
+SEE-EII,EII,SEE,ЭИИ,СЭЭ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Fi Ne Ti Se Te Si Fe Ni,Se Fi Ne Ti Ni Te Si Fe,23416785,41238567,v110
+ILI-EII,EII,ILI,ЭИИ,ИЛИ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Fi Ne Ti Se Te Si Fe Ni,Ni Te Si Fe Se Fi Ne Ti,67852341,85674123,v116
+LIE-EII,EII,LIE,ЭИИ,ЛИЭ,SD,SD,Полудуальность,Semi-duality,Fi Ne Ti Se Te Si Fe Ni,Te Ni Fe Si Fi Se Ti Ne,58761432,58761432,v121
+ESI-EII,EII,ESI,ЭИИ,ЭСИ,KI,KI,Родственные,Kindred,Fi Ne Ti Se Te Si Fe Ni,Fi Se Ti Ne Te Ni Fe Si,14325876,14325876,v126
+LSE-EII,EII,LSE,ЭИИ,ЛСЭ,DU,DU,Дуальность,Duality,Fi Ne Ti Se Te Si Fe Ni,Te Si Fe Ni Fi Ne Ti Se,56781234,56781234,v130
+EII-EII,EII,EII,ЭИИ,ЭИИ,ID,ID,Тождество,Identity,Fi Ne Ti Se Te Si Fe Ni,Fi Ne Ti Se Te Si Fe Ni,12345678,12345678,v136
+EII-IEE,EII,IEE,ЭИИ,ИЭЭ,MI,MI,Зеркальные,Mirror,Fi Ne Ti Se Te Si Fe Ni,Ne Fi Se Ti Si Te Ni Fe,21436587,21436587,v135
+EII-SLI,EII,SLI,ЭИИ,СЛИ,AC,AC,Активация,Activation,Fi Ne Ti Se Te Si Fe Ni,Si Te Ni Fe Ne Fi Se Ti,65872143,65872143,v134
+ILE-IEE,IEE,ILE,ИЭЭ,ИЛЭ,KI,KI,Родственные,Kindred,Ne Fi Se Ti Si Te Ni Fe,Ne Ti Se Fi Si Fe Ni Te,14325876,14325876,v007
+SEI-IEE,IEE,SEI,ИЭЭ,СЭИ,SD,SD,Полудуальность,Semi-duality,Ne Fi Se Ti Si Te Ni Fe,Si Fe Ni Te Ne Ti Se Fi,58761432,58761432,v023
+ESE-IEE,IEE,ESE,ИЭЭ,ЭСЭ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Ne Fi Se Ti Si Te Ni Fe,Fe Si Te Ni Ti Ne Fi Se,67852341,85674123,v042
+LII-IEE,IEE,LII,ИЭЭ,ЛИИ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Ne Fi Se Ti Si Te Ni Fe,Ti Ne Fi Se Fe Si Te Ni,23416785,41238567,v057
+EIE-IEE,IEE,EIE,ИЭЭ,ЭИЭ,QI,QI,Квазитождество,Quasi-identity,Ne Fi Se Ti Si Te Ni Fe,Fe Ni Te Si Ti Se Fi Ne,87654321,87654321,v077
+LSI-IEE,IEE,LSI,ИЭЭ,ЛСИ,CF,CF,Конфликт,Conflict,Ne Fi Se Ti Si Te Ni Fe,Ti Se Fi Ne Fe Ni Te Si,43218765,43218765,v059
+SLE-IEE,IEE,SLE,ИЭЭ,СЛЭ,SE,SE,Суперэго,Super-ego,Ne Fi Se Ti Si Te Ni Fe,Se Ti Ne Fi Ni Fe Si Te,34127856,34127856,v090
+IEI-IEE,IEE,IEI,ИЭЭ,ИЭИ,EX,EX,Погашение,Extinguishment,Ne Fi Se Ti Si Te Ni Fe,Ni Fe Si Te Se Ti Ne Fi,78563412,78563412,v099
+SEE-IEE,IEE,SEE,ИЭЭ,СЭЭ,BU,BU,Деловые,Business,Ne Fi Se Ti Si Te Ni Fe,Se Fi Ne Ti Ni Te Si Fe,32147658,32147658,v107
+ILI-IEE,IEE,ILI,ИЭЭ,ИЛИ,IL,IL,Миражные,Mirage,Ne Fi Se Ti Si Te Ni Fe,Ni Te Si Fe Se Fi Ne Ti,76583214,76583214,v115
+IEE-LIE,IEE,LIE,ИЭЭ,ЛИЭ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Ne Fi Se Ti Si Te Ni Fe,Te Ni Fe Si Fi Se Ti Ne,85674123,67852341,v122
+IEE-ESI,IEE,ESI,ИЭЭ,ЭСИ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Ne Fi Se Ti Si Te Ni Fe,Fi Se Ti Ne Te Ni Fe Si,41238567,23416785,v129
+LSE-IEE,IEE,LSE,ИЭЭ,ЛСЭ,AC,AC,Активация,Activation,Ne Fi Se Ti Si Te Ni Fe,Te Si Fe Ni Fi Ne Ti Se,65872143,65872143,v131
+EII-IEE,IEE,EII,ИЭЭ,ЭИИ,MI,MI,Зеркальные,Mirror,Ne Fi Se Ti Si Te Ni Fe,Fi Ne Ti Se Te Si Fe Ni,21436587,21436587,v135
+IEE-IEE,IEE,IEE,ИЭЭ,ИЭЭ,ID,ID,Тождество,Identity,Ne Fi Se Ti Si Te Ni Fe,Ne Fi Se Ti Si Te Ni Fe,12345678,12345678,v138
+IEE-SLI,IEE,SLI,ИЭЭ,СЛИ,DU,DU,Дуальность,Duality,Ne Fi Se Ti Si Te Ni Fe,Si Te Ni Fe Ne Fi Se Ti,56781234,56781234,v137
+ILE-SLI,SLI,ILE,СЛИ,ИЛЭ,SD,SD,Полудуальность,Semi-duality,Si Te Ni Fe Ne Fi Se Ti,Ne Ti Se Fi Si Fe Ni Te,58761432,58761432,v008
+SEI-SLI,SLI,SEI,СЛИ,СЭИ,KI,KI,Родственные,Kindred,Si Te Ni Fe Ne Fi Se Ti,Si Fe Ni Te Ne Ti Se Fi,14325876,14325876,v022
+ESE-SLI,SLI,ESE,СЛИ,ЭСЭ,S-,S+,Подконтрольный → контролёр,Supervisee → supervisor,Si Te Ni Fe Ne Fi Se Ti,Fe Si Te Ni Ti Ne Fi Se,23416785,41238567,v044
+LII-SLI,SLI,LII,СЛИ,ЛИИ,B-,B+,Подзаказный → заказчик,Beneficiary → benefactor,Si Te Ni Fe Ne Fi Se Ti,Ti Ne Fi Se Fe Si Te Ni,67852341,85674123,v055
+EIE-SLI,SLI,EIE,СЛИ,ЭИЭ,CF,CF,Конфликт,Conflict,Si Te Ni Fe Ne Fi Se Ti,Fe Ni Te Si Ti Se Fi Ne,43218765,43218765,v070 v071
+LSI-SLI,SLI,LSI,СЛИ,ЛСИ,QI,QI,Квазитождество,Quasi-identity,Si Te Ni Fe Ne Fi Se Ti,Ti Se Fi Ne Fe Ni Te Si,87654321,87654321,v065
+SLE-SLI,SLI,SLE,СЛИ,СЛЭ,EX,EX,Погашение,Extinguishment,Si Te Ni Fe Ne Fi Se Ti,Se Ti Ne Fi Ni Fe Si Te,78563412,78563412,v089
+IEI-SLI,SLI,IEI,СЛИ,ИЭИ,SE,SE,Суперэго,Super-ego,Si Te Ni Fe Ne Fi Se Ti,Ni Fe Si Te Se Ti Ne Fi,34127856,34127856,v100
+SEE-SLI,SLI,SEE,СЛИ,СЭЭ,IL,IL,Миражные,Mirage,Si Te Ni Fe Ne Fi Se Ti,Se Fi Ne Ti Ni Te Si Fe,76583214,76583214,v108
+ILI-SLI,SLI,ILI,СЛИ,ИЛИ,BU,BU,Деловые,Business,Si Te Ni Fe Ne Fi Se Ti,Ni Te Si Fe Se Fi Ne Ti,32147658,32147658,v114
+SLI-LIE,SLI,LIE,СЛИ,ЛИЭ,S+,S-,Контролёр → подконтрольный,Supervisor → supervisee,Si Te Ni Fe Ne Fi Se Ti,Te Ni Fe Si Fi Se Ti Ne,41238567,23416785,v123
+SLI-ESI,SLI,ESI,СЛИ,ЭСИ,B+,B-,Заказчик → подзаказный,Benefactor → beneficiary,Si Te Ni Fe Ne Fi Se Ti,Fi Se Ti Ne Te Ni Fe Si,85674123,67852341,v128
+LSE-SLI,SLI,LSE,СЛИ,ЛСЭ,MI,MI,Зеркальные,Mirror,Si Te Ni Fe Ne Fi Se Ti,Te Si Fe Ni Fi Ne Ti Se,21436587,21436587,v132
+EII-SLI,SLI,EII,СЛИ,ЭИИ,AC,AC,Активация,Activation,Si Te Ni Fe Ne Fi Se Ti,Fi Ne Ti Se Te Si Fe Ni,65872143,65872143,v134
+IEE-SLI,SLI,IEE,СЛИ,ИЭЭ,DU,DU,Дуальность,Duality,Si Te Ni Fe Ne Fi Se Ti,Ne Fi Se Ti Si Te Ni Fe,56781234,56781234,v137
+SLI-SLI,SLI,SLI,СЛИ,СЛИ,ID,ID,Тождество,Identity,Si Te Ni Fe Ne Fi Se Ti,Si Te Ni Fe Ne Fi Se Ti,12345678,12345678,v144

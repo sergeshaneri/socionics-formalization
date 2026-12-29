@@ -1,0 +1,257 @@
+{
+  "artifact_id": "A0274",
+  "artifact_title": "R0026 · Устойчивость топологических инвариантов двух систем признаков",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/R0026/R0026.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 14725,
+      "sha256": "b934476924d0b9657077e48526fe8326d14182b6b64301a5f3458edb1baef3f8"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/R0026.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 13282,
+      "sha256": "7695039aaf0737728168ba2c712012d4cc96e4b6fce5678fec5041970f4b98af"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/R0026.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 77,
+      "sha256": "0469981e2d4feceff01c7abff4b2b9cd31807f6c6122f5a964bf8db4fb7e7300"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/SHA256SUMS",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 816,
+      "sha256": "fe83157fc930ea39b613bcaa6e10549aed8528424418dd624e1ffce17aa3b21f"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/input/models.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/input/tables.json",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 6828,
+      "sha256": "1528f26dd675f36efa12a81b827c10cee6ffc0ec8435decf169115e736a99d3f"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/input/tm.txt",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 302,
+      "sha256": "3025059e01979cacb1e6c214bbe4798cf60edda2d6876a8b50955b2d1172d040"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/results/actions.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 257,
+      "sha256": "f279ea8fe3fb1ec70a219d1c34cd823835c360ea08bd510f9d0d2ec1e03a2202"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/results/bridge.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 206,
+      "sha256": "0b8f072c322812983d6b97c8861f6ed59a96ae1e4583c00d7d58b4577c268c52"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/results/homology.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 221,
+      "sha256": "6cfd8e928f2b073ef748b68d0728522320103f37ee97d90c71149460ba95571f"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/results/permutations.csv",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 363,
+      "sha256": "ddb8d87c5e285d1efbf5dcc9f9ac6cf6d8cfdb45828de831df62c53eff495123"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/run.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 5434,
+      "sha256": "f0370621ce90aa950fff01fa2d0c09064df3949a05888c2290b7e89b258a2e19"
+    },
+    {
+      "path": "agent-researches/future-research/R0026/test.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 1106,
+      "sha256": "93c1df22470f51c91a652573d247d0d544377af84500469ef9ee8c5355b1cd23"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/R0026/R0026.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 13,
+      "uncompressed_bytes": 37508,
+      "members": [
+        {
+          "path": "R0026.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 14725,
+          "compressed_bytes": 5482,
+          "sha256": "b934476924d0b9657077e48526fe8326d14182b6b64301a5f3458edb1baef3f8",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/R0026.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "run.py",
+          "role": "program_source",
+          "size_bytes": 5434,
+          "compressed_bytes": 2439,
+          "sha256": "f0370621ce90aa950fff01fa2d0c09064df3949a05888c2290b7e89b258a2e19",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/run.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1106,
+          "compressed_bytes": 599,
+          "sha256": "93c1df22470f51c91a652573d247d0d544377af84500469ef9ee8c5355b1cd23",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/test.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/models.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/input/markdown таблицы.md",
+            "agent-researches/future-research/R0026/input/models.md",
+            "agent-researches/future-research/W0019b/primary.md",
+            "agent-researches/future-research/W0020c/input/tables.md",
+            "agent-researches/future-research/W0023c/models.md",
+            "agent-researches/future-research/W0033/data/source_tables.md",
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/tables.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 6828,
+          "compressed_bytes": 980,
+          "sha256": "1528f26dd675f36efa12a81b827c10cee6ffc0ec8435decf169115e736a99d3f",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/input/tables.json",
+            "agent-researches/future-research/W0025c/input/tables.json"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/tm.txt",
+          "role": "bundled_source_or_input",
+          "size_bytes": 302,
+          "compressed_bytes": 136,
+          "sha256": "3025059e01979cacb1e6c214bbe4798cf60edda2d6876a8b50955b2d1172d040",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/input/tm.txt",
+            "agent-researches/future-research/W0025c/input/tm.txt"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results/actions.csv",
+          "role": "saved_result",
+          "size_bytes": 257,
+          "compressed_bytes": 103,
+          "sha256": "f279ea8fe3fb1ec70a219d1c34cd823835c360ea08bd510f9d0d2ec1e03a2202",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/results/actions.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results/bridge.csv",
+          "role": "saved_result",
+          "size_bytes": 206,
+          "compressed_bytes": 124,
+          "sha256": "0b8f072c322812983d6b97c8861f6ed59a96ae1e4583c00d7d58b4577c268c52",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/results/bridge.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results/homology.csv",
+          "role": "saved_result",
+          "size_bytes": 221,
+          "compressed_bytes": 138,
+          "sha256": "6cfd8e928f2b073ef748b68d0728522320103f37ee97d90c71149460ba95571f",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/results/homology.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results/permutations.csv",
+          "role": "saved_result",
+          "size_bytes": 363,
+          "compressed_bytes": 124,
+          "sha256": "ddb8d87c5e285d1efbf5dcc9f9ac6cf6d8cfdb45828de831df62c53eff495123",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/results/permutations.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 816,
+          "compressed_bytes": 493,
+          "sha256": "fe83157fc930ea39b613bcaa6e10549aed8528424418dd624e1ffce17aa3b21f",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0026/SHA256SUMS"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

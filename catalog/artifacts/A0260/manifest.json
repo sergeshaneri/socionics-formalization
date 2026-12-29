@@ -1,0 +1,153 @@
+{
+  "artifact_id": "A0260",
+  "artifact_title": "W0016c · Реляционная сложность совместного действия на функциях и аспектах",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0016c/SHA256SUMS",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 379,
+      "sha256": "01f92b90b190443de91da7c9430c05c6cb171ccc98fcff4013cab2e872b64fad"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/W0016.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 15830,
+      "sha256": "0e755e3bed7ae62106dcb222dd8818bca04c19e1ddfd678c89ba0bd1cd6add43"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/W0016.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 13082,
+      "sha256": "5b6665b3863ca2242e218140e665b5c39403c6d27aa699e3828e07bc8580e536"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/W0016.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 76,
+      "sha256": "345dac8fc4994a5e4f6a6c33308eda4d6c7b0d840245e654c06bb68d84e4521c"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/compute.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 3761,
+      "sha256": "6c4ede4455e51bab69c847d1abb6e629b6bf839864515aa92f04419c570478e2"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/input.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 4532,
+      "sha256": "216b43d2a5c8d9bdda889c2e0e7fb6a06ca61e5a9ab32f5cd1c2f5a180136ae1"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/result.json",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 77129,
+      "sha256": "625e575ddbfb791838b60ccd7450a4a2ed7715eadfb2f9ea7a468129f29e35d1"
+    },
+    {
+      "path": "agent-researches/future-research/W0016c/test.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 2770,
+      "sha256": "f947259b2b1fee8119605de110d1b2a268e23f1cf7651b49d08939810e799e3f"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0016c/W0016.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 6,
+      "uncompressed_bytes": 104401,
+      "members": [
+        {
+          "path": "W0016/W0016.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 15830,
+          "compressed_bytes": 5840,
+          "sha256": "0e755e3bed7ae62106dcb222dd8818bca04c19e1ddfd678c89ba0bd1cd6add43",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0016c/W0016.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0016/input.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 4532,
+          "compressed_bytes": 708,
+          "sha256": "216b43d2a5c8d9bdda889c2e0e7fb6a06ca61e5a9ab32f5cd1c2f5a180136ae1",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0025/input/source.md",
+            "agent-researches/future-research/W0016c/input.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0016/compute.py",
+          "role": "program_source",
+          "size_bytes": 3761,
+          "compressed_bytes": 1609,
+          "sha256": "6c4ede4455e51bab69c847d1abb6e629b6bf839864515aa92f04419c570478e2",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0016c/compute.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0016/test.py",
+          "role": "program_source",
+          "size_bytes": 2770,
+          "compressed_bytes": 1244,
+          "sha256": "f947259b2b1fee8119605de110d1b2a268e23f1cf7651b49d08939810e799e3f",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0016c/test.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0016/result.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 77129,
+          "compressed_bytes": 2462,
+          "sha256": "625e575ddbfb791838b60ccd7450a4a2ed7715eadfb2f9ea7a468129f29e35d1",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0016c/result.json"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "W0016/SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 379,
+          "compressed_bytes": 249,
+          "sha256": "01f92b90b190443de91da7c9430c05c6cb171ccc98fcff4013cab2e872b64fad",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0016c/SHA256SUMS"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

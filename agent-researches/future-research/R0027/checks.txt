@@ -1,0 +1,2 @@
+104 sources, 35 tests, 15 pole pairs, 18 search routes. Reference keys, tables, CSV roundtrip, signs and URL syntax OK.
+H8 H16 OK, 35 splits, 30 systems x 1344, 7 differences x 4 pairs, synthetic identities OK

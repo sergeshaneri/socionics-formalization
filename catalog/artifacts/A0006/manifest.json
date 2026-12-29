@@ -190,6 +190,7 @@
           "sha256": "3c0b26984aef197ab78ced20c9ffcdcc07ae0834e56f758fa67897b646ac649e",
           "same_bytes_as": [
             "agent-researches/2026-09-07-tencer-minaev-invariants.md",
+            "agent-researches/future-research/W0023c/audit.md",
             "agent-researches/tencer-minaev-audit/2026-09-07-tencer-minaev-invariants.md"
           ],
           "safe_path": true

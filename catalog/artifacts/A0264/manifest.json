@@ -1,0 +1,243 @@
+{
+  "artifact_id": "A0264",
+  "artifact_title": "W0023c · Нервы уточнения и совместимости систем разбиений",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/W0023c/SHA256SUMS",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 693,
+      "sha256": "31fa9d48d83a0f698dddbfcc322e99028e4e32809716eade1a4e717c0065980c"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/W0023-nerve.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 16484,
+      "sha256": "d64b20cd17a014d5494817f3a87b0878c3ec7bbb6625418ea34c2159bfc7fa1d"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/W0023-nerve.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 163,
+      "sha256": "87713577b7552fec8138d5f0883979abb942cd02ad8269a47e13a0d6dffbe1ab"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/W0023-nerve.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 34087,
+      "sha256": "03f5ffddd15e69350eabaa8d34774aa94c515e12a2c244fe1b13d18c71ed3999"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/audit.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 121571,
+      "sha256": "3c0b26984aef197ab78ced20c9ffcdcc07ae0834e56f758fa67897b646ac649e"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/compatibility.txt",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 1202,
+      "sha256": "6bf8c85e57ff105086cb1c3a25053a500f88ae2cbfca9d7441c29613f28e5e64"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/compute.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 3136,
+      "sha256": "e38b1a4e3c5a297b2776618b6381610d3f20dd81a428c03be8d7e8b1142e1202"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/expected.txt",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 1045,
+      "sha256": "3f4880aed993581286cd41344d7ee409fe864b3ceb3a24c9ee5d04043f47d407"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/models.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 7250,
+      "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/nerve.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 1279,
+      "sha256": "c03d1c1c27fe26e45bda268ab71b99b880e2af82fdaead7a840a8406e79965e4"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/test.py",
+      "roles": [
+        "program_source"
+      ],
+      "size_bytes": 2580,
+      "sha256": "72176084436f7a920dac1c091b0965c6921867095cdfc86a993ed96fb4a23825"
+    },
+    {
+      "path": "agent-researches/future-research/W0023c/tm.md",
+      "roles": [
+        "supplementary_data"
+      ],
+      "size_bytes": 6469,
+      "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/W0023c/W0023-nerve.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 10,
+      "uncompressed_bytes": 161709,
+      "members": [
+        {
+          "path": "W0023-nerve.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 16484,
+          "compressed_bytes": 5968,
+          "sha256": "d64b20cd17a014d5494817f3a87b0878c3ec7bbb6625418ea34c2159bfc7fa1d",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0023c/W0023-nerve.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "audit.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 121571,
+          "compressed_bytes": 20307,
+          "sha256": "3c0b26984aef197ab78ced20c9ffcdcc07ae0834e56f758fa67897b646ac649e",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07-tencer-minaev-invariants.md",
+            "agent-researches/future-research/W0023c/audit.md",
+            "agent-researches/tencer-minaev-audit/2026-09-07-tencer-minaev-invariants.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "models.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/input/markdown таблицы.md",
+            "agent-researches/future-research/R0026/input/models.md",
+            "agent-researches/future-research/W0019b/primary.md",
+            "agent-researches/future-research/W0020c/input/tables.md",
+            "agent-researches/future-research/W0023c/models.md",
+            "agent-researches/future-research/W0033/data/source_tables.md",
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "tm.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 6469,
+          "compressed_bytes": 1316,
+          "sha256": "64c64c31fa378c4a471ed0338e964658e9e9142e3c35c0db1f45668b12bf7e35",
+          "same_bytes_as": [
+            "agent-researches/2026-09-07_reinin_relations_reproducible/project_sources/09-tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "agent-researches/2026-09-07_reinin_relations_reproducible/research_work/09-tencer-minaev-and-reinin-dichotomies-formulae.md.clean.txt",
+            "agent-researches/future-research/R0020/input/tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "agent-researches/future-research/W0023c/tm.md",
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/tencer-minaev-and-reinin-dichotomies-formulae.md",
+            "sources/primary/tencer-minaev-and-reinin-dichotomies-formulae.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "compute.py",
+          "role": "program_source",
+          "size_bytes": 3136,
+          "compressed_bytes": 1432,
+          "sha256": "e38b1a4e3c5a297b2776618b6381610d3f20dd81a428c03be8d7e8b1142e1202",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0023c/compute.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "nerve.py",
+          "role": "program_source",
+          "size_bytes": 1279,
+          "compressed_bytes": 582,
+          "sha256": "c03d1c1c27fe26e45bda268ab71b99b880e2af82fdaead7a840a8406e79965e4",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0023c/nerve.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 2580,
+          "compressed_bytes": 1218,
+          "sha256": "72176084436f7a920dac1c091b0965c6921867095cdfc86a993ed96fb4a23825",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0023c/test.py"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "compatibility.txt",
+          "role": "package_member",
+          "size_bytes": 1202,
+          "compressed_bytes": 256,
+          "sha256": "6bf8c85e57ff105086cb1c3a25053a500f88ae2cbfca9d7441c29613f28e5e64",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0023c/compatibility.txt"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "expected.txt",
+          "role": "package_member",
+          "size_bytes": 1045,
+          "compressed_bytes": 283,
+          "sha256": "3f4880aed993581286cd41344d7ee409fe864b3ceb3a24c9ee5d04043f47d407",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0023c/expected.txt"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 693,
+          "compressed_bytes": 429,
+          "sha256": "31fa9d48d83a0f698dddbfcc322e99028e4e32809716eade1a4e717c0065980c",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0023c/SHA256SUMS"
+          ],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

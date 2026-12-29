@@ -1,0 +1,10 @@
+PASS 355 objects, 65 distinct partitions reconstructed, 120 unique pairs, 1032 records, 43 source IDs, 201 gaps, 18 issues
+PASS offline rebuild 9 CSV tables, mapping order ignored in X.votes
+PASS SHA-256
+PASS CRC, extraction and byte comparison of 22 files
+ded86dadb658c6e04593bd65ed0f9494c2851ecd55b9e6d2b2e935e7b6c7ede8  R0010.zip
+bf45569c7c9232b8c5b41e4d4ad0319d81f01da7ad80081028bb9c9996879a54  SHA256SUMS.txt
+2962e9b00070b433e297b1d8bb88e17c73f67b94688b2be98b6cec320a00e718  terms.csv
+a1bb3954f85b90d92e90933b03a84add10ead34cc8bf0720800feb66a7266974  objects.csv
+29fd922ed1f0cd42a895bb777db67d7fe53d36990247b7b14fe30f0e6efba29a  REPORT.ru.md
+bd128fcbdba73f88a3cc67fa8b7dbdc02dc2df6c83f7a38ce6deea43c0452dcd  REPORT.en.md

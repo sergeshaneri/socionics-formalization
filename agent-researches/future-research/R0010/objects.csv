@@ -1,0 +1,356 @@
+﻿object,kind,formula,members,ru,en
+G2,dichotomy,G2,EIE ESE IEI ILI LIE LSE SEI SLI | EII ESI IEE ILE LII LSI SEE SLE,статика-динамика | Тальность (статик/динамик) | статика — динамика,State | Dynamic/Static | Tality (static/dynamic)
+G2.1,pole,G2,EII ESI IEE ILE LII LSI SEE SLE,статика,Static | static
+G2.2,pole,G2,EIE ESE IEI ILI LIE LSE SEI SLI,динамика,Dynamic | dynamic
+G3,dichotomy,G3,EIE EII ESE ESI LIE LII LSE LSI | IEE IEI ILE ILI SEE SEI SLE SLI,рациональность-иррациональность | Нальность | иррациональность — рациональность,Frame | Rational/Irrational | Preceptive/Perceptual | Nality (Irrational/Rational)
+G3.1,pole,G3,IEE IEI ILE ILI SEE SEI SLE SLI,иррациональность,Irrational | Perceptual
+G3.2,pole,G3,EIE EII ESE ESI LIE LII LSE LSI,рациональность,Rational | Preceptive
+G4,dichotomy,G4,EIE ESE IEE ILE LIE LSE SEE SLE | EII ESI IEI ILI LII LSI SEI SLI,экстраверсия-интроверсия | Вертность | экстраверсия — интроверсия,Concentration | Introversion/Extraversion | Intensive/Extensive | Extravert/Introvert (Vertness)
+G4.1,pole,G4,EIE ESE IEE ILE LIE LSE SEE SLE,экстраверсия,Extraversion | Extensive
+G4.2,pole,G4,EII ESI IEI ILI LII LSI SEI SLI,интроверсия,Introversion | Intensive
+I1,dichotomy,I1,EIE EII IEE IEI ILE ILI LIE LII | ESE ESI LSE LSI SEE SEI SLE SLI,интуиция-сенсорика | Интуиты/Сенсорики | интуиция — сенсорика,Facility | iNtutive/Sensoric | Abstract/Concrete | intuitive/sensory
+I1.1,pole,I1,EIE EII IEE IEI ILE ILI LIE LII,интуиция | Интуиты,iNtutive | Abstract | intuitive
+I1.2,pole,I1,ESE ESI LSE LSI SEE SEI SLE SLI,сенсорика | Сенсорики,Sensoric | Concrete | sensory
+I2,dichotomy,I2,EIE ESI IEI ILI LIE LSI SEE SLE | EII ESE IEE ILE LII LSE SEI SLI,рассудительность-решительность | центральность-периферийность | резолютивность-дискутивность | Рассудительные/Решительные | рассудительность — решительность,Polarity | Judicious/Decisive | Abstracting/Concretizing | judicious/decisive
+I2.1,pole,I2,EII ESE IEE ILE LII LSE SEI SLI,рассудительность | периферийность | дискутивность | Рассудительные,Judicious | Abstracting | judicious
+I2.2,pole,I2,EIE ESI IEI ILI LIE LSI SEE SLE,решительность | центральность | резолютивность | Решительные,Decisive | Concretizing | decisive
+I3,dichotomy,I3,EIE EII LIE LII SEE SEI SLE SLI | ESE ESI IEE IEI ILE ILI LSE LSI,стратегия-тактика | Тактики/Стратеги | тактика — стратегия,Approach | Tactical/Strategic | Deliberative/Impromptu | tactical/strategic
+I3.1,pole,I3,ESE ESI IEE IEI ILE ILI LSE LSI,тактика | Тактики,Tactical | Deliberative | tactical
+I3.2,pole,I3,EIE EII LIE LII SEE SEI SLE SLI,стратегия | Стратеги,Strategic | Impromptu | strategic
+I4,dichotomy,I4,EIE ESI IEE ILE LIE LSI SEI SLI | EII ESE IEI ILI LII LSE SEE SLE,беспечность-предусмотрительность | Беспечные/Предусмотрительные | беспечность — предусмотрительность,Sphere | Carefree/Farsighted | Circumspect/Anticipatory | carefree/farsighted
+I4.1,pole,I4,EIE ESI IEE ILE LIE LSI SEI SLI,беспечность | Беспечные,Carefree | Circumspect | carefree
+I4.2,pole,I4,EII ESE IEI ILI LII LSE SEE SLE,предусмотрительность | Предусмотрительные,Farsighted | Anticipatory | farsighted
+O01,octochotomy,G3 I2 I4 R2 R4 U1 U3,EIE LSI | EII LSE | ESE LII | ESI LIE | IEE SLI | IEI SLE | ILE SEI | ILI SEE,дуальность,Duality
+O01.1,pair,G3 I2 I4 R2 R4 U1 U3,ILE SEI,,Meaning
+O01.2,pair,G3 I2 I4 R2 R4 U1 U3,ESE LII,,Sign
+O01.3,pair,G3 I2 I4 R2 R4 U1 U3,EIE LSI,,Significance
+O01.4,pair,G3 I2 I4 R2 R4 U1 U3,IEI SLE,,Import
+O01.5,pair,G3 I2 I4 R2 R4 U1 U3,ESI LIE,,Priority
+O01.6,pair,G3 I2 I4 R2 R4 U1 U3,ILI SEE,,Purpose
+O01.7,pair,G3 I2 I4 R2 R4 U1 U3,IEE SLI,,Potential
+O01.8,pair,G3 I2 I4 R2 R4 U1 U3,EII LSE,,Value
+O02,octochotomy,G4 I2 I3 R2 R3 U1 U4,EIE SLE | EII SLI | ESE ILE | ESI ILI | IEE LSE | IEI LSI | LIE SEE | LII SEI,активация,Activation | Covalent
+O02.1,pair,G4 I2 I3 R2 R3 U1 U4,ESE ILE,,Illustrative Implication | Illustration
+O02.2,pair,G4 I2 I3 R2 R3 U1 U4,LII SEI,,Descriptive Explication | Description
+O02.3,pair,G4 I2 I3 R2 R3 U1 U4,EIE SLE,,Demonstrative Exemplification | Demonstration
+O02.4,pair,G4 I2 I3 R2 R3 U1 U4,IEI LSI,,Prescriptive Instruction | Prescription
+O02.5,pair,G4 I2 I3 R2 R3 U1 U4,LIE SEE,,Indicative Explication | Indication
+O02.6,pair,G4 I2 I3 R2 R3 U1 U4,ESI ILI,,Critical Implication | Regard
+O02.7,pair,G4 I2 I3 R2 R3 U1 U4,IEE LSE,,Practical Instruction | Practice
+O02.8,pair,G4 I2 I3 R2 R3 U1 U4,EII SLI,,Assimilative Exemplification | Assimilation
+O03,octochotomy,G2 I1 I2 R1 R2 U1 U2,EIE IEI | EII IEE | ESE SEI | ESI SEE | ILE LII | ILI LIE | LSE SLI | LSI SLE,зеркало,mirror | Tandem
+O03.1,pair,G2 I1 I2 R1 R2 U1 U2,ILE LII,,Interpretation
+O03.2,pair,G2 I1 I2 R1 R2 U1 U2,ESE SEI,,Aesthesis
+O03.3,pair,G2 I1 I2 R1 R2 U1 U2,EIE IEI,,Aspiration
+O03.4,pair,G2 I1 I2 R1 R2 U1 U2,LSI SLE,,Performance
+O03.5,pair,G2 I1 I2 R1 R2 U1 U2,ILI LIE,,Strategy
+O03.6,pair,G2 I1 I2 R1 R2 U1 U2,ESI SEE,,Volition
+O03.7,pair,G2 I1 I2 R1 R2 U1 U2,EII IEE,,Ethos
+O03.8,pair,G2 I1 I2 R1 R2 U1 U2,LSE SLI,,Utility
+O04,octochotomy,G4 I1 I4 R2 R3 U2 U3,EIE ILE | EII ILI | ESE SLE | ESI SLI | IEE LIE | IEI LII | LSE SEE | LSI SEI,иррац Заказчик рац Подзаказный,Ir Benfactor Ra Beneficiary | Galvanic
+O04.1,pair,G4 I1 I4 R2 R3 U2 U3,EIE ILE,,Wit
+O04.2,pair,G4 I1 I4 R2 R3 U2 U3,LSI SEI,,Composure
+O04.3,pair,G4 I1 I4 R2 R3 U2 U3,ESE SLE,,Presence
+O04.4,pair,G4 I1 I4 R2 R3 U2 U3,IEI LII,,Erudition
+O04.5,pair,G4 I1 I4 R2 R3 U2 U3,IEE LIE,,Ingenuity
+O04.6,pair,G4 I1 I4 R2 R3 U2 U3,ESI SLI,,Resilience
+O04.7,pair,G4 I1 I4 R2 R3 U2 U3,LSE SEE,,Efficacy
+O04.8,pair,G4 I1 I4 R2 R3 U2 U3,EII ILI,,Sagacity
+O05,octochotomy,G2 I3 I4 R1 R2 U3 U4,EIE SEI | EII SEE | ESE IEI | ESI IEE | ILE LSI | ILI LSE | LIE SLI | LII SLE,иррац Ревизор рац Подревизный,Ir Supervisor Ra Supervisee | Collaborative
+O05.1,pair,G2 I3 I4 R1 R2 U3 U4,ILE LSI,,Presupposition
+O05.2,pair,G2 I3 I4 R1 R2 U3 U4,EIE SEI,,Desire
+O05.3,pair,G2 I3 I4 R1 R2 U3 U4,ESE IEI,,Morale
+O05.4,pair,G2 I3 I4 R1 R2 U3 U4,LII SLE,,Requirement
+O05.5,pair,G2 I3 I4 R1 R2 U3 U4,LIE SLI,,Appraisal
+O05.6,pair,G2 I3 I4 R1 R2 U3 U4,ESI IEE,,Expectation
+O05.7,pair,G2 I3 I4 R1 R2 U3 U4,EII SEE,,Conviction
+O05.8,pair,G2 I3 I4 R1 R2 U3 U4,ILI LSE,,Task
+O06,octochotomy,G2 G3 G4 R1 R2 R3 R4,EIE ESE | EII ESI | IEE SEE | IEI SEI | ILE SLE | ILI SLI | LIE LSE | LII LSI,жуков,Ir Business Ra Kindred | Correspondent
+O06.1,pair,G2 G3 G4 R1 R2 R3 R4,ILE SLE,,Operation
+O06.2,pair,G2 G3 G4 R1 R2 R3 R4,IEI SEI,,Impression
+O06.3,pair,G2 G3 G4 R1 R2 R3 R4,EIE ESE,,Emotion
+O06.4,pair,G2 G3 G4 R1 R2 R3 R4,LII LSI,,Structure
+O06.5,pair,G2 G3 G4 R1 R2 R3 R4,LIE LSE,,Application
+O06.6,pair,G2 G3 G4 R1 R2 R3 R4,EII ESI,,Character
+O06.7,pair,G2 G3 G4 R1 R2 R3 R4,IEE SEE,,Motivation
+O06.8,pair,G2 G3 G4 R1 R2 R3 R4,ILI SLI,,Examination
+O07,octochotomy,G3 I1 I3 R2 R4 U2 U4,EIE LII | EII LIE | ESE LSI | ESI LSE | IEE ILI | IEI ILE | SEE SLI | SEI SLE,есенин,Ir Mirage Ra Semidual | Catalytic
+O07.1,pair,G3 I1 I3 R2 R4 U2 U4,IEI ILE,,Semiosis
+O07.2,pair,G3 I1 I3 R2 R4 U2 U4,SEI SLE,,Proprioception
+O07.3,pair,G3 I1 I3 R2 R4 U2 U4,ESE LSI,,Presentation
+O07.4,pair,G3 I1 I3 R2 R4 U2 U4,EIE LII,,Elocution
+O07.5,pair,G3 I1 I3 R2 R4 U2 U4,EII LIE,,Prudence
+O07.6,pair,G3 I1 I3 R2 R4 U2 U4,ESI LSE,,Customization
+O07.7,pair,G3 I1 I3 R2 R4 U2 U4,SEE SLI,,Kinesthesis
+O07.8,pair,G3 I1 I3 R2 R4 U2 U4,IEE ILI,,Prognosis
+O08,octochotomy,G4 I1 I4 R1 R4 U1 U4,EIE IEE | EII IEI | ESE SEE | ESI SEI | ILE LIE | ILI LII | LSE SLE | LSI SLI,квазитождество,quasi-identity | Homologous
+O08.1,pair,G4 I1 I4 R1 R4 U1 U4,ILE LIE,,Innovation
+O08.2,pair,G4 I1 I4 R1 R4 U1 U4,ESI SEI,,Harmonization
+O08.3,pair,G4 I1 I4 R1 R4 U1 U4,ESE SEE,,Animation
+O08.4,pair,G4 I1 I4 R1 R4 U1 U4,ILI LII,,Comprehension
+O08.5,pair,G4 I1 I4 R1 R4 U1 U4,EIE IEE,,Incitation
+O08.6,pair,G4 I1 I4 R1 R4 U1 U4,LSI SLI,,Observance
+O08.7,pair,G4 I1 I4 R1 R4 U1 U4,LSE SLE,,Implementation
+O08.8,pair,G4 I1 I4 R1 R4 U1 U4,EII IEI,,Narration
+O09,octochotomy,G2 I3 I4 R3 R4 U1 U2,EIE SLI | EII SLE | ESE ILI | ESI ILE | IEE LSI | IEI LSE | LIE SEI | LII SEE,конфликт,conflict | Countervalent
+O09.1,pair,G2 I3 I4 R3 R4 U1 U2,ESI ILE,,Ramification
+O09.2,pair,G2 I3 I4 R3 R4 U1 U2,LIE SEI,,Exposition
+O09.3,pair,G2 I3 I4 R3 R4 U1 U2,ESE ILI,,Gist
+O09.4,pair,G2 I3 I4 R3 R4 U1 U2,LII SEE,,Extrapolation
+O09.5,pair,G2 I3 I4 R3 R4 U1 U2,EIE SLI,,Characterization
+O09.6,pair,G2 I3 I4 R3 R4 U1 U2,IEE LSI,,Iteration
+O09.7,pair,G2 I3 I4 R3 R4 U1 U2,EII SLE,,Typification
+O09.8,pair,G2 I3 I4 R3 R4 U1 U2,IEI LSE,,Permutation
+O10,octochotomy,G2 G3 G4 U1 U2 U3 U4,EIE LSE | EII LSI | ESE LIE | ESI LII | IEE SLE | IEI SLI | ILE SEE | ILI SEI,суперэго,superego | Diametric
+O10.1,pair,G2 G3 G4 U1 U2 U3 U4,ILE SEE,,Generation
+O10.2,pair,G2 G3 G4 U1 U2 U3 U4,ILI SEI,,Distillation
+O10.3,pair,G2 G3 G4 U1 U2 U3 U4,ESE LIE,,Discrimination
+O10.4,pair,G2 G3 G4 U1 U2 U3 U4,ESI LII,,Collation
+O10.5,pair,G2 G3 G4 U1 U2 U3 U4,EIE LSE,,Elaboration
+O10.6,pair,G2 G3 G4 U1 U2 U3 U4,EII LSI,,Consolidation
+O10.7,pair,G2 G3 G4 U1 U2 U3 U4,IEE SLE,,Intervention
+O10.8,pair,G2 G3 G4 U1 U2 U3 U4,IEI SLI,,Accession
+O11,octochotomy,G3 I1 I3 R1 R3 U1 U3,EIE EII | ESE ESI | IEE IEI | ILE ILI | LIE LII | LSE LSI | SEE SEI | SLE SLI,погашение,Extinguishment | Inverse
+O11.1,pair,G3 I1 I3 R1 R3 U1 U3,ILE ILI,,Conception
+O11.2,pair,G3 I1 I3 R1 R3 U1 U3,SEE SEI,,Innervation
+O11.3,pair,G3 I1 I3 R1 R3 U1 U3,ESE ESI,,Demeanor
+O11.4,pair,G3 I1 I3 R1 R3 U1 U3,LIE LII,,Thought
+O11.5,pair,G3 I1 I3 R1 R3 U1 U3,EIE EII,,Essence
+O11.6,pair,G3 I1 I3 R1 R3 U1 U3,LSE LSI,,Configuration
+O11.7,pair,G3 I1 I3 R1 R3 U1 U3,SLE SLI,,Modulation
+O11.8,pair,G3 I1 I3 R1 R3 U1 U3,IEE IEI,,Spiration
+O12,octochotomy,G2 G3 G4 I1 I2 I3 I4,EIE LIE | EII LII | ESE LSE | ESI LSI | IEE ILE | IEI ILI | SEE SLE | SEI SLI,Деловые / родственные II,Kindred | Subsistent
+O12.1,pair,G2 G3 G4 I1 I2 I3 I4,IEE ILE,,Imagination
+O12.2,pair,G2 G3 G4 I1 I2 I3 I4,SEI SLI,,Sensation
+O12.3,pair,G2 G3 G4 I1 I2 I3 I4,ESE LSE,,Interaction
+O12.4,pair,G2 G3 G4 I1 I2 I3 I4,EII LII,,Disposition
+O12.5,pair,G2 G3 G4 I1 I2 I3 I4,EIE LIE,,Discretion
+O12.6,pair,G2 G3 G4 I1 I2 I3 I4,ESI LSI,,Constitution
+O12.7,pair,G2 G3 G4 I1 I2 I3 I4,SEE SLE,,Drive
+O12.8,pair,G2 G3 G4 I1 I2 I3 I4,IEI ILI,,Insight
+O13,octochotomy,G3 I2 I4 R1 R3 U2 U4,EIE ESI | EII ESE | IEE SEI | IEI SEE | ILE SLI | ILI SLE | LIE LSI | LII LSE,Миражные / полудуальные II,Semidual | Compensatory
+O13.1,pair,G3 I2 I4 R1 R3 U2 U4,ILE SLI,,Association
+O13.2,pair,G3 I2 I4 R1 R3 U2 U4,IEE SEI,,Elicitation
+O13.3,pair,G3 I2 I4 R1 R3 U2 U4,EII ESE,,Esteem
+O13.4,pair,G3 I2 I4 R1 R3 U2 U4,LII LSE,,Schematization
+O13.5,pair,G3 I2 I4 R1 R3 U2 U4,EIE ESI,,Preference
+O13.6,pair,G3 I2 I4 R1 R3 U2 U4,LIE LSI,,Formulation
+O13.7,pair,G3 I2 I4 R1 R3 U2 U4,ILI SLE,,Instantiation
+O13.8,pair,G3 I2 I4 R1 R3 U2 U4,IEI SEE,,Ambition
+O14,octochotomy,G4 I2 I3 R1 R4 U2 U3,EIE SEE | EII SEI | ESE IEE | ESI IEI | ILE LSE | ILI LSI | LIE SLE | LII SLI,ир подзаказ ра заказ,Shtirliz | Augmenting
+O14.1,pair,G4 I2 I3 R1 R4 U2 U3,ILE LSE,,Competence
+O14.2,pair,G4 I2 I3 R1 R4 U2 U3,EII SEI,,Sensibility
+O14.3,pair,G4 I2 I3 R1 R4 U2 U3,ESE IEE,,Vivacity
+O14.4,pair,G4 I2 I3 R1 R4 U2 U3,LII SLI,,Acuity
+O14.5,pair,G4 I2 I3 R1 R4 U2 U3,EIE SEE,,Ardor
+O14.6,pair,G4 I2 I3 R1 R4 U2 U3,ILI LSI,,Propensity
+O14.7,pair,G4 I2 I3 R1 R4 U2 U3,LIE SLE,,Enterprise
+O14.8,pair,G4 I2 I3 R1 R4 U2 U3,ESI IEI,,Predilection
+O15,octochotomy,G2 I1 I2 R3 R4 U3 U4,EIE ILI | EII ILE | ESE SLI | ESI SLE | IEE LII | IEI LIE | LSE SEI | LSI SEE,ир подконтроль ра контроль,EII | Rectifying
+O15.1,pair,G2 I1 I2 R3 R4 U3 U4,EII ILE,,Notion
+O15.2,pair,G2 I1 I2 R3 R4 U3 U4,LSE SEI,,Amenity
+O15.3,pair,G2 I1 I2 R3 R4 U3 U4,ESE SLI,,Ease
+O15.4,pair,G2 I1 I2 R3 R4 U3 U4,IEE LII,,Validity
+O15.5,pair,G2 I1 I2 R3 R4 U3 U4,EIE ILI,,Cogency
+O15.6,pair,G2 I1 I2 R3 R4 U3 U4,LSI SEE,,Determination
+O15.7,pair,G2 I1 I2 R3 R4 U3 U4,ESI SLE,,Expedience
+O15.8,pair,G2 I1 I2 R3 R4 U3 U4,IEI LIE,,Feasibility
+R1,dichotomy,R1,EIE EII ESE ESI IEE IEI SEE SEI | ILE ILI LIE LII LSE LSI SLE SLI,логика-этика | Логики/Этики | логика — этика,Facing | Logical/Ethical | Objective/Subjective | Logic/Ethic
+R1.1,pole,R1,ILE ILI LIE LII LSE LSI SLE SLI,логика | Логики,Logical | Objective | Logic
+R1.2,pole,R1,EIE EII ESE ESI IEE IEI SEE SEI,этика | Этики,Ethical | Subjective | Ethic
+R2,dichotomy,R2,EIE ESE IEI ILE LII LSI SEI SLE | EII ESI IEE ILI LIE LSE SEE SLI,весёлость-серьёзность | восходящие-нисходящие | субъективизм-объективизм | Субъективисты/Объективисты | весёлость — серьёзность,Alignment | Merry/Serious | Synergizing/Optimizing
+R2.1,pole,R2,EIE ESE IEI ILE LII LSI SEI SLE,весёлость | восходящие | субъективизм | Субъективисты,Merry | Synergizing | subjectivist
+R2.2,pole,R2,EII ESI IEE ILI LIE LSE SEE SLI,серьёзность | нисходящие | объективизм | Объективисты,Serious | Optimizing | objectivist
+R3,dichotomy,R3,EIE EII ESE ESI ILE ILI SLE SLI | IEE IEI LIE LII LSE LSI SEE SEI,конструктивизм-эмотивизм | Конструктивисты/Эмотивисты | конструктивизм — эмотивизм,Emphasis | Constructivist/Emotivist | Connotative/Denotative
+R3.1,pole,R3,EIE EII ESE ESI ILE ILI SLE SLI,конструктивизм | Конструктивисты,Constructivist | Connotative | constructivist
+R3.2,pole,R3,IEE IEI LIE LII LSE LSI SEE SEI,эмотивизм | Эмотивисты,Emotivist | Denotative | emotivist
+R4,dichotomy,R4,EIE ESE IEE ILI LII LSI SEE SLI | EII ESI IEI ILE LIE LSE SEI SLE,уступчивость-упрямство | Уступчивые/Упрямые | уступчивость — упрямство,Domain | Yielding/Obstinate | Acquisitive/Elucidative | yielding/obstinate
+R4.1,pole,R4,EII ESI IEI ILE LIE LSE SEI SLE,уступчивость | Уступчивые,Yielding | Acquisitive | yielding
+R4.2,pole,R4,EIE ESE IEE ILI LII LSI SEE SLI,упрямство | Упрямые,Obstinate | Elucidative | obstinate
+T01,tetrachotomy,G4 I1 I4,EIE IEE ILE LIE | EII IEI ILI LII | ESE LSE SEE SLE | ESI LSI SEI SLI,Стимульная группа | Стимульные группы,Stimulus group | Scope | Dimension (Irrational) | Stimulus Seeking | Immersed In
+T01.1,tetrad,G4 I1 I4,EIE IEE ILE LIE,Рыцари | Уникальность | стимул уникальности | рыцари,Knights | Uniqueness | Inceptive Circumspection | Uniqueness (4d-Ne)
+T01.2,tetrad,G4 I1 I4,ESI LSI SEI SLI,Благосостояние | стимул благосостояния | дамы,Wealth | Attentive Circumspection | Well-Being (4d-Si)
+T01.3,tetrad,G4 I1 I4,ESE LSE SEE SLE,Статус | стимул статуса | короли,status | Proactive Anticipation | Prestige (4d-Se)
+T01.4,tetrad,G4 I1 I4,EII IEI ILI LII,Целостность опыта | стимул самоценности | пажи,experience coherency | Reflective Anticipation
+T02,tetrachotomy,G4 U1 U4,EIE IEE LSE SLE | EII IEI LSI SLI | ESE ILE LIE SEE | ESI ILI LII SEI,Формы воли | мобилизацией | Группа двойной активации,Interest | Positivity Groups | Will Form
+T02.1,tetrad,G4 U1 U4,ESE ILE LIE SEE,Инициативные,Prolific Construction | Proliferation | Approaching (4p-De)
+T02.2,tetrad,G4 U1 U4,ESI ILI LII SEI,Самокритичные,Fastidious Correction | Emendation | Abstaining (4p-Qi)
+T02.3,tetrad,G4 U1 U4,EIE IEE LSE SLE,Командующие,Renovative Correction | Renovation | Shaping (4p-Qe)
+T02.4,tetrad,G4 U1 U4,EII IEI LSI SLI,Исполнительные,Meticulous Construction | Compilation | Integrating (4p-Di)
+T03,tetrachotomy,G4 R1 R4,EIE ESE IEE SEE | EII ESI IEI SEI | ILE LIE LSE SLE | ILI LII LSI SLI,стили коммуникации | Стили общения | Группа коммуникабельности,communication styles | Acumen | Dimension (Rational) | Communication Styles
+T03.1,tetrad,G4 R1 R4,ILE LIE LSE SLE,деловой,Heuristic Acquisition | Business-like (4d-Te)
+T03.2,tetrad,G4 R1 R4,EII ESI IEI SEI,душевный,Empathic Acquisition | Sincere (4d-Fi)
+T03.3,tetrad,G4 R1 R4,EIE ESE IEE SEE,страстный,Charismatic Elucidation | Passionate (4d-Fe)
+T03.4,tetrad,G4 R1 R4,ILI LII LSI SLI,хладнокровный,Analytic Elucidation
+T04,tetrachotomy,G4 R2 R3,EIE ESE ILE SLE | EII ESI ILI SLI | IEE LIE LSE SEE | IEI LII LSI SEI,,Emphasis | Action Influence Balance
+T04.1,tetrad,G4 R2 R3,EIE ESE ILE SLE,,Evocative Connotation | Engaging (4p-Fe)
+T04.2,tetrad,G4 R2 R3,IEI LII LSI SEI,,Qualifying Denotation | Rigid (4p-Ti)
+T04.3,tetrad,G4 R2 R3,IEE LIE LSE SEE,,Specifying Denotation | Contacting (4p-Te)
+T04.4,tetrad,G4 R2 R3,EII ESI ILI SLI,,Evaluative Connotation | Confidential (4p-Fi)
+T05,tetrachotomy,G4 U2 U3,EIE ILE LSE SEE | EII ILI LSI SEI | ESE IEE LIE SLE | ESI IEI LII SLI,кольца заказа | Кольцо заказа | Речевые группы,Benefit | Concurrence | Rings of Benefit | Quadra Role
+T05.1,tetrad,G4 U2 U3,EIE ILE LSE SEE,Идеологи | Программаторы | Генераторы энергии,Energy Generators (4d-Qe)
+T05.2,tetrad,G4 U2 U3,EII ILI LSI SEI,Писатели | Координаторы | Информационные накопители,Information Accumulators (4d-Di)
+T05.3,tetrad,G4 U2 U3,ESE IEE LIE SLE,Спикеры | Реализаторы | Энергоносители,Energy Carriers (4d-De)
+T05.4,tetrad,G4 U2 U3,ESI IEI LII SLI,Редакторы | Корректоры | Генераторы информации,Information Generators (4d-Qi)
+T06,tetrachotomy,G4 I2 I3,EIE LIE SEE SLE | EII LII SEI SLI | ESE IEE ILE LSE | ESI IEI ILI LSI,стили взаимодействия с обществом | Стили взаимодействия с обществом,styles of interaction with society | Approach | Social Interaction
+T06.1,tetrad,G4 I2 I3,ESE IEE ILE LSE,Открытые | открытые,Open | Creative Deliberation | Open (4p-Ne)
+T06.2,tetrad,G4 I2 I3,EII LII SEI SLI,Избегающие | избегающие,avoiders | Adaptive Improvisation | Peaceful (4p-Si)
+T06.3,tetrad,G4 I2 I3,EIE LIE SEE SLE,Экспансивные | экспансивные,expansive | Tactical Improvisation | Conflict (4p-Se)
+T06.4,tetrad,G4 I2 I3,ESI IEI ILI LSI,Скрытные | скрытные,secretive | Preparatory Deliberation | Secretive (4p-Ni)
+T07,tetrachotomy,G2 G3 G4,EIE ESE LIE LSE | EII ESI LII LSI | IEE ILE SEE SLE | IEI ILI SEI SLI,соционический темперамент | Темпераменты | Букет | Матрицы | Букет (соционический темперамент),socionic temperament | Temperament | Phase
+T07.1,tetrad,G2 G3 G4,IEE ILE SEE SLE,Гибко-разворотливые | гибко-разворотливые | концентрирующие,Flexible-Maneuvering | Projection | Flexible-Manoeuvring
+T07.2,tetrad,G2 G3 G4,IEI ILI SEI SLI,Восприимчиво-адаптивные | восприимчиво-адаптивные | подстраивающие,Reception | Receptive-Adaptive
+T07.3,tetrad,G2 G3 G4,EIE ESE LIE LSE,Линейно-напористые | линейно-напористые | движущие,Linear Assertive | Differentiation | Liner-Assertive
+T07.4,tetrad,G2 G3 G4,EII ESI LII LSI,Уравновешено-стабильные | уравновешенно-стабильные | ориентирующие,Rigid-Stable | Integration | Balanced-Stable
+T08,tetrachotomy,I4 R4 U1,EIE IEE LSI SLI | EII IEI LSE SLE | ESE ILI LII SEE | ESI ILE LIE SEI,Группа мобилизации,Occupation | Occupation Groups
+T08.1,tetrad,I4 R4 U1,ESI ILE LIE SEI,,Retentive Transduction | Retention | Retention (Evaluatory Delta)
+T08.2,tetrad,I4 R4 U1,ESE ILI LII SEE,,Lucid Transduction | Lucidity | Lucidity (Evaluatory Beta)
+T08.3,tetrad,I4 R4 U1,EIE IEE LSI SLI,,Comporting Conduct | Comportment | Comportment (Evaluatory Alpha)
+T08.4,tetrad,I4 R4 U1,EII IEI LSE SLE,,Attaining Conduct | Attainment | Attainment (Evaluatory Gamma)
+T09,tetrachotomy,I4 R1 U4,EIE ESI IEE SEI | EII ESE IEI SEE | ILE LIE LSI SLI | ILI LII LSE SLE,,Exigence | Behaviour Shades
+T09.1,tetrad,I4 R1 U4,ILE LIE LSI SLI,,Acting
+T09.2,tetrad,I4 R1 U4,EIE ESI IEE SEI,,
+T09.3,tetrad,I4 R1 U4,EII ESE IEI SEE,,Endearing
+T09.4,tetrad,I4 R1 U4,ILI LII LSE SLE,,Opposing
+T10,tetrachotomy,I4 R2 U3,EIE ILE LSI SEI | EII ILI LSE SEE | ESE IEI LII SLE | ESI IEE LIE SLI,,Repository
+T10.1,tetrad,I4 R2 U3,EIE ILE LSI SEI,,
+T10.2,tetrad,I4 R2 U3,ESE IEI LII SLE,,
+T10.3,tetrad,I4 R2 U3,ESI IEE LIE SLI,,
+T10.4,tetrad,I4 R2 U3,EII ILI LSE SEE,,
+T11,tetrachotomy,I4 R3 U2,EIE ESI ILE SLI | EII ESE ILI SLE | IEE LIE LSI SEI | IEI LII LSE SEE,,Conciliation
+T11.1,tetrad,I4 R3 U2,EIE ESI ILE SLI,,
+T11.2,tetrad,I4 R3 U2,IEE LIE LSI SEI,,
+T11.3,tetrad,I4 R3 U2,EII ESE ILI SLE,,
+T11.4,tetrad,I4 R3 U2,IEI LII LSE SEE,,
+T12,tetrachotomy,G3 I2 I4,EIE ESI LIE LSI | EII ESE LII LSE | IEE ILE SEI SLI | IEI ILI SEE SLE,Стили планирования | Квадрат | группа релаксации,Tendency | Irrational Dual Axis | Planning Style
+T12.1,tetrad,G3 I2 I4,IEE ILE SEI SLI,хаотичные | прожектёры,Random
+T12.2,tetrad,G3 I2 I4,EII ESE LII LSE,предсказуемые | перестраховщики,Conscientious
+T12.3,tetrad,G3 I2 I4,EIE ESI LIE LSI,последовательные | энтузиасты,Controlling
+T12.4,tetrad,G3 I2 I4,IEI ILI SEE SLE,непредсказуемые | фаталисты,Unpredictable
+T13,tetrachotomy,G2 I3 I4,EIE LIE SEI SLI | EII LII SEE SLE | ESE IEI ILI LSE | ESI IEE ILE LSI,,Juncture
+T13.1,tetrad,G2 I3 I4,ESI IEE ILE LSI,,Premise
+T13.2,tetrad,G2 I3 I4,EIE LIE SEI SLI,,Assessment
+T13.3,tetrad,G2 I3 I4,ESE IEI ILI LSE,,Endeavor
+T13.4,tetrad,G2 I3 I4,EII LII SEE SLE,,Inclination
+T14,tetrachotomy,I1 R1 U1,EIE EII IEE IEI | ESE ESI SEE SEI | ILE ILI LIE LII | LSE LSI SLE SLI,Клубы | Клуб | Клуб (установка на род деятельности),Club | Capacity | Activity Orientation
+T14.1,tetrad,I1 R1 U1,ILE ILI LIE LII,исследователи,Detached Objectivity | MIND | Researcher (NT)
+T14.2,tetrad,I1 R1 U1,ESE ESI SEE SEI,социалы,Involved Subjectivity | AURA | Social (SF)
+T14.3,tetrad,I1 R1 U1,EIE EII IEE IEI,гуманитарии,Internal Subjectivity | SPIRIT | Humanitarian (NF)
+T14.4,tetrad,I1 R1 U1,LSE LSI SLE SLI,практики,External Objectivity | BODY | Pragmatist (ST)
+T15,tetrachotomy,I1 R4 U4,EIE IEE ILI LII | EII IEI ILE LIE | ESE LSI SEE SLI | ESI LSE SEI SLE,,Fixation | Resource Attitude Shades
+T15.1,tetrad,I1 R4 U4,EII IEI ILE LIE,,Anticipatory
+T15.2,tetrad,I1 R4 U4,ESI LSE SEI SLE,,
+T15.3,tetrad,I1 R4 U4,ESE LSI SEE SLI,,Acquisitive
+T15.4,tetrad,I1 R4 U4,EIE IEE ILI LII,,Cautionary
+T16,tetrachotomy,I1 R2 U2,EIE IEI ILE LII | EII IEE ILI LIE | ESE LSI SEI SLE | ESI LSE SEE SLI,Хозяйственные роли,Congruence | Economic Role
+T16.1,tetrad,I1 R2 U2,EIE IEI ILE LII,Выдумщики,Inventor
+T16.2,tetrad,I1 R2 U2,ESE LSI SEI SLE,Добытчики,Gatherer
+T16.3,tetrad,I1 R2 U2,EII IEE ILI LIE,Договорщики,Negotiator
+T16.4,tetrad,I1 R2 U2,ESI LSE SEE SLI,Производители,Processor
+T17,tetrachotomy,I1 R3 U3,EIE EII ILE ILI | ESE ESI SLE SLI | IEE IEI LIE LII | LSE LSI SEE SEI,,Consignment | Project Groups
+T17.1,tetrad,I1 R3 U3,EIE EII ILE ILI,,Ideation Process
+T17.2,tetrad,I1 R3 U3,LSE LSI SEE SEI,,Concrete Process
+T17.3,tetrad,I1 R3 U3,ESE ESI SLE SLI,,Concrete Result
+T17.4,tetrad,I1 R3 U3,IEE IEI LIE LII,,General Result
+T18,tetrachotomy,G2 I1 I2,EIE IEI ILI LIE | EII IEE ILE LII | ESE LSE SEI SLI | ESI LSI SEE SLE,психосексуальность | Психоаналитические группы | Резонанса | группа резонанса по иррациональным функциям | Группа мировоззрения,Psychosexuality ~ Romance Style | Confluence | Ego Irrational Element | Romance Style | Psychoanalytic Groups
+T18.1,tetrad,G2 I1 I2,EII IEE ILE LII,инфантилы | любопытствующие,Cogitation | Childlike (Ne-ego)
+T18.2,tetrad,G2 I1 I2,ESE LSE SEI SLI,заботливые | хозяйствующие,Experience | Caring (Si-ego)
+T18.3,tetrad,G2 I1 I2,EIE IEI ILI LIE,виктимы | провоцирующие,Intention | Victim (Ni-ego)
+T18.4,tetrad,G2 I1 I2,ESI LSI SEE SLE,агрессоры | собственники,Aggressor (Se-ego)
+T19,tetrachotomy,G3 I1 I3,EIE EII LIE LII | ESE ESI LSE LSI | IEE IEI ILE ILI | SEE SEI SLE SLI,Направленность интересов во времени | Группа здоровья | Группа установки восприятия (2-я группа здоровья),Decision | Irrational Faculty | Perceptual Groups | Time Strategy
+T19.1,tetrad,G3 I1 I3,IEE IEI ILE ILI,новаторы,
+T19.2,tetrad,G3 I1 I3,SEE SEI SLE SLI,реалисты,Commutative (S-base)
+T19.3,tetrad,G3 I1 I3,ESE ESI LSE LSI,консерваторы,Distributive (S-creative)
+T19.4,tetrad,G3 I1 I3,EIE EII LIE LII,идеалисты,Dissociative (N-creative)
+T20,tetrachotomy,I2 R2 U1,EIE IEI LSI SLE | EII IEE LSE SLI | ESE ILE LII SEI | ESI ILI LIE SEE,Квадра,Quadra | Current
+T20.1,tetrad,I2 R2 U1,ESE ILE LII SEI,Альфа,Alpha | Alpha Quadra
+T20.2,tetrad,I2 R2 U1,EIE IEI LSI SLE,Бета,Beta | Beta Quadra
+T20.3,tetrad,I2 R2 U1,ESI ILI LIE SEE,Гамма,Gamma | Gamma Quadra
+T20.4,tetrad,I2 R2 U1,EII IEE LSE SLI,Дельта,Delta | Delta Quadra
+T21,tetrachotomy,I3 R3 U1,EIE EII SLE SLI | ESE ESI ILE ILI | IEE IEI LSE LSI | LIE LII SEE SEI,Мобилизация,Array | Tournament | Array Groups
+T21.1,tetrad,I3 R3 U1,ESE ESI ILE ILI,,Implicative Transduction | Implication (Inert NF)
+T21.2,tetrad,I3 R3 U1,LIE LII SEE SEI,,Explicative Transduction | Explication (Inert ST)
+T21.3,tetrad,I3 R3 U1,EIE EII SLE SLI,,Exemplative Conduct | Exemplification (Inert SF)
+T21.4,tetrad,I3 R3 U1,IEE IEI LSE LSI,,Instructive Conduct | Instruction (Inert NT)
+T22,tetrachotomy,G3 U1 U3,EIE EII LSE LSI | ESE ESI LIE LII | IEE IEI SLE SLI | ILE ILI SEE SEI,Блокировка | группа погашения | группой «равновесия» | Группа блокировки | Стрессоустойчивость,Ensemble | Stress Resistance | Centre
+T22.1,tetrad,G3 U1 U3,ILE ILI SEE SEI,Стрессотормозные,Perceptual Content | Induction | Frozen by Stress
+T22.2,tetrad,G3 U1 U3,ESE ESI LIE LII,Стрессотренируемые,Preceptive Mediation | Distinction | Trained by Stress
+T22.3,tetrad,G3 U1 U3,EIE EII LSE LSI,Стрессонеустойчивые,Preceptive Content | Composition | Vulnerable to Stress
+T22.4,tetrad,G3 U1 U3,IEE IEI SLE SLI,Стрессоустойчивые,Perceptual Mediation | Allocation | Resistant to Stress
+T23,tetrachotomy,G2 U1 U2,EIE IEI LSE SLI | EII IEE LSI SLE | ESE ILI LIE SEI | ESI ILE LII SEE,Группы квестимно-деклатимных функций | Лабиринт,Vergence | Challenge Response Groups
+T23.1,tetrad,G2 U1 U2,ESI ILE LII SEE,сложные,Variegating Divergence | Reorienters (Qi-ego)
+T23.2,tetrad,G2 U1 U2,ESE ILI LIE SEI,естественные,Refining Convergence | Sharpeners (De-ego)
+T23.3,tetrad,G2 U1 U2,EIE IEI LSE SLI,идеализирующие,Rarifying Divergence | Slackeners (Qe-ego)
+T23.4,tetrad,G2 U1 U2,EII IEE LSI SLE,редуцирующие,Coalescing Convergence | Foundationalists (Di-ego)
+T24,tetrachotomy,I3 R2 U4,EIE LII SEI SLE | EII LIE SEE SLI | ESE IEI ILE LSI | ESI IEE ILI LSE,,Insistence | Aspiration
+T24.1,tetrad,I3 R2 U4,ESE IEI ILE LSI,,Decorations
+T24.2,tetrad,I3 R2 U4,EIE LII SEI SLE,,Ideals
+T24.3,tetrad,I3 R2 U4,EII LIE SEE SLI,,Templates
+T24.4,tetrad,I3 R2 U4,ESI IEE ILI LSE,,
+T25,tetrachotomy,I2 R3 U4,EIE ESI ILI SLE | EII ESE ILE SLI | IEE LII LSE SEI | IEI LIE LSI SEE,,Accentuation | Contentment Balance
+T25.1,tetrad,I2 R3 U4,EII ESE ILE SLI,,Benevolent
+T25.2,tetrad,I2 R3 U4,IEE LII LSE SEI,,Ideals
+T25.3,tetrad,I2 R3 U4,EIE ESI ILI SLE,,
+T25.4,tetrad,I2 R3 U4,IEI LIE LSI SEE,,Templates
+T26,tetrachotomy,G2 U3 U4,EIE ILI LSE SEI | EII ILE LSI SEE | ESE IEI LIE SLI | ESI IEE LII SLE,Кольцо контроля | Кольцо ревизии | Формы мышления,Supervision | Stage | Rings of Supervision | Cognitive Styles
+T26.1,tetrad,G2 U3 U4,EII ILE LSI SEE,АНАЛИТИЧЕСКОЕ,Aggregation | Causal Determinist
+T26.2,tetrad,G2 U3 U4,EIE ILI LSE SEI,ДИАЛЕКТИЧЕСКОЕ,Remediation | Dialectical Algorithmic
+T26.3,tetrad,G2 U3 U4,ESE IEI LIE SLI,ВИХРЕВОЕ,Provision | Vortical Synergetic
+T26.4,tetrad,G2 U3 U4,ESI IEE LII SLE,ГОЛОГРАФИЧЕСКОЕ,Criterion | Holographic Panoramic
+T27,tetrachotomy,G3 U2 U4,EIE ESI LII LSE | EII ESE LIE LSI | IEE ILI SEI SLE | IEI ILE SEE SLI,Виды мировосприятия,Displacement | Club Displacement | Activity Orientation Shift | Social Orientation
+T27.1,tetrad,G3 U2 U4,IEI ILE SEE SLI,,Iridescent Hopes (Q-creative)
+T27.2,tetrad,G3 U2 U4,IEE ILI SEI SLE,,
+T27.3,tetrad,G3 U2 U4,EII ESE LIE LSI,,Realistic Plans (D-base)
+T27.4,tetrad,G3 U2 U4,EIE ESI LII LSE,,Avoiding Failures (Q-base)
+T28,tetrachotomy,G3 R2 R4,EIE ESE LII LSI | EII ESI LIE LSE | IEE ILI SEE SLI | IEI ILE SEI SLE,квадратом | Деловой квадрат,Partiality | Rational Dual Axis | Bio-Ideological Balance
+T28.1,tetrad,G3 R2 R4,IEI ILE SEI SLE,,Self-Actualisation
+T28.2,tetrad,G3 R2 R4,EIE ESE LII LSI,,Spreading Principles
+T28.3,tetrad,G3 R2 R4,EII ESI LIE LSE,,Social Responsibility
+T28.4,tetrad,G3 R2 R4,IEE ILI SEE SLI,,Social Success
+T29,tetrachotomy,G2 R3 R4,EIE ESE ILI SLI | EII ESI ILE SLE | IEE LII LSI SEE | IEI LIE LSE SEI,,Aspect
+T29.1,tetrad,G2 R3 R4,EII ESI ILE SLE,,Ensconcement
+T29.2,tetrad,G2 R3 R4,IEI LIE LSE SEI,,Accommodation
+T29.3,tetrad,G2 R3 R4,EIE ESE ILI SLI,,Interest
+T29.4,tetrad,G2 R3 R4,IEE LII LSI SEE,,Standpoint
+T30,tetrachotomy,I2 R4 U3,EIE ILI LSI SEE | EII ILE LSE SEI | ESE IEE LII SLI | ESI IEI LIE SLE,,Depository | Social Progress Group
+T30.1,tetrad,I2 R4 U3,EII ILE LSE SEI,Древние,ancient | Process Periphery
+T30.2,tetrad,I2 R4 U3,ESE IEE LII SLI,,Result Periphery
+T30.3,tetrad,I2 R4 U3,EIE ILI LSI SEE,,Process Centre
+T30.4,tetrad,I2 R4 U3,ESI IEI LIE SLE,,Result Centre
+T31,tetrachotomy,I3 R4 U2,EIE LII SEE SLI | EII LIE SEI SLE | ESE IEE ILI LSI | ESI IEI ILE LSE,,Effectuation
+T31.1,tetrad,I3 R4 U2,ESI IEI ILE LSE,,
+T31.2,tetrad,I3 R4 U2,EII LIE SEI SLE,,
+T31.3,tetrad,I3 R4 U2,ESE IEE ILI LSI,,
+T31.4,tetrad,I3 R4 U2,EIE LII SEE SLI,,
+T32,tetrachotomy,G2 R1 R2,EIE ESE IEI SEI | EII ESI IEE SEE | ILE LII LSI SLE | ILI LIE LSE SLI,Группы рациональных функций | Резонанса | группа резонанса по рациональным функциям | Группа образа действия,Interface | Ego Rational Element | Form of Action
+T32.1,tetrad,G2 R1 R2,ILE LII LSI SLE,Систематизаторы | Анализирующие,Format | System Organiser (Ti-ego)
+T32.2,tetrad,G2 R1 R2,EIE ESE IEI SEI,Синхронизаторы | Переживающие,Mood | Mood Inspirer (Fe-ego)
+T32.3,tetrad,G2 R1 R2,ILI LIE LSE SLI,Оптимизаторы | Предприимчивые,Functionality | Business Optimiser (Te-ego)
+T32.4,tetrad,G2 R1 R2,EII ESI IEE SEE,Коммуникаторы | Чувствующие,Attitude | Behaviour Styliser (Fi-ego)
+T33,tetrachotomy,G3 R1 R3,EIE EII ESE ESI | IEE IEI SEE SEI | ILE ILI SLE SLI | LIE LII LSE LSI,Стили аргументации | Группа здоровья | Группа аргументации (1-я группа здоровья),Judgement | Rational Faculty | Reasoning | Argumentation Style
+T33.1,tetrad,G3 R1 R3,ILE ILI SLE SLI,Реструкторы | реструкторы | мечи,restructors | Restructors | Restructurers (T-creative)
+T33.2,tetrad,G3 R1 R3,IEE IEI SEE SEI,дипломаты | кубки,Diplomats | Diplomatic (F-creative)
+T33.3,tetrad,G3 R1 R3,EIE EII ESE ESI,блюстители | посохи,Guardians | Guardians (F-base)
+T33.4,tetrad,G3 R1 R3,LIE LII LSE LSI,конструкторы | пентакли,Constructors | Constructors (T-base)
+T34,tetrachotomy,I3 R1 U3,EIE EII SEE SEI | ESE ESI IEE IEI | ILE ILI LSE LSI | LIE LII SLE SLI,,Dispatchment | Implementation Groups
+T34.1,tetrad,I3 R1 U3,ILE ILI LSE LSI,,Trans fem to mas
+T34.2,tetrad,I3 R1 U3,EIE EII SEE SEI,,Most feminine
+T34.3,tetrad,I3 R1 U3,ESE ESI IEE IEI,,Trans mas to fem
+T34.4,tetrad,I3 R1 U3,LIE LII SLE SLI,,Most masculine
+T35,tetrachotomy,I2 R1 U2,EIE ESI IEI SEE | EII ESE IEE SEI | ILE LII LSE SLI | ILI LIE LSI SLE,Сферы самореализации,Engagement | Self Actualisation
+T35.1,tetrad,I2 R1 U2,ILE LII LSE SLI,созидание,Creation
+T35.2,tetrad,I2 R1 U2,EII ESE IEE SEI,поддержка,Support
+T35.3,tetrad,I2 R1 U2,EIE ESI IEI SEE,интриги,Intrigue
+T35.4,tetrad,I2 R1 U2,ILI LIE LSI SLE,управление,Competition
+U1,dichotomy,U1,EIE EII IEE IEI LSE LSI SLE SLI | ESE ESI ILE ILI LIE LII SEE SEI,демократизм-аристократизм | эгалитаризм-элитаризм | индивидуализм-коллективизм | Демократия/Аристократия | аристократизм — демократизм,Axis | Aristocratic/Democratic | Conduct/Transduction | Democrat Aristocrat
+U1.1,pole,U1,ESE ESI ILE ILI LIE LII SEE SEI,демократизм | эгалитаризм | индивидуализм | Демократия,Democratic | Transduction | democratic
+U1.2,pole,U1,EIE EII IEE IEI LSE LSI SLE SLI,аристократизм | элитаризм | коллективизм | Аристократия,Aristocratic | Conduct | aristocratic
+U2,dichotomy,U2,EIE ESI IEI ILE LII LSE SEE SLI | EII ESE IEE ILI LIE LSI SEI SLE,квестимность-деклатимность | Квестимы/Деклатимы | квестимность — деклатимность,Engagement | Asking/Declaring | Divergent/Convergent | asking declaring
+U2.1,pole,U2,EIE ESI IEI ILE LII LSE SEE SLI,квестимность | Квестимы,Asking | Divergent | asking
+U2.2,pole,U2,EII ESE IEE ILI LIE LSI SEI SLE,деклатимность | Деклатимы,Declaring | Convergent | declaring
+U3,dichotomy,U3,EIE EII ILE ILI LSE LSI SEE SEI | ESE ESI IEE IEI LIE LII SLE SLI,процесс-результат | правые-левые | эволюторы-инволюторы | левые-правые | Процесс/Результат | процесс — результат,Requisite | Process/Result | Content/Medium
+U3.1,pole,U3,EIE EII ILE ILI LSE LSI SEE SEI,процесс | Процесс,Process | Content | process
+U3.2,pole,U3,ESE ESI IEE IEI LIE LII SLE SLI,результат | Результат,Result | Medium | result
+U4,dichotomy,U4,EIE ESI IEE ILI LII LSE SEI SLE | EII ESE IEI ILE LIE LSI SEE SLI,позитивизм-негативизм | Позитивизм/Негативизм | позитивизм — негативизм,Concern | Positivist/Negativist | Constructive/Corrective
+U4.1,pole,U4,EII ESE IEI ILE LIE LSI SEE SLI,позитивизм | Позитивизм,Positivist | Constructive | positivist
+U4.2,pole,U4,EIE ESI IEE ILI LII LSE SEI SLE,негативизм | Негативизм,Negativist | Corrective | negativist

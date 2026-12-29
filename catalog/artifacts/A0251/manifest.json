@@ -138,7 +138,9 @@
           "size_bytes": 5569,
           "compressed_bytes": 1984,
           "sha256": "2caff3ac692572936bf458a0cb0b7dd8d9ee6adc8cb854783918cbe033b626bb",
-          "same_bytes_as": [],
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/coverage.csv"
+          ],
           "safe_path": true
         },
         {
@@ -156,7 +158,9 @@
           "size_bytes": 38417,
           "compressed_bytes": 5720,
           "sha256": "a477beaa9b1a18dc70bfa0fd98e72c5613a216cd09aadb6b696ed583ab7a309f",
-          "same_bytes_as": [],
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/directions.csv"
+          ],
           "safe_path": true
         },
         {
@@ -228,7 +232,9 @@
           "size_bytes": 3696,
           "compressed_bytes": 1765,
           "sha256": "5127c8efc7561fe418af8ad981a9fd72831ab8c6c7484ad132ea152db064efb8",
-          "same_bytes_as": [],
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/structure.csv"
+          ],
           "safe_path": true
         },
         {

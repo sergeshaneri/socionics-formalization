@@ -1,0 +1,9 @@
+i,name,raw,count,corrected,count_fixed
+1,1-delta,15,8,15,8
+3,1-alpha,15,8,15,8
+5,2-beta,26,8,26,8
+7,2-alpha,26,8,26,8
+9,1-detached,17,8,17,8
+11,1-implicit,17,8,17,8
+13,2-detached,26,0,28,8
+15,2-implicit,26,0,46,8

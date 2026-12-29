@@ -83,7 +83,9 @@
           "size_bytes": 2568,
           "compressed_bytes": 396,
           "sha256": "d440e4f9d9b43114e0c5242a5a111a27a4e7c8ea35c5c72ac663eeff6bbc7051",
-          "same_bytes_as": [],
+          "same_bytes_as": [
+            "agent-researches/future-research/W0024c/input.json"
+          ],
           "safe_path": true
         },
         {
