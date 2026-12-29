@@ -206,7 +206,7 @@ demo/ari connects all the functions that are of the different nality (accepting/
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 * **—Aristocrats**—  
@@ -219,7 +219,7 @@ demo/ari connects all the functions that are of the different nality (accepting/
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 | Ne | Si | Fe | Ti |

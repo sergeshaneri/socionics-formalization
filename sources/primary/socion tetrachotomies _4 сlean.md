@@ -26,7 +26,7 @@ Single Irrational IME maps to Dimensions
 
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] → (dimension 4 | **1 8** | Bold Evaluatory Strong)\*  
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\]→(dimension 3 | **2 7** | Cautious Situative Strong)  
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\]→ (dimension 2  | **3 6** | Bold Situative Weak)  
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\]→ (dimension 2  | **3 6** | Bold Situative Weak)  
 **\[Si |** Introverted Delta Involved Alpha Explicit Irrational Dynamic\]→(dimension 1 | **4 5** | Cautious Evaluatory Weak)
 
 \*that’s interesting because this sentence reads as the first 4 elements of Aspecton/Funcion Ne Si\~Bold Fe\~Evaluatory Ti \~Strong
@@ -34,13 +34,13 @@ Single Irrational IME maps to Dimensions
 ## **— SEI LSI ESI SLI — Wealth —**
 
 **\[Si |** Introverted Delta Involved Alpha Explicit Irrational Dynamic\]→(dimension 4 | **1 8** | Bold Evaluatory Strong)  
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] → (dimension 3 | **2 7** | Cautious Situative Strong)  
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] → (dimension 3 | **2 7** | Cautious Situative Strong)  
 **\[Ni |**  Introverted Beta Detached gamma implicit irrational dynamic\] → (dimension 2  | **3 6** | Bold Situative Weak)  
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] → (dimension 1 | **4 5** | Cautious Evaluatory Weak)
 
 ## **— ESE SLE SEE LSE — status —**
 
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] → (**dimension 4** | 1 8 | Bold Evaluatory Strong)  
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] → (**dimension 4** | 1 8 | Bold Evaluatory Strong)  
 **\[Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\]  → (**dimension 3** | 2 7 | Cautious Situative Strong)  
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\]  → (**dimension 2**  | 3 6 | Bold Situative Weak)  
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] → (**dimension 1** | 4 5 | Cautious Evaluatory Weak)
@@ -50,7 +50,7 @@ Single Irrational IME maps to Dimensions
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] → (**dimension 4** | 1 8 | Bold Evaluatory Strong)  
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\]  → (**dimension 3** | 2 7 | Cautious Situative Strong)  
 **\[Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (**dimension 2**  | 3 6 | Bold Sitative Weak)  
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] → (**dimension 1** | 4 5 | Cautious Evaluatory Weak)
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] → (**dimension 1** | 4 5 | Cautious Evaluatory Weak)
 
 2. # **Vertness Democrat/Aristocrat \+/- (2, s)**
 
@@ -79,7 +79,7 @@ Extravert formula
 democrat  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 positivist  
@@ -95,7 +95,7 @@ Introvert formula
 democrat  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 negativist  
@@ -110,7 +110,7 @@ Extravert formula
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 negativist  
@@ -359,7 +359,7 @@ Single Irrational Element into Long Vertical Blocking
 
 \[**Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] → (**1 6** | Bold Valued Inert)  
 \[**Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (**2 5** | Cautious Valued Contact)  
-\[**Se |** Extravert Delta Involved Gamma Explicit Irrational Static\]  → (**3 8** | Bold subdued contact)  
+\[**Se |** Extravert Beta Involved Gamma Explicit Irrational Static\]  → (**3 8** | Bold subdued contact)  
 \[**Ni |** Introverted Beta Detached gamma implicit irrational dynamic\]   → (**4 7** | Cautious subdued inert)
 
 ##  **— SEI LII SLI EII — avoiders —**
@@ -367,11 +367,11 @@ Single Irrational Element into Long Vertical Blocking
 \[**Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (**1 6** | Bold Valued Inert)  
 \[**Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] → (**2 5** | Cautious Valued Contact)  
 \[**Ni |** Introverted Beta Detached gamma implicit irrational dynamic\]  → (**3 8** | Bold subdued contact)  
-\[**Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] → (**4 7** | Cautious subdued inert)
+\[**Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] → (**4 7** | Cautious subdued inert)
 
 ##  **— EIE SLE LIE SEE — expansive —** 
 
-\[**Se |** Extravert Delta Involved Gamma Explicit Irrational Static\]→ (**1 6** | Bold Valued Inert)  
+\[**Se |** Extravert Beta Involved Gamma Explicit Irrational Static\]→ (**1 6** | Bold Valued Inert)  
 \[**Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] → (**2 5** | Cautious Valued Contact)  
 \[**Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] → (**3 8** | Bold subdued contact)  
 \[**Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\]→ (**4 7** | Cautious subdued inert)
@@ -379,7 +379,7 @@ Single Irrational Element into Long Vertical Blocking
 ## **— LSI IEI ESI ILI — secretive —**
 
 \[**Ni |** Introverted Beta Detached gamma implicit irrational dynamic\]  → (**1 6** | Bold Valued Inert)  
-\[**Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] → (**2 5** | Cautious Valued Contact)  
+\[**Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] → (**2 5** | Cautious Valued Contact)  
 \[**Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (**3 8** | Bold subdued contact)  
 \[**Ne |** Extraverted Delta Detached  Alpha Implicit Irrational Static\] → (**4 7** | Cautious subdued inert)
 
@@ -427,7 +427,7 @@ Model A Invariant properties:
 \[**Fe Te** | Extraverted Rational Dynamic\]→ (**6 8** | Bold Producing Vital)  
 \[**Ti Fi |** Introverted Rational Static\]**→** (**2 4 |** Cautious Producing Mental)
 
-## **— SEI IEE ILI SLI — Receptive-Adaptive —**
+## **— SEI IEI ILI SLI — Receptive-Adaptive —**
 
 \[**Si Ni** | Introverted Irrational Dynamic\]   → (**1 3** | Bold Accepting Mental)  
 \[**Ne Se** | Extraverted Irrational Static\]→ (**5 7** | Cautious Accepting Vital)  
@@ -488,7 +488,7 @@ evaluatory/situational
 Democrat equivalence  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— ESE LII SEE ILI —**
@@ -499,7 +499,7 @@ Democrat equivalence
 Democrat equivalence  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— EIE LSI IEE SLI —**
@@ -510,7 +510,7 @@ Democrat equivalence
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— SLE IEI LSE EII —**
@@ -521,7 +521,7 @@ Aristocrat equivalence
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 9. # **carefree/farsighted \+/-  logic/ethic  (9, a)**
@@ -830,26 +830,26 @@ Single irrational IME is mapped to vertical blocking
 
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] **→ (14 |** Evaluatory Inert Mental)  
 **\[Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] **→ (58 |** Evaluatory Contact Vital**)**  
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] **→ (32 |** Situational Contact Mental **)**  
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] **→ (32 |** Situational Contact Mental **)**  
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] **→ (67 |** Situational Inert Vital**)**
 
-## **— SEI EII LIE SLI —**
+## **— SEI EIE LIE SLI —**
 
 **\[Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] **→ (14 |** Evaluatory Inert Mental)  
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] **→ (58 |** Evaluatory Contact Vital**)**  
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] **→ (32 |** Situational Contact Mental **)**  
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] **→ (67 |** Situational Inert Vital**)**
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] **→ (67 |** Situational Inert Vital**)**
 
 ## **— ESE IEI ILI LSE —**
 
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] **→ (14 |** Evaluatory Inert Mental)  
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] **→ (58 |** Evaluatory Contact Vital**)**  
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] **→ (58 |** Evaluatory Contact Vital**)**  
 **\[Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] **→ (32 |** Situational Contact Mental **)**  
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\]**→ (67 |** Situational Inert Vital**)**
 
 ## **— LII SLE SEE EII —**
 
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] **→ (14 |** Evaluatory Inert Mental)  
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] **→ (14 |** Evaluatory Inert Mental)  
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] **→ (58 |** Evaluatory Contact Vital**)**  
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] **→ (32 |** Situational Contact Mental **)**  
 **\[Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] **→ (67 |** Situational Inert Vital**)**
@@ -879,7 +879,7 @@ Model A Invariant properties:
 Democrat equivalence  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— SEI ESE ESI SEE —**
@@ -890,7 +890,7 @@ Democrat equivalence
 Democrat equivalence  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— EIE IEI IEE EII —**
@@ -901,7 +901,7 @@ Democrat equivalence
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— LSI SLE SLI LSE —**
@@ -912,7 +912,7 @@ Aristocrat equivalence
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 15. # **intuitive/sensory \+/-  yielding/obstinate  (15, a)**
@@ -1149,13 +1149,13 @@ Single Irrational IME maps to horizontal blocks
 
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\]    → (Ego | **12**  | strong value mental)  
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] → (Id | **78** | Strong Subdued Vital)  
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] → (Superego | **34** | Weak Subdued Mental)  
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] → (Superego | **34** | Weak Subdued Mental)  
 **\[Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\]  → (Superid | **56** | Weak Valued Vital)
 
 ## **— SEI ESE SLI LSE —**
 
 \[**Si |** Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (Ego | **1 2**  | strong value mental)  
-\[**Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] → (Id | **7 8** | Strong Subdued Vital)  
+\[**Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] → (Id | **7 8** | Strong Subdued Vital)  
 \[**Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] → (Superego | **3 4** | Weak Subdued Mental)  
 \[**Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] → (Superid | **5 6** | Weak Valued Vital)
 
@@ -1164,11 +1164,11 @@ Single Irrational IME maps to horizontal blocks
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\]   → (Ego | **12**  | strong value mental)  
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\] → (Id | **78** | Strong Subdued Vital)  
 **\[Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\]→ (Superego | **34** | Weak Subdued Mental)  
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\] → (Superid | **56** | Weak Valued Vital)
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\] → (Superid | **56** | Weak Valued Vital)
 
 ## **— LSI SLE ESI SEE —**
 
-**\[Se |** Extravert Delta Involved Gamma Explicit Irrational Static\]   → (Ego | **12**  | strong value mental)  
+**\[Se |** Extravert Beta Involved Gamma Explicit Irrational Static\]   → (Ego | **12**  | strong value mental)  
 **\[Si |**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (Id | **78** | Strong Subdued Vital)  
 **\[Ne |** Extraverted Delta Detached Alpha Implicit Irrational Static\]→ (Superego | **34** | Weak Subdued Mental)  
 **\[Ni |** Introverted Beta Detached gamma implicit irrational dynamic\] → (Superid | **56** | Weak Valued Vital)
@@ -1243,7 +1243,7 @@ dm/ar alternating
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— EIE LSI SLE IEI — Beta**
@@ -1253,7 +1253,7 @@ dm/ar alternating
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— LIE ESI SEE ILI — Gamma**
@@ -1263,7 +1263,7 @@ dm/ar alternating
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— IEE SLI LSE EII — Delta**
@@ -1273,7 +1273,7 @@ dm/ar alternating
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 21. # **Democrat/Aristocrat  constructivist/emotivist tactical/strategic (21, s)**
@@ -1304,7 +1304,7 @@ Alternating dm/ar
 democrat  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— SEI LII LIE SEE —** 
@@ -1314,7 +1314,7 @@ democrat
 democrat  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— EIE SLE SLI EII —**
@@ -1324,7 +1324,7 @@ democrat
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 ## **— LSI IEI IEE LSE —**
@@ -1334,7 +1334,7 @@ democrat
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 22. # **Democrat/Aristocrat Process/Result Nalility (22, s)**
@@ -1371,7 +1371,7 @@ sequence Process
 Democrat equivalences  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)  
 Irrational Mapping  
 \[**Ne Si Se Ni** | irrational\] → (**1357** | accepting)  
@@ -1385,7 +1385,7 @@ Result sequence
 Democrat equivalences  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 Rational Mapping  
@@ -1400,7 +1400,7 @@ sequence Process
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 Rational Mapping  
@@ -1415,7 +1415,7 @@ Result sequence
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 Irrational Mapping  
@@ -1447,7 +1447,7 @@ Static/Dynamic mapping
 Democrat  equivalence  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 Asking equivalence  
@@ -1463,7 +1463,7 @@ Static formula
 Democrat  equivalence  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 declaring equivalence  
@@ -1479,7 +1479,7 @@ Dynamic formula
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 Asking equivalence  
@@ -1495,7 +1495,7 @@ Dynamic formula
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**12** \~ **34** \~ **56** \~ **78** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** | vertical)  
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** | dimension)
 
 declaring equivalence  
@@ -1709,7 +1709,7 @@ Negativist equivalence
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] → (**18** \~ **25** \~ **36** \~ **47**)  
 \[**Ne Te** \~ **Fe Se** \~ **Si Ti** \~ **Fi Ni**\] →  (**16** \~ **27** \~ **38** \~ **45**)
 
-## **— ESE IEI LIE LSI —**
+## **— ESE IEI LIE SLI —**
 
 Dynamic formula  
 \[**Si Fe Te Ni** | Dynamic\] → (**1234** | Mental)  
@@ -1737,7 +1737,7 @@ Negativist equivalence
 
 27. # **\+/- \= ?/\!  Nalility (27, s)**
 
-4 \= 3 x 2 generations  
+4 \= 4 x 2 generations  
 Pair  **(34, a)**
 
 | ILE | SEI | ESE | LII |
@@ -1838,16 +1838,16 @@ Irrational Formula
 
 ## **— ESE LII EIE LSI —**
 
-\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Ti Fe** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Ti Fe** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
 
 Irrational → producing entanglement  
 \[**Ne Si Se Ni** | irrational\] →(**2468** | producing)
 
 ## **— LIE ESI LSE EII —**
 
-\[**Ti Fe** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Ti Fe** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
 
 Irrational → producing entanglement  
 \[**Ne Si Se Ni** | irrational\] →(**2468** | producing)
@@ -1961,8 +1961,8 @@ decisive formula
 \[**Ni Se** | beta, gamma, irrational\]→ (1256 | valued)  
 \[**Ne Si** | delta, alpha, irrational\] → (3478 | subdued)
 
-Result sequence  
-\[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**17** \> **28** \> **35** \> **46** | semitact)
+Process sequence  
+\[**Ne Ni** \> **Te Ti** \> **Se Si** \> **Fe Fi** | Faculty\] → (**17** \> **28** \> **35** \> **46** | semitact)
 
 ## **—SLE IEI LIE ESI —**
 
@@ -1974,8 +1974,8 @@ decisive formula
 \[**Ni Se** | beta, gamma, irrational\]→ (1256 | valued)  
 \[**Ne Si** | delta, alpha, irrational\] → (3478 | subdued)
 
-Process sequence   
-\[**Ne Ni** \> **Te Ti** \> **Se Si** \> **Fe Fi** | Faculty\] → (**17** \> **28** \>**35** \>**46** | semitact)
+Result sequence   
+\[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**17** \> **28** \>**35** \>**46** | semitact)
 
 31. # **yielding/obstinate ?/\!  tactical/strategic (31,a)**
 
@@ -2027,7 +2027,7 @@ declaring equivalence
 \[**Ne Fi** \~ **Si Fe** \~ **Ti Se** \~ **Te Ni**\]→ (**12** \~ **34** \~ **58** \~ **67**)  
 \[**Ne Ti** \~ **Si Te** \~ **Fe N**i \~ **Fi Se**\]  **→** (**14** \~ **23** \~ **56** \~ **78\)**
 
-## **— ESE LSE ILI IEE —**
+## **— ESE LSI ILI IEE —**
 
 obstinate formula  
 \[**Ti Fe** | beta alpha rational\] → (**1458** | evaluatory)  
@@ -2073,7 +2073,7 @@ Model A Invariant properties:
 
 ## **— ILE LSI SLE LII —**
 
-\[**Ti** | Introverted Beta Detached Alpha Implicit Rational Static\] → (**1 2** | Strong Valued Mental)  
+\[**Ti** | Introverted Beta Detached Alpha Explicit Rational Static\] → (**1 2** | Strong Valued Mental)  
 **\[Te |** Extraverted Delta Detached Gamma Explicit Rational Dynamic\] → (**78** | Strong Subdued Vital)  
 **\[Fe** | Extraverted Beta Involved Alpha Implicit Rational Dynamic\] → (**56** | Weak Valued Vital)  
 **\[Fi |** Introverted Delta Involved Gamma Implicit Rational Static\] → (**34** | Weak Subdued Mental)
@@ -2082,13 +2082,13 @@ Model A Invariant properties:
 
 **\[Fe** | Extraverted Beta Involved Alpha Implicit Rational Dynamic\]  → (**1 2** | Strong Valued Mental)  
 **\[Fi |** Introverted Delta Involved Gamma Implicit Rational Static\] → (**78** | Strong Subdued Vital)  
-\[**Ti** | Introverted Beta Detached Alpha Implicit Rational Static\] → (**56** | Weak Valued Vital)  
+\[**Ti** | Introverted Beta Detached Alpha Explicit Rational Static\] → (**56** | Weak Valued Vital)  
 **\[Te |** Extraverted Delta Detached Gamma Explicit Rational Dynamic\] → (**34** | Weak Subdued Mental)
 
 ## **— LIE ILI SLI LSE —**
 
 **\[Te |** Extraverted Delta Detached Gamma Explicit Rational Dynamic\] → (**1 2** | Strong Valued Mental)  
-\[**Ti** | Introverted Beta Detached Alpha Implicit Rational Static\]  → (**78** | Strong Subdued Vital)  
+\[**Ti** | Introverted Beta Detached Alpha Explicit Rational Static\]  → (**78** | Strong Subdued Vital)  
 **\[Fi |** Introverted Delta Involved Gamma Implicit Rational Static\] → (**56** | Weak Valued Vital)  
 **\[Fe** | Extraverted Beta Involved Alpha Implicit Rational Dynamic\] → (**34** | Weak Subdued Mental)
 
@@ -2097,7 +2097,7 @@ Model A Invariant properties:
 **\[Fi |** Introverted Delta Involved Gamma Implicit Rational Static\] → (**1 2** | Strong Valued Mental)  
 **\[Fe** | Extraverted Beta Involved Alpha Implicit Rational Dynamic\]→ (**78** | Strong Subdued Vital)  
 **\[Te |** Extraverted Delta Detached Gamma Explicit Rational Dynamic\]→ (**56** | Weak Valued Vital)  
-\[**Ti** | Introverted Beta Detached Alpha Implicit Rational Static\] → (**34** | Weak Subdued Mental)
+\[**Ti** | Introverted Beta Detached Alpha Explicit Rational Static\] → (**34** | Weak Subdued Mental)
 
 33. # **logic/ethic constructivist/emotivist  Nalility (33, A)**
 

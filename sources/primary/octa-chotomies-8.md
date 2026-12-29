@@ -4,6 +4,8 @@ description: "Octa chotomies 8"
 categories: [meta]
 ---
 
+> Working edition: the missing numerical formulas were supplemented from the corrected Russian text (10 October 2026) and checked against the 16 Model A assignments. The reconstructed parts remain subject to authorial review.
+
  \\Inf 3 \- Aspecton \- H8 matrix is a prototype of octotomies
 
 Socion
@@ -60,11 +62,23 @@ Democrat equivalence
 Result sequence  
 \[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**1 7** \> **2 8** \> **3 5** \> **4 6** | semitact)
 
+### **— EIE LSI —**
+
+\[**Fe Ti** | beta alpha rational\] → (**1 5** | accepting verbal evaluatory)    
+\[**Te Fi** | delta gamma rational\] → (**3 7** | accepting labor situational)    
+\[**Ne Si** | delta alpha irrational\] → (**4 8** | producing labor evaluatory)    
+\[**Se Ni** | beta gamma irrational\] → (**2 6** | producing verbal situational)  
+\[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)    
+\[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)    
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Si Fi**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)    
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)  
+\[**Ne Ni** \> **Te Ti** \> **Se Si** \> **Fe Fi** | macroaspects\] → (**1 7** \> **2 8** \> **3 5** \> **4 6** | semitacts)  
+
 — **SLE IEI** —  
-\[**Fe Ti** | beta alpha rational\] → (**1 5** | accepting valued evaluatory)  
-\[**Se Ni** | beta gamma irrational\] → (**3 7** | accepting subdued situational)  
-\[**Ne Si** | delta alpha irrational\] → (**4 8** | producing subdued evaluatory)  
-\[**Te Fi** | delta gamma rational\] → (**2 6** | producing valued situational)
+\[**Se Ni** | beta gamma irrational\] → (**1 5** | accepting valued evaluatory)  
+\[**Ne Si** | delta alpha irrational\] → (**3 7** | accepting subdued situational)  
+\[**Te Fi** | delta gamma rational\] → (**4 8** | producing subdued evaluatory)  
+\[**Fe Ti** | beta alpha rational\] → (**2 6** | producing valued situational)
 
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
@@ -91,10 +105,10 @@ Result sequence
 \[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**1 7** \> **2 8** \> **3 5** \> **4 6** | semitact)
 
 — **SEE ILI** —  
-\[**Te Fi** | delta gamma rational\] → (**1 5** | accepting valued evaluatory)  
-\[**Se Ni** | beta gamma irrational\] → (**2 6** | producing valued situational)  
-\[**Fe Ti** | beta alpha rational\] → (**3 7** | accepting subdued situational)  
-\[**Ne Si** | delta alpha irrational\] → (**4 8** | producing subdued evaluatory)
+\[**Se Ni** | beta gamma irrational\] → (**1 5** | accepting valued evaluatory)  
+\[**Te Fi** | delta gamma rational\] → (**2 6** | producing valued situational)  
+\[**Ne Si** | delta alpha irrational\] → (**3 7** | accepting subdued situational)  
+\[**Fe Ti** | beta alpha rational\] → (**4 8** | producing subdued evaluatory)
 
 Democrat equivalence  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
@@ -121,10 +135,10 @@ Result sequence
 \[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**1 7** \> **2 8** \> **3 5** \> **4 6** | semitact)
 
 — **LSE EII** —  
-\[**Ne Si** | delta alpha irrational\] → (**1 5** | accepting valued evaluatory)  
-\[**Te Fi** | delta gamma rational\] → (**2 6** | producing valued situational)  
-\[**Se Ni** | beta gamma irrational\] → (**3 7** | accepting subdued situational)  
-\[**Fe Ti** | beta alpha rational\] → (**4 8** | producing subdued evaluatory)
+\[**Te Fi** | delta gamma rational\] → (**1 5** | accepting valued evaluatory)  
+\[**Ne Si** | delta alpha irrational\] → (**2 6** | producing valued situational)  
+\[**Fe Ti** | beta alpha rational\] → (**3 7** | accepting subdued situational)  
+\[**Se Ni** | beta gamma irrational\] → (**4 8** | producing subdued evaluatory)
 
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
@@ -206,11 +220,11 @@ Negativist equivalence
 
 ## **— LSI IEI —**
 
-\[**Fe Se** | extraverted beta involved\] → (**1 6** | bold valued inert)  
-\[**Ti Ni** | introverted beta abstract\] → (**2 5** | cautious valued contact)
+\[**Ti Ni** | introverted beta abstract\] → (**1 6** | bold valued inert)  
+\[**Fe Se** | extraverted beta involved\] → (**2 5** | cautious valued contact)
 
 \[**Ne Te** | extraverted delta abstract\] → (**4 7** | cautious subdued inert)  
-\[**Fi Si** | introverted delta involved\] → (**1 3** | bold subdued contact)
+\[**Fi Si** | introverted delta involved\] → (**3 8** | bold subdued contact)
 
 **Aristocrat Equivalence:**  
 \[**Ne Fi \~ Se Ti \~ Si Te \~ Ni Fe**\] → (**1 2 \~ 3 4 \~ 5 6 \~ 7 8** | horizontal)  
@@ -242,8 +256,8 @@ Negativist equivalence
 
 ### **— ESI ILI —**
 
-\[**Te Se** | extraverted gamma explicit\] → (**1 6** | bold valued inert)  
-\[**Fi Ni** | introverted gamma implicit\] → (**2 5** | cautious valued contact)
+\[**Fi Ni** | introverted gamma implicit\] → (**1 6** | bold valued inert)  
+\[**Te Se** | extraverted gamma explicit\] → (**2 5** | cautious valued contact)
 
 \[**Ti Si** | introverted alpha explicit\]→ (**3 8** | bold subdued contact)  
 \[**Ne Fe** | extraverted alpha implicit\]→ (**4 7** | cautious subdued inert)
@@ -322,7 +336,7 @@ static/dynamic
 
 **Democrat Equivalence:**  
 \[**Ne Ti \~ Se Fi \~ Si Fe \~ Ni Te**\] → (**1 2 \~ 3 4 \~ 5 6 \~ 7 8** | horizontal)  
-\[**Ne Fi \~ Se Ti \~ Si Te \~ Ni Te**\] → (**1 4 \~ 2 3 \~ 5 8 \~ 6 7** | vertical)  
+\[**Ne Fi \~ Se Ti \~ Si Te \~ Ni Fe**\] → (**1 4 \~ 2 3 \~ 5 8 \~ 6 7** | vertical)  
 \[**Ne Fe \~ Ti Si \~ Se Te \~ Fi Ni**\] → (**1 6 \~ 2 5 \~ 3 8 \~ 4 7** | long vertical)  
 \[**Ne Te \~ Ti Ni \~ Se Fe \~ Fi Si**\] → (**1 8 \~ 2 7 \~ 3 6 \~ 4 5** | dimension)
 
@@ -967,8 +981,8 @@ declaring equivalence
 \[**Ne Ni** | Implicit Abstract Irrational\] →  (**4 6 |** weak inert producing**)**  
 \[**Se Si** | Explicit Involved Irrational\] → (**2 8 |** strong contact producing)
 
-\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Ti Fe** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Fe Ti** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
 
 positivist  
 \[**Ne Te** \~ **Fe Se** \~ **Si Ti** \~ **Fi Ni**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)  
@@ -983,8 +997,8 @@ declaring equivalence
 \[**Se Si** | Explicit Involved Irrational\] →  (**4 6 |** weak inert producing**)**  
 \[**Ne Ni** | Implicit Abstract Irrational\] → (**2 8 |** strong contact producing)
 
-\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Ti Fe** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Fe Ti** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
 
 negativist  
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)  
@@ -999,8 +1013,8 @@ Asking equivalence
 \[**Se Si** | Explicit Involved Irrational\] →  (**4 6 |** weak inert producing**)**  
 \[**Ne Ni** | Implicit Abstract Irrational\] → (**2 8 |** strong contact producing)
 
-\[**Ti Fe** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Fe Ti** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
 
 positivist  
 \[**Ne Te** \~ **Fe Se** \~ **Si Ti** \~ **Fi Ni**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)  
@@ -1015,8 +1029,8 @@ declaring equivalence
 \[**Ne Ni** | Implicit Abstract Irrational\] →  (**4 6 |** weak inert producing**)**  
 \[**Se Si** | Explicit Involved Irrational\] → (**2 8 |** strong contact producing)
 
-\[**Ti Fe** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Fe Ti** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
 
 negativist  
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)  
@@ -1084,6 +1098,12 @@ Yielding/obstinate
 
 ## **— ILE LIE —**
 
+\[**Ne Te** | extraverted delta abstract\] → (dimension 4 | **1 8** | extraverted evaluatory strong)    
+\[**Ni Ti** | introverted beta abstract\] → (dimension 3 | **2 7** | introverted situational strong)    
+\[**Se Fe** | extraverted beta involved\] → (dimension 2 | **3 6** | extraverted situational weak)    
+\[**Si Fi** | introverted delta involved\] → (dimension 1 | **4 5** | introverted evaluatory weak)  
+
+
 **\[Ne Te |** Extraverted Delta Abstract\] → (4 dimension | **1 8** | Bold Evaluatory Strong)  
 **\[Ni Ti** |  Introverted Beta Abstract\] → (3 dimension | **2 7** | Cautious Situative Strong)  
 **\[Se Fe** | Extraverted Beta Involved\] → (2 dimension | **3 6** | Bold Sitative Weak)  
@@ -1101,6 +1121,12 @@ positivist
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] →  (**1 6** \~ **2 7** \~ **3 8** \~ **4 5**)
 
 ## **— SEI ESI —**
+
+\[**Si Fi** | introverted delta involved\] → (dimension 4 | **1 8** | extraverted evaluatory strong)    
+\[**Se Fe** | extraverted beta involved\] → (dimension 3 | **2 7** | introverted situational strong)    
+\[**Ni Ti** | introverted beta abstract\] → (dimension 2 | **3 6** | extraverted situational weak)    
+\[**Ne Te** | extraverted delta abstract\] → (dimension 1 | **4 5** | introverted evaluatory weak)  
+
 
 **\[Si Fi |** Introverted Delta Involved\] → (4 dimension | **1 8** | Bold Evaluatory Strong)  
 **\[Se Fe** | Extraverted Beta Involved\] → (3 dimension | **2 7** | Cautious Situative Strong)  
@@ -1120,6 +1146,12 @@ negativist
 
 ## **— ESE SEE —**
 
+\[**Se Fe** | extraverted beta involved\] → (dimension 4 | **1 8** | extraverted evaluatory strong)    
+\[**Si Fi** | introverted delta involved\] → (dimension 3 | **2 7** | introverted situational strong)    
+\[**Ne Te** | extraverted delta abstract\] → (dimension 2 | **3 6** | extraverted situational weak)    
+\[**Ni Ti** | introverted beta abstract\] → (dimension 1 | **4 5** | introverted evaluatory weak)  
+
+
 **\[Se Fe** | Extraverted Beta Involved\] → (4 dimension | **1 8** | Bold Evaluatory Strong)  
 **\[Si Fi |** Introverted Delta Involved\] → (3 dimension | **2 7** | Cautious Situative Strong)  
 **\[Ne Te |** Extraverted Delta Abstract\] → (2 dimension | **3 6** | Bold Sitative Weak)  
@@ -1137,6 +1169,12 @@ positivist
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] →  (**1 6** \~ **2 7** \~ **3 8** \~ **4 5**)
 
 ## **— LII ILI —**
+
+\[**Ni Ti** | introverted beta abstract\] → (dimension 4 | **1 8** | extraverted evaluatory strong)    
+\[**Ne Te** | extraverted delta abstract\] → (dimension 3 | **2 7** | introverted situational strong)    
+\[**Si Fi** | introverted delta involved\] → (dimension 2 | **3 6** | extraverted situational weak)    
+\[**Se Fe** | extraverted beta involved\] → (dimension 1 | **4 5** | introverted evaluatory weak)  
+
 
 **\[Ni Ti** |  Introverted Beta Abstract\] → (4 dimension | **1 8** | Bold Evaluatory Strong)  
 **\[Ne Te |** Extraverted Delta Abstract\] → (3 dimension | **2 7** | Cautious Situative Strong)  
@@ -1467,7 +1505,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 positivist  
@@ -1492,7 +1530,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 negativist  
@@ -1517,7 +1555,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 negativist  
@@ -1542,7 +1580,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 positivist  
@@ -1567,7 +1605,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 negativist  
@@ -1592,7 +1630,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 positivist  
@@ -1625,7 +1663,7 @@ irrational/rational
 ## **— ILE ILI —**
 
 \[**Ne Ni** | Implicit Abstract Irrational\] → (**1 7** | Inert Strong accepting)  
-\[**Se Si** | Explicit Involved Irrational\] → (**3 5** | Contact Weak Producing)
+\[**Se Si** | Explicit Involved Irrational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Ti Te |** abstract explicit rational\] → **(2 8 |** strong contact producing)  
 \[**Fe Fi |** involved implicit rational\] **→ (4 6 |** weak inert producing**)**
@@ -1634,7 +1672,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 process sequence  
@@ -1653,7 +1691,7 @@ Tactics constructivist partition:
 ## **— SEI SEE—**
 
 \[**Se Si** | Explicit Involved Irrational\] → (**1 7** | Inert Strong accepting)  
-\[**Ne Ni** | Implicit Abstract Irrational\] → (**3 5** | Contact Weak Producing)
+\[**Ne Ni** | Implicit Abstract Irrational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Fe Fi |** involved implicit rational\] → **(2 8 |** strong contact producing)  
 \[**Ti Te |** abstract explicit rational\] **→ (4 6 |** weak inert producing**)**
@@ -1662,7 +1700,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 process sequence  
@@ -1671,7 +1709,7 @@ process sequence
 ## **— ESE ESI —**
 
 \[**Fe Fi |** involved implicit rational\] → (**1 7** | Inert Strong accepting)  
-\[**Ti Te |** abstract explicit rational\] → (**3 5** | Contact Weak Producing)
+\[**Ti Te |** abstract explicit rational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Se Si** | Explicit Involved Irrational\]→ **(2 8 |** strong contact producing)  
 \[**Ne Ni** | Implicit Abstract Irrational\]**→ (4 6 |** weak inert producing**)**
@@ -1680,7 +1718,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 Result sequence  
@@ -1689,7 +1727,7 @@ Result sequence
 ## **— LII LIE —**
 
 \[**Ti Te |** abstract explicit rational\] → (**1 7** | Inert Strong accepting)  
-\[**Fe Fi |** involved implicit rational\] → (**3 5** | Contact Weak Producing)
+\[**Fe Fi |** involved implicit rational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Ne Ni** | Implicit Abstract Irrational\] → **(2 8 |** strong contact producing)  
 \[**Se Si** | Explicit Involved Irrational\] **→ (4 6 |** weak inert producing**)**
@@ -1698,7 +1736,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 Result sequence  
@@ -1707,7 +1745,7 @@ Result sequence
 ## **— EIE EII —**
 
 \[**Fe Fi |** involved implicit rational\] → (**1 7** | Inert Strong accepting)  
-\[**Ti Te |** abstract explicit rational\] → (**3 5** | Contact Weak Producing)
+\[**Ti Te |** abstract explicit rational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Ne Ni** | Implicit Abstract Irrational\] → **(2 8 |** strong contact producing)  
 \[**Se Si** | Explicit Involved Irrational\] **→ (4 6 |** weak inert producing**)**
@@ -1716,7 +1754,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 process sequence  
@@ -1725,7 +1763,7 @@ process sequence
 ## **— LSI LSE —**
 
 \[**Ti Te |** abstract explicit rational\] → (**1 7** | Inert Strong accepting)  
-\[**Fe Fi |** involved implicit rational\] → (**3 5** | Contact Weak Producing)
+\[**Fe Fi |** involved implicit rational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Se Si** | Explicit Involved Irrational\]→ **(2 8 |** strong contact producing)  
 \[**Ne Ni** | Implicit Abstract Irrational\]**→ (4 6 |** weak inert producing**)**
@@ -1734,7 +1772,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 process sequence  
@@ -1743,7 +1781,7 @@ process sequence
 ## **— SLE SLI —**
 
 \[**Se Si** | Explicit Involved Irrational\] → (**1 7** | Inert Strong accepting)  
-\[**Ne Ni** | Implicit Abstract Irrational\] → (**3 5** | Contact Weak Producing)
+\[**Ne Ni** | Implicit Abstract Irrational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Ti Te |** abstract explicit rational\] → **(2 8 |** strong contact producing)  
 \[**Fe Fi |** involved implicit rational\] **→ (4 6 |** weak inert producing**)**
@@ -1752,7 +1790,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 Result sequence  
@@ -1761,7 +1799,7 @@ Result sequence
 ## **— IEI IEE —**
 
 \[**Ne Ni** | Implicit Abstract Irrational\] → (**1 7** | Inert Strong accepting)  
-\[**Se Si** | Explicit Involved Irrational\] → (**3 5** | Contact Weak Producing)
+\[**Se Si** | Explicit Involved Irrational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Fe Fi |** involved implicit rational\] → **(2 8 |** strong contact producing)  
 \[**Ti Te |** abstract explicit rational\] **→ (4 6 |** weak inert producing**)**
@@ -1770,7 +1808,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 Result sequence  
@@ -1807,17 +1845,73 @@ static/dynamic
 
 — SEI SLI —
 
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**5** | introverted evaluatory weak verbal contact accepting vital)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**1** | extraverted evaluatory strong verbal inert accepting mental)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**7** | introverted situational strong labor inert accepting vital)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**3** | extraverted situational weak labor contact accepting mental)    
+\[**Fe Te** | extraverted rational dynamic\] → (**2 4** | introverted producing mental)    
+\[**Ti Fi** | introverted rational static\] → (**6 8** | extraverted producing vital)    
+
+
 — ESE LSE —
+
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**6** | extraverted situational weak verbal inert producing vital)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**2** | introverted situational strong verbal contact producing mental)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**8** | extraverted evaluatory strong labor contact producing vital)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**4** | introverted evaluatory weak labor inert producing mental)    
+\[**Fe Te** | extraverted rational dynamic\] → (**1 3** | extraverted accepting mental)    
+\[**Ti Fi** | introverted rational static\] → (**5 7** | introverted accepting vital)    
+
 
 — LII EII —
 
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**2** | introverted situational strong verbal contact producing mental)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**6** | extraverted situational weak verbal inert producing vital)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**4** | introverted evaluatory weak labor inert producing mental)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**8** | extraverted evaluatory strong labor contact producing vital)    
+\[**Fe Te** | extraverted rational dynamic\] → (**5 7** | introverted accepting vital)    
+\[**Ti Fi** | introverted rational static\] → (**1 3** | extraverted accepting mental)    
+
+
 — EIE LIE —
+
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**8** | extraverted evaluatory strong labor contact producing vital)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**4** | introverted evaluatory weak labor inert producing mental)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**6** | extraverted situational weak verbal inert producing vital)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**2** | introverted situational strong verbal contact producing mental)    
+\[**Fe Te** | extraverted rational dynamic\] → (**1 3** | extraverted accepting mental)    
+\[**Ti Fi** | introverted rational static\] → (**5 7** | introverted accepting vital)    
+
 
 — LSI ESI —
 
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**4** | introverted evaluatory weak labor inert producing mental)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**8** | extraverted evaluatory strong labor contact producing vital)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**2** | introverted situational strong verbal contact producing mental)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**6** | extraverted situational weak verbal inert producing vital)    
+\[**Fe Te** | extraverted rational dynamic\] → (**5 7** | introverted accepting vital)    
+\[**Ti Fi** | introverted rational static\] → (**1 3** | extraverted accepting mental)    
+
+
 — SLE SEE —
 
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**3** | extraverted situational weak labor contact accepting mental)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**7** | introverted situational strong labor inert accepting vital)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**1** | extraverted evaluatory strong verbal inert accepting mental)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**5** | introverted evaluatory weak verbal contact accepting vital)    
+\[**Fe Te** | extraverted rational dynamic\] → (**6 8** | extraverted producing vital)    
+\[**Ti Fi** | introverted rational static\] → (**2 4** | introverted producing mental)    
+
+
 — IEI ILI —
+
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**7** | introverted situational strong labor inert accepting vital)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**3** | extraverted situational weak labor contact accepting mental)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**5** | introverted evaluatory weak verbal contact accepting vital)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**1** | extraverted evaluatory strong verbal inert accepting mental)    
+\[**Fe Te** | extraverted rational dynamic\] → (**2 4** | introverted producing mental)    
+\[**Ti Fi** | introverted rational static\] → (**6 8** | extraverted producing vital)    
+
 
 # 14\. Semidual
 
@@ -1853,17 +1947,87 @@ Asking equivalence
 
 — SEI IEE —
 
+\[**Ne Si** | delta alpha irrational\] → (**1 5** | evaluatory verbal accepting)    
+\[**Se Ni** | beta gamma irrational\] → (**3 7** | situational labor accepting)    
+\[**Fe Fi** | involved implicit rational\] → (**2 8** | strong contact producing)    
+\[**Ti Te** | abstract explicit rational\] → (**4 6** | weak inert producing)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+
+
 — ESE EII —
+
+\[**Ne Si** | delta alpha irrational\] → (**2 6** | situational verbal producing)    
+\[**Se Ni** | beta gamma irrational\] → (**4 8** | evaluatory labor producing)    
+\[**Fe Fi** | involved implicit rational\] → (**1 7** | strong inert accepting)    
+\[**Ti Te** | abstract explicit rational\] → (**3 5** | weak contact accepting)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+
 
 — LII LSE —
 
+\[**Ne Si** | delta alpha irrational\] → (**2 6** | situational verbal producing)    
+\[**Se Ni** | beta gamma irrational\] → (**4 8** | evaluatory labor producing)    
+\[**Fe Fi** | involved implicit rational\] → (**3 5** | weak contact accepting)    
+\[**Ti Te** | abstract explicit rational\] → (**1 7** | strong inert accepting)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+
+
 — EIE ESI —
+
+\[**Ne Si** | delta alpha irrational\] → (**4 8** | evaluatory labor producing)    
+\[**Se Ni** | beta gamma irrational\] → (**2 6** | situational verbal producing)    
+\[**Fe Fi** | involved implicit rational\] → (**1 7** | strong inert accepting)    
+\[**Ti Te** | abstract explicit rational\] → (**3 5** | weak contact accepting)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+
 
 — LSI LIE —
 
+\[**Ne Si** | delta alpha irrational\] → (**4 8** | evaluatory labor producing)    
+\[**Se Ni** | beta gamma irrational\] → (**2 6** | situational verbal producing)    
+\[**Fe Fi** | involved implicit rational\] → (**3 5** | weak contact accepting)    
+\[**Ti Te** | abstract explicit rational\] → (**1 7** | strong inert accepting)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+
+
 — SLE ILI —
 
+\[**Ne Si** | delta alpha irrational\] → (**3 7** | situational labor accepting)    
+\[**Se Ni** | beta gamma irrational\] → (**1 5** | evaluatory verbal accepting)    
+\[**Fe Fi** | involved implicit rational\] → (**4 6** | weak inert producing)    
+\[**Ti Te** | abstract explicit rational\] → (**2 8** | strong contact producing)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+
+
 — IEI SEE —
+
+\[**Ne Si** | delta alpha irrational\] → (**3 7** | situational labor accepting)    
+\[**Se Ni** | beta gamma irrational\] → (**1 5** | evaluatory verbal accepting)    
+\[**Fe Fi** | involved implicit rational\] → (**2 8** | strong contact producing)    
+\[**Ti Te** | abstract explicit rational\] → (**4 6** | weak inert producing)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+
 
 # 15\. Shtirliz
 
@@ -2051,6 +2215,10 @@ static/dynamic
 
 ## **— ILE EII —**
 
+\[**Fe Fi** | involved implicit rational\] → (**1 4 6 7** | inert)    
+\[**Te Ti** | abstract explicit rational\] → (**2 3 5 8** | contact)    
+
+
 \[**Ne Ti Se Fi** | static\] → (**1 2 3 4**  | mental)  
 \[**Si Fe Te Ni** | dynamic\] → (**5 6 7 8** | vital)
 
@@ -2071,6 +2239,10 @@ Positivist equivalence
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] →  (**16** \~ **27** \~ **38** \~ **45**)
 
 ## **— SEI LSE —**
+
+\[**Fe Fi** | involved implicit rational\] → (**2 3 5 8** | contact)    
+\[**Te Ti** | abstract explicit rational\] → (**1 4 6 7** | inert)    
+
 
 \[**Si Fe Te Ni** | dynamic\]  → (**1 2 3 4**  | mental)  
 \[**Ne Ti Se Fi** | static\] → (**5 6 7 8** | vital)
@@ -2093,18 +2265,107 @@ Process sequence
 
 — ESE SLI —
 
+\[**Ne Ti Fi Se** | static\] → (**5 6 7 8** | vital)    
+\[**Si Fe Te Ni** | dynamic\] → (**1 2 3 4** | mental)    
+\[**Te Fi** | delta gamma rational\] → (**2 3 6 7** | situational)    
+\[**Fe Ti** | beta alpha rational\] → (**1 4 5 8** | evaluatory)    
+\[**Ne Ni** | abstract implicit irrational\] → (**3 4 5 6** | weak)    
+\[**Si Se** | involved explicit irrational\] → (**1 2 7 8** | strong)    
+\[**Ne Si** | delta alpha irrational\] → (**1 2 5 6** | verbal)    
+\[**Se Ni** | beta gamma irrational\] → (**3 4 7 8** | labor)    
+\[**Fe Fi** | involved implicit rational\] → (**1 4 6 7** | inert)    
+\[**Ti Te** | abstract explicit rational\] → (**2 3 5 8** | contact)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+
+
 Result sequence  
 \[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**17** \> **28** \> **35** \> **46** | semitact)
 
 — LII IEE —
 
+\[**Ne Ti Fi Se** | static\] → (**1 2 3 4** | mental)    
+\[**Si Fe Te Ni** | dynamic\] → (**5 6 7 8** | vital)    
+\[**Te Fi** | delta gamma rational\] → (**2 3 6 7** | situational)    
+\[**Fe Ti** | beta alpha rational\] → (**1 4 5 8** | evaluatory)    
+\[**Ne Ni** | abstract implicit irrational\] → (**1 2 7 8** | strong)    
+\[**Si Se** | involved explicit irrational\] → (**3 4 5 6** | weak)    
+\[**Ne Si** | delta alpha irrational\] → (**1 2 5 6** | verbal)    
+\[**Se Ni** | beta gamma irrational\] → (**3 4 7 8** | labor)    
+\[**Fe Fi** | involved implicit rational\] → (**2 3 5 8** | contact)    
+\[**Ti Te** | abstract explicit rational\] → (**1 4 6 7** | inert)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ni \> Fe Fi \> Se Si \> Te Ti** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
+
 — EIE ILI —
+
+\[**Ne Ti Fi Se** | static\] → (**5 6 7 8** | vital)    
+\[**Si Fe Te Ni** | dynamic\] → (**1 2 3 4** | mental)    
+\[**Te Fi** | delta gamma rational\] → (**2 3 6 7** | situational)    
+\[**Fe Ti** | beta alpha rational\] → (**1 4 5 8** | evaluatory)    
+\[**Ne Ni** | abstract implicit irrational\] → (**1 2 7 8** | strong)    
+\[**Si Se** | involved explicit irrational\] → (**3 4 5 6** | weak)    
+\[**Ne Si** | delta alpha irrational\] → (**3 4 7 8** | labor)    
+\[**Se Ni** | beta gamma irrational\] → (**1 2 5 6** | verbal)    
+\[**Fe Fi** | involved implicit rational\] → (**1 4 6 7** | inert)    
+\[**Ti Te** | abstract explicit rational\] → (**2 3 5 8** | contact)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ni \> Te Ti \> Se Si \> Fe Fi** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
 
 — LSI SEE —
 
+\[**Ne Ti Fi Se** | static\] → (**1 2 3 4** | mental)    
+\[**Si Fe Te Ni** | dynamic\] → (**5 6 7 8** | vital)    
+\[**Te Fi** | delta gamma rational\] → (**2 3 6 7** | situational)    
+\[**Fe Ti** | beta alpha rational\] → (**1 4 5 8** | evaluatory)    
+\[**Ne Ni** | abstract implicit irrational\] → (**3 4 5 6** | weak)    
+\[**Si Se** | involved explicit irrational\] → (**1 2 7 8** | strong)    
+\[**Ne Si** | delta alpha irrational\] → (**3 4 7 8** | labor)    
+\[**Se Ni** | beta gamma irrational\] → (**1 2 5 6** | verbal)    
+\[**Fe Fi** | involved implicit rational\] → (**2 3 5 8** | contact)    
+\[**Ti Te** | abstract explicit rational\] → (**1 4 6 7** | inert)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ni \> Te Ti \> Se Si \> Fe Fi** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
+
 — SLE ESI —-
 
+\[**Ne Ti Fi Se** | static\] → (**1 2 3 4** | mental)    
+\[**Si Fe Te Ni** | dynamic\] → (**5 6 7 8** | vital)    
+\[**Te Fi** | delta gamma rational\] → (**1 4 5 8** | evaluatory)    
+\[**Fe Ti** | beta alpha rational\] → (**2 3 6 7** | situational)    
+\[**Ne Ni** | abstract implicit irrational\] → (**3 4 5 6** | weak)    
+\[**Si Se** | involved explicit irrational\] → (**1 2 7 8** | strong)    
+\[**Ne Si** | delta alpha irrational\] → (**3 4 7 8** | labor)    
+\[**Se Ni** | beta gamma irrational\] → (**1 2 5 6** | verbal)    
+\[**Fe Fi** | involved implicit rational\] → (**1 4 6 7** | inert)    
+\[**Ti Te** | abstract explicit rational\] → (**2 3 5 8** | contact)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ni \> Fe Fi \> Se Si \> Te Ti** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
+
 — IEI LIE —
+
+\[**Ne Ti Fi Se** | static\] → (**5 6 7 8** | vital)    
+\[**Si Fe Te Ni** | dynamic\] → (**1 2 3 4** | mental)    
+\[**Te Fi** | delta gamma rational\] → (**1 4 5 8** | evaluatory)    
+\[**Fe Ti** | beta alpha rational\] → (**2 3 6 7** | situational)    
+\[**Ne Ni** | abstract implicit irrational\] → (**1 2 7 8** | strong)    
+\[**Si Se** | involved explicit irrational\] → (**3 4 5 6** | weak)    
+\[**Ne Si** | delta alpha irrational\] → (**3 4 7 8** | labor)    
+\[**Se Ni** | beta gamma irrational\] → (**1 2 5 6** | verbal)    
+\[**Fe Fi** | involved implicit rational\] → (**2 3 5 8** | contact)    
+\[**Ti Te** | abstract explicit rational\] → (**1 4 6 7** | inert)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ni \> Fe Fi \> Se Si \> Te Ti** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
 
 [image1]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAloAAAFVCAYAAAA35UGiAACAAElEQVR4Xuy9D9B1V13fy4wGiBkmMEzCmHESGk0qgRoVFFsK2AkiDW8HqxLFFuNFSCXeEvUtN/4tp0PV3BSba723Jlds/INUXjvSvnFq9VV4uK0iEG9S/0DH+hIqoMKtiYkhhJDkXL8nfB9/z/f5rb3X2vu3zjnPeX+fmfU856y99tpr7d9av/Xda6+z9+OWy+W3/GVYZMiQIUOGDBkyZAgNX/m4v/yzt0ySJEmSJEmiWaTQ2jFuv/325ctf/nKNnsUtt9yyvOGGGzR6Fo97HJre4Tgbrr/+ek0yCeRVKj+2nTp1SqOrOH369KFzjfzuvvvuA3EW1Ak2GgPlHSozQD4vetGLZGsbnh2Sedg2fM011+jmQdDXom3itTkex4YITpw4UWy3OBdzjqP7ou9pnPKUpzxFo1xKPgLHYH8eO9YYsEGUT0uOFIsUWjvGURda0WUHJScKsG2q0PLONfJLoXVmw3MK+7We33UJrSllqyGFVpkUWmcsixRaO4Y3+LcC5/TsZz9bo0PxnNY6hJZ33Kl45zpKaA0RWYfIvJLHsOcU7cMbwC21YmAqXptbh9CKFhZa3kihVcIKrblEn4/kyJBCa9ewgz+cHhwNOze+wzHx+8UXX3xAgDBehRY+09lgG666uY/9TKdmBZPNxzpFz0Ha/QjKSOw+yBd1tbM69li2DtjPE1qoE9NgVov54Mqb9WLdsb86ySGhhbQ43zYetxoRj7IhP+zP+mEfOyjYAQtlwXGwP8rIOmAf7/i8XcX8cBw9N6DXYHumw3MKW9vzS1vrrJW1O+zEbUhPu+E/0zFf5IN2wjYAO7Pdog2w/bUILdvm2N7Z7hjPtuq1qSGhhePZPmnjCc+RJ061vFZo4T/ra+NRLsbrMbVs6iNQb3wuzWghX/Y1nB8ex/os+imgx0zOGBZoOXsamxxdVGhZh0Wh5WEduTpRig04Feuw1dFxW+lKUx2dgjgVDpaSaCPq+FuElubHcwEHWlpnMyS0APLAZwxOHAB10ONxVTRZ22nZSvsg/dhxEG9vlWreyXx4TjHg2kHXom3VxnN/G2+/q4DDZ4gCi20b2hZASWhZeDyvDuojWoSWtlv72fYfRctr/Yz1X4hjP7DnEOXyRBe/YzuObW/H4xgloaU2IKi313f1fCRnDAu0gj2NTY4uLUILabluAmFMaCFf67Ctw8d/T2jpoluiTotxKlyQZ+3+6vhbhZYN1kHjO5yvDmZjQovHtY5bBz2WRwefKULLlpk2sAGUjp/EwXPq9Te1B6gVWmyrntCiTTnjiTBFaJX8gaI+okVo6Xmw5eDxvbWHWl7PzwBb3ilCS0WgJ7Ss7+A2G7y+q+cjOWNYoBXsaWxydGkRWvhMx2OvCNWJUmjBmdn87K0N5OUJLT2e99nGecKFqGNT1MG2CC3vqt1i60TGhJYdtAgcrT2H3KYO3trOlg3pvH0wS2WduNqqFK91SuZjzynONc95qS2XhBb+s09RnICS0LKiwLaNWqFlhQhguXQmG0AIcTu2tQgtUNPfWBei5dU+iXIi2Blbe25RZk808bvX3/DZ28fb30PbQgqtM5IFWsGexiZHlxahhQEAjghxcAB0Spi5sQ7fXl1a8WCdr/1uf13EQUHFm+eYEKfCxc6IWSfF9RPIl/E8Fo7DABDH88BzwLraunE2QK+CWS51/DWPd0AZrA046PFY3sAI1HYoE4IdILlPaYaA5wPBDqA8th0skzh4/vU72zL6h9eWuU7QChjaCvuwrXhCi7OttDfaSavQAvQHOJ6KFMTbPsxyoG0x3mu3PA4+s7+xHyLYc8H02q+AlleFFtDvSAOxxHNCNJ3dznPD/qZCS/ub3Y5gfQpti8A1mskZxwItZ09jkySJAY5ebzkmSdIHFVBJsgWk0EqSXth1I0mS9EVviyfJlpBCK0mSJEmSpBMptJIkSZIkSTqRQiuJpbS42luQq9gFpnbxby12QWsEuugYlG5PaDrL0LYkmcrQL/fG2lxpMfwc9Bd/Eag/QZ01Dn7CexwE0fRJsmZSaCX90F8o1Qgtihj7q8cSvR2oJ7QAf0FE9NEKipdHkkSifWGszUUILX18Qw+0XuhrWm772AYPzSNJ1kwKraQee9VonR2cNq9k+ZNobGcAcMh0kgieY7RCiz/JJhQ9KANEjh4DwTpUbOdPxfmUaMCfmDMvYn9uzjKUhBbysCKSMwteHoB56M+7bd78yTjyYnn5+AjE5y8Xzyxs28BMkbZhYB9fwsDHeOAz244322OFFtok2zQfq6Df9dEnzFsDsY9A4JsV0Ofxnce2dUIcL668Z3lZUF6bxh6Xfd7WmXngeLofv2MbfY69ILSP10iSiSxSaCXVWIdmP3tODeiMFrfBuZWek0OBYp0l0tLR2YekqhPGPhRw2EZHbp26fibeM75KQovOF3BAAV4e9rPOADDeXqXbZ5AhP4q43jMHyXahD820Az37hW1vXl/w2jlRoYXPJRGCdsu8UA4bP9Se0ReRlmWj0GL58ZmiBnH4jDRIb/uxgvzt+bDiD/shH3v+uB11LtURn7Gdxwf2lqTnr5KkkgV6xp7GJokHHRBmV+CgPEc+JLTslaLn/Ons6Ci9WS8rftQJ07nDCdtj2Qcb2uOWnnGlA5BinTHK6a2Vsfvxc2lgwn/ryHUWwTsPyW5j+xfaGtoBZ3LZZseEFkGb03buCS2Lfidoi2yfte0Z6bjmUvuFN1OEeF5wab0I88E5sjNjxPqbMaGFYGegrdAqHT9JGligte5pbJJ4wKHZq0l7JUkihBawi151Zof7qhOkKGkRWkynAwDwBiCCc8HBaigP+7l06xD/h66YcRxPzCW7jRUIEN12JhW0CC3bH0CL0EJbZ/uMFlpMh892NntMaPFCTP0NhZQntEq3DtmXS9hZ5iSZwAKtZ09jk8SDV9Qc9OF89IpSHR9RZ+85Lutg7UCA/3ToNUJLHae93WiPO0doASsAgZeHfra3WRlfmhWzDJUj2U3Yv3Bxg/aM9m7bwbqEFvoJZ1VrhJa2Z84kDQktve0+JrSw3QoglKVUZ+bB80iQHuXiWsghSuVIkgoWaJl7GpskJeCc6ES9Kz0VWtaZtwgtAFECJ4j9mJcdILANn/ndHptlQygdF2l4S4WDDfKg0/cGIAu22VsyXh5MRzgrobMTcPjcl4OXHVzz9uGZh52JBeh3tn/YNsa+wB+l2P3QnubeOmTbxH46g81+Z/sfBKLdB3hCi7Pj7A+2n4MhgWP3BxRbyAv7q9ACzJ/+gTNcSI/za4/N8tq4JJnAAq1+T2OTJEmSJEmS2aTQSpIkSZIk6UQKrSRJkiRJkk6k0EqSJEmSJOlECq0kaeGd73znfjjq2LrcddddujlpAOfwDW94w/Ltb3/7kT+XKD/bxT333KObjxS7aheE5MiQQmtb+ZZv+ZZRx4DOxl/FtITP/uzP1qxGgbOa6nRRFxx3iDl1mep07rjjjqp6PfWpTz10XIazzjpr+bVf+7X7aVEWlEnT1YQp9agpvwUDzlD5bF2Abq8NU9rYupja1tQ+OFeaxp5bbG+xjVLTPqPqAl+j7cJ+f/zjH38g/RxYL2WsLrXgvKNfluqCbUPntIa5dtHzX6LGLvYRG8lWskihtaWwQw0x1JnxU2Vs13DTTTctn/jEJ2pWg9x6662rPPF/CjXOBdtQLpRPy6x1swH7DOU7xJOe9KRVKNXrFa94xcqR4Thw3ip8sR+385yyHlpOew40oM5j58ej1S4sK4LWBZx33nn7dcFgCOw5tuHqq68+VDcbWtvYOkH5vTqVAgdtfAY4N9gf8Tz3VozzGBwQeS5bQdscsy+OU+o3XqDd8JmoKEGAiGD7suGiiy7a328q7HcKyuTZhf2jBtoF9gCeXdjOp9qlpt/hOEijdmnp67go0vNPu6j4irBL0o1FCq0txDqHms7shS/6oi/S5CuwT8sgiI7NPKdg6zIkHFkuzwFp3Wwo7TMG6wUx5WHrPXTlasXYt33bt+3XQ8vJ4EE7ttSj1S5PeMITVmnHHozKutBWPMcKrui1bjZ4+2wLLX2A583ah8KEWFsgcJAHeKYT0rdSa9+hfqN4dYGfGLLdZ33WZx3aPmcGZajflezC/jGGzpzX2AX7tNBiF6RRu5TilTG7MB8b5tgl6coihdaWgc4C52ZnSkoDvdfZGKKEFq7AzjnnnOXnfM7n6KYqWBdeRQ7VpTRgaN1sKO0zBq8scdXoAdGE7RichrCzRAish5aTwYN2bKlHq11YF28mi2Dws2VFWvz32suZILQw42HrhP14TuxDMDnAM9gLCg7MQ+fdg+1zzL5D/cbi1QVo+0XZ7cXd2IDfylC/K9mF/WOIqXYZy1ep7Xcss9qlFK+M2QXY7QjeuUu2gkUKrS2DnQaO8YUvfOGgM2Cn9UKU0LKzNa1wDYu9DYXgDTosl+eAtG42lPYZAuVBvYbWnWAbhElJGAJ1hgish8YzeNQ6X0uLXZj/UF1UZCFcdtllq/9ee9l1oXX22WcfqhP2+7zP+7wD4vtLv/RLD6VDsGvdkB77tcD2OWZf1mWo7VCEaF2AxnsCyFuLNoWxfleyC9vvEDi/mkbLjKB20X3GqO13LLPapRSvaLl72iXpziKF1hbBq0fryHkv3uuY7LReiBJaczqw1oWv+vBuIbJcXj21bjaU9hmCg+jQbTRsL03F29uFGuAQ1yG0hvJTXve61w2mLdWFwWsvuyy0+CoWDdgPa4swq0E0jQ0E6bFfq32H2icZ6jdAb5/ZurA/Mnj9kuiaoCnrm8b6XckuiLfn04Pr2Qhn0L1A39iyXoowjzFYZs27FG9Zt12S7ixSaG0RGPDQcewAzzVO3mJHdlovRAgtLsbEVHkr3NfWZWi6nuXyHJDWzYbSPkNQCNkBUxnaPiRMIEB6C61Wu7zyla8sHtubyWLgexa99rKrQgtttGRf7If+STt5i8Vt4K0e3W8M2rfU/iysi5c36jIkGinAGTCDXkLbtHe8Mcb6HeuiIB77DYHzS0HiLRa3gTNqU+1S0+9YZs27FG9Zt12S7ixSaG0JvIrxpog506W3fthpvYCZpEsvvfRQwBS758w8mBcWjraAusCBYX2WwrpoGVCX0oCBvLCtFLx9SgyJPQu2ezNapUGYYWxGS+1Bm2BbbT2YV61dSjNaQyLLBrUVoKD0QmmfbYFtTcGtGG/xNwP7G+00NJgj8KIJ6WsH9Nr2SVgXL++xulCA1x5P92+hpl6si4J4Lb8NFJPcd8wuCLRL6dx5cN+afscya95jdUFotYv9wZEeL9kKFim0tgB7r90C52R/KYRg1zfVdFoveM7MA2kx3d8Kj6PT2DolrnVpcXpgyj4QNjX14hotMnS70AaWSeNrQm09kHas/Ba2E0tNXYbWaA0xZZ91QhtZakQn9sMgjrTHjh07tL0UkB77eWsTldr2SUp9YMy+SE8BrrPoJezCeD3eGDX18uwyJn4RILQorlrtgv81dgFIO1R+C/ucnqexuiDYGa0auwCm1+MlW8EihdYWQCehPzX2HpSJxbeEnbk1qDPz4AJa72fYQ9hfN1m86XytizdgDDFlH4gnhLF6IV+Ul7c5xgYuBpZJ42tCTT2m2gX7sC41ogLhB3/wB1f/a9qLZco+64Q2stQMgNyPbUO3lwJuwerxSvDCqta+Xh+g3YYC0vPWJ/bX2XIP7MN616S31PS7qXaB0GKfa7UL/tfQ2u9QF6S3dvEWr3vB3pKuPc9T7ZKshUUKrQ3DTsXbbOjQYx2SsDO3BnVmHlxM2goECeoCZw/G6oLjAG/AGGPKPjjm0572NI0+hL3VUSuyap6jNRRq6jHVLhzA8bN0Pa4X4LgBPte0F8uUfdYJbQTQ/7wHdnoB+3kPkawJ3pIAD6avRftAS11Ay7EABUcr2Ges31m7gNp+B6E19saDUmA7H6O136EuSM/zXHtxw2Pgv33u1xhT7ZKshUUKrQ2Djg5hQiejnc4LdEbszK1hbBC0TqEF3hpEubwZrFKAqGH96ZhqaN2n9VZB7e1CBGuTWjtqGKvHVLuQlrrok+FbmLLPOqGN9NlSY4H24XnUW+MK8/fWKnpMsa/tA7rMYCiwLvYRMrVBX9M0Rm2/Y134LEE9binwV4wUwWN2AUiHY9QI4Kl2QXr8b6kLj7EOuyRrY5FCa4NwtqdWkNgAp8XO3BrGBkH+DJu/mqphbOZqLNDJ4vYWPtcEpG0RWqhX7RoLy5BwwgyCXRyLsgylHwpj9ZhiF2Xsyl8X+iKO57g2cJ9tBWWcYiPsB+yv+SAKvNs1vOiAKPO2e7B9tth3bl1A7SwnQqtdUZfafocyDbXNUrCPi7C/svTOO+yCPttqF+TXahfsM6U+pOVCoNUuyVpZpNDaEFOdCgPWN7Ezt4axTsl0tY4IzKkLwpy62EFjCKZvBecBj9ewx0V9MYOgx8b3KQMfgualMF2LXTz4/CCWE3XBZywkVrSMtWHKeV4XU9uatQ9sgMEa5w7/7QXCi1/84lV6xNt1iGPwvLXYN6ouXKw+FCA4amaLLBDu2LemPUytixVatAviS3ZBaLULwjrsgmCpsQtCq12StbJIobUh0DHoAKYG3nKbEkpwEB57xYSi+bcGztBNCTWwXjW3Cuai5asNQ0y1y1y0jC1hW5nab7yBFmsR+cgUO/BxjWItU9tnZF28CwoErBUau+1XAs+cqq3X1Lp4IgN5lezi1b3E1H43tS4IimcX1GuOXZK1skihlRwAV4EI1113nW46soy9+uMosIt2Sf6Ko94+PXjr6yjXK/tdEkAKreQgcCq4WtqlKyVclbJeR5VdtEvyVxz19ulhb1EfVbLfJQGk0EqSJEmSJOlECq0kSZIkSZJOpNBKkiRJkiTpRAqtJEmSJEmSTqTQakV/ipshQ4YMGTLsQki6kEKrBTTEc889d/V6hAwZMmTIkGGXQtKFFFotQGhlY0ySJEmSpJIUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIEUWi2k0EqSJEmSpIFYofW4xz1uP1x//fW6eZ8bbrhhFY4aKbSSJEk2z4kTJ47kGFICY2ays8QLLTb+Zz/72TvXeOYIrUhxefvtty9f9KIXafSKa665Znnq1CmNDifStkN5PeUpT9Go2dx9993Liy++eHn69OnBc9mLW265ZbDOrSAv1gH1Qv3WSWRd1s3LX/7y2eVHHuvoczXM7S9oP3PzmIsdR0oMCa1Nl9+CtgEfM0apDZbie/OpX/7p5b3f9IxV+OTP/JBuTtroJ7Qw4LOR4D86Br/bToIBgtsYh88QamygGBARh4B8CQcY/EcaNGqCGbVo57cOoYV6t4BzNDR72IsaB1CTxoLz07rPFHC+1nEcS6tdW2D7XxfrPnc9iRBa28Q2iYyp2LFA48mQ0NomSkJL7bTNbfD+N37zSnD9xeuu0E1JHYtuQgufKXzw2Q40tpOgwXGQsOlKgy6uuIhu1+NHEyW0MNCj3pjZwLmwAtGeJ8Tb2QnUCd8RuI8KLVtvnCt2cuTL84zPPI/Yd4rDssdBXXgcG682sHWzjobp1OY4N6wbRDNnbRDPvJAeeeGcUHTXwLT2/CKO5dJ2hm08hj2n3J/lxIUA4pDG1lc/s5zID+1APw+1EQVltW0foAw8JvLgBQryYh3RHlhP1o1pgC1zya72OPYz8rY2ZhvZhMgdwhNabGuoj21rwOs3+Mw2gfOM8419N3EBpAM48PqXvfBFnVgv1JV5sF8xzbrQtmzjCdsxzrdtx8C2b7Zp2gTbtJ33pEVose97fc3OguPcwE46YdGTRz9x3/L+7/6aVUiaWcByexo7FTQEBttR9LsKLYJ0HFB00CUl5w+Qlx2Ao4kUWuxUwJ4DW7+5Qst+Rjrug2PYGZApndTmrQMqURvYunnp1OZWaNl9AdPhP7dhgNRjDoG0tm3az7CP5/hwDJt+CGy34pZYoaV52IG81EYUtgfkxcED+9sZXR4H23VWmPHe4EZsOe1nK65KxwSlNrJpPKHltTWcG/QhniPUm+eRQosz75tEz60V0IADP/4zrRW/Vmhtqi44LoPnJ4DXjtn2uA+2q8ihLdcF2xcDUTvZbdZejLdimFiBvw4gtjCzlTSzgBX3NHYqpUas8a1CC2m8AUsdAQdaO0hGEim0bAdBme0sCZkrtLQz87sOJJquhtJx1J6WqUILddS8+N22GS/dGPZKEf9t8ASVFazchsD2ifKiboz37DoktLiP10ZqQDrOzGl9gAoqm6/OCPLc2P2B/WyFlrajkr013SbxhJb33V6kANjHilqKMN133ei5tX4H0P623WMAZ72s0NK81gXKVRpHiNeOdUzxys9ZrnXZicJW0bLZ8ti+z3jbBi30Jd756gFmtLB+K2liASvuaexUSgbX+FahZRth6TPp6ezWLbSQnldpGNCQrkVo2c823aaE1lg6tZ2d0dKrOds25ggtOwuG/6X2S1RoEdpQbeHZdUho2YFc20gNSIcree9qHngDlMIy2G2lz1Zo6TFtupLtN40ntLy2xvPmnVPaahtntHTtKi/ekM5rx1ZobaouOO5YP/TasY4p2h4V9YM9iBJa3oyWZV22evhDH1je9+ov1+hkmAWss6exUxnqIHOElr2y1oFMoSDpwTqEFs4HxRTiOI3MqzAVWgAOw65zI8jLzgRydkwdjHb6GvQ4Y58B94H91e5Ab/1ZoYU2YNdW8LNtM7VCC/W3opP74DOdGY6nzg5YocUy4BzznPI8s/16dtVjcmYE+VFYe23Eg8cCyAflR5xdnwJYL2+AAjge9rPnnNtUQFjbWaFlz0Np3Yx+3jSe0Cq1NZ3h46y5tRXys/Hrxju3rJ/1qbCNrYvtD1ZolXxGT3Dc0jgC0La8dqxjivWfSE+/qe28JyWhhXLRHwDbBj2hZW2Hz9jf2kTbcE/y9mEzC1hnT2OPMhioenWgOUIrSZKjjQ7+6xzcooHQsvWhAEmSMVJoNbN7Qsu7oosihVaSnLngAo7iBDMOQ7dyth34Sc6IoF5HWTQm6yWFVjO7J7R6kkIrSc5sIFB4u+0ozwDxlijqAcHV48dDyW6SQquZ9Qutdd7rjyaFVpIkSXImk0KrmXlCq7RocYgIoWWfOr9OeggtLgDnguijBK/sEXD7wT6baxdgvY4adtE2Zi1a++hRhrfBEKbc2qvZp8fyBF3cXQsX86/bh9hF8zVg9s/6i1ZfgXqOvelDf0ASRUs9iW2HU+w6lXXcBk6h1cziSAgtdJ5tGPB6CC2IRnRk76fW247+kqx3B18nECv2V4hHCfRJ9st1PjNoG7C/8kLd7UMta6ix95SBd4wpQou/PiM1ZY+iVWjZX+vqr45rOEpCi+v37K+J1yWCU2htJXFCC42RTt12fqZD4OAF8Nk2Pts4+FNWXvnwsw08Bq6UOMOFOHY0/mwe/6MaXg+hxfMSVcYh7ALYCNQBoZNvShBH1gugbvpYg17Yn25HYIUWQB9RW60L1GtdgwzQn9NHnlfS41xOEVpRdZtiozlCC0SV3bItQiuybq1+LYXWVrIIE1rWuFZo2UZqn7OD/TyhpQ/YAzqjhbTMB595pYN0zAfb7fS0ir8p9BBaLBeffwTw3z7/BaA+9kod8J1sAPXmglZ85nnHZ57P3kLLChMO9hzksc3Wy3O6iIOdbb347jiAbciLIt3mEVkvwLrh+LadctaA7d6KZDtQcn/YjGWzV/L2OVO9hRZg/va5Vyi7fY0MzrvXJwH34dW5rRdtbNsi2yo+tw7ic7BCC+eY59u2R5STvgHb7UyQtRXKjrTch/nafZCG5xpx1i8RfLb+y7YdxrcKLZRF+x+xNmI5a23EW3y2n7KN2PpFCa2xvk4oolg+lgP78LzZfax/sP0Lx2IaxNljIB2PgXj645Z6glJfrqnrkF/Tc2K38ZgptLaSBSyyp7G1WCdjjWudnRqdjQP7eU7dGySGhJZ2AusILJpuCtFCy06Ho9OxE3ozEHoe6XAI8rIOhOcf8UyH7Xpe5qBl5MDGQYogjgMWPlv7ot5qb60rj6NXrDZdZL1sG7SDNcAx6YD5XS8MSuXUwdS2ea3zHLw+xPz1PNkysP0B74JHnTg+Yz+cDx1EOTjj87qFFo6JwPpoewTcpm1YhZa3TQc7ihkbj/PCvq35WOwAqzYboiS01EZI12Ij9SsWm/cUoUW7MA/vWKW+rkLLwu+6D+Px355b6ye1jRO7T0s9gZaPaHyprjadCi2bzmLPgR4nmhRazSxgkT2NrcU2RmvcGqFVunXoDbwtQovfdUDRdFOIFlpaJnuuMBDY73oe1XEhWAeyCaGFgQWDDoWDDRzYWC86+ZIo8Oqljsaek8h6oYx2PYg9jr1NzW3qrO1gzwB0MGX8OoUWzqVXNm7jecR5rqlXaRDnd3xet9DSwWioPWobniK0bL+zoSS02IYQuK+2jTE8wQHm2kjzxXcO3gxgitDS9jTkw7SvzxVaGhivZUK9mKaH0Kqpq91/SGhxNt3WKYXWVrKARfY0thbbGK1xrbPDZ06R6kDPK0ErBoD9TIFl98N26/T4Gf+Zpw68rZ3FI1JoqZAC+h2wHt620uJXpF230OLMDxxhzdom7uvNnJTqpY6m5JDmomVnvSwoM+JQVi2vd7EAdDDlcXoLLQzs7Ef4rELEgv046Hr18spZO4ivA09oDbVH9QsloYXvPIdDQkuPzXhizy+YKrSAV6e5NlIhg8+stx3EI4QW0DZGtK+r0GJ/xH/aTPdhWW1dLRpv64NtU4UW0ttlK6S2rvb8DwkttRNIobWVLGCRPY1NfCKFlu3IhAMknYntMBwsrOMDFGw2Dt/ZIXn1DJAHr9giYHl4fBUjcCy2nrZetu50DigrHRTrZZ3ckKNhvcZ+mTSGJ/xwTDsDguPYNBRK9tYb64TAQUwHU1v+SLFlr3TthQ6h+Ebg+eY+tg4sk60D0DhvELczlppvT4aEJNujHbx0EFWhxXNly69CiwMo246tP1C7sg0hzRyhBdhPEKydGcdy19pIhRbOJfuWbaOtQsvrV6Smr6vQYlmseNF9bD2YHuXmecZ3WybmbesLWupJbB+zdq2pqy239deajj4GeVmxaffvQQqtZhYptBqIFFpJkmwvOqOVbAcqBJP1k0KrmRRaLaTQSpIzgxRa20kKrc2TQquZFFotpNBKkiRJzmRSaDWTQquFFFpJkiTJmUwKrWZSaLWQQitJkiQ5k0mh1Uy80IIQ4a8t5oRtJEJo3XTTTYfquqlwxx13aPGaeMMb3nAoz02GuWh+mwxz0fw2GdDmN83LXvayQ+XaVJjLueeeeyjPTQWc1znceuuth/LcZJjD1VdffSi/TYZepNBqZtFFaEGQ7CIRQgviBGHTRNiJQmsbiChHRB5zgU0iyhGRRwQox6609wgi7NJ7IK1ll/xhhC/jJMM20LMcKbSaSaHVwi45lgg7RTinKCLKEZHHXFJo9SGivUcQYZcUWvFE+LIUWkmBFFot7JJjibBThHOKIqIcEXnMJYVWHyLaewQRdkmhFU+EL0uhlRRIodXCuhzLPffco1HhRNipxjmtoy5grBw1lPJ461vfunz84x+/P8A973nP61avdQitz/3cz92vCz735EwRWs95znP2zynCu971Lk2yYsgutfAYvbjrrrv214E94QlPWF566aWaZMW6/OEc7JPzEfDd67s1vmyMdQitSy65ZL8u559/vlsX0LMcKbSaWaTQamAdjgUd5+yzz9boUawzKQVLhJ1qnNOUukDYaNk1II1lrBw1lPJAPAYeODm+xuVJT3qSJiuiZddg69JTaKFtXXDBBattqAsGUHyG2Kr5YcRUuwy193Wh7b2mLgg18HUraOv4/6xnPau4bym+BS1bZF1gK15U3Hzzzfv7eq9Q6uUPtdy1ZVfon/gaG1wg4f9ZZ52lSat82Rie0NJ66PYWWP6nPvWpyze96U2rz/BD+KzMOc4YKbSaWcAaexo7B3VoCt77NOXdUcS+f23Ku8Hm0MuxWHAFibp5nWcI7czqGLXjjdmphjHnhCvjKXXBwGEHbIobG7wBfS6aB52ZXjXedtttKzudc845B+JLaNktWteeQgtx3uyEVy4PDuik1i5D7X1daHvX826BvWvPCdJAvPIzwrFjx/a/ow9YavIcQ8umdlHOO++8we3E1pvpMajz+2KxOJC+lz/EsWibsbqVwHnnbK3WCfVE/7WM+bIaSkJr6HstWgeNUx819Tg1pNBqZgFr7GnsHNShWXBlgRef2pe6zqFnY/Lo5VgIB3A6vBZsp0PYBqFFB4D/pRfKeuggWDugz0XzwPcLL7zwQBxsZMtRg5bdonXtJbQwSOL2lmLLpW1G0UGv1i6l9r5OtL3reSee2BgCs1dAbx1ymw7oNXmOoWVTuxDU5elPf/qh9CWsqLLnxsbbW6K9/KE9fqluY2AGGrz+9a8/YBe+eBvnxTLmy2roJbRwzll+iGbCc4OgSwCmHKeWKUIL+zDc/31fr5tnMaU8a2YBa+xp7BzUoXnUCC27TqAEtuHdV+uil2Mh6PwUJKibXqUMYZ0Jgg6aeh5r7DTGmHPiNvzH7YhadBCsHdDnonngu4oTzjgy1KBlt2hdewkttAcMOpZrr732QLkoGkrooFdrl1J7Xyfa3vW8AxUmeg4V+Cg8OwnoeeA2zUO/T0HLpnYhLXUBpbRWrFx11VX78b38IY4zR2hxJh1g1tnW68lPfvIqHraxs41jvqyGXkIL55zl984Vg8b3Yoqwsft88s1vWP7Fd7x4+cjH/sikmM6U8qyZBayxp7FzUIf2yEO3Lx958ORfJVgeFFp4YB07mxc4sHmU4nvRy7EQWx/rLGqwHQ4Bt2dxC4NB81I7TQH10HwJ1xEA1AV2vPPOOyWVjw6CmFXS+ukgWSpHC5oHvlN8cLZRy1GD7mPtgvzXIbRwLCu0tEy2riV00Ku1S6m9rxNt79rGdCaLYQjmwfOiQc8X0O9T0LJ5x1GRpds9mE5ne+w267t7+UOeO1A6t0NwH/pQL6j9h3xZLbVCS8PJkwfHR4VrzDQvUJqx1O+RTBE2ug9mtTRum7jvNc/VqDksYI09jZ3Cvffeu/wn171kefkz/9ryU3/2pfvhG7/uS5a/8Y5XHkjbIrSe9rSnuY0GMz+7skaLawYwmPM7Ow+nusfQzusFiw48U0A9NF9gxbEOYDWoE1S87bV5D6F58Bc+eruwtT66jwZbl15Ci3FDg4+9wvfwBnRLyS7a3jeBtndbVm2jNozBBfBewELldd869GblNH0JpCmJba5XtDPlvfwhjkPbaB1q6+JdFNmg64RLvqyFMaGlt5cZtM8oXARfGgv4oxaLfo9kikDSfT7162/bj/vED71qX9jgM7aBh37rP63iH/y3P7J8+IO/txJnTId9Hzz5E/ufCbYjrcYjX/5nHswP6XEMzSeQBayxp7GtPHTPS1ei6oufdenyihdeNjqA19w6hMO4/PLL3QaDOL01tg56OhY4BjozDbw9MYTu4wWLDjxT8JyTXWdm13a01MUbsC3edi3HFLw8rrzyykN1YKAwHkP307AuoWUf66ABthpjF4VWSZQwjIE0GLSZnw3Yprdra/IcQ8vGYw0Jxprjej+UsPAYpKc/ZJ1KYQz4UghdtYm1jcXzZa2UhNaQ+EXQPqNg/5LIIiqQtRyRqGiqQfexQgv/KY74HbcVIbQopjQdhBDXepUEkieWkCfTW+EGSp8DWMAaexpby+//7t7ypS++fCWyHn7g5lWcOjSPWqGFfDSv06dPr/Zf59os0tOxXHbZZYc6IEPN+ibdxwuWGjuN4TknOBTUpeRYUJextWd0hiW87VqOKZTy0Dog1AgTovtqsHXpKbRw3vnoARtgqzGbAG+AspTsou19E2h7Rznt4wtKYQyKVwX56wJl4KVtRctGu5T6nKYvMTRzi6DrFXv6w7H3BtZQSgfxq7dHPV/WSkloDV3gIGif8dB9NGgeiOuFiqYadB8IqCGhhe+RQovHYwBHQmh9+v5/uvz8i56+ChZ1aBZ7rxnh+uuv1ySjaAObksdUejgW+yDMoTB2W0fTe8EyZKdaPOekxyyFIThwDIUejiUiDw8tuwb9JVdEOSLyUKbaRQfSTaDtvaYuCDVQoGCW/fjx46uBtfToj9o8h9CyRdallJcKE9DDHwI9thdqwLPhkBYCEcKNt+48Aez5slZKQmssaJ8pccUVVxzaF8H7RbeWIxIVTTXoPvhuhZIVVIyPFFo2zyMhtB59+L8tP3X3C1bBQx3aIR65Y7n8xAs1tpl7Tn5Io7rTy7FsglE7VRDhnKKIKEdEHnPZZqE1BZRjV9p7BBF24QC7aXbJH0b4Mk9obYqe5VDRVIOdTeJ6KfLo/feufomo2+YKLfyykSBfpLO3LFVo2fS4dYl0n/7d39yPm0G70Dr+vz7zL8NfXwkuj1GH9vA7//JszGsEf/a2P1z+0f/2W8uHPvoJ3dSVXXIso3aqIMI5RRFRjog85pJCqw8R7T2CCLuk0Ionwpel0EoKtAmtlcj6x1/2lxL0Pt20z6hDmym0MJMFkcXw6bsf1CTd2CXHMmqnCiKcUxQR5YjIYy4ptPoQ0d4jiLBLCq14InxZCq2kQL3Qwpqs0u1Cy3XXXTf83rSZQutjN79/+eDpe1ci6/73fXz12aNH590lxxIx8EQ4pygiyhGRx1xSaPUhor1HEGGXFFrxRPiyFFpJgTqh9fAnf271y0I8fHQWD153UGjhcyMUVxBaoHT7sEdD2yXHEjHwRDinKCLKEZHHXFJo9SGivUcQYZcUWvFE+LIUWkmBOqGFXxY+/29+oUa3g0Xw93/+Y0ILYYLQAlZolejR0HbJsUQMPBHOKYqIckTkMZcUWn2IaO8RRNglhVY8Eb7sTBFa9736y5cPvesXNXoQu3jdwkXnWAw/F108P4b9BeIDP/odPQXkuNB6/ld8wfKf/cA3afR0KLI+ebVuqSaF1nwiBp4I5xRFRDki8phLCq0+RLT3CCLskkIrnghfdqYILQBRcv93f41GF0F6iC0IGgvisE3jlZrHLcwRWp0ZFlqPPvLR1S3DcCbOZBEsgP/zX/2wRh+gR0Pr5VjoOIdCDXwy9Pnnn796fQz+47v33JiIgcdzTjzmUKh5bgzqcsEFF6zSoy58zQTq4q0B1HJMQfPQcnuhpi4WPDNr6OGgvYRWlF0sqAteQTME8tX2vglK7Z2vN0Gwb2bgezqHKD1zaoix7TWUjoPnKSGeD6XFfzynz3vOkofWwzuGpZc/JCyDfcNEjV1AyTalunm+rJWS0OphFw3ad71yRPLwhz6wElqrRyC8/z26+RBI5wkbvvPQCi18t3Hew0b5OAibH4UW4/Gd8LEOEGwUY7Y8+goe5o/4ABawxp7GEiyAf+je12j0kaBHQ+vlWFBWPIwODztEOPfccw91pDEweEOEQJxYKFB0cC8NPC14zuniiy8+UG6UifVC8JyCB5+mbNPyPX14tYai5ZiC5qF28R4YWFMXCx78iBc8l+gltMbsgrpNqYseR8F2be+boNTe7TkB9ineY+cD2732McTY9hpseTUefYQXXPjPzzUgnfbVIXr5Q2DfC4gnubfYBahtbHjta197qG6eL2ulJLQQx7cvRNjFq4uek9q85/DoJ+7bFzW4nXj/G79Zk+xDEWOfVYVnVFEYUVTheVcUSDatzmhRLEFAUQzx3YgAz+aywmlfUJkn0peEFsQfj63P/JrIAtbY01hw043/8NBT36Og058CX9+DV/AM5TG0bSq9HIt2FB0Ua+qC9wvqC2xBKY/SwNOC55y07PpOSq2rB5wQ35doufbaa/fztU9TB1qOKWgeWlbvKnmsLgr309eZkHUJLbUL6jGlLhC9pboApNH2vgm89m5nSmwZ7XkaQs8Z28cQY9tr8MqGWRKILPvScPYhxA3ZiGie+l3p5Q/n2gWobYidwbR4vqwVT2jRLiDKLoRiDUHrWtonEsxqUWQ98OPfs/z0+35Nk+xDEYMHjkJUQQhRFFmhZcXR6mXPnxFUKrQs3Ka3Dhm/EmMmHp8RVxJa+G9fCRTAAtbY01iwWgD/FZdo9GzwAla8Nkcbwi/edf/yr5/4H8vnvH34lqBF87AMbZtKL8eiHUUHxZq6II33AttSHt7A04rnnLTsOqBrXT2wj9bFiiyEHi9R1Ty0rHOEFpwibhcgPW8leBwVocW6AD2WBdu0vW8Cr73b82Gx7wwcQs/ZpoQWxZXdpnWrOa6m0e9KT3+odQS1dgFqG6AviLd4vqwVT2jxu+c7uJ1CrITmCazIQtC6evtEwpkszGrVoLNLmDHirFFJaFms0MICesw04b/ddiSFFp7+fuIt36rRs4HQ8majKLLef8+nDsQPoXlYhrZNpadjiRBaNg8VJpqHN/C04jknLbsO6FpOD+wzVhd9MbmWYwqah5bVc5ZjdSG8kia4avfWmxwVoVVTF4B02t43gdfeeS7gkyzWzidPnjywzaLnjPsNMba9BpaN2ONaG9t0NcfVNPpd6ekPEabaBahtgHdeiOfLWhkSWt4Lv7ldy6lonhBZmp/moftEwluGmMWqxQooLoCn+GkVWtjPrr+yQkvXegEIMhvPGbUhodWyqL6CBayxp7GPfOqdy4f+/Bs1ejZ28Z9tCJzNGgs/9nt/vrz99tv3G9cNN9ywnwd+hch0L3jrXV0aWk/HYjsKbovRUXjrCTyQhrM8tgPaYPEGnlY856QDuhfUKSi33HLLfl08kYVw1VVXHdhHyzEFzUPLCgdHu9A2Y3UhyMuuzeLCa2VdQssLtXXRdWasi7e4F/Ha3jeB195RNh3MCc/J0ICug7m9LWWDRb9PQfPly5PPO++8Q8dG4PqmMTSN5oNg69vTH2pZCLcN2QVY29BPabB4vqyVktAas4v34x6LzVNnshi072o5IoEQqVkAb7ECCmuzVBDpdwS7PoqPgWA+FGtYtG6FFvJmOjsrxbVZWH+F2Sym94QWhdlKcPVcDI/bhrMfTupgZyG0IVBsvexX/+RA/BDID4Oyct9//pOV8Dr+Hz+im2bR07FoRyGI13PlwdtRpaBrAbyBpxXPOUUN6EiH9T+6L4PixbWieYyVVQfaEnC0vBVqF/kiqF2OgtBi3loXPSZAnLb3TeC1d6+8BBc7Q9uBtb9drK3Bot+n4OWLX+bqcW3A9jGYZ2kwR1iX0PJ+KQ1q7AJoG6b3gsXzZa14QmsTdrH79MCKpqSKBayxp7E9FsHzdqEGC2asEGrBWi8Ejzf//RtXwu27/v1j93Ej6OlYtKOQWqEFhpy9Liz3Bp5WPOcUNaAP1QW3qhQtxxQ0j7Gy1got5lsSw5ZtF1pXX331yjalutx2220H0iNO2/sm8Nq7niNFRbBC+w8NgHoM/T4FL18IeczOsUw2IF7XPHogT++2lA22jfT0h94FNBmzC2Dday/WPF/Wiie0NmEX7tOLFFrNLGCNPY3tIbSUqQ2hdPtRwTaILIit0mt6WunpWEo/Ra75ybgFHY6dD79u0WMRb+BpxXNOUQM64eMpEIau/rQcU9A88L1kF9pmrC6l20k22PVN2yy0auqCYMH3UhtcJ6X2rmW3AYunh7B9bShY9PsUvHwB+ruulcN379fIHlpuL6xDaAFvtpRhzC6gxjYWz5e14gkt4P0ivKdduE8vUmg1s4A19jS2y0NK1wwb2iMPPDz6FPlaejqWdVMaeFqIcE5RRJQjIo+59BJamwLl2Pb2jlk4++y6mhmTqUTYheX0wI8cWBf81x89RNLbH67TLhG+rCS0AGak1mUXUCpHBNsutHTN1xawOCy0Hr1vp4QWSKF1mKGBp5YI5xRFRDki8phLCq0+RLT3CCLsQuGxaXbJH0b4siGhtW56lmOq0OKCcy4yxy//enAkhBYWwa/j1mFvbEN76YkPLd/yS/PXau2SY4kYeCKcUxQR5YjIYy4ptPoQ0d4jiLBLCq14InxZCq0yeGYWn3sFvNfxKGPbS0wRWtinl/BbekLr4QduXj0V/qhjG9pvvP/PV2u15rJLjiVi4IlwTlFElCMij7mk0OpDRHuPIMIuKbTiifBlKbTKePvg0Qz2eVWc7QJ8vIKNw+Me8FmfEs/3JfJxEBRaEHdIy8c5AOZhhZU9Dh/ngEdDaDr8R3n5qAg+y4vHxnZ9OCrKtiwJLYSjzkUXXXTge8Ttw11yLBEDT4RziiKiHBF5zCWFVh8i2nsEEXZJoRVPhC9LoVXG2weCBIKIL3xWvDiAmTGINGDfh0iw32cEzv5ztQDjyEpYmYemUlAhnRVzTIftNg8rzCC07CuFbJrlLgstbWgptA4SMfBEOKcoIsoRkcdcUmj1IaK9RxBhlxRa8UT4shRaZbx9IFIgmBC87V4cgOAZepI84rjdvlxa0+I7BZsVWnZ/m84el/EUapyBYzz5jBA8M4TW//Oe/2/5U7f+gdk6jV1yLBEDT4RziiKiHBF5zCWFVh8i2nsEEXZJoRVPhC9LoVXG2wciBLfoaoQWZr2seNpmocVXBGGfz6xL84XWb+59r406ktiGdtWtf7hapzWXXXIsEQNPhHOKIqIcEXnMJYVWHyLaewQRdkmhFU+EL0uhVQbiA7fX+Foc5GFvw1F0QZhw7RNvxSGOa6MA8qHgQRzFkr0N6AktiDWu48Ix7Ct+kAZxOJa9lWnT1QotbjPffaH1z77/ZTbqSGIbWsRCeLBLjiVi4IlwTlFElCMij7mk0OpDRHuPIMIuKbTiifBlKbSGoRixAoXwXYZ2bRR/mWjXPnFfK3gg0hCvi+GBFVqAC+d1QT0XybNcFFs2XavQMvseFlp4vMND977GRh1J2ND+7G1/uPzjHx5+aWctvRwLHedQqIGvAjn//PNXT1HHf3z33hsWMfB4zqnmicz6FGMP1OWCCy5YpUdd+IR41MV7CauWYwqaB8/fUKipiwXvXtPXIVl6Ca0ou1hQl7PPPlujD4B8tb1vglJ7Z91RD7yTEi8z13NXonROhxjbXkPpOOyPCDfffPP+59qHY2o9vGNYevlDxuP4eJ8t/vOtBF5aj5JtSnXzfFkrQ0KL5cfrw3h8vB6oBi23F7TvlsoRwVShdSaBc8SZuaUntEDPB5bi3YR4xxMawunTp3XzKPoqkRLY9oK3fHD55hv/q26aTC/Hop3GOkY6jDHYkZVrr712FY/3ZFlKA08LnnNCeW2nV3shqFPwQDqIK6Vkdy+uFc3DK7tF61oD8sCrN+666y7dtKKn0Iqwi4X7leoCsF3b+ybw2rs9R6zLsWPH9r8P1QvoOa3pq2Pba2BZLfq+RWAH9cVicSC9h+ap35Ve/hD9gxeHWieI4ZpX16htLHy9j8XzZa2UhJbWQUXg0IUX8PIkOB/YrnUd2mcuKbSGwS8d7czXct1CCy+WxhXKiRMnVt+nCC2ItBpe8s9/eXXL8DtP3KWbJtPLsdhOhzBFaHnv0wLayYk38LTiOSd1cFMGdDge1EUdEEUjAmZTLFqOKWgeXtktWtcamE/pdSJHTWjhqrxUF4A02t43gdfeeY4gqHgO2IeGbET0nNb01bHtNbCsFghExvMCBS8sZpz3InZF89TvSk9/eOedd+5/tvWlrcZQ2xD7vk6L58taqRVawL4g+qqrrjKpD+PlCay41rqW9okghVYzC1hjT2N7PRl+TCR97Ob3r8IQQ3k8ePre5T0nP7R6lMPf/tl2ETdGT8diwxShhTT6JnjN1+INPK14zkkd3JQBHfXXuliRhYBbPBYtxxQ0D6/sFq3rEHCKj3/841fp8WJ0zYscFaHFugA9lgXbtL1vAm3vGLCvvvrq/f5lA7cN1QvoOa3pq2Pba2A5vTidubZiawxNo9+VHv6Q5x6cc845B+zy5Cc/eRWP7a2zjQAvo7b5WTxf1oontCCieDztB6WyKN52ncHUunr7RJFCq5kFrLGnsc//ii9YPvrwf9Po2cD4GETxXwUTxNHH3/yBlVgqhU/f/eD+bUcE3IYkmL268i0fXP7M2z64+t6jofVwLMB2GJ4bXKEi1K4ZQRqKExUlDBYdeKbgOSd1cBdeeOGhcqhTUFBvK7R0f4RNCS3ahbYZqwvBvnbG8U1vepM7y7AuoTXFLgSDXE1dAPLV9r4JtL3zfOg5sOdCz6Gi57SUn0W/T0Hztcf1GNpm0TRaD4STJ0/ub+/hD3lO7SyjDRAYet49NA19lQ0Wz5e14gktrjHTeGBntYbQ7XY/Bj0fuk8kKbSaWcAaexr7yIMnlw/9+Tdq9GzU+GiE4KGPfmIltP74X/zX/VktL9z/vo8f2B+i7ZZbbjkQR/RYEfRwLEA7jRfGwMCHdCWRpXnowDMFzzmpg1OQfmg7QbqSs+U2TT8XzcMTWhpq6oI2iltsvBVqHaXeHl2X0FLGtltsuW+77bb9upRuXWt73wRee8cCeLUnA+zl1cdiz5nOMNhg0e9T0Hzx4xB814sPAiFcc1ybhuuYNNg20ssf4tzrcW3Qi3QPaxvMvmoeCBbPl7XiCS3eqhwap3QfxW73RBaC9t2xPOeQQquZBayxp7HLR+9brdN69JGP6pZZqPFth/nIP33fSmypmBoCM1p2Vsuix4qgl2PRTuOFMXg7qhR0vYk38LTiOaexARvph7YTpBtyuIoX14rmESW0sGCVM3Q6gKldjorQAloXPSZAnLb3TeC1dy27BvzadQh7zrB4W/f3zol+n4KXL0Shrlu0aHoPphkSjesQWnpML4xB2+Cc6L5eHp4va8UTWrjw9X71TZD+3HPP1egDMM9au9h9epBCq5kFrLGnsQDrtJ7/FcOOphUrrG6//fblNddcY7Y+tsYKoRbMiJ06dUqjV/RoaNvsWECpI+q6DeANPK14zmlswEb6oe0EdeFtU62LzgIBLccUNI8IoUWb2F+AabBss9DiOjNd62KDtjXEaXvfBF57xwCIGTkF52FocCRIh8coDIkstYN+n4KXr51Z9IIKeg+kG6vLOoQWZ208EK9tzAPlvPHGGw+V3waL58ta8YQW0ONqGOt3SFOaySrlgbhepNBqZgFr7GksOPGWb+2yKJ4NAzMwU7AzNzfccINu3qdHQ+vlWLTTeCEab+BpxXNO6PBadg3qFCLQckxB87DrK0phaBZh6NanDRAvpKfQ0uNqGLOLpi8F3Ufb+yYotXcuuMYyBAQIDcTVUHNOvfMxFy9fUCpPjTABup8X1iG0AG+HQiBi8TtnT71n6HmUzoUNFs+XtVISWuCKK644dPxSWkX38YL23dq8p5BCq5kFrLGnseDdv/FLy+d/xcXhtw/XRY+G1tOxrJvSwNNChHOKIqIcEXnMpZfQ2hQoxza3d8zS8Qc6CLiN482YRhFhF5bVAz/SwK/zsB23E8duf86htz+0v5hE0F8iRxLhy4aEFrC32rEsQteZRjJUjrmk0GpmURRaACIr+pla/Nn0HGf2no9/cvS1Oj0aWm/Hsk5KA08LEc4piohyROQxlxRafYho7xFE2IWD9abZJX8Y4cvGhNY66VmOFFrNDAstgEc9/NHpn9LoSVx33XX7TmKO2EqhNZ+IgSfCOUURUY6IPOaSQqsPEe09ggi7pNCKJ8KXpdBKCixGhdaJn/v25ZVfdeny3j+ffwsRDfGrv/qr9x3FVMeXQms+EQNPhHOKIqIcEXnMJYVWHyLaewQRdkmhFU+EL0uhlRQYF1oAa7V+/tZnarTLkEO79dZbDwwktQsbLT94x90HhBY+r4tdcixDdqolwjlFEVGOiDzmkkKrDxHtPYIIu6TQiifCl6XQSgrUCS3w0L2vWT50z0s1+hBjDm3uQPIP3/mny6/6jx9dCS2EFFrTGLNTDRHOKYqIckTkMZe5/YNE5BFBCq2DRNglhVY8Eb4shVZSoF5oAazXOv6Pv2z1QNMSYw4tYiChyHrZr/6JburKLjmWMTvVEOGcoogoR0Qec4noHyAijwhSaB0kwi4ptOKJ8GUptJICbULr3b9xYvVsrZXYKjDm0CIGkuvf+z9XQuvehx7RTV1Zl2OZ+iOBFsbsVEONc1pHXcBYOWoo5YFn1NjXeOC1Gr3qFdE/wFAe9qGUNQ/mnAOOMdbe10FEex8CbYSvwUKwL4a3DNmlFh6jF/o09dLDTtflD+fg2cXruzW+bIzeQqvWLqBnOVJoNbNoEloAL5v+1N0vKN5G7O3QNsk6HAuegzOlk2AfPBTv+PHjq4DnAdlOqXlG2KnGOY1t99AnskMMsF4IqGePB/R5eUBUnXXWWQfi+NwlLYMH0li7eA8u1IdAeuVoxcuDAssejw9VxXN9xphql6H2vi60vatdNLCONdjnI+FZT1bIeudjLlo2PpxT68Dw2te+tvq4SMe3L+Az/vOz0ssf4li0DfvLFFrsUuPLxvCEltpFt9eidqFt8N97+PfU49SQQquZBayxp7E1YM0WZrf06fHq0ErgJZtDT3Yvgad14/U9/Hz33XdLin70ciwWdBAMenhlSwvqPHRQ1I5Xa6chxpwTHN2UumjZdXYA9VRHOVSOWjQPOmbFXiGPoWXloGjDOoQWnDLKrVfz9iXkQ0+5B1PtMtTe14W2d6+sBO+mrLWvfbWSrac9Txb9PgXNl23Kww7MY+CVV3yIJvdhm0G8zqD08oc4Lm0zVLcxWuwy5stqKAmtoe81eHZBoF28PL24KFJoNbOANfY0thYKrYcfuHk/Th1aiWqR9PA7l8tH/2pwsA0IYq30VvQe9HIsBO8ro2Nr7ShIv21Ci84A/72rrhJa9toBfS6aB75feOGFB+L0nXJjaFk3JbQWi8WhgRIMnWdlql1K7X2daHv3ygqsMNFz6FFKOxQ/F823JEZQF/uOvDHge4gtP2Z1dTvo5Q9xzLlCy95ms5TsMubLaugltMbsAiGmTDlOLSm0mlnAGnsa2wpuJeIJ8q/4+r+1/Nt/64uqBvDqhvDQrcvlfY/bF1tw9pzRwud10suxEHtOMCiyI9WAfbdJaL3pTW/an8niFH4tWvbaAX0umoceW0WWpvfQsm5KaKEe9jh2JosBFz9DTLVLqb2vE23vXlm9F/eOwXRPecpTDsRbO588eXI/vibPMbRsnhhRwajbPZimdB7wX9tqD39oj+PVrQb4TuxXa5chX1ZLL6E1ZhevLU85Ti0ptJpZwBp7GjuV46974fKLn/nXVqIL4W0//bzlL/+H/2X5m3vfeyAdbhkeuG34iRc+JqaGwl+cu1w+8thzt9jIrr/++r/KYw30ciwAMz725a8c1GtBWtvZcEXHDug5Kx14plByTnzxN0FdcAux9uW2OqB7oYdj0TzwnWLR3i60YQx1ghgArV2wfkYHr5p8x9A8MPPLK19PZCFcddVVB/ZRptrFa+/rRtu72sUbxBDGGErHbesWWp7Iqjku0tjbpjbwNrp99mEvf4jj0DalF7uPwf08eL42JbQ0aJ9RkGbILnitnT6TUo8bSQqtZhawxp7GzuGlV75g+eE//EcroYUHnXrruOCwD9w2hIDCLUIvPPQTjwmtz4isa665ZjWQnz59etWYqm4/BtHLsXD9DAQJv7Mj1d4aHeuw2vF04JlCyTlRlAB1+jVMHdDnonnghbyI82ayGMbQAV3R7b2EFuO4psMLYy+5nWoXbe+bQNu7Pe/aRm0YYyjdpZdeutpmz2spbQt6TCu09HZhS11KFxMMm7h1qGWorQtntEpgm7VLyZe1MCa07OJ8G7TPKGN28X7IouWIJIVWMwtYY09j56AOTdHZjlEw2/UZkQV037HbHZH0dCzoTLjdpp0IAVcsYyDdUIfV8zZmpxo852TXmdmFwi11mTqgz8XL48orrzx0bAYK4yFUSCm6vafQsr+60lDzg4WpdtH2vgm0vfO8l0QJwxhIM3QxpOviavIcQ8tGoTUkGGuOi1/m4VYbz40NiMd2S09/yDqVwhg4Fy128XxZKyWhNSR+WdchxuyixwReXBQptJpZwBp7GjsHdWgKGsCUXxsS7M9ZLKwROXXqlKToRw/HUhJXGsZAmrGfq1vG7FSD55y03F4YW3s2dUCfSykPXPmef/75q+0QkRCLcJ41oJxDdtFHIvQUWoQzLQiYtatlql10IN0E2t5Rzs/+7M8+VH4NNZRmKhAg1C21eQ6hZRsTJZp+CLRvnbmCj9I40MMfAi23F2posYvny1opCa2xoH3GY8gu3q+FtRyRpNBqZgFr7GnsHNSh7RK9HMsmiLBThHOKIqIcEXnMZR1Ca52gHLvS3ofA7KZ9dp3OmJAIu/AYvcBFBOuC//qjB3IU/KFnF+8WeYQv84RWJNYuCCW7gF7l+OTP/NDygR//Ho1Ohlmk0GrgKDiWWiLsFOGcoogoR0Qec0mh1YeI9h5BhF040G6aXfKHEb6st9BqoVc57nv1ly8//b5f0+hkmBRaLeySY4mwU4RziiKiHBF5zCWFVh8i2nsEEXZJoRVPhC/bdaH16fe/J28bTiOFVgu75Fgi7BThnKKIKEdEHnNJodWHiPYeQYRdUmjFE+HLdlVoPfqJ+1YCCwGfk2b6CK3LL7989X9O2EZ2ybGgHnMHngjnFEVEOSLymEsKrT5EtPcIIuySQiueCF+GczE3jygiygFRhVks3C6EyMq1WZOJF1pYaIgOODdsIyjXXMfy9re/fd9Rbjp4i0JbuPXWWw/lualw0UUXafGa0Tw3GebivVR8UwFtftNcd911h8q1qTAXXMhqnpsKOK9zgE/VPDcV0GfmcNNNNx3Kc1Nhrj98+EMfWImr+9/4zbkmaz6LcKG1y0QIrSRJkiRJzhhSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkgZSaLWQQitJkiRJkga2U2hB0MwNPUC+c4XWPffcs3zDG96wFWEu21SXW2+9VYvXjOa5yTCXm2666VCemwgoB9rJprnrrrsOlW1TYS5vf/vbD+W5qXDHHXdo8ZrYJh+CtjqHbWpjEf7wwX/3fy4//f73aHTSznYKLYiZiBBNhNBCJ0Ae2jHWHS666KLZghT5PO5xjzuU9yYCyjGXbajL1VdfvTN1QWA5Ng36HM6tlm/dIcq222BfnM9d8Ycow1zbMA/NexNhbl0e/cR9ywd+/HuW93/31yzv/aZnLO9/4zcvH/7QBzRZUsd2Cq0I5joAjyihhbBpUI8oobUNRJQjIo+5wCYR5YjII4JtElpz23sEEXah0No0u+QPI3xZhFiLIrIcmNmC2Lrv1V+um5I6Umi1sEuOJWLgiXBOUUSUIyKPuaTQ6kNEe48gwi4ptOKJ8GW7KrQIZrhSbE0ihVYLu+RYIgaeCOcURUQ5IvIo8da3vnX5rGc9a3+QPPfcc921S0dFaH3u537ufl3wucS2C613vetdy+c85zn7dUFAXC8i7MJyejzvec9btS1sf8ITnrC89NJLNUkYvf3hi170ogN2wfdeRPiyMaF1ySWX7Nfl/PPPd/t/FEPlmANmth75+Ec0OhlmkUKrgV6OxToTBAxcx48fX4UrrriiudMcO3ZsdJ/SwNOC55wgKFBmlp9O3wakaQH7PP3pT9foA2g5pqB5XHzxxYfKznrRNjV1weB31llnHbA7nKx3LnoJrSi7eOXGImDEPelJTzIpHwPx2t43gdfeX/7yl6/aFcoPUYKyon4QJ9g2hp5TDTyvFv0+BS9fG89t+n0MpNM6MLz2ta89ZPde/pB+BceiCIZPgwDGZ03vYW1T40M9X9ZKSWhZIf/617/+wEVKTZ9Tu9Ts55Ujgofe9Yur9VpJEwtYY09je/KUpzxlFabCq5yxPOY6AI9ejoWdjsFeuaFDtXYaDhpvetObdNM+3sDTiuecUF7rBDyxMuYkLBzE9TjK2PYaNA+v7Batawns5129PvGJT1yec845B+J6Cq0Iu0A0erMk3vlhvLb3TeC1d1telh8DOr+j7Q2h59RCQarnRL9PwcvXHo/bnvrUp+5/XywWB9J7aJ6W8847b7V9HUIL/ouzpFonlAPbx7C2qfGhni9rpSS0tA4sD4PnGyyap9rBQ/eJArNZmNVKmljAGnsa2wsIiGc/+9mjIqmGU6dODeYz1wF49HIsttMhzBFat91228oR0fGW8AaeVjznpIPP1AGd0BFh5mFolkHLMQXNwyu7RevqgbJfeOGFB+JoIy/PbRZaGKw1X2Dz0Ns7iNP2vgm89o5buUBvHXLb2ICu55R4oofo9yl4+VpRZctk48fw0rDveXn38oecvcbsjz2Pt9xyy4HtQ1jb1PhQz5e14gktzsIhQCQSlglh6NY70DzVDh66TyQptJpZwBp7GtsTT2j9u1/4heUrrvqGA3FjnD59+lA+lrkOwKOXY7HOBGGO0LJpMYBgBsLDG3ha8ZyTDj5TBnSCGTkMFESPZRnaVovm4ZXdonX1wHZrT4isoTy3WWhxNplce+21h/JA/7YgTtv7JtD2zvNhRQQDRFZNv9NzClRkaR76fQqa78mTJ/fjtDxA05fQNF5dbP49/KE9p3psls8774pNU2NLz5e14gkt+N/S+dd6ldDtagcP3SeSFFrNLGCNPY3tiQotiKzPv+jpyy9+1t8wqca54YYbBmc45joAjx6OBagzwfnBLQwELqCuxablbbc777zTpHgMHXim4DkndYKYzdH6jTkJApFlb39ihsGrC9ByTEHz8MQI7ULbjNUFgyBnToCdyWKwrEtoTbGLrv3T/RFsXZlG2/sm0PbO86Hlt+fC1tVDz6nO/jBY9PsUNF9bD4+hbRZN49XF1reHP+Q5tUsGbMA51vPuYdOU7GzxfFkrntDCeOcdD9jzO4Ru13ogwM9oml6k0GpmAWvsaWxPrND61V/5lZXIGgs62wWBZRsS0nzVj754+fd/+euW3/+eH1j++kfeMdsBePRwLEA7jRfGgAPCII4ZE34f2l8Hnil4zmnMCSL90HZCQQJQF3t7h7cQLFqOKWgentDSUFMXpNPbhTZY1iW0lLHtBHUoDYIIuq4JcdreN4HX3s8+++xD5WfAwv6WW4fa32yw6PcpaL54Oju+q8gluFipOa5N44ksBNtGevlDnHs9rg1DdzKItY3uz2DxfFkrntDijJbns4BXFsVu19vcDNp3x/KcQwqtZhawxp7G9kRntI695O+uhNLrv+u4SVUGDVbXgZCPPfCx5W/96XuWV37nY3lCeP2r3/kxTTaZXo5FO40XxkAaDAx0qhrwFGeLN/C04jmnsQEb6Ye2A7vOzK4xGTofXlwrmkeU0LryyisP7cdAYUy2XWgBrQODvc1r02p73wRee6f9vIBtWCM0BNMOiSy1g36fgpev9wMFi6b3QJrSrByDbSM9/SHEltoEgSJsDGvHUrB4vqwVT2jhfJZEFoBwKglkgjxb7MJ9epFCq5kFrLGnsT1RoXXvvffui60asO/dd9+t0Yf46n/ykpXQQnjuV36Zbp5ET8cyFsZAmssuu+zQfgyPf/zjD6T3Bp5WPOdEB1cC6Ye2AzgU1GXIscDxWLQcU9A8ooQW0P0QPGFyFISWfR4YA2ylNgHYpu19E3jtHYuQVegCnIexBcoA6W6++ebBdqp20O9T8PL11v7ZgAF9DKQbq4ttI738IcvgwTKOgXLydValYPF8WSue0AJ6XA1j/Q5p7CMhvKB5IK4XKbSaWcAaexrbC20crWBdVm0e1gE869mXPXZ78R/5M2G19HIsWicvDAERpem9YG/reANPK55zGruKRFCnoGj6UtB95qJ52PUVpRD9cMueQkvLrmHMLlNAvtreN0GpvePxGigjZskRMKDpIzdK1JxTBIt+n4KXLyiVp0aYAN3PC+sQWoC3QyEQIZh4y6z2Jdalc2GDxfNlrZSEFuCzvDTUoPt4Qftubd5TSKHVzALW2NPYXUAdAG4rfud/Ob6a4ZpKT8eybkoDTwsRzimKiHJE5DGXXkJrU6Acu9LeI4iwCwfXTbNL/jDClw0JrXXTsxwptJpZr9D69L33Ld9x4d9Yvv+7vk83NQGx9PP//W0afYCSA8BCecxuHXvVS3XTKLvkWCIGngjnFEVEOSLymEsKrT5EtPcIIuySQiueCF+WQispsF6h9d6v/vqV0EKYwxyhBfhrxlZ2ybFEDDwRzimKiHJE5DGXFFp9iGjvEUTYJYVWPBG+LIVWUmC9Qosi670veUxwTWWu0AKY2Wq9jbhLjiVi4IlwTlFElCMij7mk0OpDRHuPIMIuKbTiifBlKbSSArFCq8YBQGB98F/+61m3Dym05j664Yd/+4blM5/9jOXP/fxbdJPLLjmWiIEnwjlFEVGOiDzmkkKrDxHtPYIIu9T42XWwS/4wwpel0EoKbE5oTQXiikKrdUZKuf+h+1e3EC9/Tt3s2i45loiBJ8I5RRFRjog85pJCqw8R7T2CCLvU+Nl1sEv+MMKXpdBKChw9ocVnY0U9jPRrvvVlK7EF0TXGLjmWiIEnwjlFEVGOiDzmkkKrDxHtPYIIu9T42XWwS/4wwpel0EoKHD2hBaJEFsHT5P/BqVdq9CF6OxY8idq+pkWf5h5JxMAz5pzsQ/ZqHgA5h6Fy1BKRx1xSaPUhor0PgecY2b5bentFhF1q/Owc8Gw4HgOh9LDT3v4wAs8u3oN1x3xZDb2FVq1dQM9ypNBqZrF2oQWRdc+736vRTWAhezQ1tyF7Oha+xuP8889fXnLJJav/+F77gD7bAUvBEjHwlJwT6nLBBResttm61Iotph8KPR7QN5YHHJ3npIeoeXCiPgRyrBw1jOWBuuBdfy1MtYvX3teNtnfPLlr2FpiHfWWUfSG6TTcX5k+8ukw9Dt8jy6f/4z8eiIx4pZc/1Hp4oRamt3bBa3yUki9rwRNaWm4v1LQ7tct5551XtAvQckSSQquZxdqFFt77hDQnTpzQTVXgiqTmOK184TMuWb7mB16t0Qfo5Vj44lHl2muvXcXXPNlZO6z3+hiLDjxTKDknxHnvXquti5ZdZwdQT3VOXjlaGcqD75Ace9GwomX1BsVNCC0eW18CPcRUu2h73wTa3rWs+r0WzELzfPBCQm1s0e9T0Hx5PIt+r+HOO+9cXSABvhXh2LFjq+/oz9pWevlDHLdkC637EC12KfmyFkpCqwTE0lBdiWcX5gu7eMfw4qJIodXMAtbY09ipeA1YwbsKr7/++iqh9d7f/vAqeJw6dWrl+KP48Ic/PPpsrZ6ORaeBKbJqzinQDquDouahA88UPOe0WCxG66IDtKJl1/TeoKjlmMJQHtgGhw2hpcceQsuqzh7Bbl+H0MItadSFs6i1TLWLtvdNoO1dy6rfa7HnozZ+Lpov25RFv9dgLyJs+XEhqNtBT3/o2aJ0Tj3sbTZLKQ/Pl7VSK7T0BdFeXS1jdvFeSu0dN4oUWs0sYI09jZ2K14AtEFh4ITTeWVgjtMAz/+b/sfzaVx5+/ALyUEc/F9w+xKt6SqzLsagwGTqnRPPQQVHz0IFnCp5zgk3G6oKrsiG07Gpnb1DUckyhlAccmhWPSOfdFvLQsnJQtMFuX4fQsttwS6W2LlPtou19E2h717Lq91p4LnABabF2Pnny5H78kF1qYb6Ex7Lo9xq4j/diaW7XtroOf8g4Lc8QvEtQaxfPl7VSI7R4cWOD1lVhHiW7eG1XjxtJCq1mFrDGnsZOxRr/j978s8vfefXrls957o0HtgMrtH74pr3l1df+QjG89Bt/eiW27vuLB/fzwb7oQKdPn96PiwDP1brtrts0ep+ejgW3IIAnTGo6jXbYCy+8cDAPHXim4Dkn3GpgXYCWAcG7ArPogA5bI18G7N/DsZTyQLy9bYLvECg1qBO0jp5BB69SOVoo5YF62CtkiKzauky1i7b3TaDtvcYupXNoYTqvjp59a/IcQ8vGslu0Hrrdg2XV/Wy8ttVe/tAeh36mpS68xaZ5AwoW7xhzqBFanljSPqPY86+B7Vjz0ONGkkKrmQWssaexU7nwvC9ZvuhLXr8SRhBZEFv/4w/+eLUN4gjrs4AVWh/4g4/v3yL0wku+/tZVfhbMimERoF5RzwWPeHjGl1y63PvP79RNK3o5Fv4qpiSyajrNWIfVPHTgmULJOSEOA7rWgUHXeig6oHtB6+qVoxUvD7RZu3jWOsqahfGeE7To9p5Ci+sjWe7bbrttvy56W8hjql20vW8Cbe/2vHuzDAxjDKXj+hkV6XPRY3IQBqgLZl+1HjXHtb/O84K2kV7+EMeibbDgW8tRU5fSuleCbdYuJV/WwpjQ8kSWrWuJMbt4i/u1HJGk0GpmAWvsaewU/uTEv1/+8Bd+7fIrn/39umkljLRxICB+CM52lejRmLBO6+8ce6FGr+jlWIB9FIINmG2oGdCRdqjD6rnSgWcKJedUqgtCTV2mDuhz0TywlolxJWc3hgopRbf3FFqIg234CyYNEF5DTLWL197XjbZ3nvfS4McwBtLwAtJD1yvW5DmGlo1Ca0gw1hwXM9GYpeS5sQHxdqYa9PKHKCuOCQGhdaitC85Fi11KvqyFktDSNVkatM8oY3bRYwIvLooUWs0sYI09jZ0Cno91/VM/r8rALWu0hqg5VitDL5zu5VhAyUnWCBMw1mH1XOnAM4WSc0KZ+TNkG2p+cQimDuhz0Tx4NW1/Gq5hDDrEErq9l9Bi+7ryyisP1YFhzD5T7eK193Wj7R3lvPnmmw+VX8MYnDkZChb9PgXNF3XB96ELnNrjIp0nuL39e/lDHOvGG288VP4pdRkKlpIva6EktIZEFoL2GQ+kK9nFe2yOliOSFFrNLGCNPY1t5YXPv3H5guf9724D9pgqtLAmi8fQRY5RXLP3bcVnavVyLBFo5/WCRQeeKUQ4Jw/7E+ZSwK+KLBHlsHkM3fq0AWJsCA6CQ2EdQkuPWQpDTLVLj/beirb3Grsg1KL7IXjPOGrJs4SWLbIuGMzPOeec1eB9/PjxffHmDfK9/KGW2wu16H6l/SN8WUlojYUaoaV24WOOPLsALUckKbSaWcAaexrbCtdQlRrxUWLoHYq9HMsm0IFnChHOKYqIckTkMZdeQmtToBy70t4jiLDLtvjZXfKHEb7ME1qbomc5pgit+17z3NV+CJ/4oVfp5u78xXe8WKPWyXyh9ckPf3R12xBsiwOYA351mEKrjgjnFEVEOSLymEsKrT5EtPcIIuyyLX52l/xhhC9LoVXG7gPR9cjH/shs7c+RF1r4dSEWwoNtcQBz+N0/+72NrNFaNxEDT4RziiKiHBF5zCWFVh8i2nsEEXbZFj+7S/4wwpel0Cpj93nw5E8sH/jR7zBbd575Qss+emFbHMBcUmjVEeGcoogoR0Qec0mh1YeI9h5BhF22xc/ukj+M8GUptMrojNaj99+7+gzRhQBwS5EzXZ988xuWn/r1t63SUZRhVur+7/v61WfkhzT8DB76rf+0+o80nMF68N/+yH4c/+P4hOlKeQcRK7QuuuiiVTjq5K3DOiKcUxQR5YjIYy4ptPoQ0d4jiLBLCq14InxZCq0yXJ+la7Ss6IHIgsDBf+8YiPv07/7m6jPSMY3NAyBeZ8wooiDquN/DH/y9/c+lvIOYL7Se/9wfXK3TAtviAOaSQquOCOcURUQ5IvKYSwqtPkS09wgi7LItfnaX/GGEL0uhVcbuY4WRFWAUYVYMWTQt0zA9xRSgWOIMmd1mZ8go+jRf7/gzmC+0/mBxw/L93/V9q8/b4gDmkrcO64hwTlFElCMij7mk0OpDRHuPIMIu2+Jnd8kfRviyFFpl7D6YOdLbfpahGS3MQpWA4OLtQ4J9cPvRCi2A46vgG8p7JvOFFnj+l//z1f9tcQBz2ORieDwB2D6BHE8m70XEwDPmnOwDFL2H6kUyVI5aIvKYSwqtPkS09yH0tTf6PDESYZfefhbPkDv33HNXx4A/wquEPHr7wwj4vCkGfPceAj3my2pYh9C65JJL9uty/vnnu3UBPcvhiaAxdB98xxosgJklfFcxxJklijIIMMxGMc7OViGOs1MQXHycBNeCeXnzViEo5R3EIkRoYZ3W7/2/H+ruANbBpoQWn9yNzoPOhP/4fscdd2hSF+tMSsESMfCUnBPqcsEFF6y22brUiq2aBzDqQ/68crQylgcGz5JjG0LLrmEdDyxVUJezzz5boweZahevva8bbe9eXbTstfCVRjif+M+3IniU4ltgeYlXl6nHga34RgT75HzvvbK9/KHWwws10D/xQbt8iv9ZZ52lSYu+rAVPaGm5vVDb7lh+vKkCL4PHZ7ymCJ8VLUckKpqSURawxp7GtvKG73jL6j2HbDhD8N1MeJ3HFGwD9Tr/XH7y/f9m7Wu0Si9A5Uumx16NArTz6rnR/HXgmULJOSHOuwqurQscj3U+3qtf1Dl55WhlKA86Nn2xbg1adovWdV1Ci2UZe8G3hQM6qbWLtvdNoO1dz7t+rwX1w0UFPyMcO3Zs/7ue3zG71MDjELUL0O816GvAgH391GKxOJC+lz/02hHRupfAeeeFndYJ9dR+XPJlLZSEVonzzjtvsK4WrYPG6QXg0HHnkkKrmQWssaexU8A6LTy49Opzn6ab9ol4bY73WotI/sGpV65daKFT6EtOKbK0c5WwaRE2JbTgjMfqomVTdNCrHdDnMpQHtsFxw0HrscfQslu0rusQWrgljbpwYK1FB/Rau2h73wTa3vW86/daMHsF9NYht+mA3nK+S2g7UrsA/V6DFVX2XNh4e0u0pz/0bKHndwjc+gRYjmH344um9YLP82Wt1Aotfcm0V1cLzjnTQpwR2h1B7xZ4x40ihVYzC1hjT2On8qrLv335nOfeuDz5fx9ckEZaRRLF26fvvW8/rjWPVjbxUml0CjgEjbNhDE2vYkbz0IFnCp5zwnHH6sLBqYQOerUD+lxKeVCQ4Jhof+qkx9CyW7Su6xBauDXEYw6lU3RAr7WLtvdNoO1dz7t+rwGzJlxHqeeB2/T86vcp8BhE7QL0ew22/BYrVq666qr9+J7+UG2hL0Mfgu8pBXg/oN3vyU9+8ioetrGzjZ4va6VWaOlLprWuCs4503rnyjsn+j2SFFrNLGCNPY2dCox7wTlPW4ktCCSEr/vKxxbK40XS11xzzX6jwHdwz7vfu/zgv/zXxfDel3z9AbFlG9bdd9+9f+woILJe/pr1z2hRnOjsj9eJPDQ9Zg9xC4NB89CBZwqec8KxrNDSciG0Cq0LL7zwUB7qnLQcUyjlgXjrlPEdV/m1aNmtXXAu1im0UA87y4JborV10QG91i7a3jeBtndtY6ybhiGYR2lfPV9Av09By1Y6joYxmM67kOA2rHciPf2htQ39TG1deD4ouLyg9vd8WSs1QktFFssyhH2Zu2Lzs+j3SFaLzD/xV5MfNWBxui5IB/yFYcQDQvGLQz78tAakp2jkQvhOLGCNPY2dimfwd/zsqdV/CKsTJ07sx/M2Yq3Q8tBjzeVjD3yseNsQ9HIs/KVhSWTV1FPTe8GiA88USs4JcUNOzooWD3WCirfdK0crXh641YAFp8Q6Nl0XUULrr8HWpafQQl1suW+77bb9MugtLg9vQLeU7KLtfRNoe7dl1bVJNozBBfBeQLvR81qT5xhaNmsX1EVvY2r6EkhTugjiGkU7U97LH+I4tA0X5msYw/562wu6jKXky1oYE1qeyELQPqNwDS9veypYDzt03Gg+/b5fW4mShz/0Ad1UBOkhtvRBovx1oMYr+lBSjzlCqzMLWGNPY6fChuMBoWUbijb0EhBZfE6XUjrWVPBC6R/+7cdm2jx6ORb+aqkUdM2Th+7jBYsOPFMoOSfEYZDR49fWxRuwLd52rxyteHlgTQRm6LwBrKYuQM+BhnUJLS6+BVoXL72yi0ILdrWPIdEwhqbXgF/davq5aNmsXebUBeKk9FgKgDzsgvhe/hDHQZ3s2iQNY9jHIJSCpeTLWhgSWkNiXvuMggtwXYNlwXnimjSi5YhmJZxe/eUaXYRiSoUNvqfQasRrwAS3+ey0cyldCxF5WDCbdf9D92v0Pr0cCyh1xKhZEz1XOvBMoeScUGb+xN0G75aEhzdgW7ztXjla0Tx4NW0XA2uoQffRsA6hxfala11sGLPPrgkt+/iCUhiDwkZB/t7g6KVtRctGuwyJrJrj2hlOL+iFRS9/iGPdeOONh47fUhdQSocLJ23rJV/WQklolWayGLTPeOg+GjQPxPUEtw7vf+M3r4TKp375p5ePfPwjmuQAFDR8tyDAc6z4VHcKLTwLiw8dtWlVaFFQ4VlcfJ8h9mM6PD/Liih+tk+dt0ILefCzfVeifV3QDBawxp7GToVGL4FZLaY5ffq0bh7l9ttv39/firYI3v/7v19cBE96OZYItON5waIDzxQinJMHB46h0MOx2DyGbn3aADE2hu6jQX/Jhbi5aB56zFIYYqpderT3VrS919QFoQYKFNxWO378+ErwYBG2R22eQ2jZIutSykuFCejlD/XYXqgBzyBEWghELH7nLK4ngCN8WUlojQXtMyWuuOKKQ/sieD8Q03L04hM/8u37s1JDs0PchqevQ1RBCFEUWaFl80BaCioVWhZu0xktxq/EmInHZ8SVhBb+Bz8lfgFr7GnsVGj4o8jfe+PfW77q+Ldo9AF6OZZNoAPPFCKcUxQR5YjIYy69hNamQDl2pb1HEGGXbfGzu+QPI3yZJ7Q2Re9yPPDj37MSJJjVqkFnlzBjxFmjktCy6MunMdPEp7en0HL4v9787uVH/vixx+JP5d/85E9q1GzGbhuCXXIsEQNPhHOKIqIcEXnMJYVWHyLaewQRdqnxs+tgl/xhhC87k4TW2AyWYtNyATzFT6vQ0ncaWqFl13oxL75eh3BGbUhotaz1qmD9Qguv63nvb39Yo6s59pK/O/isqyn8/H9/2+pBpWPskmOJGHginFMUEeWIyGMuKbT6ENHeI4iwS42fXQe75A8jfNmZIrQwi4Vbhi1YAYW1WSqI9DuCXR/Fx0AwH4o1+3JoCCfkzXR2Voprs7D+iu9YLAkt+95Drv+aydESWr/17nfvi6y/84IXhoitl3zLV1fns0uOJWLgiXBOUUSUIyKPuaTQ6kNEe48gwi41fnYd7JI/jPBlZ4rQsqIpqSJWaKGhjXW8uULr9d91fCWM3vFrvz4okG699VaNcmmZHdslxxIx8EQ4pygiyhGRx1xSaPUhor1HEGGXFFrxRPiyFFpJgVihNQTE1dt/6ff3hRb+TwXCCKJriBoH8J3/5fjy+9/zAxpdZJccS8TAE+GcoogoR0Qec0mh1YeI9h5BhF1SaMUT4ctSaCUF1ie07vuLB1fiiuF73/grmqSaCKF17FUvHXwKvMcuOZaIgSfCOUURUY6IPOaSQqsPEe09ggi7pNCKJ8KXpdDaDnTN1xawPqEFvvaVb9kXWnOYK7QgspDHr3/kHbppkF1yLBEDT4RziiKiHBF5zCWFVh8i2nsEEXZJoRVPhC9LoTUMF5xzkTl++deDM15oATzeYS6vuOobVg8YHaLkAP7V7/zY8pnPe8byp975U7pplF6OhY5zKLSAp4DjHWxDRAw8nnM6//zzD5VdQ+0D+gjqgodCDqHlmILmoeX2Qm1dmB6vBrn44otXn+07FEkvoRVplwsuuGC/LnzPGh4CiQdEKtim7X0TlNo73yOHwPf58fMYpYd7arDo9yl4+QK+yotvZcB/PFDXe6Clh5bbC7aN9PKHhMe0b2aosQvwbDOE58taKQmtHnYZ66teOaKYIrTwzCw+9wrUvP5mbHuJKUIL+/QSfst1Cq3rr7/+UGOZwjXXXLO/P54UX0IdwG/96XtWj3CoeYxDiV6ORTsOB+Kp54ovVB1ySqWBpwXPOWnZ7UtogdZ1DPuE9iHGttegeWhZPeddUxek816l9MQnPvHQE8R7Ca0xu6AeNXWBMIG4Uko2Qpy2903gtXe8ioXl5tPC1cZDDJ0z+0oti36fgpfvnXfeuRLAAG/NwPZjx46tvsNeYy9yB5qnhe/JXIfQmmsXYG3DfYfwfFkrntDqYRe1g4fuE8kUAeTtg0cz2OdVcbYL8PEKNg6Pe8BnfUo8HtmAeD4OgkIL4g5p+TgHwDyssLLH4eMc8GgITYf/KC8fFcFnefHY2K4PR0XZlusUWkrtS6Utp06dWr3Ghww1JjqAP/mff7K89Au/YHWr8Gu+9WUHEzXSy7Fox9FBcaieCmZ+ILTo6Et4A08rnnPSsuuArnUdA+lRF7wCZOgKUMsxBc1Dy6rOXrd7oOwXXnjhgTjayLPtNgstvFBY8wVD+SJO2/sm8Nq7LXdNvFI6Z/reUot+n4KXL9oT0JeFQxjb7UNonoB9j/mtQ2gNnTsv3mNbhJY971F2UTt46D6RUPi04O0DQQJBBHHibffiAGbGINKAfR8iwX6fETj7z9UCjCMrYWUemkpBhXRWzDEdtts8rDCD0LKvFLJplpsSWpiJsoMmnsiOh4aOPZn9xIkTqxktMtSY0OiR5zf8h1esRNb3/dD3apJmejqWKKFlBQn282ZSgDfwtOI5Jy27N/COOQkL88c+Q+8V1HJMQfPQsk4RWidPnjz0Ml4rsvSY2yy0sI/me+211x7IF7dFLIjT9r4JvPZesoEVFkOUzpm+RNii36eg+XLW127T49cc10ujddmk0Kq1C9gWocXvnu/g9rFZLS9Pr91ZdJ9ISgJoCG8fiBQIJgRvuxcHIHiGniSPOG63L5fWtPhOwWaFlt3fprPHZTyFGmfgGE8+IwQXsMbefuwauPvuuw/MZuERC/j1X+3CdOwLsYWBQ19MjduDEFfP+JJLV+IKedfmW0NPx2I7DmZAvE5Zg01LB4zpa8UbeFrxnJMO6LAXpsoZtK5DYG2Gvf0JgeLVBWg5pqB5aFk9ZzlWFwgtKz5UZOkx1yW01C4o41hdaD+i9UA4ikLLKx+3DZ0TFVo6+8Ng0e9T0HzZLr32aePH0DReXWx9e/pDBI2324bsAqxtSufF4vmyVkpCq3R8a7chvDw1wM9oml6oYKnB2wciBLfoaoQWZr2seNpmocVXBGGfz6xLW8Aae/t7rgE4fAotzGBBZNUEggYEgYVZG9zzBhBVX/WjL149EwtC62MPfGy2A/Do6VhKna3WScLJYxDnovGh2xfAG3ha8ZyTDuheKNXVQkECUBd7S+SWW26R1DGORfMYK6t15kMgH71daINlXULLCzV1QR3sujkNenWOOG3vm8Br7yib15YAF/lrfSzW/trfbLDo9yl4+ZbaFkPrLSpPZCHYNtLTH2r9SI1dgLWN1sHL3/NlrXhCK9ouemuYQfuuliMSFSw1QHzg9hpfi4M87G04ii4IE6594q04xHFtFEA+FDyIo1iytwE9oQWxxnVcOIZ9xQ/SIA7HsrcybbpaocVt5vsC1tjb37oG0ADs7b+WGS2sz2pdoxVJT8eiHYXUCi12QAARqh1c8QaeVjznFDWgIx1vuWldsDBX0XJMQfMYK2uL0NI6MDz5yU8+kHbbhRbaFn4tqfsyKIjT9r4JvPbulZe8613vGtwOrP1LwkTz0O9T8PLFL0D1uDZg+xjMc0g0rktocRG8UmMXQNvQR3nB4vmyVjyhtQm72H16MEVoAYoRK1AI32Vo10bxl4l27RP3tYIHIg3xuhgeWKEFuHBeF9RzkTzLRbFl07UKLbPvAtbY29/aGcxEcRbKUrtGC07e3i4cWlA/1wF49HQs2lFIrdBCmssuu+xQB2TQ9U3ewNOK55wiBnQMWqjL0OCla8+0HFPQPMbKWiu0gJYfAbdGlW0XWoA/U7cBtlKbAGzT9r4JvPZuH+1QCkPgfN18882D7VTz0O9T8PJlvEcpXkG6sbqsQ2jNtQtAOa+++upD+5Xy8HxZK57QAojzHk/jpfVAOghPLb8N2ndr857CVKF1JoFzxJm55bqFFpz9XLggFwGL40vMdQAevRyLdhovDAERpem9YKfbvYGnFc858SfMQwFXpUNo+lLQfeaieejxvKAObi69hFaEXaaAfLW9b4JSe7/iiisOnQeEoV+4El4EjQWLfp+Cly/AYI54DMrHjx/fH5y9Qd5Dy+2FdQgtosdGqLELqLGNxfNlrZSEFs4/HuOyLrtwn16k0BoGv3S0M1/LdQutdTLXAXj0dizrpDTwtBDhnKKIKEdEHnPpJbQ2Bcqx7e0dA9655567P2jpr0QjibALy+mBC1HWBf/116WR9PaH67RLhC8rCS2A2d512QWUyhFBCq1mFim0GujtWNbJ0MBTS4RziiKiHBF5zCWFVh8i2nsEEXYZElrrZJf8YYQvGxJa66ZnOVJoNZNCq4VdciwRA0+Ec4oiohwRecwlhVYfItp7BBF2SaEVT4QvS6GVFNhOocXONyfMdQAeUY4FizSR1ybD5Zdfvvo/B9QFHVrz3kSIcCzbUJebbrppZ+qCsE1CC+dWy7fuEGXbbbAvzueu+EMunJ8DhZbmvYkwty5DpNBqZjuFFh3JnDDXAXigAc/Nl+JkGwLqM4dtqgvCXDS/TYa5aH6bDNsitLRcmwpz0fw2GXbJHyLMYZvaGEIvUmg1s9hKobWtRAitJEmSJDmqpNBqJoVWCym0kiRJkjOZFFrNpNBqIYVWkiRJciaTQquZ7RZaeAF17QPq1kEKrSRJkuRMJoVWM/FCi6/6mANfrXMmCK1Tp06tztfQU+63Fbvw8vrrrz/weqRdgPU6auBFybQLHoxo3w+668BerPuUN1HU7DP06q+poP9PsRP8I+u7Th+CNw20nAf4cusvWn0F6glfOQRsf/vtt2v0bFrqSWw7nGLXqfC4PUmh1cwiVGihkcPIUxqmx5kgtPCCbZyvbapnLdbO+Ny7g68TiBUMJjUD77ZhX77OV1adKaAfcbBF3e0L7GuosXeUf7NMEVpIb58wXlP2KFqFFmxCH4e6tuwLjpLQQhlgCwpf2GhdIjiF1lYSK7TQuNCoMEhZp4F4+zJpNlzbgNFA2Bi9GS1s52DOqyFsx3HYuHAc62yiryZ6CC2UkTMQvcH5817qPRV1QLDDpmaAIusF/v/2zqXVmqOMwj/HP6BzBeeCYwc6deJQHAhnoiNnCoIjdaaIOlACRvAIKngBQYKCIKKJGKMmJubiZ4ifrAMrLl+qelfv3bd99vNAs7urq+v61lurr1t1k51t0S+y0SXzSaElNE5qX22F6rXVJCNSaIkl29Ws0ZbnCK2l6nZOH10itMRSZU+OIrSWrNtcv4bQOiTLCi11sM86UhDVCT4NV+s+A6j7e1e0nLYnEP0KX1EzS/+f1BpCy2VU/V0P/TrcDlDtl2fqQm3tdQs2r7sNte42rP1wKdUBpTDxZO8+cn+5vC2nqzA5iqyXrki4Xhbb2la7ZBpL1ku4bso/JyHbqSfFFMk5Ufp49ZnLlmfyao9Ma0nnWIWWcPrqA5dHZfcVH7d71jXL5GN8dp71ch+nLdpWtT53Er+EFFpqY7d32qPKmb4pfU/2lcquuD7G6eYxiuO2zhPKbDut5wlI2o7D5wotlaWOP5N95HKO9pHiud5C7WkbyfotJbROjXVjEeXyuRw6xu2Wx6R/yPGlvBxHYZmH4jkPhdsfz6mn6I3lkbpO+bXaJrnPeSK0DsndokIrjSAdkMJ7QsvGns7Y+6eElgdE3a98FC4jtiEvxdJCK51rDryW020NnmzTvJqnuE4rHUvth0upDshO0I7KKMyCpdZLE16rDxPXS04k+7TndC4lBWGKkZa91auootbTfafwvJXl8C2FlgVVDW+1X6teWU7bWYo3hzt/re8htNyHFldpK7I590MtXxVaRm3mY5RWCrUUL25bxXWcqb51G1ebOUVPaNVy2w+O9lGO4YrqlPbSyr9HCi2VJwVbkmM9xWkVWlm+U/4h+yhPBvXbq4NtW/Ti9Oj191RdW+UWVWhlmyTOE6F1SO7UI/c19Bw8COsi8kxI1ElY+9LJeH9ObErDzkDH9ISWUHprGNvSQqsO4CyzHENu1/qo/rWtnZ7bR6h9fKz218F+CbX8mmTUTxYOudjRuV6etHqioFUvO9uMZ5asl8rYEiPCdp6Ta7VBt3kuok6mDt9SaKktW2XzPrdjvQIhWvWykKlXK7yt9T2EVjJlj9WGe0Ir99WJMMddLnl1P0lf6WOrbZzCgqNyaR/VdLXtyduLuERoZVgta2+sV6GVeLse4/CaR4bXMnnu0OL+mFNPUctnahl6dc3jq9DKeBJntU4IrUNypx65r6HnUDu33kbyuiZiG5gcTssZeX86Bxmctp3WlNDS/no2vgRLCq0qpETdFh5orX29Orp9xFZCy7dp1Ccjzzb52NYVrV69qqPJPJasVy2765WozAprXdGSA2xNmnUybY2PJahCS+PMZ8Jar0Ik0XGedFv1apWzjkPFaU3iW9ASWlP2WCfRntDStttwSmjVvB1usn3FuUJLtOp0aR9VIaN11zsn8SWElqg2ZupYr0LL41G/7rN6jMuadU1qeNZH+84VWorvq5nJaF2z/aeEVu0ngdA6JHfqkfsaeu1o8LQM/VKWFFo5kI0nSDuTHDCeLNLxCQu2DNO2B2Re7lcaPmNbApfH+VcxIseS9cx6Zd3tHPJ2i+uVTm7K0bhep95MOkVL+CnPvAKifDKOhZLjCNdJiyexOplm+ZcUW3mmq3LmbQlh8a3F7e1jsg4uU9ZB1LDWJJ5XLGu6azIlJG2POXnVSbQKLbdVlr8KLU+gtp2sv6j9ahtSnEuElvA40ZL97DCXe7SPqtBSW3pspY3OFVqtcWVGxnoVWi5Lipd6TNbD8VVut7O2s0xOO+sr5tTT5BjLfh2pa5Y7/XWNZx+jtFJs5vFrgNCazd2jFFrnDIwRlhRaAHBc6hUtOAZVCML2ILRm8ziF1loDEaEFcBsgtI4JQmt/EFqzeZxCay0QWgAAcMsgtGazvdDK5yOuDYQWAADcMgit2VwmtOrDhCMsIbR6b9aszSVCSw9EnvOwa4t8OLuSb3KuyZLtP5XWWs/b+eUCpb9Uv4yytP3qNpcfsq0Pvm/BknXZGj+0fAlKY4sxN8Kl4yXfCt8L9UcurTlm6uWBvcuf1M8e9crcs8Fe+J4gtGZzdzVC69zjlmQLoTW3nhJd+cbhVow4gJE4Sb7VtCZb5ZPM7dc5qC5rvGXbY+u2W5MlhNaROJLIOJeeIMl+mhJaR0L21XoLtvbTNdkgQms2ywktrVu910lFYVryi8Bar6+MGz+IqiXXc0lDzVd3fUbvV2F9pl8/PXAOCK3/MeIYRuIkWwmgLV6Brszt1zmoLgit80BoHQ/1R8tXZj8htPbhP2+8htCaz92iQstoAPhSehqUv+PkOD2h1fqwW05U+W2ROih9rCbT3t8anMtSQktlU3ksNvOqYNZT4SkQLRjzmzhVaNV29CBXup6MtZ7tdI7DynxUF+eT4dV5ZN2yPxyvCi21jeuW/xOmcKel+EpLbWJRPUJLgCvM5UobVDx/Y0i/2aY+3uXUyYbC/P0hU9ddTqVnO831KRup1O+VCZUhT2r8zSSl5TrKHlxP181xRJa516+ZT64r7exj28geIneKltCyrak+aWuiNW7y+0ZqZ7W3jt3jBKjl51rjK9+qVJ1cL9XVaXhcOc5WVFvOcGM79rf3snxp37Zp94n2VTtfkzlCy2O/NdbycQO1jfopxWbvUZKlefOLn3r61lc/W4Nhmjv13H0NHUUd3xNaNoDqxOy0ekJLRtmaVHoTlX7rR9zs0DO8xjuHJYVWLVuKIHOp0KqDOZ1pK3wOvXxaAspkvq14PaHl56mS7P9sixrvFIrfsiX9tmxY4RYtcm4WVi0yvSn7TbSt+rZs5BQWDRIKtY99fL0S4HBPQj0y/1xPcVXtqGcXU/lsTUtotbb9IVS3neptO3BfLf3s3TnUtlWZsr+1rjDV23FT/FahtQcqy4jQqnZsoeJyV3t02Jb1miO0jH1ehuu3zose53lBYW24mnUWd+rF+xo6SnZ+GkpPaOUEoPU6UExrgExNVJlOnnHWiapl8HNYU2i1JuQ6iSveGkKrxhuhl09LQJkjCi21pdu1ZyOZpvZXh6dyu2316xOIXr9W+020fa7QEoqn9FtjSLQmqEQ2ZwGR+3rrtyS0VFdfCc26XqPQUplVB5U3T+iuWWh5e0pombTzNTlXaPkYh7ufWrT849I8eeYrDyLrX9/4Qt0Fp7lT79zX0FGy87OjU1Rof55p5ITjgVCdXa77kqiOtcjIiSodQ946ak1ULYOfw9ZCS/F9CzYFwajQyvWMt5fQOhWvJ7REdZqOlzZ4jtBS+2Zapxx8S2gJ92Hti1a/Tgktx2vZyAiK50mkZe+tCariMuS+3noKrZpnxuv1/d5U3yNatuZ2a7Wp+2qLCe8UtW1VprRXiyrFa9lx+tO96qJ8T43Dlh1XoVXtsVL94BosJbRkk9UukzX76p2XXngQWVzNOps79c59DYU2awqtvHWo7XzGzU5Ev1VoOY4Hbg5gCw8tefZWHczUAO6RAzvzzLTyORChemtb+WcZMk6KrXrV021TRZrbYnSiU7uoPRRX4jxvYbuM+cxDpqk83JYuq/tFuIwW/Sm0tO3nf1wHC+iaZ8tGejgvLbYjYRGR4a0JSmQ5jNtCZc3+qv2a5c6yuE1Ez0b2xnaQi2jZmnDbub1Eq6+yzbck6+E+s51q2ye9+nU/aN31TKHlftbSEj5rUfvD49u2pbK07LjeOhQ+Jk8GnO4WVPtyme2r7OezPLKneutQuB/ts9K/L3378O2ff/9dcaVFYgvO5k69eF9Doc0lQgsArpt6grLVZL0GOemLWjcAWAyE1hwQWgC3i640WJzoasKRrszNJa9S+solAKwCQmsOCC0AAACYAUJrDggtAAAAmAFCCwAAAGAlEFoAAAAAK4HQAgAAAFgJhBYAAADASiC0AAAAAFYCoQUAAACwEggtAAAAgJVAaAEAAACsBEJrD1799zs1COBR8vnn/nEIez9CGQC2QuMODgNCa2t++tJbTz/ygxdrMMCj5D1f/8MhnL7KcIRyAGyBxh0cBoTW1rzw+ttP3/ut52swwKNEDv+bv3+9Bm/Osy+8yQkO3AwIrUOB0NoDBgHcAhJYH/jOn2rwbjDu4Bb45M/+9rDAYUBo7QG3MOAW+PiPXqpBu3K08gCswZFObuABhNae6Az7Q9/7cw0GuFr00LlujR/56tFRnhsDWAqPOzgkCK09kcPXosu8eoYE4FrRSx6yYYuso+5JWMgAAAXoSURBVAstjzuVG+BaqeMODglCa29+/cqTh6tadv45CYgaXhehuDW8pjMVx+mcym8knZH8Ruo2J52pOK0Hsf3sUI2badbwVpypfEfiaFkqzki5TQ1vpTOV31Re3nd0Lhl3poa30plqx9G0RtLZstyn4mhs1XGnKy69MafF1PC5cU6VLdOqYeemcyqtpeJM9fFnfvnyu2nA4UBoweNEjl23h9KJGYVxyxZgeaZuHSucW7ZwgyC0AAAAAFYCoQWPH71tpjNsnVHzTA7ANuiqscceX+aHGwahBbeBPlbZup0BAOvhZ4gAbhiEFtwGX/7tazh8gI3RmOO7TnDjILTgNuA/JgG2J9+WA7hREFoAAAAAK4HQAgAAAFgJhBYAAADASiC0AAAAAFYCoQX78Ymf/HXoTUDF+fGLbz197uUnddcmfPC7vDUFj4f3fXvsz4dt9398/e2yZxtGfAPAFYDQgv0YFVp7C5298wdYkhGh9eqTd55++hd/r8GbMuIbAK4AhBbsx6jQ+vCz2/4v4Zd+8+rTZ55/owYDPApGhJauHn/uV6/U4FWRP5DAA3hkILRgP1JoSUzpypEdvMSOSaGl+J4AUqRp/WM//Mv/bXtC0a/SkHhSuk5bv74dqWPt5KvQqvn01p2/fve6zQlwihRatlvZftptFVrV1nO9xvO28tHSG3fO0+OuCq2aj9CxXle6WteVN93e5MozHBSEFuxHFVr5LEiKJgstO2aj4z0xKJ3qpH3rQ8ek0840zNd+98+HRfSE1qn8jZ4nS6EIcCSq0DJptym0Ru2+buuYHEenxl1PaPXyt9AyKrvqAHAwEFqwH1VoJTkZeF+eFQufKYuWw/c+TRi5P/PSuvZl/J7QGs1fk4DqBnBEekIr7TaF1qjd120dn1d2T427ntDq5d8SWhkP4CAgtGA/5gotXfFKAZOOueXwTwmtzCMnj57QGs0foQVHZq7QGrX7ut0TWr1x1xNavfwRWnAlILRgP+YKLZECKp1sy+GfElr5TIqe73B83X7QMb6V2cunt47QgiMzV2iJnq23xp3pCS2POwmlHHc+wZkad4rjdYQWXAkILQAAAICVQGgBAAAArARCCwAAAGAlEFoAAAAAK4HQgm3R20J+OF1LPnC7JMqnPqgLcKt4PHjJt/uWJN8iBIAHEFqwHXLueuMpP0wqx1zfOEzq20+jnCO08i1IgMeCx10iO58ad/UTJ6OcI7TqZx0AHhkILdgOOeDWH9VOiRuEFsBltMadPqswZesILYDFQGjBduisuvUXGXb4OsP2/5X57zuq0FIc/2VHThS5rjgWWv7rjvxmVob7fxBFFVq9ePrVtr875HjK0+XPKwiKVyc6gK1ojbv8tlxr3FWh5XFQr445DT8SoGO0v/X/g4rrsZzjrAqt3rjLcaYwLSqn6ubvf2W62mdfAbAjCC3YjpbDF3aO+s0PHIoqtBIfV78cLeoVLW3b+Wdcpe94KbSm4lloiZqP1jXZaHG5+bNb2JPWuEuh1Rp3VWglPk4ipl69qle0FNf/Z5jhKYJSaE2NuxxnrXxS7DkM4AAgtGA78mpUMuXwq9DS8TqrVVwf5ytLSRVA2lacGjfjpdCaijcitIQFFg4f9qQ17nTSMTXuqtDStsecj1PYiNByvAzPeCm0psZdjqNWPoqbQo1xBwcBoQXbIScq8ZG3CTQBpGOsjrsKLTtUr5t61agKIAstkXE9gYgUWqIXb1RoaV1p+jYIwB543CW2Ta/XcVeFVj44b3uvV59ESwBpu8ZNcZXrojfucpy18km/ICFZ6wSwEwgt2BY5SAua/J8zYWesfSmuJGrsZH3LI5/dEHbIFjpVAGnbz0lJ3OnY1gTjq2VT8UaFln5zH8Be2BY97pLeuNN2PuOobY8H4/GoRem0BJCvpincY7leYXMaojfuMt9WPhZaeVsU4AAgtADWIs/GAWAbJArzgX2AnUFoAayFrhzg8AG2Ja/EARwAhBYAAADASjwIrY9qhYWFhYWFhYWFZdHl/f8FZ0QSAFiTRV0AAAAASUVORK5CYII=>
 

@@ -6907,8 +6907,8 @@
     },
     {
       "path": "sources/primary/FORMULA-SOURCES.md",
-      "size_bytes": 3715,
-      "sha256": "2fdb9c3c80485a1b888dafc97aa331a6edd7e71314aa28ec11e83370bcc71067",
+      "size_bytes": 9711,
+      "sha256": "384a156a3d4bdc295ff9d29e59e98aa3a087c6bbb6d06c4ec61928a7635aca5d",
       "artifact_ids": [],
       "identical_copy_paths": [],
       "record_type": "source",
@@ -6941,7 +6941,7 @@
     {
       "path": "sources/primary/dichotomies-formulas.md",
       "size_bytes": 547756,
-      "sha256": "ee6747c193e3427cde89ec5547ee4fe7ab5f34e019fa5b31d761eecede7afabf",
+      "sha256": "a120500c9d64c0d3d5ada7dc703d100f8cb03070c582fdbb4ba2a39f40577e8e",
       "artifact_ids": [],
       "identical_copy_paths": [],
       "record_type": "source",
@@ -6978,7 +6978,7 @@
     {
       "path": "sources/primary/itr-dichotomies-formulae.md",
       "size_bytes": 4470,
-      "sha256": "ee78a92ce151079313f7c86f500054e24d33ed375ca6ce766badcf1f44b9c40c",
+      "sha256": "d04aac64b8cb0307ff633aed18857e556e8df309862fd23146deacb5c8436928",
       "artifact_ids": [],
       "identical_copy_paths": [],
       "record_type": "source",
@@ -7049,8 +7049,8 @@
     },
     {
       "path": "sources/primary/octa-chotomies-8.md",
-      "size_bytes": 219900,
-      "sha256": "8383e522d10072630bd2fee7fa73e7747f16595f0ef48771a6476f4952897ec3",
+      "size_bytes": 238980,
+      "sha256": "6d79e419179a68b8358daf94a06a83d543a09fe2ea7c30550edcca2b732daf87",
       "artifact_ids": [],
       "identical_copy_paths": [],
       "record_type": "source",
@@ -7093,8 +7093,8 @@
     },
     {
       "path": "sources/primary/socion tetrachotomies _4 сlean.md",
-      "size_bytes": 174088,
-      "sha256": "2b686f65e5b8807f93122714db2161b4d22faf8be9debccaebca95cf52d75e5b",
+      "size_bytes": 174072,
+      "sha256": "a80af1048b6030a27085afdd542b426b2e78ac2815197b932dbbaab0b830c936",
       "artifact_ids": [],
       "identical_copy_paths": [],
       "record_type": "source",

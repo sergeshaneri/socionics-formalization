@@ -128,12 +128,12 @@ supralocal are more complex here i guess xD
 (1 2 \~ 3 4 \~ 5 6 \~ 7 8 | horizontal) → (1 2 \~ 3 4 \~ 5 6 \~ 7 8 | horizontal)   
 (1 4 \~ 2 3 \~ 5 8 \~ 6 7 | vertical) → (1 4 \~ 2 3 \~ 5 8 \~ 6 7 | vertical) 
 
-(1 6 \~ 2 5 \~ 3 8 \~ 4 6 | long vertical) → (1 6 \~ 2 5 \~ 3 8 \~ 4 6 | long vertical)  
+(1 6 \~ 2 5 \~ 3 8 \~ 4 7 | long vertical) → (1 6 \~ 2 5 \~ 3 8 \~ 4 7 | long vertical)  
  (1 8 \~ 2 7 \~ 3 6 \~ 4 5 | dimension) → (1 8 \~ 2 7 \~ 3 6 \~ 4 5 | dimension) 
 
 —Aristocrats—  
  (1 4 \~ 2 3 \~ 5 8 \~ 6 7 | vertical) → (1 2 \~ 3 4 \~ 5 6 \~ 7 8 | horizontal)   
 (1 2 \~ 3 4 \~ 5 6 \~ 7 8 | horizontal) → (1 4 \~ 2 3 \~ 5 8 \~ 6 7 | vertical)
 
- (1 8 \~ 2 7 \~ 3 6 \~ 4 5 | dimension) → (1 6 \~ 2 5 \~ 3 8 \~ 4 6 | long vertical)   
-(1 6 \~ 2 5 \~ 3 8 \~ 4 6 | long vertical) → (1 8 \~ 2 7 \~ 3 6 \~ 4 5 | dimension)  
+ (1 8 \~ 2 7 \~ 3 6 \~ 4 5 | dimension) → (1 6 \~ 2 5 \~ 3 8 \~ 4 7 | long vertical)   
+(1 6 \~ 2 5 \~ 3 8 \~ 4 7 | long vertical) → (1 8 \~ 2 7 \~ 3 6 \~ 4 5 | dimension)  
