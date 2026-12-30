@@ -13478,6 +13478,1242 @@
         "Проектные протоколы не являются эмпирическим подтверждением соционических конструктов.",
         "Визуализации не готовы. Требуется авторская вычитка терминологии."
       ]
+    },
+    {
+      "id": "A0276",
+      "title": "R0028 · Семантические поля аспектов и проверка дихотомий: протокол (итерация II)",
+      "kind": "research_package",
+      "documented_date": "2026-12-29",
+      "research_task_id": "R0028",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/R0028/Fields-RU-02.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/Fields-RU-02.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/Fields-RU-02.zip.sha256",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/LICENSE-code",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/protocol.py",
+          "role": "program_source"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/README.md",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/SHA256SUMS",
+          "role": "integrity_manifest"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/site.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/sources.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/codebook.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/codes.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/contexts.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/coverage.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/criteria.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/decisions.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/exclusions.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/features.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/items.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/mapping.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/membership.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/models.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/pairs.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/people.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/plan.json",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/ratings.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/results.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/semes.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/senses.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/sources.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/splits.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/texts.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/templates/votes.csv",
+          "role": "supplementary_data"
+        },
+        {
+          "path": "agent-researches/future-research/R0028/test_synthetic.py",
+          "role": "program_source"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Уточнены девять приоритетных проверок семантики аспектов и АРП, 50 источников и ресурсов, 41 паспорт страницы сайта. Выделены ранние авторские материалы ЛСП 2017 и Лингвосоционика 2021, необходимость различить редакции и психонимические ядра. Предложен прогноз расстояния между двумя скрытыми классами из трёх остальных пар того же интераспектного отношения и сравнение всех 30 систем. Выявлены алгебраические вырождения суммарного отступа и равнопараметрической ridge-модели. Дополнительные проверки: граф RuWordNet, эквонимия, полисемия, сопоставление CLICS, независимые критерии 15 АРП. Пакет включает 22 шаблона CSV, JSON-план и валидатор; сообщено о 14 пройденных синтетических тестах. Эмбеддинги авторских материалов и реальные эксперименты не рассчитывались.",
+      "reported_results": [
+        {
+          "text": "Уточнены девять приоритетных проверок семантики аспектов и АРП, 50 источников и ресурсов, 41 паспорт страницы сайта. Выделены ранние авторские материалы ЛСП 2017 и Лингвосоционика 2021, необходимость различить редакции и психонимические ядра. Предложен прогноз расстояния между двумя скрытыми классами из трёх остальных пар того же интераспектного отношения и сравнение всех 30 систем. Выявлены алгебраические вырождения суммарного отступа и равнопараметрической ridge-модели. Дополнительные проверки: граф RuWordNet, эквонимия, полисемия, сопоставление CLICS, независимые критерии 15 АРП. Пакет включает 22 шаблона CSV, JSON-план и валидатор; сообщено о 14 пройденных синтетических тестах. Эмбеддинги авторских материалов и реальные эксперименты не рассчитывались.",
+          "basis": "Fields-RU-02.md §§1–11; protocol and reported synthetic checks; no empirical validation"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/R0028/Fields-RU-02.md",
+        "agent-researches/future-research/R0028/Fields-RU-02.zip"
+      ],
+      "topics": [
+        "semantics-literature",
+        "research-planning",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "R0028, 2026-12-29, GPT-6.3 Astra High Standard. Продолжение A0275.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 30 inner SHA-256 checks and separate MD verified; 50 source records and 41 site records independently counted. ZIP SHA-256 recorded. Child reported 14 synthetic tests passed; tests not rerun."
+      ],
+      "limitations": [
+        "Авторская редакция словника и метки ядер, полей и сомнений требуют подтверждения; фактические версии локальных моделей не сверены.",
+        "Независимые данные по типированным участникам и связи слов с ТИМами отсутствуют; эмпирическая валидность не установлена.",
+        "Визуализации не готовы.",
+        "Для будущих экспериментов используются опубликованные расширенные тезаурусы 2026 года; набросок ЛСП 2017 года сохраняется как исторический источник."
+      ]
+    },
+    {
+      "id": "A0277",
+      "title": "COC-01 · Когда локальные таблицы Суперэго не имеют общего сечения",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "COC-01",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/COC-01/COC-01.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/COC-01/COC-01.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/COC-01/COC-01.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "56 минимальных препятствий склейки локальных таблиц (7 носителей и 8 нечётных разметок); 1347 из 2187 частичных семейств продолжаются, 840 не продолжаются. Проверены 224 свидетеля удаления и 128 глобальных сечений.",
+      "reported_results": [
+        {
+          "text": "56 минимальных препятствий склейки локальных таблиц (7 носителей и 8 нечётных разметок); 1347 из 2187 частичных семейств продолжаются, 840 не продолжаются. Проверены 224 свидетеля удаления и 128 глобальных сечений.",
+          "basis": "COC-01.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/COC-01/COC-01.md",
+        "agent-researches/future-research/COC-01/COC-01.zip"
+      ],
+      "topics": [
+        "group-cocycles",
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "COC-01, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 15 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0278",
+      "title": "JPS-01 · Насколько близки восемь меток по А1 к правильной октохотомии?",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "JPS-01",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/JPS-01/JPS-01.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/JPS-01/JPS-01.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/JPS-01/JPS-01.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Минимальная симметрическая разность восьми меток по ведущему аспекту и вертности с правильными октохотомиями равна 8 (№6 и №12). Остальные 13 имеют расстояние 16. Установлено переключение свободной координаты при изменении нальности.",
+      "reported_results": [
+        {
+          "text": "Минимальная симметрическая разность восьми меток по ведущему аспекту и вертности с правильными октохотомиями равна 8 (№6 и №12). Остальные 13 имеют расстояние 16. Установлено переключение свободной координаты при изменении нальности.",
+          "basis": "JPS-01.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/JPS-01/JPS-01.md",
+        "agent-researches/future-research/JPS-01/JPS-01.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "tetrad-classification"
+      ],
+      "relations": [],
+      "origin_note": "JPS-01, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 13 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0279",
+      "title": "COC-04 · Распределение аспектов по функциям Модели А на сечениях Суперэго",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "COC-04",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/COC-04/COC-04.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/COC-04/COC-04.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/COC-04/COC-04.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Полный баланс аспектов по функциям на сечениях Суперэго невозможен. У 16 из 128 сечений четыре равномерные строки; у остальных 112 нет равномерных строк. Сопоставлены степени и орбиты.",
+      "reported_results": [
+        {
+          "text": "Полный баланс аспектов по функциям на сечениях Суперэго невозможен. У 16 из 128 сечений четыре равномерные строки; у остальных 112 нет равномерных строк. Сопоставлены степени и орбиты.",
+          "basis": "COC-04.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/COC-04/COC-04.md",
+        "agent-researches/future-research/COC-04/COC-04.zip"
+      ],
+      "topics": [
+        "group-cocycles",
+        "formalization"
+      ],
+      "relations": [],
+      "origin_note": "COC-04, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 18 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0280",
+      "title": "SGN-01 · Какие ТИМы одинаково переносят семь признаков Гуленко—Ньюмана?",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "SGN-01",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/SGN-01/SGN-01.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/SGN-01/SGN-01.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/SGN-01/SGN-01.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Четыре класса переноса семи строк Гуленко–Ньюмана совпадают с тетрахотомией 27. Установлены перестановки имён и знаков; 224 образа, 450 сравнений и 256 композиций.",
+      "reported_results": [
+        {
+          "text": "Четыре класса переноса семи строк Гуленко–Ньюмана совпадают с тетрахотомией 27. Установлены перестановки имён и знаков; 224 образа, 450 сравнений и 256 композиций.",
+          "basis": "SGN-01.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/SGN-01/SGN-01.md",
+        "agent-researches/future-research/SGN-01/SGN-01.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "formalization"
+      ],
+      "relations": [],
+      "origin_note": "SGN-01, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 17 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0281",
+      "title": "XBR-05 · Какие ИТО покрывают разбиения W0029",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "XBR-05",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/XBR-05/XBR-05.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/XBR-05/XBR-05.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/XBR-05/XBR-05.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "16 разбиений W0029 покрывают все 15 нетождественных ИТО. Среди 8008 шестёрок 192 достигают оптимального минимального покрытия 4; проверены направленные профили и найдены сбалансированные серии.",
+      "reported_results": [
+        {
+          "text": "16 разбиений W0029 покрывают все 15 нетождественных ИТО. Среди 8008 шестёрок 192 достигают оптимального минимального покрытия 4; проверены направленные профили и найдены сбалансированные серии.",
+          "basis": "XBR-05.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/XBR-05/XBR-05.md",
+        "agent-researches/future-research/XBR-05/XBR-05.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "research-planning"
+      ],
+      "relations": [],
+      "origin_note": "XBR-05, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 18 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0282",
+      "title": "MET-02 · Восстановление четырёх пар третьего поколения",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "MET-02",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/MET-02/MET-02.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/MET-02/MET-02.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/MET-02/MET-02.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Из 105 совершенных паросочетаний существующие четыре пары предков третьего поколения единственные с потерей 0. Второй минимум 768, при исключении одной транспозиции минимальный разрыв 704. Ориентация пар не восстанавливается.",
+      "reported_results": [
+        {
+          "text": "Из 105 совершенных паросочетаний существующие четыре пары предков третьего поколения единственные с потерей 0. Второй минимум 768, при исключении одной транспозиции минимальный разрыв 704. Ориентация пар не восстанавливается.",
+          "basis": "MET-02.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/MET-02/MET-02.md",
+        "agent-researches/future-research/MET-02/MET-02.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "formalization"
+      ],
+      "relations": [],
+      "origin_note": "MET-02, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 13 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0283",
+      "title": "DYN-08 · Сколько полюсов нужно для прогноза при переключении ИТО",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "DYN-08",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/DYN-08/DYN-08.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/DYN-08/DYN-08.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/DYN-08/DYN-08.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Максимальная минимальная длина окна полюсов в заданном конечном автомате равна 3. Для каждой конвенции среди 3600 правил длины 1, 2 и 3 требуются соответственно 2128, 960 и 512 раз; 864000 сравнений.",
+      "reported_results": [
+        {
+          "text": "Максимальная минимальная длина окна полюсов в заданном конечном автомате равна 3. Для каждой конвенции среди 3600 правил длины 1, 2 и 3 требуются соответственно 2128, 960 и 512 раз; 864000 сравнений.",
+          "basis": "DYN-08.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/DYN-08/DYN-08.md",
+        "agent-researches/future-research/DYN-08/DYN-08.zip"
+      ],
+      "topics": [
+        "model-a-subgroups",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "DYN-08, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 14 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0284",
+      "title": "LEX-05 · Восстановление тетрахотомий по составам тетрад с именами на двух языках",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "LEX-05",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/LEX-05/LEX-05.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/LEX-05/LEX-05.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/LEX-05/LEX-05.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "18 двуязычно именованных тетрад дают 12 покрытий, среди них 4 канонических и 8 ложных. Все 140 тетрад дают 1505 покрытий, из них 35 канонических; тройки постоянных признаков выделяют ровно 35. Канонические RU/EN составы сверены.",
+      "reported_results": [
+        {
+          "text": "18 двуязычно именованных тетрад дают 12 покрытий, среди них 4 канонических и 8 ложных. Все 140 тетрад дают 1505 покрытий, из них 35 канонических; тройки постоянных признаков выделяют ровно 35. Канонические RU/EN составы сверены.",
+          "basis": "LEX-05.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/LEX-05/LEX-05.md",
+        "agent-researches/future-research/LEX-05/LEX-05.zip"
+      ],
+      "topics": [
+        "tetrad-classification",
+        "source-audits"
+      ],
+      "relations": [],
+      "origin_note": "LEX-05, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 15 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0285",
+      "title": "SPC-01 · Главные углы на трёх рёбрах Аспектона",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "SPC-01",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/SPC-01/SPC-01.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/SPC-01/SPC-01.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/SPC-01/SPC-01.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Среди 29791 упорядоченной тройки проекторов найден минимальный по сумме рангов контрпример: (R12,R14,R5) и (R12,R18,R5) имеют одинаковые попарные главные углы, но размерности суммы 5 и 6 и след ACBC 5/4 и 1.",
+      "reported_results": [
+        {
+          "text": "Среди 29791 упорядоченной тройки проекторов найден минимальный по сумме рангов контрпример: (R12,R14,R5) и (R12,R18,R5) имеют одинаковые попарные главные углы, но размерности суммы 5 и 6 и след ACBC 5/4 и 1.",
+          "basis": "SPC-01.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/SPC-01/SPC-01.md",
+        "agent-researches/future-research/SPC-01/SPC-01.zip"
+      ],
+      "topics": [
+        "formalization",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "SPC-01, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 15 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0286",
+      "title": "ITR-06 · Поперечники таблицы ИТО с равномерным обменом темпераментов",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "ITR-06",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/ITR-06/ITR-06.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/ITR-06/ITR-06.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/ITR-06/ITR-06.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Минимум два цикла длины 1 и 15 для поперечника таблицы ИТО с равномерным обменом темпераментов. 18743296 допустимых и 5171200 оптимальных перестановок, 1171456 и 323200 орбит соответственно; два перебора.",
+      "reported_results": [
+        {
+          "text": "Минимум два цикла длины 1 и 15 для поперечника таблицы ИТО с равномерным обменом темпераментов. 18743296 допустимых и 5171200 оптимальных перестановок, 1171456 и 323200 орбит соответственно; два перебора.",
+          "basis": "ITR-06.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/ITR-06/ITR-06.md",
+        "agent-researches/future-research/ITR-06/ITR-06.zip"
+      ],
+      "topics": [
+        "model-a-subgroups",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "ITR-06, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 16 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0287",
+      "title": "XBR-01 · Что видно из суммы по целой модели А",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "XBR-01",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/XBR-01/XBR-01.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/XBR-01/XBR-01.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/XBR-01/XBR-01.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Оператор сумм по целой модели имеет ранг 12 и ядро размерности 52; смешанное пространство ранг 11, ядро 38. Теряются четыре направления: демократия, позитивизм, процесс, квестимность. Все 16 типов различимы.",
+      "reported_results": [
+        {
+          "text": "Оператор сумм по целой модели имеет ранг 12 и ядро размерности 52; смешанное пространство ранг 11, ядро 38. Теряются четыре направления: демократия, позитивизм, процесс, квестимность. Все 16 типов различимы.",
+          "basis": "XBR-01.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/XBR-01/XBR-01.md",
+        "agent-researches/future-research/XBR-01/XBR-01.zip"
+      ],
+      "topics": [
+        "formalization",
+        "trait-systems"
+      ],
+      "relations": [],
+      "origin_note": "XBR-01, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 6 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0288",
+      "title": "SEM-01 · Какие взаимодействия аспекта и функции Модели А сводятся к эффекту ТИМа",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "SEM-01",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/SEM-01/SEM-01.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/SEM-01/SEM-01.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/SEM-01/SEM-01.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Для таблиц, дважды центрированных по аспектам и функциям, пространство представимости a(i)+b(f)+c(t) при 128 тройках трёхмерно. Базис составляют три произведения столбцов (вертность, нальность, тальность). Доказана полнота, 46 сертификатов отказа.",
+      "reported_results": [
+        {
+          "text": "Для таблиц, дважды центрированных по аспектам и функциям, пространство представимости a(i)+b(f)+c(t) при 128 тройках трёхмерно. Базис составляют три произведения столбцов (вертность, нальность, тальность). Доказана полнота, 46 сертификатов отказа.",
+          "basis": "SEM-01.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/SEM-01/SEM-01.md",
+        "agent-researches/future-research/SEM-01/SEM-01.zip"
+      ],
+      "topics": [
+        "formalization",
+        "semantics-literature"
+      ],
+      "relations": [],
+      "origin_note": "SEM-01, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 6 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0289",
+      "title": "INC-04 · Дерево включений без различения членов одного блока",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "INC-04",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/INC-04/INC-04.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/INC-04/INC-04.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/INC-04/INC-04.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "54 из 65 разбиений достигают информационной нижней границы одноаспектными вопросами: 11 дихотомий глубины 1, 29 тетрахотомий глубины 2 и 14 октохотомий глубины 3. Остальные 11 неразличимы из-за совпадающих профилей блоков.",
+      "reported_results": [
+        {
+          "text": "54 из 65 разбиений достигают информационной нижней границы одноаспектными вопросами: 11 дихотомий глубины 1, 29 тетрахотомий глубины 2 и 14 октохотомий глубины 3. Остальные 11 неразличимы из-за совпадающих профилей блоков.",
+          "basis": "INC-04.md; finite calculation or proof as reported in the research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/INC-04/INC-04.md",
+        "agent-researches/future-research/INC-04/INC-04.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "tetrad-classification"
+      ],
+      "relations": [],
+      "origin_note": "INC-04, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 10 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and recorded file sizes confirmed on Forward. Authoring agent reported rerun; independent local calculation not yet rerun."
+      ],
+      "limitations": [
+        "Результат относится к указанной формальной постановке и версиям входных таблиц; требуется научная редактура и проверка выводов.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0290",
+      "title": "EDU-06 · Цепочка примеров для правила общей фазы",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "EDU-06",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/EDU-06/EDU-06.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/EDU-06/EDU-06.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/EDU-06/EDU-06.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Минимальная цепочка для различения правил общей фазы содержит три обмена: 1234 → 3214 → 2314 → 2341. Из шести проверок пять различимы; сохранение противоположности эквивалентно допуску обоих направлений с общей фазой. Найдены все шесть оптимальных цепочек, независимый перебор 259 историй.",
+      "reported_results": [
+        {
+          "text": "Минимальная цепочка для различения правил общей фазы содержит три обмена: 1234 → 3214 → 2314 → 2341. Из шести проверок пять различимы; сохранение противоположности эквивалентно допуску обоих направлений с общей фазой. Найдены все шесть оптимальных цепочек, независимый перебор 259 историй.",
+          "basis": "EDU-06.md; finite calculation as reported in research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/EDU-06/EDU-06.md",
+        "agent-researches/future-research/EDU-06/EDU-06.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "formalization"
+      ],
+      "relations": [],
+      "origin_note": "EDU-06, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 10 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and originating SHA-256 confirmed. Child reported rerun; independent local calculation not rerun."
+      ],
+      "limitations": [
+        "Результат относится к заданному конечному семейству; необходима научная редактура.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0291",
+      "title": "EPI-03 · Какие копии сообщения меняют вывод об основании",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "EPI-03",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/EPI-03/EPI-03.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/EPI-03/EPI-03.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/EPI-03/EPI-03.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Для каждого из 62 смешанных профилей шести сообщений необходимо и достаточно четырёх запросов о непосредственном источнике, для двух однородных профилей ноль. Максимальный выигрыш адаптации в худшем случае равен нулю; ничья отдельный исход. Проверены 64 профиля, 5040 лесов и 2604 сертификата нижних границ.",
+      "reported_results": [
+        {
+          "text": "Для каждого из 62 смешанных профилей шести сообщений необходимо и достаточно четырёх запросов о непосредственном источнике, для двух однородных профилей ноль. Максимальный выигрыш адаптации в худшем случае равен нулю; ничья отдельный исход. Проверены 64 профиля, 5040 лесов и 2604 сертификата нижних границ.",
+          "basis": "EPI-03.md; finite calculation as reported in research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/EPI-03/EPI-03.md",
+        "agent-researches/future-research/EPI-03/EPI-03.zip"
+      ],
+      "topics": [
+        "philosophy-literature",
+        "research-planning"
+      ],
+      "relations": [],
+      "origin_note": "EPI-03, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 10 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and originating SHA-256 confirmed. Child reported rerun; independent local calculation not rerun."
+      ],
+      "limitations": [
+        "Результат относится к заданному конечному семейству; необходима научная редактура.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0292",
+      "title": "ERR-08 · Смешение схем знаков между строками одной таблицы",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "ERR-08",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/ERR-08/ERR-08.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/ERR-08/ERR-08.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/ERR-08/ERR-08.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Минимальная квота 1 для EB, EG, BG и AL; для EA, EL, BA, BL, AG и LG порога нет. Даже при делении 8 на 8 сохраняются три коллизии: A и L совпадают на всех статических ТИМах. Проверены 655340 разбиений, восемь матриц коллизий и 3072 записи свидетелей.",
+      "reported_results": [
+        {
+          "text": "Минимальная квота 1 для EB, EG, BG и AL; для EA, EL, BA, BL, AG и LG порога нет. Даже при делении 8 на 8 сохраняются три коллизии: A и L совпадают на всех статических ТИМах. Проверены 655340 разбиений, восемь матриц коллизий и 3072 записи свидетелей.",
+          "basis": "ERR-08.md; finite calculation as reported in research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/ERR-08/ERR-08.md",
+        "agent-researches/future-research/ERR-08/ERR-08.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "formalization"
+      ],
+      "relations": [],
+      "origin_note": "ERR-08, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 23 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and originating SHA-256 confirmed. Child reported rerun; independent local calculation not rerun."
+      ],
+      "limitations": [
+        "Результат относится к заданному конечному семейству; необходима научная редактура.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0293",
+      "title": "ITR-08 · Согласованные представители темпераментных переходов",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "ITR-08",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/ITR-08/ITR-08.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/ITR-08/ITR-08.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/ITR-08/ITR-08.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Из 360 допустимых по фактору V₄ сигнатур реализуются 24: четыре определяют одну орбиту, десять две, ещё десять четыре. Всего 64 орбиты на 256 четвёрках. Проверены 331776 перестановок внутри темпераментов и 280 попыток переноса между различными представителями одной сигнатуры.",
+      "reported_results": [
+        {
+          "text": "Из 360 допустимых по фактору V₄ сигнатур реализуются 24: четыре определяют одну орбиту, десять две, ещё десять четыре. Всего 64 орбиты на 256 четвёрках. Проверены 331776 перестановок внутри темпераментов и 280 попыток переноса между различными представителями одной сигнатуры.",
+          "basis": "ITR-08.md; finite calculation as reported in research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/ITR-08/ITR-08.md",
+        "agent-researches/future-research/ITR-08/ITR-08.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "model-a-subgroups"
+      ],
+      "relations": [],
+      "origin_note": "ITR-08, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 17 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and originating SHA-256 confirmed. Child reported rerun; independent local calculation not rerun."
+      ],
+      "limitations": [
+        "Результат относится к заданному конечному семейству; необходима научная редактура.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0294",
+      "title": "JPS-03 · Смена установки сразу во всех четырёх каналах",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "JPS-03",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/JPS-03/JPS-03.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/JPS-03/JPS-03.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/JPS-03/JPS-03.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Биективный подъём имеют только маски 0000 и 1111, соответствующие тождеству и погашению. Остальные 14 масок не дают ни одного совпадения по каналам Ю; частичных подъёмов нет. Проверены все 4096 сравнений.",
+      "reported_results": [
+        {
+          "text": "Биективный подъём имеют только маски 0000 и 1111, соответствующие тождеству и погашению. Остальные 14 масок не дают ни одного совпадения по каналам Ю; частичных подъёмов нет. Проверены все 4096 сравнений.",
+          "basis": "JPS-03.md; finite calculation as reported in research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/JPS-03/JPS-03.md",
+        "agent-researches/future-research/JPS-03/JPS-03.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "formalization"
+      ],
+      "relations": [],
+      "origin_note": "JPS-03, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 12 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and originating SHA-256 confirmed. Child reported rerun; independent local calculation not rerun."
+      ],
+      "limitations": [
+        "Результат относится к заданному конечному семейству; необходима научная редактура.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0295",
+      "title": "GEO-04 · Двойственность целых параллелизмов",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "GEO-04",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/GEO-04/GEO-04.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/GEO-04/GEO-04.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/GEO-04/GEO-04.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Ни один из 240 параллелизмов не сохраняется позиционной полярностью. Получены 120 двойственных пар и 14 орбит группы 48 изометрий. Числа общих спредов 0, 1, 2, 3, 4, 5–7 имеют частоты 80, 96, 0, 28, 36, 0. Три самодуальные прямые №18, 26 и 29 всегда принадлежат разным спредам.",
+      "reported_results": [
+        {
+          "text": "Ни один из 240 параллелизмов не сохраняется позиционной полярностью. Получены 120 двойственных пар и 14 орбит группы 48 изометрий. Числа общих спредов 0, 1, 2, 3, 4, 5–7 имеют частоты 80, 96, 0, 28, 36, 0. Три самодуальные прямые №18, 26 и 29 всегда принадлежат разным спредам.",
+          "basis": "GEO-04.md; finite calculation as reported in research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/GEO-04/GEO-04.md",
+        "agent-researches/future-research/GEO-04/GEO-04.zip"
+      ],
+      "topics": [
+        "dual-tetrads",
+        "tetrad-classification"
+      ],
+      "relations": [],
+      "origin_note": "GEO-04, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 9 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and originating SHA-256 confirmed. Child reported rerun; independent local calculation not rerun."
+      ],
+      "limitations": [
+        "Результат относится к заданному конечному семейству; необходима научная редактура.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
+    },
+    {
+      "id": "A0296",
+      "title": "GEO-14 · Смешанные цепочки уточнения двух геометрий",
+      "kind": "research_package",
+      "documented_date": "2026-12-30",
+      "research_task_id": "GEO-14",
+      "review_status": "review",
+      "visualization_status": "not_ready",
+      "source_files": [
+        {
+          "path": "agent-researches/future-research/GEO-14/GEO-14.md",
+          "role": "research_text"
+        },
+        {
+          "path": "agent-researches/future-research/GEO-14/GEO-14.zip",
+          "role": "archive"
+        },
+        {
+          "path": "agent-researches/future-research/GEO-14/GEO-14.zip.sha256",
+          "role": "integrity_manifest"
+        }
+      ],
+      "trees": [],
+      "representations": [],
+      "summary": "Все 642 смешанные цепочки допускают согласование: для 546 подходят все восемь сдвигов, для 96 ровно четыре (h = 0, 2, 4, 6). Проверены 1272 цепочки с учётом чистых слов происхождения и 10176 сочетаний. Дано доказательство и вычислительные сертификаты.",
+      "reported_results": [
+        {
+          "text": "Все 642 смешанные цепочки допускают согласование: для 546 подходят все восемь сдвигов, для 96 ровно четыре (h = 0, 2, 4, 6). Проверены 1272 цепочки с учётом чистых слов происхождения и 10176 сочетаний. Дано доказательство и вычислительные сертификаты.",
+          "basis": "GEO-14.md; finite calculation as reported in research package"
+        }
+      ],
+      "inputs": [],
+      "read_first": [
+        "agent-researches/future-research/GEO-14/GEO-14.md",
+        "agent-researches/future-research/GEO-14/GEO-14.zip"
+      ],
+      "topics": [
+        "trait-systems",
+        "tetrad-classification"
+      ],
+      "relations": [],
+      "origin_note": "GEO-14, 2026-12-30, GPT-6.3 Astra Medium Standard.",
+      "reading_level": "full_report_and_package",
+      "artifact_state": "found_readable",
+      "verification_state": "integrity_only",
+      "verification_notes": [
+        "CRC, 14 inner SHA-256 manifest checks, separate MD byte identity, safe member paths and originating SHA-256 confirmed. Child reported rerun; independent local calculation not rerun."
+      ],
+      "limitations": [
+        "Результат относится к заданному конечному семейству; необходима научная редактура.",
+        "Визуализации не готовы; научная редактура не завершена."
+      ]
     }
   ]
 }

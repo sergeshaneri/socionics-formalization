@@ -1,0 +1,208 @@
+{
+  "artifact_id": "A0285",
+  "artifact_title": "SPC-01 · Главные углы на трёх рёбрах Аспектона",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/SPC-01/SPC-01.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 14272,
+      "sha256": "bb3f8839b5e4f7edb6164f6500afa5a974b06a905180a2866c9822a7e276fa6c"
+    },
+    {
+      "path": "agent-researches/future-research/SPC-01/SPC-01.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 165973,
+      "sha256": "df633884346e7104c090df307fb69615c9eb1fa055d9ee4183cd62d0fc180b5c"
+    },
+    {
+      "path": "agent-researches/future-research/SPC-01/SPC-01.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "fa4e6bd8d061da6f3aa4ffff4be54e5f9100ca24b0b3611f27ba281f51ec4bb9"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/SPC-01/SPC-01.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 17,
+      "uncompressed_bytes": 1357645,
+      "members": [
+        {
+          "path": "input/X.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 33699,
+          "compressed_bytes": 3627,
+          "sha256": "5678d636e666585343fdba5a3401e28d7076fbf580bd39aaae5c0a1e59aed334",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0024c/X.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/group.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1060,
+          "compressed_bytes": 371,
+          "sha256": "47fb7b8274fb0a3a4537b2165e06c469e6cded0fb2b675c218d54724ab579c09",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0024c/group.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/indices265.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1708,
+          "compressed_bytes": 653,
+          "sha256": "b1e3b0f79c67ec31d92959a71313ff08fb362da7b1ca0a53660bced9bfffa4c8",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0025c/results/indices.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/input.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 2568,
+          "compressed_bytes": 396,
+          "sha256": "d440e4f9d9b43114e0c5242a5a111a27a4e7c8ea35c5c72ac663eeff6bbc7051",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0024c/input.json"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/map.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 4264,
+          "compressed_bytes": 1051,
+          "sha256": "e36313d2a742e6de5452c7753e74de617bd695a43a8b9fe8ba3b452288cde0c6",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0024c/map.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/mixed.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 28238,
+          "compressed_bytes": 3082,
+          "sha256": "c8c88daee6191bab937affb4c06b689e1f491e00a006c0d5e87b99b2c973aa0a",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0024c/mixed.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/primary.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 5237,
+          "compressed_bytes": 871,
+          "sha256": "acdd8ac1971e584bd8341f3caef08ad1b506026fa9cf1df107a9bff2df8e0a3a",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0024c/primary.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/systems.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1137,
+          "compressed_bytes": 306,
+          "sha256": "1ff37e01b8492ad43830c447eaee0978164db12771ba1b3287a89e9359355b45",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0024c/systems.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 3433,
+          "compressed_bytes": 1603,
+          "sha256": "bf14323d8b786f89d3080e31c0f1509955175ed1784cb767cb7def836ce1dd41",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SPC-01.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 14272,
+          "compressed_bytes": 5210,
+          "sha256": "bb3f8839b5e4f7edb6164f6500afa5a974b06a905180a2866c9822a7e276fa6c",
+          "same_bytes_as": [
+            "agent-researches/future-research/SPC-01/SPC-01.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "study.py",
+          "role": "program_source",
+          "size_bytes": 1739,
+          "compressed_bytes": 927,
+          "sha256": "c3dbded40952951a6fd8472ea0d3c9287523671e8bc355b2a54b082678828fb9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 4843,
+          "compressed_bytes": 2185,
+          "sha256": "66c133b63857e9fe4ceab4d2a35d9a879ce0c2617abe71ef1ca9b4b1a8c39ae9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "edges.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 14339,
+          "compressed_bytes": 2698,
+          "sha256": "e7a1db529d740e837efbbfb23bbc51420814b7bc3be83e52bc51bbe99b940a56",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "triples.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1170834,
+          "compressed_bytes": 129028,
+          "sha256": "374b90fe9451f98443970a8bc565a631fe2e9d4b79aaeafc2f94435756b18587",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "witnesses.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 69080,
+          "compressed_bytes": 11528,
+          "sha256": "58670901bcb81cea44be4c983b8cc127fd645d6bade2333cf9f0541430137afb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1194,
+          "compressed_bytes": 713,
+          "sha256": "082b9f9f1a3a79cd79268b0a6acac5a14a156fe7075621f10c2fa2caf9810896",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

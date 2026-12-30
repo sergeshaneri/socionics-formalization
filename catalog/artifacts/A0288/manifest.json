@@ -1,0 +1,121 @@
+{
+  "artifact_id": "A0288",
+  "artifact_title": "SEM-01 · Какие взаимодействия аспекта и функции Модели А сводятся к эффекту ТИМа",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/SEM-01/SEM-01.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 18457,
+      "sha256": "44217aca7af51d2190e3a73f5c2be6bc9f5c420551a5ff1b8827867a77c116f8"
+    },
+    {
+      "path": "agent-researches/future-research/SEM-01/SEM-01.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 15474,
+      "sha256": "82ceb76ab2023f86fe6a08c4fee17f74b2b0eec1b362961d5059090703560331"
+    },
+    {
+      "path": "agent-researches/future-research/SEM-01/SEM-01.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "55a0cd141fb160f85f0df7028acde97cc102975f1210fd8d762bb9e0d1ba1e9a"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/SEM-01/SEM-01.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 8,
+      "uncompressed_bytes": 95473,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2364,
+          "compressed_bytes": 1165,
+          "sha256": "72ea13c41b759884073a99ac111fd0e7b0a652d593c9a3ec55581ca1e86f3540",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SEM-01.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 18457,
+          "compressed_bytes": 6529,
+          "sha256": "44217aca7af51d2190e3a73f5c2be6bc9f5c420551a5ff1b8827867a77c116f8",
+          "same_bytes_as": [
+            "agent-researches/future-research/SEM-01/SEM-01.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 466,
+          "compressed_bytes": 314,
+          "sha256": "2a2be7a6d2c6a9db896c1b6ff65b1c92c9bfb73f691d12a9ac54593d124bdf27",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/primary.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/input/markdown таблицы.md",
+            "agent-researches/future-research/R0026/input/models.md",
+            "agent-researches/future-research/W0019b/primary.md",
+            "agent-researches/future-research/W0020c/input/tables.md",
+            "agent-researches/future-research/W0023c/models.md",
+            "agent-researches/future-research/W0033/data/source_tables.md",
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "solve.py",
+          "role": "program_source",
+          "size_bytes": 3139,
+          "compressed_bytes": 1391,
+          "sha256": "7f0d27cef5d97d3332ae422137da79288d441ead325c0ac2f7280014aa309e5c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test_sem.py",
+          "role": "program_source",
+          "size_bytes": 3419,
+          "compressed_bytes": 1288,
+          "sha256": "c6eb1a1350519aad9f00f1cdb6e6dd014654e9fcd0446cdc5b5638636dbecbf5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 60378,
+          "compressed_bytes": 2685,
+          "sha256": "016d642b57b3e917bdcd87f33af5e52dbdafbc5b1cb7e3e9edff93aa93de51cb",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "artifact_id": "A0278",
+  "artifact_title": "JPS-01 · Насколько близки восемь меток по А1 к правильной октохотомии?",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/JPS-01/JPS-01.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 12022,
+      "sha256": "57e4ebbebf2c198b9e772a6fdfd035def4d3a89442a956fdaad7e027b06e79d9"
+    },
+    {
+      "path": "agent-researches/future-research/JPS-01/JPS-01.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 27876,
+      "sha256": "ca201ca2e696442fee1caca2bc272b3eb45f3da69955a824d89604273285c417"
+    },
+    {
+      "path": "agent-researches/future-research/JPS-01/JPS-01.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "2053c4f6d6b9e0142171ac715e4162e1aaed89bcbc5d24cf7d816f9faa7de112"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/JPS-01/JPS-01.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 14,
+      "uncompressed_bytes": 266710,
+      "members": [
+        {
+          "path": "input/input.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1058,
+          "compressed_bytes": 292,
+          "sha256": "d951111214fe33afc2e8259a1079570a34c921f6a5c9b27f705f948a82b28ab5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/models.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1065,
+          "compressed_bytes": 421,
+          "sha256": "83ebae57b8dc6ab499eb29af5a41bcb4f065bf916efeb94ca354fbc4804ab7cd",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0011/models.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/oktohotomii.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 198024,
+          "compressed_bytes": 9176,
+          "sha256": "192d631b1139271875c38c6871d96c1c45bfa85438349a64ef8ef3e05e0961c1",
+          "same_bytes_as": [
+            "sources/primary/oktohotomii.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/J.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 700,
+          "compressed_bytes": 350,
+          "sha256": "e4f2b7117e012ea9ce99fa0aa8038ff47d09e8981ee979f3bf2457035457cada",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/FORMULA-SOURCES.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 9711,
+          "compressed_bytes": 4185,
+          "sha256": "384a156a3d4bdc295ff9d29e59e98aa3a087c6bbb6d06c4ec61928a7635aca5d",
+          "same_bytes_as": [
+            "sources/primary/FORMULA-SOURCES.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/A0050.txt",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1920,
+          "compressed_bytes": 350,
+          "sha256": "e9ea42febd647032b50c8da46724328458c64caaf8c6fbf2238184f9e4eb651f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/markdown таблицы.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/input/markdown таблицы.md",
+            "agent-researches/future-research/R0026/input/models.md",
+            "agent-researches/future-research/W0019b/primary.md",
+            "agent-researches/future-research/W0020c/input/tables.md",
+            "agent-researches/future-research/W0023c/models.md",
+            "agent-researches/future-research/W0033/data/source_tables.md",
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 1794,
+          "compressed_bytes": 969,
+          "sha256": "f550550e707b49bc2eaa122dbfec3c5b312d43613c486c8c10fe9fce69c7d439",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "JPS-01.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 12022,
+          "compressed_bytes": 4637,
+          "sha256": "57e4ebbebf2c198b9e772a6fdfd035def4d3a89442a956fdaad7e027b06e79d9",
+          "same_bytes_as": [
+            "agent-researches/future-research/JPS-01/JPS-01.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1375,
+          "compressed_bytes": 622,
+          "sha256": "13850f3be64f755d56ab99ba08d3de706bdca8eb6415b456a7b141b2b2c8f743",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "solve.py",
+          "role": "program_source",
+          "size_bytes": 2719,
+          "compressed_bytes": 1363,
+          "sha256": "d1a281dabdabdd46864377d26762cf496e990e2f6cccb7e8b9d08c98296dba3e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 27530,
+          "compressed_bytes": 1714,
+          "sha256": "4949ea1b66c79767719f4c1ec852edb1559e9cc9a7f8ebf90022c4ed281e5d73",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "sources.sha256",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 480,
+          "compressed_bytes": 313,
+          "sha256": "8e62fe21c4fc2de1fc8c9c4090cfd300d729e448edebf20d6f551ee1d603efbf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1062,
+          "compressed_bytes": 682,
+          "sha256": "0bd81a0a56b2b96bef796711af8a28998681406c16a20039de1319958beb1e41",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

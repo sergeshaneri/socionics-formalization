@@ -1,0 +1,147 @@
+{
+  "artifact_id": "A0290",
+  "artifact_title": "EDU-06 · Цепочка примеров для правила общей фазы",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/EDU-06/EDU-06.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 11577,
+      "sha256": "1595b387843ab6d79dc174758a08cadc8c057e30e790633c4943aa435c3a30e0"
+    },
+    {
+      "path": "agent-researches/future-research/EDU-06/EDU-06.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 10535,
+      "sha256": "f3fc611da71cc6019dce80def271a60a819ff7aa8fe3b4cf4946cd9247ec97c9"
+    },
+    {
+      "path": "agent-researches/future-research/EDU-06/EDU-06.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "9ed0208ac65b4eb50a466371f2118d20c8a1f60d13cd44ea86d29f30281afceb"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/EDU-06/EDU-06.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 12,
+      "uncompressed_bytes": 23195,
+      "members": [
+        {
+          "path": "EDU-06.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 11577,
+          "compressed_bytes": 4337,
+          "sha256": "1595b387843ab6d79dc174758a08cadc8c057e30e790633c4943aa435c3a30e0",
+          "same_bytes_as": [
+            "agent-researches/future-research/EDU-06/EDU-06.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2001,
+          "compressed_bytes": 1021,
+          "sha256": "49f4289e01dd3de477e3184cfd39928375d819e55e7dd04b941cdb4f4ff4ea88",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 817,
+          "compressed_bytes": 497,
+          "sha256": "7fd36ba3759126e74dadb3288e4cb5e7071b99f44d55db340a2dc1d1280e1f7f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "optimal.txt",
+          "role": "package_member",
+          "size_bytes": 120,
+          "compressed_bytes": 54,
+          "sha256": "e28c117e477b7532a49d62ca9f3880cce5f254af3605cfc930a01ba52cc78b45",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/layers.csv",
+          "role": "saved_result",
+          "size_bytes": 109,
+          "compressed_bytes": 80,
+          "sha256": "98c6549005117464f518e33963c5ad5d01655d9cd4a5c633aea61144ea6d8ed2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/result.json",
+          "role": "saved_result",
+          "size_bytes": 785,
+          "compressed_bytes": 226,
+          "sha256": "cd989d84532cf6784be71972ba25e51715cd7d0d95c6ae6c28f8b775f3e92ada",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/states.csv",
+          "role": "saved_result",
+          "size_bytes": 2286,
+          "compressed_bytes": 579,
+          "sha256": "c6c9981e3257a2dd0dbd0b5f84dc76e4bc7563342374f09878f634b41322b58a",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/table.csv",
+          "role": "saved_result",
+          "size_bytes": 524,
+          "compressed_bytes": 150,
+          "sha256": "a129f41678446ea9b13928c1b19a0757421ae92461a968c75cc78d6a7b736140",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "solve.py",
+          "role": "program_source",
+          "size_bytes": 2711,
+          "compressed_bytes": 1211,
+          "sha256": "89161ebd3d760e2e2fa088ab69c8791db0a7f0fa760e51faa2d18348f423bf0f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "sources.tsv",
+          "role": "package_member",
+          "size_bytes": 666,
+          "compressed_bytes": 383,
+          "sha256": "0f56c58d2f2403f17dac3a96f27a17cbb4b471453198b46144cf8542f2f08475",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1599,
+          "compressed_bytes": 773,
+          "sha256": "f54143801cdc54abdf9569f5d7cfb45c2f97d555908df27660ceedee4f127031",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

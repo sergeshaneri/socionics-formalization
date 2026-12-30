@@ -1,0 +1,214 @@
+{
+  "artifact_id": "A0280",
+  "artifact_title": "SGN-01 · Какие ТИМы одинаково переносят семь признаков Гуленко—Ньюмана?",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/SGN-01/SGN-01.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 18001,
+      "sha256": "e342d08e893b076513d6cae0996496d03c75d37bcff3c423574cd486dbae73ab"
+    },
+    {
+      "path": "agent-researches/future-research/SGN-01/SGN-01.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 21594,
+      "sha256": "4b545a6b1d61faf25ce4e6d5f9f32a9d7c753f678d898a96879639f0bfd72737"
+    },
+    {
+      "path": "agent-researches/future-research/SGN-01/SGN-01.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "b9364eadd09c1438bd0406a346de6bcf1c4f67c3b37294e62b62b9a5619b535c"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/SGN-01/SGN-01.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 18,
+      "uncompressed_bytes": 83362,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2982,
+          "compressed_bytes": 1334,
+          "sha256": "e60f86fdc0be41c8d835f6cedb77db59990a6d26d306aa67e0c1833de6cd3eb6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SGN-01.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 18001,
+          "compressed_bytes": 6494,
+          "sha256": "e342d08e893b076513d6cae0996496d03c75d37bcff3c423574cd486dbae73ab",
+          "same_bytes_as": [
+            "agent-researches/future-research/SGN-01/SGN-01.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/G.txt",
+          "role": "bundled_source_or_input",
+          "size_bytes": 449,
+          "compressed_bytes": 144,
+          "sha256": "4852203f7d6e8db218efe9378cd5c4607c64087998fad0eff0ffff90ecca56b7",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0011/G.txt"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/models.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1065,
+          "compressed_bytes": 421,
+          "sha256": "83ebae57b8dc6ab499eb29af5a41bcb4f065bf916efeb94ca354fbc4804ab7cd",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0011/models.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/names.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 461,
+          "compressed_bytes": 268,
+          "sha256": "fb16521e91ec751a74d4d75d508e2a9a097b49767792b46d630344c6027f9622",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/rows.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1090,
+          "compressed_bytes": 540,
+          "sha256": "0dcc987e4d27821be9f48a6d74fd683bb397aebf22308d16b1f8e6515d6e98bd",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/sources.tsv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 3598,
+          "compressed_bytes": 1116,
+          "sha256": "f346146d5eda9431b7d417161a2c9a0ca8c6a5055d54d437a2778cfcae80577f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/types.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 564,
+          "compressed_bytes": 233,
+          "sha256": "59714a8cd5c6a24f5cffe1a77a7b5bae73a39a2c94704e51ded1bd5f9f403df5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/classes.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 161,
+          "compressed_bytes": 102,
+          "sha256": "2d86d0565d3a8e376b9421ddbed2d93f2e3dad97c6f593e81f6fa745616f1d06",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/compare.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 36299,
+          "compressed_bytes": 1987,
+          "sha256": "6386afdaf26c4936940e73dad33a01ec8ac32c23b3b33e717324e2b4e54c669d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/composition.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 5651,
+          "compressed_bytes": 985,
+          "sha256": "73f94fafa37c56717322d6b193a5c776b60592bfc014751369b945616686ce94",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/maps.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 436,
+          "compressed_bytes": 240,
+          "sha256": "0c256de5cd0a27a1e1c1f1ed6458ed48220e99e05e39aeee6a18f55b22216de8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/normalized.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 637,
+          "compressed_bytes": 271,
+          "sha256": "50b532651e3564b5d373999ae6d6a129067cfa89a1e61a65d87252f01a03b650",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/signed.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 702,
+          "compressed_bytes": 243,
+          "sha256": "696488d58fac1f22fc608a1f668cbbc94b1725709c0469edd2c37bac7851c850",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/transport.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 3728,
+          "compressed_bytes": 605,
+          "sha256": "93be5e2b275a197773c7d1c47a34cd9f2297fe0a2a1698303cbda99deaf89a9f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "run.py",
+          "role": "program_source",
+          "size_bytes": 2557,
+          "compressed_bytes": 1286,
+          "sha256": "06009d82f6dec5246580a03476e2f016fbfea7760fb403636c8510e924835fc2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 3592,
+          "compressed_bytes": 1671,
+          "sha256": "ba7cbba92cf3eeaae7e80b1ce3326367fe07318311e14e02b91de7478e23d9ee",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1389,
+          "compressed_bytes": 808,
+          "sha256": "e873dc1c6940c1a20642e31a32edb9e762de25ce01a484c37ec2abfa5ef8dc1f",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

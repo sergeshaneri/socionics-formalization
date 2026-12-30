@@ -1,0 +1,21 @@
+{
+  "experiment": null,
+  "primary": null,
+  "population": null,
+  "effect_min": null,
+  "equivalence": null,
+  "support": null,
+  "group_policy": null,
+  "criteria": null,
+  "negative": null,
+  "positive": null,
+  "model_id": null,
+  "transforms": null,
+  "multiplicity": null,
+  "resampling": null,
+  "seed": null,
+  "version": null,
+  "codebook_sha256": null,
+  "lock_date": null,
+  "deviations_file": null
+}

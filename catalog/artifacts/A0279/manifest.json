@@ -1,0 +1,246 @@
+{
+  "artifact_id": "A0279",
+  "artifact_title": "COC-04 · Распределение аспектов по функциям Модели А на сечениях Суперэго",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/COC-04/COC-04.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 12587,
+      "sha256": "90d4117dbba507f2c0a688ff5b9c4832f36fc89242a6cdfee89e73aabce60dbf"
+    },
+    {
+      "path": "agent-researches/future-research/COC-04/COC-04.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 99148,
+      "sha256": "890c061fc0d50a0af8a36489d6793ae664989d71ff666347540f8d552063f55c"
+    },
+    {
+      "path": "agent-researches/future-research/COC-04/COC-04.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "f53ac95d8f9c865d002a88da14eb06182e27de538f0dfff09fce54780755f9a3"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/COC-04/COC-04.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 21,
+      "uncompressed_bytes": 460595,
+      "members": [
+        {
+          "path": "COC-04.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 12587,
+          "compressed_bytes": 4780,
+          "sha256": "90d4117dbba507f2c0a688ff5b9c4832f36fc89242a6cdfee89e73aabce60dbf",
+          "same_bytes_as": [
+            "agent-researches/future-research/COC-04/COC-04.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2823,
+          "compressed_bytes": 1352,
+          "sha256": "3a5c629ae14669f09f5fb73cf8ae7a45a20529d7f8bf4b2b3357d111a0bc990c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1596,
+          "compressed_bytes": 955,
+          "sha256": "eb0682d458d00602c1fe2b596d03ebc77611abd3cf6a6d8eed6b3faadd233930",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "compute.py",
+          "role": "program_source",
+          "size_bytes": 3542,
+          "compressed_bytes": 1802,
+          "sha256": "189884e3e2f55f5b7411d32bd7799c6beb92fccb2747bcfc52623c3c4f475b14",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 3474,
+          "compressed_bytes": 1628,
+          "sha256": "19a73a8068f9e5687e4490342e0a419779927d71b467a94e78d45a162879ee17",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/2026-09-25-orbit-kernels.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 33381,
+          "compressed_bytes": 9459,
+          "sha256": "c1ab63ff3e41bc8e78c5a0a0955ac9a5b96e87512a12977facc2d7e999574150",
+          "same_bytes_as": [
+            "agent-researches/2026-09-25-orbit-kernels.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/2026-10-02_superego-cocycle-process-result.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 55505,
+          "compressed_bytes": 15797,
+          "sha256": "d1e8fd01c60b33a235a07100f751ade5fbc0a04a689d33204b849cf0bb2247f0",
+          "same_bytes_as": [
+            "agent-researches/2026-10-02_superego-cocycle-process-result (1).md",
+            "agent-researches/2026-10-02_superego-cocycle-process-result.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/FORMULA-SOURCES.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 9711,
+          "compressed_bytes": 4185,
+          "sha256": "384a156a3d4bdc295ff9d29e59e98aa3a087c6bbb6d06c4ec61928a7635aca5d",
+          "same_bytes_as": [
+            "sources/primary/FORMULA-SOURCES.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/R0009.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 15765,
+          "compressed_bytes": 5767,
+          "sha256": "eb8bac46931408841d012142be6e474401bc12b93ee172199df4e443b62eff43",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0009/R0009.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/R0009.zip",
+          "role": "bundled_source_or_input",
+          "size_bytes": 23944,
+          "compressed_bytes": 23370,
+          "sha256": "213801113078acf45eb808838619b01477382dbebb0cccb162f4f61b0cbda309",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0009/R0009.zip"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/R0009.zip.sha256",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 76,
+          "compressed_bytes": 69,
+          "sha256": "fc61f4e814150b7f57d2ee2b4920baaec4351b66d78980f9aacf1f6222bb4821",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0009/R0009.zip.sha256"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/markdown таблицы.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/input/markdown таблицы.md",
+            "agent-researches/future-research/R0026/input/models.md",
+            "agent-researches/future-research/W0019b/primary.md",
+            "agent-researches/future-research/W0020c/input/tables.md",
+            "agent-researches/future-research/W0023c/models.md",
+            "agent-researches/future-research/W0033/data/source_tables.md",
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/oktohotomii.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 198024,
+          "compressed_bytes": 9176,
+          "sha256": "192d631b1139271875c38c6871d96c1c45bfa85438349a64ef8ef3e05e0961c1",
+          "same_bytes_as": [
+            "sources/primary/oktohotomii.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/socion-affine.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 12927,
+          "compressed_bytes": 4571,
+          "sha256": "9af1e23adb13a10438cdc1c4231aa30e1ac7a32182ff956f99b9c7b10fea6f30",
+          "same_bytes_as": [
+            "agent-researches/socion-affine.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "tables/matrix.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 50356,
+          "compressed_bytes": 7842,
+          "sha256": "ea418ad4d9ec770385b3166e8cc77b80a260a5542a342d8c3259ebe41253b6d7",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/orbits.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 604,
+          "compressed_bytes": 320,
+          "sha256": "0fe9c541a605ae550fda655bb846480f80e2d03bf15069dd0df5d6f26007b626",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 172,
+          "compressed_bytes": 96,
+          "sha256": "d4014e11ab07c5b07eab713247f9f7a9d695c595e3da8e8d4bfe788a1d30ae73",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/reject.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 6843,
+          "compressed_bytes": 899,
+          "sha256": "30a234c1b50893180567e217d084280d59a1e66c6141a7cbcb9942aa245358aa",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tables/sections.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 22015,
+          "compressed_bytes": 3394,
+          "sha256": "d8200fc1cf9fbc002004c1fc50f31bbabdbac673ddcfefe3a4488c4d859c5933",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

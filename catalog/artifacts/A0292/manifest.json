@@ -1,0 +1,272 @@
+{
+  "artifact_id": "A0292",
+  "artifact_title": "ERR-08 · Смешение схем знаков между строками одной таблицы",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/ERR-08/ERR-08.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 12531,
+      "sha256": "46f28ee15f5f669c5b9cecf46af0fb31bb82f0d9c1ca1f5ecb2442efbe60fae4"
+    },
+    {
+      "path": "agent-researches/future-research/ERR-08/ERR-08.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 94725,
+      "sha256": "2a1d047c7145356f750186410d5987fc70451776911c7191ab10092b8fc8c6dd"
+    },
+    {
+      "path": "agent-researches/future-research/ERR-08/ERR-08.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "fa636167104169dff7d2dfb7c0c38392ad8ce31c54e1e28186d814e2071a7d70"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/ERR-08/ERR-08.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 26,
+      "uncompressed_bytes": 654291,
+      "members": [
+        {
+          "path": "ERR-08.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 12531,
+          "compressed_bytes": 4827,
+          "sha256": "46f28ee15f5f669c5b9cecf46af0fb31bb82f0d9c1ca1f5ecb2442efbe60fae4",
+          "same_bytes_as": [
+            "agent-researches/future-research/ERR-08/ERR-08.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2642,
+          "compressed_bytes": 1263,
+          "sha256": "7a1b8101c792f92dbad0d9ab4e4f28ada8b696800446bf93793a258bb7954c66",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1978,
+          "compressed_bytes": 1070,
+          "sha256": "b9634a9f7d4a5d412f29795d249ce4d8b6aed7ffeffbb900302a19ee6d9a6316",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "audit.py",
+          "role": "program_source",
+          "size_bytes": 1196,
+          "compressed_bytes": 673,
+          "sha256": "612dfca39bd5379c5e0e2180c84f5000b8e61b4ec3ecc771c1e752ad3e862d00",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "solve.py",
+          "role": "program_source",
+          "size_bytes": 4201,
+          "compressed_bytes": 1817,
+          "sha256": "64ceff374ef9953a367e205c32bdce5d2ec5d5834952865c2959302458d815a6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1508,
+          "compressed_bytes": 775,
+          "sha256": "4d8dd2cfaae0bb5d7109b870d3da0b14aef5b92e50bfd98b251c08923fd6d7ed",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/A0234-card.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 3067,
+          "compressed_bytes": 1152,
+          "sha256": "6817a0f1ed0ec001e8c9bb71aeb7ab6aa984cc8d9e4aff6e026097727644d284",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/A0267-card.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 3718,
+          "compressed_bytes": 1309,
+          "sha256": "7753b469610a2489f03d9138934ca3f1e073e0fcfe53297794d8d911cf65d10c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/R0019-R0019.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 28062,
+          "compressed_bytes": 9149,
+          "sha256": "f69f3c69f0dc1b07aad464c0b33ddd3ceee551495e960b305e8c8679b316f30e",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0019/R0019.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/R0019-R0019.zip",
+          "role": "bundled_source_or_input",
+          "size_bytes": 19021,
+          "compressed_bytes": 18259,
+          "sha256": "8fa1d656cbee813dea0a72c6d81e040473fdd2cc8d88ecb62f9192057cdf0458",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0019/R0019.zip"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/W0021-W0021.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 32192,
+          "compressed_bytes": 10493,
+          "sha256": "a2872554db9b0ea0533c29f9a633fa316f2a30492df7e00995500abea28d76dc",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0021/W0021.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/W0021-W0021.zip",
+          "role": "bundled_source_or_input",
+          "size_bytes": 21151,
+          "compressed_bytes": 19867,
+          "sha256": "e088d35a8d4eee807e83d5960655e5393736e131554ec6fe7eb37ee256d1fe80",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0021/W0021.zip"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "results/matrix1.csv",
+          "role": "saved_result",
+          "size_bytes": 315,
+          "compressed_bytes": 105,
+          "sha256": "697b6376cb18ebb22700eb548c8139b4dd193ad1c4822ff9fa37c18361da12fa",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/matrix2.csv",
+          "role": "saved_result",
+          "size_bytes": 315,
+          "compressed_bytes": 106,
+          "sha256": "6a9dc09fba670b41ac12db144948a917a423834e9df047cb776cb20c07b5723f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/matrix3.csv",
+          "role": "saved_result",
+          "size_bytes": 315,
+          "compressed_bytes": 106,
+          "sha256": "b0167ea5c1b453f959cedf3e9eab5d418c7577ccb922a0fb14cbe10ff307a079",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/matrix4.csv",
+          "role": "saved_result",
+          "size_bytes": 315,
+          "compressed_bytes": 106,
+          "sha256": "ecb4286574c29f1d31b4d3d0f77439873d3bdd053986a1472e750ad522cc6a4b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/matrix5.csv",
+          "role": "saved_result",
+          "size_bytes": 309,
+          "compressed_bytes": 107,
+          "sha256": "0d99c395bc94647ef05610e7b1af4f8563c4cdcfea0b3e28e0b50d98401e16b6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/matrix6.csv",
+          "role": "saved_result",
+          "size_bytes": 309,
+          "compressed_bytes": 107,
+          "sha256": "35314f98c49628284dfd01c99128a90078c452f5b0aea9c274effb03743525d2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/matrix7.csv",
+          "role": "saved_result",
+          "size_bytes": 303,
+          "compressed_bytes": 103,
+          "sha256": "99e71649fb0c063140da8f2f3b94aedeeacb45668fdbbb4fe89cb0d1ce656536",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/matrix8.csv",
+          "role": "saved_result",
+          "size_bytes": 303,
+          "compressed_bytes": 102,
+          "sha256": "b3a6a971d78ebaebaa31423723413537a0186d93607e3ae5d8965d3e75d9b030",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/rows.csv",
+          "role": "saved_result",
+          "size_bytes": 1044,
+          "compressed_bytes": 202,
+          "sha256": "d83fb0dd9de81c558a418980545717b9d4c027f517d53d905d6fdd851f59bbe3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/summary.csv",
+          "role": "saved_result",
+          "size_bytes": 187,
+          "compressed_bytes": 123,
+          "sha256": "348a106e4ce60ff2cfd1d08bc3d083f5e6525b3400b82656956f69ceb6ad87a3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/thresholds.csv",
+          "role": "saved_result",
+          "size_bytes": 83,
+          "compressed_bytes": 54,
+          "sha256": "f42ffccd0b3df4afaa33b97798fe2edb169281d15b34c51aa859390025f386ab",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/witnesses.csv",
+          "role": "saved_result",
+          "size_bytes": 519226,
+          "compressed_bytes": 20022,
+          "sha256": "25ff8e3f7e9cfebee8f7359592ec391aadce07331dcf7443fe0e80cc22a47864",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

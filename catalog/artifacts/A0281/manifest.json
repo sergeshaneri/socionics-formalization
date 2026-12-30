@@ -1,0 +1,233 @@
+{
+  "artifact_id": "A0281",
+  "artifact_title": "XBR-05 · Какие ИТО покрывают разбиения W0029",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/XBR-05/XBR-05.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 14373,
+      "sha256": "d2e71ae819ae56df59baef20b603487a213ede59ab21ec789bf46cbc2bbd300b"
+    },
+    {
+      "path": "agent-researches/future-research/XBR-05/XBR-05.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 121940,
+      "sha256": "575e99f17da0048c953d22bb8d1d4e923c631cf74975384a257b55c6198161e1"
+    },
+    {
+      "path": "agent-researches/future-research/XBR-05/XBR-05.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "54879c2625db98924d4d788b92d2ef27416d9974316b5ba908897e8e598e0df9"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/XBR-05/XBR-05.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 19,
+      "uncompressed_bytes": 978372,
+      "members": [
+        {
+          "path": "input/folds.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1936,
+          "compressed_bytes": 330,
+          "sha256": "7912d071d3cbd4ab3b318e8812f37392e4b3ca49a415cd5c68265fb994a08086",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/A0220.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 570,
+          "compressed_bytes": 345,
+          "sha256": "34b17e743ecc6301ae57eb1807a7c5051125f42efd9168ad994dc5eeddb19f33",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/out/A0220.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/geometry.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1010,
+          "compressed_bytes": 575,
+          "sha256": "d9e9fa6d70002cefbc0ceb1f470cae0775502918a713d54c6361b0c337ab631b",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/geometry.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/models.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 891,
+          "compressed_bytes": 276,
+          "sha256": "caf7101e3385d80dacc9e497552a9d70bb669c115ba9ac2a8d0143a078ce0dc7",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/models.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/R0012.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 105650,
+          "compressed_bytes": 6608,
+          "sha256": "7dc61631865be8a01d9a559b3bc2037f0dc28638d0dddab2b592df394dda72f5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/directions.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 38417,
+          "compressed_bytes": 5720,
+          "sha256": "a477beaa9b1a18dc70bfa0fd98e72c5613a216cd09aadb6b696ed583ab7a309f",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/directions.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/pairs.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 16120,
+          "compressed_bytes": 2278,
+          "sha256": "82cd19a7198e4b0977f7837538e8b210cbc07f0cee4a28f66237f9132db2ca15",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/pairs.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/churyumov.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 14441,
+          "compressed_bytes": 3179,
+          "sha256": "b9c57444afa121b6f3bc903da6759021e022afa9ea34d189f4ff39dd7b18ab8e",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/out/pairs.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/p.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 485,
+          "compressed_bytes": 195,
+          "sha256": "73299a822108847d8b2681447aabf5756b8eccf706ca2cad474b9a6727d2ed37",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/p.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "out/folds.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2113,
+          "compressed_bytes": 264,
+          "sha256": "4fdb2765e911eac1a2a59c7680d008a0ae1f8b9c348618e78a051062bd7659b0",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "out/pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 60891,
+          "compressed_bytes": 10166,
+          "sha256": "c00ed183134c5deb656cc74c6a8135afc894fe7bb626b346484cef483d9aad77",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "out/all.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 709897,
+          "compressed_bytes": 78396,
+          "sha256": "811afa238a423d4ea56c1e92e9dd85a17ffea0d8f22e052ff7e5bd2a667fa802",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "provenance.py",
+          "role": "program_source",
+          "size_bytes": 1030,
+          "compressed_bytes": 554,
+          "sha256": "79ef24fb161dce2481c8cce3cf1e31e0e2366934cb353108de5ac0640602a317",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "run.py",
+          "role": "program_source",
+          "size_bytes": 1685,
+          "compressed_bytes": 813,
+          "sha256": "54613f6c9e09dc884669476f9bee2cabcf4dadf340b6a504cafea559272c6476",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 3286,
+          "compressed_bytes": 1565,
+          "sha256": "6a29f62018e29619b162733ac0b1f74e11402f354d921275f4c45772c37a9bc1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2449,
+          "compressed_bytes": 1181,
+          "sha256": "5b89b083ef7d04caac772f3502b8d20c60dc499e172f0a49987d5eff79a16241",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "XBR-05.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 14373,
+          "compressed_bytes": 5044,
+          "sha256": "d2e71ae819ae56df59baef20b603487a213ede59ab21ec789bf46cbc2bbd300b",
+          "same_bytes_as": [
+            "agent-researches/future-research/XBR-05/XBR-05.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "sources.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1685,
+          "compressed_bytes": 652,
+          "sha256": "042466311207f4aea57b5c1064b300265aa957300d04b85180e0fb6992b5c602",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1443,
+          "compressed_bytes": 851,
+          "sha256": "1fe52c799886c184a4398ebbb279b325e0a0c18027ec40bfe62a991ce6dd6798",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

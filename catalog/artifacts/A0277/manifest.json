@@ -1,0 +1,200 @@
+{
+  "artifact_id": "A0277",
+  "artifact_title": "COC-01 · Когда локальные таблицы Суперэго не имеют общего сечения",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/COC-01/COC-01.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 16082,
+      "sha256": "6a9d88a4a61c234973ffdc378452ed0c578b0001f876a0cd54fda14f6322f0ea"
+    },
+    {
+      "path": "agent-researches/future-research/COC-01/COC-01.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 112418,
+      "sha256": "bd9bb5c2deb5a59ba620e18c2afe992b99ea65a413eb209a355621f1f17c0a60"
+    },
+    {
+      "path": "agent-researches/future-research/COC-01/COC-01.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "d6a27eab2fabbe56dffb47387b34727adcfa4076a4baad1d271b541acebef22b"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/COC-01/COC-01.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 17,
+      "uncompressed_bytes": 498530,
+      "members": [
+        {
+          "path": "COC-01.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 16082,
+          "compressed_bytes": 5424,
+          "sha256": "6a9d88a4a61c234973ffdc378452ed0c578b0001f876a0cd54fda14f6322f0ea",
+          "same_bytes_as": [
+            "agent-researches/future-research/COC-01/COC-01.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2852,
+          "compressed_bytes": 1282,
+          "sha256": "51d347df55ad6dd18636b3135c19c22cb3e914adb5e5344498e0c4cb7c170655",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1258,
+          "compressed_bytes": 753,
+          "sha256": "d4b7c0b4f55614ff4f133e3ada714a6e30b350228b72985fc0288032eaec6e3b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "counts.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 349,
+          "compressed_bytes": 114,
+          "sha256": "e5bc7ced8b7286dc0525da7c17b888f829cea96cb08df99f2344cb823a6676d8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "forbidden.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 9066,
+          "compressed_bytes": 831,
+          "sha256": "664d83d030ecbbf9e4354b552048b2d98a147a8df8d42ba35feba6895b282859",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "global_tables.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 9675,
+          "compressed_bytes": 918,
+          "sha256": "6b98aed3bc0edc4e330843a40b38ab5da863f93edb08220556f19276540dc128",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/2026-09-08_model-a_2-cocycle.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 25401,
+          "compressed_bytes": 8450,
+          "sha256": "4d7097d8a7725f82dfa6717c7192ca398ca591b51f199af7f979f48932fa86d3",
+          "same_bytes_as": [
+            "agent-researches/2026-09-08_model-a_2-cocycle.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/R0009.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 15765,
+          "compressed_bytes": 5767,
+          "sha256": "eb8bac46931408841d012142be6e474401bc12b93ee172199df4e443b62eff43",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0009/R0009.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/R0009.zip",
+          "role": "bundled_source_or_input",
+          "size_bytes": 23944,
+          "compressed_bytes": 23370,
+          "sha256": "213801113078acf45eb808838619b01477382dbebb0cccb162f4f61b0cbda309",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0009/R0009.zip"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/catalog.html",
+          "role": "bundled_source_or_input",
+          "size_bytes": 157616,
+          "compressed_bytes": 23190,
+          "sha256": "148638d948b3f57f669f6994c1abc59930102384c57b642e5746f899b1e9c664",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/search.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 37247,
+          "compressed_bytes": 8852,
+          "sha256": "0c6c02bdbb561c17c3a56bb19abd596b9a782d074c7cb9644601b97c7a791941",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/socion-braces.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 48133,
+          "compressed_bytes": 15007,
+          "sha256": "7b6282f855e23ebe9d27b5ba3b8e7d0030f61cf216510fac665b8b896a06ca9a",
+          "same_bytes_as": [
+            "agent-researches/socion-braces.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "local.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1493,
+          "compressed_bytes": 167,
+          "sha256": "f82303c0e28a7f631e00d897a3050126f872b6186e75ca1120f7e40267aefa7d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "solutions.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 143989,
+          "compressed_bytes": 13884,
+          "sha256": "58fa1ab9c8d6f71164ec0c09d406a5903c15acd10e2740509a8913a23014b756",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "solve.py",
+          "role": "program_source",
+          "size_bytes": 2289,
+          "compressed_bytes": 1044,
+          "sha256": "7acde0db3e9b3d91a61b1e638e048a4528d01ce12b51710572ed9ac2d767b293",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 3371,
+          "compressed_bytes": 1573,
+          "sha256": "3dcdb9a6adba5bc05fcce58e733fc1cf715cde6194973fc7bdfbfdc6fd5338cc",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

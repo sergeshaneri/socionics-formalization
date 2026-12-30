@@ -1,0 +1,205 @@
+{
+  "artifact_id": "A0286",
+  "artifact_title": "ITR-06 · Поперечники таблицы ИТО с равномерным обменом темпераментов",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/ITR-06/ITR-06.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 12764,
+      "sha256": "39fd9a14c02caad4fdb016482dfd0c7212cc03d9e91e6e37cfa99daa3cff8ba3"
+    },
+    {
+      "path": "agent-researches/future-research/ITR-06/ITR-06.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 8384657,
+      "sha256": "37b5899eb1459d0d7ba197483d266a98921fc17bd8cb2d9401cd922088740e74"
+    },
+    {
+      "path": "agent-researches/future-research/ITR-06/ITR-06.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "c681fe08c552af93ca352a792362b050dab76f1ff9ee60ab8d6c02ac53990ee3"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/ITR-06/ITR-06.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 17,
+      "uncompressed_bytes": 28063800,
+      "members": [
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1248,
+          "compressed_bytes": 752,
+          "sha256": "e26aeb8aa2c88a7d675038792b5c8c9098eea4151878206e1b2c539e774ec202",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "ITR-06.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 12764,
+          "compressed_bytes": 5003,
+          "sha256": "39fd9a14c02caad4fdb016482dfd0c7212cc03d9e91e6e37cfa99daa3cff8ba3",
+          "same_bytes_as": [
+            "agent-researches/future-research/ITR-06/ITR-06.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 1856,
+          "compressed_bytes": 907,
+          "sha256": "9776aec00b239fe3477924ff9ce05b1c7129a863c13e413b08bace5493b11c1d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "check.cpp",
+          "role": "package_member",
+          "size_bytes": 1646,
+          "compressed_bytes": 726,
+          "sha256": "7774605690314200cb3d1261c9cb4790d8d96c80620d32dd708d1c904e939a69",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/C01.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 526,
+          "compressed_bytes": 230,
+          "sha256": "6bcd2ae69d3044a24f4ff313b036699458a7bc1e84f6154184e0740f7fa8897d",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/C01.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "data/directions.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 38417,
+          "compressed_bytes": 5720,
+          "sha256": "a477beaa9b1a18dc70bfa0fd98e72c5613a216cd09aadb6b696ed583ab7a309f",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/directions.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "data/r12.txt",
+          "role": "package_member",
+          "size_bytes": 1249,
+          "compressed_bytes": 673,
+          "sha256": "ab1b6920a01b24e2a665d046aa3dcb343b55e3b96d5320ba11d3ac666d43b8fe",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/r17.txt",
+          "role": "package_member",
+          "size_bytes": 1311,
+          "compressed_bytes": 567,
+          "sha256": "68b38e8b033b0966e081eea7a5648475811adbfc3d3fb9370670c19208e5b286",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/tables.txt",
+          "role": "package_member",
+          "size_bytes": 3776,
+          "compressed_bytes": 669,
+          "sha256": "b23a3d2409e62bda9f2307607572e49a19fe7c074172ef6a7339519870dfe42f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/temp.txt",
+          "role": "package_member",
+          "size_bytes": 779,
+          "compressed_bytes": 322,
+          "sha256": "bb620ce47eaf6d2f6eeafd8dca2903cec4741a4a0a908eec8cab03594e19419b",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "expand.py",
+          "role": "program_source",
+          "size_bytes": 255,
+          "compressed_bytes": 153,
+          "sha256": "d694b37479148746c47f1ef8b4d3df1f61c2b40459767516c3cf08699b7b481e",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "extract.sh",
+          "role": "package_member",
+          "size_bytes": 545,
+          "compressed_bytes": 355,
+          "sha256": "7521ecbb64c79b3b065056dc41f77ab09915bb333ef553dc5ed466381242c50f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "orbits.txt",
+          "role": "package_member",
+          "size_bytes": 27993856,
+          "compressed_bytes": 8363304,
+          "sha256": "f4b43459a15b3f48f7b793868c6d3009da35c89ce88926ec0485083fc2432c75",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "solve.py",
+          "role": "program_source",
+          "size_bytes": 3235,
+          "compressed_bytes": 1479,
+          "sha256": "ee2da08191cf8f503f201937f3084f8d30e33499d3ab7a7f1bb0e419043804e2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "summary.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 855,
+          "compressed_bytes": 402,
+          "sha256": "47f7e2f0e875f07096f224894487f48f0e9dc2ac3c9833ce13f28020dffb4983",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "summary.py",
+          "role": "program_source",
+          "size_bytes": 401,
+          "compressed_bytes": 239,
+          "sha256": "0c6fb6036662ef820b32b57f3197cca26c125cdef5769ca64f74cfd8ce2acaa3",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "tests.py",
+          "role": "program_source",
+          "size_bytes": 1081,
+          "compressed_bytes": 586,
+          "sha256": "e0b36d7da54ecebec7ba467e18e8742740cb08de1fdb04f20a5cdd77f613d70c",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

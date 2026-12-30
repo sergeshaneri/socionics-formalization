@@ -1,0 +1,192 @@
+{
+  "artifact_id": "A0284",
+  "artifact_title": "LEX-05 · Восстановление тетрахотомий по составам тетрад с именами на двух языках",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/LEX-05/LEX-05.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 25260,
+      "sha256": "e64f644e498071cc598496617d79891f92939ccf07602a1a0238fe30cca77be1"
+    },
+    {
+      "path": "agent-researches/future-research/LEX-05/LEX-05.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 62676,
+      "sha256": "c30a578de896080dba25b2ba639720eec194b0eaf5a61cb5889657f4c276455d"
+    },
+    {
+      "path": "agent-researches/future-research/LEX-05/LEX-05.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "d993c75f76791b18e5c7c63c5b3a38e0b3369b8cb1fe7f2673c2a06287c16274"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/LEX-05/LEX-05.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 16,
+      "uncompressed_bytes": 381531,
+      "members": [
+        {
+          "path": "LEX-05.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 25260,
+          "compressed_bytes": 9072,
+          "sha256": "e64f644e498071cc598496617d79891f92939ccf07602a1a0238fe30cca77be1",
+          "same_bytes_as": [
+            "agent-researches/future-research/LEX-05/LEX-05.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 3856,
+          "compressed_bytes": 1768,
+          "sha256": "2e506e2fdda8d62048a99221f5c5c502ba1b0a1ee77260a0d75b3e138c152d13",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "classes.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 17300,
+          "compressed_bytes": 2582,
+          "sha256": "ade6dc6e501924e063a68a3b2d4730d3a98cc76246da4d68d0bf7586055a5bec",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "covers.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 133439,
+          "compressed_bytes": 18591,
+          "sha256": "5858624b218ff5310e6661d739e61dedef1e4b31e10c03be18dd752dfbd92134",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "inputs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 969,
+          "compressed_bytes": 501,
+          "sha256": "9a57c5a35f59f94706f9b8fd926b955fba7d1a21267b553b79ea6d2fe02e3bcc",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "membership.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 29679,
+          "compressed_bytes": 3645,
+          "sha256": "9e70ce89bca5a8508c3fd59cc1c0d33b4f0b8090dd77e1230189160eb918c5db",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "parents.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 8364,
+          "compressed_bytes": 1347,
+          "sha256": "d19fa6d9c2061dad54b57a85d7d41ff7fe25bb58c1a194a72be4c053345a537f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "poles.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1152,
+          "compressed_bytes": 300,
+          "sha256": "603ef75d77c874458e8c18c4cf903d8da5d14673ded84fbec9c354dc6a409ccf",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "signatures.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 2258,
+          "compressed_bytes": 421,
+          "sha256": "1db777e334845ba179fec01520d902357bd98c6c654073827273b1b33e0b380d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "summary.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 425,
+          "compressed_bytes": 260,
+          "sha256": "515f1b96b60e7720e8c5c29c2300f65627167926d1c70d20b8604b1d3f54f772",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "switches.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 48977,
+          "compressed_bytes": 5794,
+          "sha256": "4d39dab3433f25777aee026f14a41a0a2cc176a06cb11400b1dad62dd247d576",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "terms.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 97624,
+          "compressed_bytes": 10135,
+          "sha256": "5967f461142b88789753bba4757d5c4672345e43342c05d81e4c5e3c1ac6db47",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "extract.py",
+          "role": "program_source",
+          "size_bytes": 3934,
+          "compressed_bytes": 2031,
+          "sha256": "7afc7fc9ba9bd960578b05de8b7969434e5100f71b442db580466961ef1e2a5d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "solve.py",
+          "role": "program_source",
+          "size_bytes": 3382,
+          "compressed_bytes": 1476,
+          "sha256": "6fb384ea980ba1b25f079fd7537d9d4f5ceb587ccc4ec6629942f75f12024fc9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 3753,
+          "compressed_bytes": 1648,
+          "sha256": "27b9625c14f233ca1936b1688b2c948878a0a9f25e68451a614e94e426279d72",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1159,
+          "compressed_bytes": 707,
+          "sha256": "97db45b804b9f5bba39716e9ebfe5a9d41e7806dff5be3cd72ed2d21b18d5bfc",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "artifact_id": "A0287",
+  "artifact_title": "XBR-01 · Что видно из суммы по целой модели А",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/XBR-01/XBR-01.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 17792,
+      "sha256": "571cdf8cae3013cfe6763f3ec53c5be4cb696f54918857eb166be460f09e15cc"
+    },
+    {
+      "path": "agent-researches/future-research/XBR-01/XBR-01.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 13909,
+      "sha256": "85cb9fa71e62846588bfcc42f628d00733a536f2dc8c0b9dcd9d194d0abf910a"
+    },
+    {
+      "path": "agent-researches/future-research/XBR-01/XBR-01.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "53c83072e4e4e2ece03e2e583067f49693601cb1f256c5078cdf41fc8d51cea6"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/XBR-01/XBR-01.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 8,
+      "uncompressed_bytes": 59742,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2259,
+          "compressed_bytes": 1145,
+          "sha256": "08029d7e82415738fad24f51aaf95af6767988f68eab4e5c5c83da870edc0fde",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "XBR-01.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 17792,
+          "compressed_bytes": 6488,
+          "sha256": "571cdf8cae3013cfe6763f3ec53c5be4cb696f54918857eb166be460f09e15cc",
+          "same_bytes_as": [
+            "agent-researches/future-research/XBR-01/XBR-01.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "data/primary.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 7250,
+          "compressed_bytes": 1314,
+          "sha256": "92f80485da50f096f4094668db9a36be735e75c468e59adeef05c14f8fbea5f0",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0020/input/markdown таблицы.md",
+            "agent-researches/future-research/R0026/input/models.md",
+            "agent-researches/future-research/W0019b/primary.md",
+            "agent-researches/future-research/W0020c/input/tables.md",
+            "agent-researches/future-research/W0023c/models.md",
+            "agent-researches/future-research/W0033/data/source_tables.md",
+            "agent-researches/Действия_группы_ИТО_статья_схемы_проверка/socionics_actions/source_tables.md",
+            "formalization/equivariant-8T9/project_sources/09-markdown-1-.md",
+            "sources/primary/markdown таблицы.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "solve.py",
+          "role": "program_source",
+          "size_bytes": 1910,
+          "compressed_bytes": 994,
+          "sha256": "8aaacf59fa6ab6c0cb88e4436f4c8d7fe196d9fb424f07df950427c687d969b4",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 3193,
+          "compressed_bytes": 1566,
+          "sha256": "d64b0844d83a3b68b6e1882f8238b92862b4e6dd47a2b1a037d4e10b337b9613",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "result.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 26877,
+          "compressed_bytes": 1318,
+          "sha256": "e76d93df1736498ccdb592c4fd9c14749e3b6dfdf7d00fd7712ca4249af246d2",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 461,
+          "compressed_bytes": 306,
+          "sha256": "dfc001087053c1dff00dffe5aa95a07204b012d9293200ab1e10ce5bd62472d9",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

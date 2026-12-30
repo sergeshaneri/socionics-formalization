@@ -1,0 +1,147 @@
+{
+  "artifact_id": "A0291",
+  "artifact_title": "EPI-03 · Какие копии сообщения меняют вывод об основании",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/EPI-03/EPI-03.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 14770,
+      "sha256": "7cb0e66e2cf0ecb74c009b7d3f112ba78c49032ebdb4bcbc1fa11e291556db47"
+    },
+    {
+      "path": "agent-researches/future-research/EPI-03/EPI-03.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 23563,
+      "sha256": "b66d913c1211ea043ae85c44390d1570a1cdb15409ca6d33115f0720b287ce5b"
+    },
+    {
+      "path": "agent-researches/future-research/EPI-03/EPI-03.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "731cbe7a1b600e52c550f674c79903a0cfb2e2782bbf9c8fd8d40013b2c38406"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/EPI-03/EPI-03.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 11,
+      "uncompressed_bytes": 166903,
+      "members": [
+        {
+          "path": "EPI-03.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 14770,
+          "compressed_bytes": 5256,
+          "sha256": "7cb0e66e2cf0ecb74c009b7d3f112ba78c49032ebdb4bcbc1fa11e291556db47",
+          "same_bytes_as": [
+            "agent-researches/future-research/EPI-03/EPI-03.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 3253,
+          "compressed_bytes": 1423,
+          "sha256": "0207ef7c8218ef35d41e8c993f862b889497dd39f572ce9382f561a29d91308d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "inputs/model.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 86,
+          "compressed_bytes": 81,
+          "sha256": "28dc5e206cc6ed3e6ff1b02c2e71fe2ffbf0eb257d8784f1dd4f807c5727824c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "inputs/sources.txt",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1040,
+          "compressed_bytes": 618,
+          "sha256": "ddf294b1bbf9d9b2a99983b9d6a0ce38e9e2a7f42fece754063c233542429934",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "inputs/task.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 2171,
+          "compressed_bytes": 1024,
+          "sha256": "85ba40782bf18d5b77c246084b8448190f2ee517aa8ef093f7f0d57a3adf0507",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/profiles.csv",
+          "role": "saved_result",
+          "size_bytes": 1761,
+          "compressed_bytes": 310,
+          "sha256": "b012345ae95c724d9f777cca3dfcd6586e3cb215bb525bcf9a1f651b0257e078",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/proofs.json",
+          "role": "saved_result",
+          "size_bytes": 137064,
+          "compressed_bytes": 10401,
+          "sha256": "c38ac41e915c9507de5adb2323d58f576e6c8418993a0d7cc9ae1d94cb074696",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "solve.py",
+          "role": "program_source",
+          "size_bytes": 2374,
+          "compressed_bytes": 1065,
+          "sha256": "341aa7cfe6e08a6845da516b2131c88139bd0abb45eaa648ce47bb26b70f3253",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "sources.py",
+          "role": "program_source",
+          "size_bytes": 1240,
+          "compressed_bytes": 689,
+          "sha256": "5d70bdcf5bb250099f09f555aea1df17580fd4156d5831da99cb41c1e2c867ad",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 2341,
+          "compressed_bytes": 1053,
+          "sha256": "36cf872ec7bae8b7bfe5bc12b18ae627ce5719e78381855f0cb8e81b60180e4c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 803,
+          "compressed_bytes": 499,
+          "sha256": "530647ac9e8f1dbadae90c0efde6fc102230d4c780e0132501d3673f01c11c55",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

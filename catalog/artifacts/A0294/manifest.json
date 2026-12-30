@@ -1,0 +1,169 @@
+{
+  "artifact_id": "A0294",
+  "artifact_title": "JPS-03 · Смена установки сразу во всех четырёх каналах",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/JPS-03/JPS-03.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 12849,
+      "sha256": "b45ece915adf865eee287c5ce3b8a019c3e335695451ac2a82a60efce3ded645"
+    },
+    {
+      "path": "agent-researches/future-research/JPS-03/JPS-03.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 56392,
+      "sha256": "dd82672fb9577278ba9cf76fb03f91eb7757eb7c29b3fef72a9cb243e95a8282"
+    },
+    {
+      "path": "agent-researches/future-research/JPS-03/JPS-03.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "fa83201fd727efd4dfffafeac5e7602e70429d16525b3808db042ff03d83a971"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/JPS-03/JPS-03.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 15,
+      "uncompressed_bytes": 262262,
+      "members": [
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 3062,
+          "compressed_bytes": 1432,
+          "sha256": "1e4602b5be9b6239d65969d2f68a589f6a63bef77eb59a196fad9bdb09b75b2f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "JPS-03.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 12849,
+          "compressed_bytes": 4875,
+          "sha256": "b45ece915adf865eee287c5ce3b8a019c3e335695451ac2a82a60efce3ded645",
+          "same_bytes_as": [
+            "agent-researches/future-research/JPS-03/JPS-03.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "calculate.py",
+          "role": "program_source",
+          "size_bytes": 2241,
+          "compressed_bytes": 989,
+          "sha256": "0bdc0be8cc2e709ba5b8161bd80b5c27d20b75a3f2eb608a75cc351f06477049",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 3295,
+          "compressed_bytes": 1183,
+          "sha256": "1d55d7b2f522b1df2c80fe49f7b5a9881460b668c1dc2eedf4d2e6ded969afb1",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 985,
+          "compressed_bytes": 594,
+          "sha256": "ea49a5ead2ed3faea927875437206dd51b06fa39c8b25c756c6e0f45805d97e8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/inputs.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 5717,
+          "compressed_bytes": 1300,
+          "sha256": "4fd381174de43dea99d2cd515134f576a2e39dee87080569e5436d8b428faa41",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0011/inputs.json"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/models.csv",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1065,
+          "compressed_bytes": 421,
+          "sha256": "83ebae57b8dc6ab499eb29af5a41bcb4f065bf916efeb94ca354fbc4804ab7cd",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0011/models.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "input/sources.sha256",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1335,
+          "compressed_bytes": 630,
+          "sha256": "bceda35baa4d4263ef19102fd4d0d783666518f1add97e542f1d598e6ba60525",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "input/web.sha256",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1460,
+          "compressed_bytes": 637,
+          "sha256": "7a91a0e12d842f910b4e471315c7212dfbfe21f304424847b316d3f1baafe0a9",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/cases.csv",
+          "role": "saved_result",
+          "size_bytes": 10234,
+          "compressed_bytes": 2451,
+          "sha256": "7f5d2e0bba3f794bc5482967f67419ff35f0116112be1b49e436d269a59b0318",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/comparisons.csv",
+          "role": "saved_result",
+          "size_bytes": 219200,
+          "compressed_bytes": 39918,
+          "sha256": "671aa1f4d77c136a9580dbd52978b8083515dd70f00b7e618ecfed64240c6d22",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/fibers.csv",
+          "role": "saved_result",
+          "size_bytes": 479,
+          "compressed_bytes": 250,
+          "sha256": "9e5823adc9edbfbb1f978ab5a72950d79eb1382588ce97c7f318cc002460ed22",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results/masks.csv",
+          "role": "saved_result",
+          "size_bytes": 340,
+          "compressed_bytes": 140,
+          "sha256": "c27a4f75d46c7b8258f915dd4395abe075c74ce635dbe6e3402879f48510286d",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

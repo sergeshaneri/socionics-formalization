@@ -1,0 +1,140 @@
+{
+  "artifact_id": "A0295",
+  "artifact_title": "GEO-04 · Двойственность целых параллелизмов",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/GEO-04/GEO-04.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 13281,
+      "sha256": "68c1029cf1e03fac2b854b309ce4d4aeaa636766c1e592a51814544c775309e3"
+    },
+    {
+      "path": "agent-researches/future-research/GEO-04/GEO-04.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 54211,
+      "sha256": "a71866090197fefce9253217336efc1b6e21b033cbbdf8f6c36890fe2b98c97b"
+    },
+    {
+      "path": "agent-researches/future-research/GEO-04/GEO-04.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "d4e2f59fe75c2cecee1e7f0787bfe2bfcf019049f6cfc9e48ac9432bd7882974"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/GEO-04/GEO-04.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 11,
+      "uncompressed_bytes": 151406,
+      "members": [
+        {
+          "path": "GEO-04.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 13281,
+          "compressed_bytes": 5263,
+          "sha256": "68c1029cf1e03fac2b854b309ce4d4aeaa636766c1e592a51814544c775309e3",
+          "same_bytes_as": [
+            "agent-researches/future-research/GEO-04/GEO-04.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 1884,
+          "compressed_bytes": 993,
+          "sha256": "2184a9f0d5960ad1f6913e05669fe0830e8ffee91f8874cd16ca0eda8849ca16",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "inputs/A0027-extract.md",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1268,
+          "compressed_bytes": 587,
+          "sha256": "5bd5cf7f1fd10422c4aed4c8fca77aa151b81ac375f162900418ee96cf825544",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "inputs/A0177.zip",
+          "role": "bundled_source_or_input",
+          "size_bytes": 40393,
+          "compressed_bytes": 36071,
+          "sha256": "2db6c078f73e9471c24ad0577577b0b5a88cd1587a4b3e2e0fb0a115e12876f2",
+          "same_bytes_as": [
+            "agent-researches/vospolnenie_issledovaniy_2026-12-13/cullinane_diamond_socionics_computations.zip"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "inputs/map.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 482,
+          "compressed_bytes": 242,
+          "sha256": "ec03ddc335778643a66ca2afae5f451e7796e5b81097ae4daef392d80897342f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "inputs/sources.json",
+          "role": "bundled_source_or_input",
+          "size_bytes": 1858,
+          "compressed_bytes": 524,
+          "sha256": "3a94bd9eaf72113cbe844a41d3ac15e0871f2dc7a3de78e33f5f418bd33bd1d6",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "compute.py",
+          "role": "program_source",
+          "size_bytes": 2935,
+          "compressed_bytes": 1342,
+          "sha256": "a1add398e1df9318638d571e7b8b1a0f9e908958cdedfc9b08616cf95ac8fe48",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1812,
+          "compressed_bytes": 921,
+          "sha256": "3ae44cb5955898951bad445171cf85d89793989bacbf296ab4c822530b42bc3f",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 86752,
+          "compressed_bytes": 6682,
+          "sha256": "bbb9cae8c9831efb65e60a83a949219b6dfbf6f3771b2a53636e7b637812d90c",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 741,
+          "compressed_bytes": 454,
+          "sha256": "6e3182512bc513dcb71244f081595f4d65eabb5e6c0a0aaeda0ae2ed04d78b05",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}

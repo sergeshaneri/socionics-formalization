@@ -1,0 +1,189 @@
+{
+  "artifact_id": "A0283",
+  "artifact_title": "DYN-08 · Сколько полюсов нужно для прогноза при переключении ИТО",
+  "generated_by": "catalog/build_catalog.py",
+  "files": [
+    {
+      "path": "agent-researches/future-research/DYN-08/DYN-08.md",
+      "roles": [
+        "research_text"
+      ],
+      "size_bytes": 13980,
+      "sha256": "c6173de0ef52b4abf9bae2c87f0c2d6d7e1920858760aecbd1f26ebeb9e47078"
+    },
+    {
+      "path": "agent-researches/future-research/DYN-08/DYN-08.zip",
+      "roles": [
+        "archive"
+      ],
+      "size_bytes": 117838,
+      "sha256": "4f427c21f205d3af45b7beee1be17e8b7a8ad7e0f8a27a77bbcd5df77533a1cf"
+    },
+    {
+      "path": "agent-researches/future-research/DYN-08/DYN-08.zip.sha256",
+      "roles": [
+        "integrity_manifest"
+      ],
+      "size_bytes": 78,
+      "sha256": "66eaa517ee6deaa14f1ed4dcfbba72f8922d23a4920fb9d27c9f81e04815caa2"
+    }
+  ],
+  "archives": [
+    {
+      "path": "agent-researches/future-research/DYN-08/DYN-08.zip",
+      "status": "readable",
+      "opens": true,
+      "crc_test": "passed",
+      "unsafe_members": [],
+      "member_count": 16,
+      "uncompressed_bytes": 1366587,
+      "members": [
+        {
+          "path": "DYN-08.md",
+          "role": "research_text_or_documentation",
+          "size_bytes": 13980,
+          "compressed_bytes": 5125,
+          "sha256": "c6173de0ef52b4abf9bae2c87f0c2d6d7e1920858760aecbd1f26ebeb9e47078",
+          "same_bytes_as": [
+            "agent-researches/future-research/DYN-08/DYN-08.md"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "README.md",
+          "role": "package_readme",
+          "size_bytes": 2819,
+          "compressed_bytes": 1406,
+          "sha256": "3431a6bad7eda7deaec8f9824ab16624145bb9863dcd59a511df2776f926e467",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "labels.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 824,
+          "compressed_bytes": 498,
+          "sha256": "50c2fe638333c87ec69b8eab0779c8a5619a69054b396cb19612e83c39863c95",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "results.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1278893,
+          "compressed_bytes": 89934,
+          "sha256": "304b5b8240b625ffd88aa79d86da789acb7cd48787be3641bae57642955fbcd8",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "novelty.py",
+          "role": "program_source",
+          "size_bytes": 1089,
+          "compressed_bytes": 666,
+          "sha256": "2c898994760f6e90f4b18ccae867d921de02c48afa046e330aaa70538964ff83",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "run.py",
+          "role": "program_source",
+          "size_bytes": 2759,
+          "compressed_bytes": 1292,
+          "sha256": "1635a7beecd393a0bed572f9334249684f28e2d2ad2bf1a60214b61f5b3a6a58",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "test.py",
+          "role": "program_source",
+          "size_bytes": 1837,
+          "compressed_bytes": 856,
+          "sha256": "76d3d19ae6965e4d071edce3ee899fadf0f7f6a8de099ca75074f5ea2eeb44eb",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/input.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 1058,
+          "compressed_bytes": 292,
+          "sha256": "d951111214fe33afc2e8259a1079570a34c921f6a5c9b27f705f948a82b28ab5",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/input.json",
+          "role": "packaged_data_or_result",
+          "size_bytes": 14698,
+          "compressed_bytes": 2173,
+          "sha256": "fd44731635db4063254ab6b5305e8760a01b6702595d0ccf582a418796559c7c",
+          "same_bytes_as": [
+            "agent-researches/future-research/R0009/input.json"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "data/pairs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 14441,
+          "compressed_bytes": 3179,
+          "sha256": "b9c57444afa121b6f3bc903da6759021e022afa9ea34d189f4ff39dd7b18ab8e",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/out/pairs.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "data/primary.txt",
+          "role": "package_member",
+          "size_bytes": 4451,
+          "compressed_bytes": 664,
+          "sha256": "7be7eebff21fb4681753f158bac758df5974aea0a8d4289c4e9f7bb19223411d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/scan.tsv",
+          "role": "package_member",
+          "size_bytes": 26049,
+          "compressed_bytes": 8306,
+          "sha256": "669c8d698fd1adeb4af5549f8e1eb699a81831fa3fd86d2c37b042632b28ab4d",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "data/signs.csv",
+          "role": "packaged_data_or_result",
+          "size_bytes": 983,
+          "compressed_bytes": 311,
+          "sha256": "6405027b1f45c74760521fd28ae1eaeabe4825c9a580de0ccf4cee13341aff9b",
+          "same_bytes_as": [
+            "agent-researches/future-research/W0033/data/signs.csv"
+          ],
+          "safe_path": true
+        },
+        {
+          "path": "data/sources.tsv",
+          "role": "package_member",
+          "size_bytes": 1604,
+          "compressed_bytes": 875,
+          "sha256": "5239c1b9f8820cd2f4dd5d97f4205c26f462cbebcbdff289bee0e85fe1a44c93",
+          "same_bytes_as": [],
+          "safe_path": true
+        },
+        {
+          "path": "SHA256SUMS",
+          "role": "integrity_or_provenance_manifest",
+          "size_bytes": 1102,
+          "compressed_bytes": 665,
+          "sha256": "c62ae55d38d4b0fc7ebab335b5d0e87f4b1c170bd4af3b3f40e7997fd732e9ab",
+          "same_bytes_as": [],
+          "safe_path": true
+        }
+      ],
+      "internal_manifests": [],
+      "error": null
+    }
+  ]
+}
